@@ -323,7 +323,9 @@ def release_vars(cfg, strings, where, errors, loc=None):
             continue
         label = release_label(cfg, ver, loc)
         out = ['        <div class="roadmap-block">',
-               '            <div class="section-head"><h2>%s</h2></div>' % strings['roadmap.page.published'].replace('{{pub_label}}', label),
+               '            <div class="section-head"><h2>%s</h2></div>' % strings[
+                   'roadmap.page.planned' if ver in cfg.get('unreleased_versions', []) and 'roadmap.page.planned' in strings
+                   else 'roadmap.page.published'].replace('{{pub_label}}', label),
                '            <div class="roadmap-list">']
         for c in pcards:
             out += ['                <div class="roadmap-item">',
