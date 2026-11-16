@@ -16,6 +16,9 @@
         .error-page p{color:#aaa;margin-bottom:2rem;max-width:400px}
         .error-page a{background:var(--accent,#5865f2);color:#fff;padding:.75rem 2rem;border-radius:12px;text-decoration:none;font-weight:600}
         .error-page a:hover{opacity:.9}
+        .error-page .error-links{background:none;padding:0;margin:2rem 0 0;font-size:.95rem;color:#aaa}
+        .error-page .error-links a{background:none;padding:0;border-radius:0;font-weight:400;color:var(--accent,#5865f2);text-decoration:underline}
+        .error-page .error-links ul{list-style:none;padding:0;margin:.5rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:center}
     </style>
 </head>
 <body>
@@ -24,6 +27,16 @@
     <h1>404</h1>
     <p>Esta página no existe. Puede que el enlace haya cambiado o que hayas escrito mal la dirección.</p>
     <a href="index.html">Volver al inicio</a>
+    <nav class="error-links" aria-label="Enlaces útiles">
+        <span>También puedes ir a:</span>
+        <ul>
+            <li><a href="/">Portada</a></li>
+            <li><a href="/faq/">Preguntas frecuentes</a></li>
+            <li><a href="/roadmap/">Hoja de ruta</a></li>
+            <li><a href="/sitemap.xml">Mapa del sitio</a></li>
+            <li><a href="/llms.txt">llms.txt</a></li>
+        </ul>
+    </nav>
 </div>
 <script src="/hit.js?v=1" defer></script>
 </body>
