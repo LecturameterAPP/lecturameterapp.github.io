@@ -212,7 +212,7 @@
                     <p>Lecturameter Pro 결제는 Google Play(Android) 또는 Apple App Store(iOS)에서 처리되며, 앱은 사용자의 결제 정보를 보거나 저장하지 않습니다. 구매하거나 구매를 복원하면 스토어의 구매 식별자가 구매 확인 목적으로만 Lecturameter 라이선스 서버로 전송됩니다.</p>
 
                     <p style="margin-top:14px;"><span class="highlight">7. 기기 식별자</span></p>
-                    <p>무료 체험의 악용을 방지하고 Pro 라이선스를 확인하기 위해, 앱은 기기 식별자를 Lecturameter 라이선스 서버(Cloudflare에서 호스팅)로 전송합니다. Android에서는 Android ID, iOS에서는 벤더 식별자입니다. 무료 체험을 시작할 때, 구매를 복원할 때, 그리고 앱이 시작될 때 보류 중인 체험 등록을 다시 시도할 때 전송됩니다. 광고나 프로파일링에 사용되지 않으며 사용자의 이름과 연결되지 않습니다.</p>
+                    <p>무료 체험의 악용을 방지하고 Pro 라이선스를 확인하기 위해, 앱은 기기 식별자를 Lecturameter 라이선스 서버(Cloudflare에서 호스팅)로 전송합니다. Android에서는 Android ID, iOS에서는 벤더 식별자입니다. 무료 체험을 시작할 때, Pro 구매를 복원하거나 확인할 때, 그리고 앱이 라이선스를 갱신하거나 확인할 때 전송됩니다. 광고나 프로파일링에 사용되지 않으며 사용자의 이름과 연결되지 않습니다.</p>
 
                     <p style="margin-top:14px;"><span class="highlight">8. 전자책 리더 동기화(KOSync)</span></p>
                     <p>선택 사항입니다. 전자책 리더를 연결하지 않으면 아무것도 전송되지 않습니다. 리더(KOReader, CrossPoint 또는 KOSync와 호환되는 다른 기기)를 연결하면, 앱은 Lecturameter 동기화 서버(Cloudflare에서 호스팅, 서유럽)로 동기화 사용자 이름(3~32자, 이메일이나 개인 정보 없음, Lecturameter 계정이 아님)과 전자책 리더가 사용하는 키를 보내며, 서버는 이 키를 솔트가 적용된 해시로만 저장합니다. 동기화된 각 책에 대해 문서 식별자, 위치, 백분율, 기기 이름과 ID, 날짜를 저장하고, 전자책 리더가 보내는 경우 제목, 저자, 파일 이름도 저장합니다. 사용자의 IP 주소는 저장하지 않으며, 요청 제한은 Cloudflare가 그때그때 집계합니다.</p>
