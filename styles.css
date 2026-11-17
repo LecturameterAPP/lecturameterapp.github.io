@@ -1526,6 +1526,16 @@ html:not([data-theme="light"]) .tag-free {
 }
 .timer-phone .sound-btn::after { content: "🔊"; }
 .timer-phone .sound-btn.muted::after { content: "🔇"; }
+.timer-note {
+    display: none;
+    margin: 0;
+    max-width: 280px;
+    font-size: 12.5px;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--text-muted, #9aa3bf);
+}
+.timer-shot[data-mode="immersive"] .timer-note { display: block; }
 .mode-toggle {
     display: inline-flex;
     background: var(--card);
