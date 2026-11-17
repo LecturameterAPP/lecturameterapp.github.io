@@ -5,6 +5,7 @@
 {{head_redirect}}    <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('{{link_feat_catalog}}');</script>
     <script>(function(){var h=location.hash;if(h==='#{{anchor.history}}'||h==='#history'||h==='#historial')location.replace('{{link_page_news}}#{{anchor.history}}');else if(h==='#roadmap')location.replace('{{link_page_roadmap}}');else if(h==='#{{anchor.ios_differences}}'||h==='#ios-differences')location.replace('{{link_page_platforms}}')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>{{head.index.title}}</title>
     <meta name="description" content="{{head.index.description}}">
     <meta property="og:title" content="{{head.index.title}}">
@@ -63,12 +64,8 @@
         "{{shot_abs:screen_calendar_may_claro.jpg}}",
         "{{shot_abs:tema_aurora.jpg}}"
       ],
-      "author": {
-        "@type": "Person",
-        "name": "Victor (Lecturameter)",
-        "email": "lecturameter.app@gmail.com",
-        "sameAs": ["https://x.com/LecturameterAPP","https://www.reddit.com/user/LM_Reader_Dev/"]
-      },
+      "author": { "@id": "{{site_url}}#organization" },
+      "publisher": { "@id": "{{site_url}}#organization" },
       "sameAs": ["{{play_url}}", "{{ios_url}}"]
     }
     </script>
@@ -77,7 +74,32 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Lecturameter",
-      "url": "{{page_url}}"
+      "url": "{{page_url}}",
+      "publisher": { "@id": "{{site_url}}#organization" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": "{{site_url}}#organization",
+      "name": "Lecturameter",
+      "url": "{{site_url}}",
+      "logo": "{{site_url}}android-chrome-192x192.png",
+      "description": "{{json:head.index.ld_description}}",
+      "sameAs": [
+        "https://x.com/LecturameterAPP",
+        "https://www.reddit.com/user/LM_Reader_Dev/",
+        "https://www.instagram.com/lecturameter.app/",
+        "https://discord.gg/9GphpJfHQ3",
+        "https://linktr.ee/lecturameter"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "lecturameter.app@gmail.com",
+        "url": "{{site_url}}contact.html"
+      }
     }
     </script>
 </head>
