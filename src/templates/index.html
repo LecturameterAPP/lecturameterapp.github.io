@@ -554,6 +554,8 @@
             <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">{{home.themes.oled}}</button>
             <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">{{home.themes.leather}}</button>
             <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">{{home.themes.dusk}}</button>
+            <button type="button" class="theme-pill" data-color="#8C2F3A" aria-pressed="false">{{home.themes.notebook}}</button>
+            <button type="button" class="theme-pill" data-color="#549264" aria-pressed="false">{{home.themes.woodland}}</button>
         </div>
 
         <div class="themes-gallery">
@@ -581,6 +583,18 @@
                 <img src="{{shot:tema_ocaso.jpg}}" alt="{{home.themes.dusk_theme.alt}}" loading="lazy" width="360" height="715" data-lbx="{{shot:tema_ocaso.jpg}}">
                 <figcaption><span class="theme-swatch" style="background: linear-gradient(to bottom, #4A6FC8 0%, #6B4FC1 30%, #985FA3 52%, #D88B38 75%, #F08E3A 100%)"></span>{{home.themes.dusk_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
+{{#if has_shot_tema_cuaderno}}
+            <figure class="theme-card">
+                <img src="{{shot:tema_cuaderno.jpg}}" alt="{{home.themes.notebook_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_cuaderno.jpg}}">
+                <figcaption><span class="theme-swatch" style="background:#8C2F3A"></span>{{home.themes.notebook_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
+            </figure>
+{{/if}}
+{{#if has_shot_tema_floresta}}
+            <figure class="theme-card">
+                <img src="{{shot:tema_floresta.jpg}}" alt="{{home.themes.woodland_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_floresta.jpg}}">
+                <figcaption><span class="theme-swatch" style="background:#549264"></span>{{home.themes.woodland_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
+            </figure>
+{{/if}}
         </div>
     </div>
 </section>

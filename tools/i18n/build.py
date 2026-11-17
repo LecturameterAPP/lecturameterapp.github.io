@@ -248,6 +248,20 @@ def make_shot_resolver(cfg, loc, errors, where):
     return resolve
 
 
+OPTIONAL_SHOTS = ('tema_cuaderno.jpg', 'tema_floresta.jpg')
+
+
+def optional_shot_vars(cfg, loc):
+    """has_shot_<nombre>: '1' si la captura opcional existe para ese idioma (la plantilla oculta la figura si no)."""
+    out = {}
+    for name in OPTIONAL_SHOTS:
+        errs, mark = [], len(WARNINGS)
+        make_shot_resolver(cfg, loc, errs, name)(name)
+        del WARNINGS[mark:]
+        out['has_shot_' + os.path.splitext(name)[0]] = '' if errs else '1'
+    return out
+
+
 def vkey(version):
     return version.replace('.', '_')
 
@@ -588,6 +602,7 @@ def main():
             variables.update(list_vars(strings, where, errors))
         variables['__loc'] = loc
         variables['__shot'] = make_shot_resolver(cfg, loc, errors, where)
+        variables.update(optional_shot_vars(cfg, loc))
         variables['ios_live'] = '1' if cfg.get('ios_live') else ''
         variables['ios_url'] = cfg['app_store_url'] if cfg.get('ios_live') else cfg['testflight_url']
         variables['testflight_1999_url'] = cfg['testflight_1999_url']
