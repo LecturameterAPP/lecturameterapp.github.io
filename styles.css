@@ -1520,9 +1520,10 @@ html:not([data-theme="light"]) .tag-free {
     pointer-events: none;
     transition: opacity 0.2s;
 }
+/* 17-11: los vídeos de la landing se graban sin audio (ver .timer-note); el botón de sonido no se muestra en ningún modo. */
 .timer-shot[data-mode="immersive"] .sound-btn {
-    opacity: 1;
-    pointer-events: auto;
+    opacity: 0;
+    pointer-events: none;
 }
 .timer-phone .sound-btn::after { content: "🔊"; }
 .timer-phone .sound-btn.muted::after { content: "🔇"; }
