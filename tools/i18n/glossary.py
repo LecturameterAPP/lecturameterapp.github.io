@@ -21,7 +21,7 @@ OUT = os.path.join(ROOT, 'tools', 'i18n', 'work', 'glossary')
 # codigo web -> sufijos de carpeta values-<sufijo> (en = 'values' sin sufijo + values-en)
 SUFFIX = {
     'en': ['', 'en', 'en-rUS'], 'he': ['he', 'iw'], 'id': ['id', 'in'], 'pt-br': ['pt-rBR'],
-    'zh-cn': ['zh-rCN'], 'no': ['no', 'nb'],
+    'zh-cn': ['zh-rCN'], 'zh-tw': ['zh-rTW'], 'no': ['no', 'nb'],
 }
 
 # Terminos de la web (EN, tal como se escriben en la app). Cada entrada: un texto o varios candidatos

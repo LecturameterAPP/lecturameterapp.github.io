@@ -30,8 +30,8 @@ MAP99 = {
     'lm99_tema_b.png': ('temas', 'lm99_tema_8bits.webp'),
     'lm99_salvapantallas.png': ('salvapantallas', 'lm99_saver_tuberias.webp'),
 }
-LOC38 = {'pt': 'pt-PT', 'pt-br': 'pt-BR', 'zh-cn': 'zh-CN'}
-LOC99 = {'en': 'en-rUS', 'id': 'in', 'pt-br': 'pt-rBR', 'zh-cn': 'zh-rCN'}
+LOC38 = {'pt': 'pt-PT', 'pt-br': 'pt-BR', 'zh-cn': 'zh-CN', 'zh-tw': 'zh-TW'}
+LOC99 = {'en': 'en-rUS', 'id': 'in', 'pt-br': 'pt-rBR', 'zh-cn': 'zh-rCN', 'zh-tw': 'zh-rTW'}
 
 
 def conv(src, dst, quality=80):

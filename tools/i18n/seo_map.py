@@ -15,7 +15,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 DEFAULT = 'C:/Refrac/lm-39-temas/Documentacion/lanzamiento/fichas_3.9/appstore'
 # codigo web -> fichero de ficha cuando no se llama igual
-OVERRIDE = {'en': 'en-US', 'es': 'es-ES', 'pt': 'pt-PT', 'pt-br': 'pt-BR', 'zh-cn': 'zh-Hans'}
+OVERRIDE = {'en': 'en-US', 'es': 'es-ES', 'pt': 'pt-PT', 'pt-br': 'pt-BR', 'zh-cn': 'zh-Hans', 'zh-tw': 'zh-Hant'}
 
 
 def main():

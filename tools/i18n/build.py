@@ -145,7 +145,7 @@ REDIRECT_JS = (
     "(function(){try{var L=%s;var s=null;try{s=localStorage.getItem('lm_lang')}catch(e){}var t=null;"
     "if(s){if(L[s])t=s}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];"
     "for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase().replace('_','-');var c;"
-    "if(l==='pt-br')c='pt-br';else if(l.indexOf('pt')===0)c='pt';else if(l.indexOf('zh')===0)c='zh-cn';"
+    "if(l==='pt-br')c='pt-br';else if(l.indexOf('pt')===0)c='pt';else if(l.indexOf('zh')===0)c=(/^zh-(tw|hk|mo|hant)/.test(l)?'zh-tw':'zh-cn');"
     "else if(l==='nb'||l==='nn'||l.indexOf('nb-')===0||l.indexOf('nn-')===0)c='no';"
     "else if(l==='iw'||l.indexOf('iw-')===0)c='he';else if(l==='in'||l.indexOf('in-')===0)c='id';"
     "else c=l.split('-')[0];if(L[c]){t=c;break}}}"
