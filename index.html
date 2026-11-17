@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <script>(function(){try{var L={"en":"/","es":"/es/","ar":"/ar/","bg":"/bg/","bn":"/bn/","ca":"/ca/","cs":"/cs/","da":"/da/","de":"/de/","el":"/el/","et":"/et/","fa":"/fa/","fi":"/fi/","fr":"/fr/","gu":"/gu/","he":"/he/","hi":"/hi/","hr":"/hr/","hu":"/hu/","id":"/id/","is":"/is/","it":"/it/","ja":"/ja/","kn":"/kn/","ko":"/ko/","lt":"/lt/","lv":"/lv/","ml":"/ml/","mr":"/mr/","nl":"/nl/","no":"/no/","pa":"/pa/","pl":"/pl/","pt":"/pt/","pt-br":"/pt-br/","ro":"/ro/","ru":"/ru/","sk":"/sk/","sl":"/sl/","sv":"/sv/","sw":"/sw/","ta":"/ta/","te":"/te/","tr":"/tr/","uk":"/uk/","ur":"/ur/","vi":"/vi/","zh-cn":"/zh-cn/","zu":"/zu/"};var s=null;try{s=localStorage.getItem('lm_lang')}catch(e){}var t=null;if(s){if(L[s])t=s}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase().replace('_','-');var c;if(l==='pt-br')c='pt-br';else if(l.indexOf('pt')===0)c='pt';else if(l.indexOf('zh')===0)c='zh-cn';else if(l==='nb'||l==='nn'||l.indexOf('nb-')===0||l.indexOf('nn-')===0)c='no';else if(l==='iw'||l.indexOf('iw-')===0)c='he';else if(l==='in'||l.indexOf('in-')===0)c='id';else c=l.split('-')[0];if(L[c]){t=c;break}}}if(t&&t!=='en')location.replace(L[t]+location.hash)}catch(e){}})();</script>
+    <script>(function(){try{var L={"en":"/","es":"/es/","ar":"/ar/","bg":"/bg/","bn":"/bn/","ca":"/ca/","cs":"/cs/","da":"/da/","de":"/de/","el":"/el/","et":"/et/","fa":"/fa/","fi":"/fi/","fr":"/fr/","gu":"/gu/","he":"/he/","hi":"/hi/","hr":"/hr/","hu":"/hu/","id":"/id/","is":"/is/","it":"/it/","ja":"/ja/","kn":"/kn/","ko":"/ko/","lt":"/lt/","lv":"/lv/","ml":"/ml/","mr":"/mr/","nl":"/nl/","no":"/no/","pa":"/pa/","pl":"/pl/","pt":"/pt/","pt-br":"/pt-br/","ro":"/ro/","ru":"/ru/","sk":"/sk/","sl":"/sl/","sv":"/sv/","sw":"/sw/","ta":"/ta/","te":"/te/","tr":"/tr/","uk":"/uk/","ur":"/ur/","vi":"/vi/","zh-cn":"/zh-cn/","zh-tw":"/zh-tw/","zu":"/zu/"};var s=null;try{s=localStorage.getItem('lm_lang')}catch(e){}var t=null;if(s){if(L[s])t=s}else{var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||''];for(var i=0;i<ls.length;i++){var l=String(ls[i]).toLowerCase().replace('_','-');var c;if(l==='pt-br')c='pt-br';else if(l.indexOf('pt')===0)c='pt';else if(l.indexOf('zh')===0)c=(/^zh-(tw|hk|mo|hant)/.test(l)?'zh-tw':'zh-cn');else if(l==='nb'||l==='nn'||l.indexOf('nb-')===0||l.indexOf('nn-')===0)c='no';else if(l==='iw'||l.indexOf('iw-')===0)c='he';else if(l==='in'||l.indexOf('in-')===0)c='id';else c=l.split('-')[0];if(L[c]){t=c;break}}}if(t&&t!=='en')location.replace(L[t]+location.hash)}catch(e){}})();</script>
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('./en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -65,6 +65,7 @@
     <meta property="og:locale:alternate" content="ur_PK">
     <meta property="og:locale:alternate" content="vi_VN">
     <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="zh_TW">
     <meta property="og:locale:alternate" content="zu_ZA">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Lecturameter: Reading Tracker · Book Stats & Timer">
@@ -134,6 +135,7 @@
     <link rel="alternate" hreflang="ur" href="https://lecturameterapp.github.io/ur/">
     <link rel="alternate" hreflang="vi" href="https://lecturameterapp.github.io/vi/">
     <link rel="alternate" hreflang="zh-CN" href="https://lecturameterapp.github.io/zh-cn/">
+    <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
     <link rel="stylesheet" href="./styles.css?v=8.0">
@@ -315,6 +317,7 @@
                         <a href="./ur/" lang="ur" hreflang="ur" data-code="ur" data-search="اردو ur">اردو</a>
                         <a href="./vi/" lang="vi" hreflang="vi" data-code="vi" data-search="tiếng việt vi">Tiếng Việt</a>
                         <a href="./zh-cn/" lang="zh-cn" hreflang="zh-CN" data-code="zh-cn" data-search="简体中文 zh-cn">简体中文</a>
+                        <a href="./zh-tw/" lang="zh-tw" hreflang="zh-TW" data-code="zh-tw" data-search="繁體中文 zh-tw">繁體中文</a>
                         <a href="./zu/" lang="zu" hreflang="zu" data-code="zu" data-search="isizulu zu">isiZulu</a>
                     </div>
                 </div>
@@ -779,6 +782,8 @@
             <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
             <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Leather</button>
             <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Dusk</button>
+            <button type="button" class="theme-pill" data-color="#8C2F3A" aria-pressed="false">Notebook</button>
+            <button type="button" class="theme-pill" data-color="#549264" aria-pressed="false">Woodland</button>
         </div>
 
         <div class="themes-gallery">
