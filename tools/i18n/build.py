@@ -371,11 +371,13 @@ def release_vars(cfg, strings, where, errors, loc=None):
         if not pcards or 'roadmap.page.published' not in strings:
             continue
         label = release_label(cfg, ver, loc)
-        out = ['        <div class="roadmap-block">',
-               '            <div class="section-head"><h2>%s</h2></div>' % strings[
-                   'roadmap.page.planned' if ver in cfg.get('unreleased_versions', []) and 'roadmap.page.planned' in strings
-                   else 'roadmap.page.published'].replace('{{pub_label}}', label),
-               '            <div class="roadmap-list">']
+        out = ['        <div class="roadmap-block">']
+        # la version prevista ya va en el h1 (roadmap.page.title): sin h2 propio
+        if not (ver in cfg.get('unreleased_versions', []) and 'roadmap.page.title' in strings):
+            out.append('            <div class="section-head"><h2>%s</h2></div>' % strings[
+                'roadmap.page.planned' if ver in cfg.get('unreleased_versions', []) and 'roadmap.page.planned' in strings
+                else 'roadmap.page.published'].replace('{{pub_label}}', label))
+        out.append('            <div class="roadmap-list">')
         for c in pcards:
             out += ['                <div class="roadmap-item">',
                     '                    <span class="roadmap-tag released">%s</span>' % label,
