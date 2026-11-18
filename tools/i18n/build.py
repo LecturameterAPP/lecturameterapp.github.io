@@ -216,14 +216,31 @@ def resolve_shot99(loc, name):
     return 'capturas-1999/' + loc['shots99'] + fname
 
 
+def _pair_ok(rel_path):
+    """Las capturas _claro/_oscuro van de dos en dos: si falta la otra variante no se usa ninguna
+    (main.js cambia el token segun el tema de la web y una mitad rota daria un 404)."""
+    if os.path.basename(rel_path).startswith('tema_'):
+        return True  # tema_claro / tema_oscuro son temas de la galeria, no variantes de la web
+    for a, b in (('_claro', '_oscuro'), ('_oscuro', '_claro')):
+        if a in rel_path:
+            other = rel_path.replace(a, b)
+            return os.path.exists(os.path.join(ROOT, *other.split('/')))
+    return True
+
+
 def make_shot_resolver(cfg, loc, errors, where):
     """{{shot:nombre.ext}}: busca la captura en la carpeta de la version actual y, si falta,
-    en la de la version anterior (con aviso). Config: screenshots.<version>.{dir,suffix}."""
+    en la de la version anterior (con aviso). Config: screenshots.<version>.{dir,suffix}.
+    - screenshots.<v>.lang_fallback: codigo de idioma (p. ej. 'en') que se prueba en esa version
+      antes de pasar a la version anterior (idioma sin captura propia = la de en).
+    - screenshots.<v>.fallback: {nombre nuevo: nombre de la captura anterior} mientras no llega la nueva.
+    - Las parejas _claro/_oscuro solo cuentan si existen las dos."""
     cur = cfg['current_release']
     order = cfg['release_order']
     chain = [v for v in reversed(order[:order.index(cur) + 1]) if v in cfg.get('screenshots', {})]
+    legacy = cfg.get('screenshots', {}).get(cur, {}).get('fallback', {})
 
-    def resolve(name):
+    def find(name):
         base, ext = os.path.splitext(name)
         first = None
         for ver in chain:
@@ -233,16 +250,34 @@ def make_shot_resolver(cfg, loc, errors, where):
             if loz and name in loz['files']:
                 lp = loz['dir'].format(code=loc['code'], img=loc['img']) + loz['files'][name]
                 if os.path.exists(os.path.join(ROOT, *lp.split('/'))):
-                    return lp
-            rel_path = sc['dir'].format(code=loc['code'], img=loc['img']) + base + sc['suffix'].format(
-                code=loc['code'], img=loc['img']) + ext
-            if os.path.exists(os.path.join(ROOT, *rel_path.split('/'))):
-                if first is not None:
-                    WARNINGS.append('captura %s: no existe en %s/%s (%s); se usa la de %s' % (
-                        name, chain[0], loc['code'], first, ver))
-                return rel_path
-            if first is None:
-                first = rel_path
+                    return lp, ver, first
+            codes = [loc['code']]
+            lf = sc.get('lang_fallback')
+            if lf and lf not in codes:
+                codes.append(lf)
+            for code in codes:
+                rel_path = sc['dir'].format(code=code, img=loc['img']) + base + sc['suffix'].format(
+                    code=code, img=loc['img']) + ext
+                if os.path.exists(os.path.join(ROOT, *rel_path.split('/'))) and _pair_ok(rel_path):
+                    return rel_path, ver, first
+                if first is None:
+                    first = rel_path
+        return None, None, first
+
+    def resolve(name):
+        path, ver, first = find(name)
+        if path:
+            if ver != chain[0]:
+                WARNINGS.append('captura %s: no existe en %s/%s (%s); se usa la de %s' % (
+                    name, chain[0], loc['code'], first, ver))
+            return path
+        old = legacy.get(name)
+        if old:
+            path, ver, _ = find(old)
+            if path:
+                WARNINGS.append('captura %s: aun no existe en %s (%s); se usa la anterior %s' % (
+                    name, chain[0], first, path))
+                return path
         errors.append('%s: no existe la captura %s en ninguna version (%s)' % (where, name, first))
         return first or name
     return resolve

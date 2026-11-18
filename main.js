@@ -229,6 +229,29 @@
         swapCapturesForTheme();
     }
 
+    // ─── IMG FALLBACK (data-fallback): si la captura nueva aun no existe se usa la anterior, con el tema de la web ───
+    (function () {
+        function isDark() {
+            var cur = document.documentElement.getAttribute('data-theme');
+            if (cur) return cur === 'dark';
+            return window.matchMedia('(prefers-color-scheme: dark)').matches;
+        }
+        function useFallback(img) {
+            var fb = img.getAttribute('data-fallback');
+            if (!fb || img.getAttribute('data-fallback-used')) return;
+            img.setAttribute('data-fallback-used', '1');
+            var target = isDark() ? fb.replace(/_claro(?=[_.])/g, '_oscuro') : fb.replace(/_oscuro(?=[_.])/g, '_claro');
+            img.setAttribute('src', target);
+            if (img.hasAttribute('data-lbx')) img.setAttribute('data-lbx', target);
+        }
+        document.addEventListener('error', function (e) {
+            if (e.target && e.target.tagName === 'IMG') useFallback(e.target);
+        }, true);
+        document.querySelectorAll('img[data-fallback]').forEach(function (img) {
+            if (img.complete && img.naturalWidth === 0) useFallback(img);
+        });
+    })();
+
     // ─── TIMER VIDEO (normal / immersive × light / dark × es / en) ───
     var timerShot = document.querySelector('.timer-shot');
     if (timerShot) {
@@ -246,14 +269,30 @@
             return timerShot.getAttribute('data-mode') || 'normal';
         }
 
+        // Candidatos por orden: idioma de la pagina (tema pedido y, para light_immersive, dark_immersive)
+        // y despues lo mismo en en. Si un fichero no existe, el evento error de <video> pasa al siguiente.
+        function timerCandidates(lang, theme, mode) {
+            var langs = [lang];
+            if (lang !== 'en') langs.push('en');
+            var themes = [theme];
+            if (theme === 'light' && mode === 'immersive') themes.push('dark');
+            var out = [];
+            langs.forEach(function (l) {
+                themes.forEach(function (t) { out.push('/timer_video_' + l + '_' + t + '_' + mode + '.mp4'); });
+            });
+            return out;
+        }
+
         function updateTimerVideo(forcePlay) {
-            var lang = timerVideo.getAttribute('data-lang');
+            var lang = timerVideo.getAttribute('data-lang') || 'en';
             var theme = currentTheme();
             var mode = currentMode();
-            var src = '/timer_video_' + lang + '_' + theme + '_' + mode + '.mp4';
-            var currentSrc = timerVideo.currentSrc || timerVideo.src;
-            if (currentSrc.indexOf(src) === -1) {
-                timerVideo.src = src;
+            var key = lang + '|' + theme + '|' + mode;
+            if (timerVideo.getAttribute('data-key') !== key) {
+                timerVideo.setAttribute('data-key', key);
+                timerCands = timerCandidates(lang, theme, mode);
+                timerIdx = 0;
+                timerVideo.src = timerCands[0];
                 timerVideo.load();
             }
             if (mode === 'normal') {
@@ -265,6 +304,16 @@
                 if (playAttempt && playAttempt.catch) playAttempt.catch(function () {});
             }
         }
+        var timerCands = [], timerIdx = 0;
+        timerVideo.addEventListener('error', function () {
+            if (timerIdx + 1 < timerCands.length) {
+                timerIdx++;
+                timerVideo.src = timerCands[timerIdx];
+                timerVideo.load();
+                var p = timerVideo.play();
+                if (p && p.catch) p.catch(function () {});
+            }
+        });
 
         modeButtons.forEach(function (btn) {
             btn.addEventListener('click', function () {
@@ -532,6 +581,15 @@
                 mascot.style.setProperty('--pagi-color', color);
                 var body = mascot.querySelector('.pagi-body');
                 if (body) body.setAttribute('fill', gradient || 'var(--pagi-color)');
+                // Cuaderno y Floresta llevan su Pagi propio (ficha con esquina doblada / corona de hojas), no solo otro color
+                var variant = pill.getAttribute('data-variant');
+                if (variant) mascot.setAttribute('data-variant', variant); else mascot.removeAttribute('data-variant');
+                if (body) {
+                    if (!body.hasAttribute('data-d-default')) body.setAttribute('data-d-default', body.getAttribute('d'));
+                    body.setAttribute('d', variant === 'cuaderno'
+                        ? 'M0,26 Q0,0 26,0 L150,0 L200,50 L200,440 L100,396 L0,440 Z'
+                        : body.getAttribute('data-d-default'));
+                }
                 pills.forEach(function (p) { p.classList.remove('active'); p.setAttribute('aria-pressed', 'false'); p.style.removeProperty('--pill-color'); });
                 pill.classList.add('active');
                 pill.setAttribute('aria-pressed', 'true');
@@ -758,26 +816,68 @@ function dismissPromo() {
 }
 
 // ─── STARTUPBAR OFFSET ───
-function detectStartupBar() {
-    if (document.documentElement.classList.contains('startupbar-active')) return true;
-    // Match by iframe src, or by any fixed/absolute node pinned to top with height ~36-48px
+// El widget de StartupBar se inyecta fijo arriba y su altura no es fija. En lugar de suponer 36px,
+// medimos su borde inferior real y lo exponemos como --sb-h (franja actual, sigue al scroll) y
+// --sb-pad (hueco que se reserva en el body, la mayor altura vista) para que la franja GRATIS y la
+// cabecera cuelguen siempre justo debajo y no queden tapadas.
+var _sbMax = 0;
+function isOurChrome(n) {
+    return !n || n === document.documentElement || n === document.body || (n.closest && n.closest('#promo-bar, nav, main, footer'));
+}
+function findStartupBar() {
     var iframe = document.querySelector('iframe[src*="startupbar"], iframe[src*="startup"]');
-    if (iframe) { document.documentElement.classList.add('startupbar-active'); return true; }
-    var nodes = document.body.children;
-    for (var i = 0; i < nodes.length; i++) {
-        var n = nodes[i];
-        if (n.id === 'promo-bar' || n.tagName === 'NAV' || n.tagName === 'SCRIPT') continue;
-        var cs = getComputedStyle(n);
-        if ((cs.position === 'fixed' || cs.position === 'sticky') && parseInt(cs.top) < 4) {
-            var h = parseInt(cs.height);
-            if (h >= 28 && h <= 52) { document.documentElement.classList.add('startupbar-active'); return true; }
+    var cand = iframe || null;
+    if (!cand) {
+        var nodes = document.body.children;
+        for (var i = 0; i < nodes.length; i++) {
+            var n = nodes[i];
+            if (n.id === 'promo-bar' || n.tagName === 'NAV' || n.tagName === 'SCRIPT' || n.tagName === 'MAIN' || n.tagName === 'FOOTER') continue;
+            var cs = getComputedStyle(n);
+            if ((cs.position === 'fixed' || cs.position === 'sticky') && parseInt(cs.top) < 4) {
+                var h = parseInt(cs.height);
+                if (h >= 28 && h <= 80) { cand = n; break; }
+            }
         }
     }
-    return false;
+    if (!cand) {
+        var hit = document.elementFromPoint(Math.max(1, window.innerWidth / 2), 3);
+        if (hit && !isOurChrome(hit)) cand = hit;
+    }
+    if (!cand) return null;
+    // sube hasta el ancestro fijo/pegajoso (el contenedor real de la franja)
+    var el = cand;
+    for (var up = cand; up && up !== document.body; up = up.parentElement) {
+        var p = getComputedStyle(up).position;
+        if (p === 'fixed' || p === 'sticky') el = up;
+    }
+    return el;
 }
-new MutationObserver(detectStartupBar).observe(document.body, { childList: true, subtree: true });
-// Fallback poll in case the widget injects via shadow DOM or delayed
+function measureStartupBar() {
+    var root = document.documentElement;
+    var el = findStartupBar();
+    var bottom = 0;
+    if (el) {
+        var r = el.getBoundingClientRect();
+        if (r.height >= 20 && r.height <= 120 && r.top < 8) bottom = Math.max(0, Math.round(r.bottom));
+    }
+    if (bottom > _sbMax) _sbMax = bottom;
+    root.style.setProperty('--sb-h', bottom + 'px');
+    root.style.setProperty('--sb-pad', _sbMax + 'px');
+    root.classList.toggle('startupbar-active', _sbMax > 0);
+    return bottom > 0;
+}
+var _sbRaf = 0;
+function scheduleSbMeasure() {
+    if (_sbRaf) return;
+    _sbRaf = requestAnimationFrame(function () { _sbRaf = 0; measureStartupBar(); });
+}
+new MutationObserver(scheduleSbMeasure).observe(document.body, { childList: true, subtree: true });
+window.addEventListener('scroll', scheduleSbMeasure, { passive: true });
+window.addEventListener('resize', scheduleSbMeasure);
+window.addEventListener('load', scheduleSbMeasure);
+// Respaldo por si el widget se inyecta tarde o dentro de un shadow DOM
 var _sbTries = 0;
 var _sbTimer = setInterval(function () {
-    if (detectStartupBar() || ++_sbTries > 20) clearInterval(_sbTimer);
+    measureStartupBar();
+    if (++_sbTries > 24) clearInterval(_sbTimer);
 }, 500);
