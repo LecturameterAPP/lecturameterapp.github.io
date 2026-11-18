@@ -1,6 +1,6 @@
 /* Lecturameter web: consentimiento de cookies y almacenamiento no esencial.
  *
- * - Sin consentimiento NO se carga nada de terceros (StartupBar, EmailJS) ni se escribe su almacenamiento.
+ * - Sin consentimiento NO se carga nada de terceros (StartupBar) ni se escribe su almacenamiento.
  * - La eleccion se guarda en localStorage["lm_consent"] = {v, ts, third_party}. Si sube CONSENT_VERSION se vuelve a preguntar.
  * - Las preferencias pedidas por el usuario (lm-theme, lm_lang, promo-dismissed) estan exentas y no pasan por aqui.
  * - Textos: claves js.consent_* del idioma (script#lm-i18n); si faltan, respaldo ES/EN integrado.
@@ -66,13 +66,6 @@
         s.src = STARTUPBAR_SRC;
         s.setAttribute('data-startup-id', STARTUPBAR_ID);
         document.head.appendChild(s);
-        var deferred = document.querySelectorAll('script[type="text/plain"][data-lm-consent-src]');
-        for (var i = 0; i < deferred.length; i++) {
-            var d = document.createElement('script');
-            d.src = deferred[i].getAttribute('data-lm-consent-src');
-            d.defer = true;
-            document.head.appendChild(d);
-        }
     }
 
     var bar = null;

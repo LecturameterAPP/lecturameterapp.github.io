@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Sütiszabályzat · Lecturameter</title>
     <meta name="description" content="Mit tárol a Lecturameter weboldala a böngésződben, mire, és hogyan módosíthatod a döntésedet. Saját, sütimentes látogatásszámláló; reklám nélkül.">
     <meta property="og:title" content="Sütiszabályzat · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>Ha az „Elfogadom” gombot nyomod, ezek a harmadik felek elemei betöltődnek. Ha az „Elutasítom” gombot nyomod, ezekből semmi nem töltődik be, és a weboldal ugyanúgy működik.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · harmadik fél iframe-jével rendelkező widget, amely a <code>startupbar:sid</code> értéket a sessionStorage-ban tárolja (a lap bezárásáig), és megjelenési jelzést küld. A weboldal minden oldala betölti.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · könyvtár a kapcsolat oldalon, a jsDelivr szolgálja ki.</li>
                     </ul>
                 </div>
             </div>

@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Pravila o kolačićima · Lecturameter</title>
     <meta name="description" content="Što web-mjesto Lecturametera sprema u tvoj preglednik, zašto i kako promijeniti svoj odabir. Vlastiti brojač posjeta bez kolačića; bez oglašavanja.">
     <meta property="og:title" content="Pravila o kolačićima · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>Ako pritisneš „Prihvati“, učitavaju se ovi elementi trećih strana. Ako pritisneš „Odbij“, ništa od toga se ne učitava, a web-mjesto radi jednako.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · widget s iframeom treće strane koji sprema <code>startupbar:sid</code> u sessionStorage (dok ne zatvoriš karticu) i šalje signal prikaza. Učitava se na svakoj stranici web-mjesta.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · biblioteka na stranici za kontakt, koju poslužuje jsDelivr.</li>
                     </ul>
                 </div>
             </div>

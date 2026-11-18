@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>쿠키 정책 · Lecturameter</title>
     <meta name="description" content="Lecturameter 웹사이트가 브라우저에 무엇을 저장하는지, 왜 저장하는지, 선택을 바꾸는 방법. 쿠키 없는 자체 방문 카운터이며 광고는 없어요.">
     <meta property="og:title" content="쿠키 정책 · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>'동의'를 누르면 다음 타사 항목을 불러와요. '거부'를 누르면 아무것도 불러오지 않고 웹사이트는 똑같이 작동해요.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · 타사 iframe을 쓰는 위젯으로, sessionStorage에 <code>startupbar:sid</code>를 저장하고(탭을 닫을 때까지) 노출 신호를 보내요. 웹사이트의 모든 페이지에서 불러와요.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · 문의 페이지의 라이브러리로, jsDelivr에서 제공해요.</li>
                     </ul>
                 </div>
             </div>

@@ -1220,6 +1220,8 @@ html:not([data-theme="light"]) .tag-free {
     opacity: 0.75;
     margin: 0 0 14px;
 }
+/* pie bilingue de las paginas con setLang: un span por idioma (html[lang] lo fija setLang) */
+html[lang="es"] .fn-en, html:not([lang="es"]) .fn-es { display: none; }
 .footer-note a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .footer-note a:hover { color: var(--accent-text); }
 .footer-bottom {

@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>कुकी धोरण · Lecturameter</title>
     <meta name="description" content="Lecturameter वेबसाइट तुमच्या ब्राउझरमध्ये काय साठवते, कशासाठी, आणि तुमची निवड कशी बदलायची. कुकीशिवाय स्वतःचा भेट काउंटर; जाहिराती नाहीत.">
     <meta property="og:title" content="कुकी धोरण · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>तुम्ही “स्वीकारा” दाबल्यास हे तृतीय-पक्ष घटक लोड होतात. “नाकारा” दाबल्यास यातले काहीही लोड होत नाही आणि वेबसाइट तशीच चालते.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · तृतीय-पक्ष iframe असलेले विजेट, जे sessionStorage मध्ये <code>startupbar:sid</code> साठवते (टॅब बंद करेपर्यंत) आणि इंप्रेशनचा संकेत पाठवते. वेबसाइटचे प्रत्येक पान ते लोड करते.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · संपर्क पानावरील लायब्ररी, jsDelivr कडून पुरवली जाते.</li>
                     </ul>
                 </div>
             </div>

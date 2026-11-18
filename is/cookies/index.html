@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Vafrakökustefna · Lecturameter</title>
     <meta name="description" content="Hvað vefsvæði Lecturameter vistar í vafranum þínum, til hvers og hvernig þú breytir vali þínu. Eigin heimsóknateljari án vafrakaka; engar auglýsingar.">
     <meta property="og:title" content="Vafrakökustefna · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>Ef þú ýtir á „Samþykkja“ hlaðast þessir þættir frá þriðja aðila. Ef þú ýtir á „Hafna“ hleðst ekkert af þessu og vefsvæðið virkar eins.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · viðbót með iframe frá þriðja aðila, sem vistar <code>startupbar:sid</code> í sessionStorage (þar til þú lokar flipanum) og sendir birtingarmerki. Hver síða vefsvæðisins hleður henni.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · safn á samskiptasíðunni, afgreitt af jsDelivr.</li>
                     </ul>
                 </div>
             </div>

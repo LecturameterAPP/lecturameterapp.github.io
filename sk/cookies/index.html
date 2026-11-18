@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Zásady cookies · Lecturameter</title>
     <meta name="description" content="Čo web Lecturameter ukladá v tvojom prehliadači, načo to slúži a ako zmeniť svoju voľbu. Vlastné počítadlo návštev bez cookies; bez reklamy.">
     <meta property="og:title" content="Zásady cookies · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>Ak stlačíš „Prijať“, načítajú sa tieto položky tretích strán. Ak stlačíš „Odmietnuť“, nenačíta sa nič z toho a web funguje rovnako.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · widget s iframe tretej strany, ktorý ukladá <code>startupbar:sid</code> do sessionStorage (kým nezavrieš kartu) a odosiela signál o zobrazení. Načítava ho každá stránka webu.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · knižnica na stránke kontaktu, poskytovaná cez jsDelivr.</li>
                     </ul>
                 </div>
             </div>

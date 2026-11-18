@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Cookiepolicy · Lecturameter</title>
     <meta name="description" content="Vad Lecturameters webbplats sparar i din webbläsare, varför, och hur du ändrar ditt val. Egen cookiefri besöksräknare; ingen reklam.">
     <meta property="og:title" content="Cookiepolicy · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>Om du trycker på ”Godkänn” laddas de här delarna från tredje part. Om du trycker på ”Avvisa” laddas inget av det och webbplatsen fungerar likadant.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · en widget med en iframe från tredje part, som sparar <code>startupbar:sid</code> i sessionStorage (tills du stänger fliken) och skickar en visningssignal. Alla webbplatsens sidor laddar den.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · ett bibliotek på kontaktsidan, levererat av jsDelivr.</li>
                     </ul>
                 </div>
             </div>

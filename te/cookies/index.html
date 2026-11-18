@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>కుకీ విధానం · Lecturameter</title>
     <meta name="description" content="Lecturameter వెబ్‌సైట్ మీ బ్రౌజర్‌లో ఏమి నిల్వ చేస్తుంది, ఎందుకు, మీ ఎంపికను ఎలా మార్చాలి. కుకీలు లేని సొంత సందర్శన కౌంటర్; ప్రకటనలు లేవు.">
     <meta property="og:title" content="కుకీ విధానం · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>“అంగీకరిస్తున్నాను” నొక్కితే ఈ థర్డ్-పార్టీ అంశాలు లోడ్ అవుతాయి. “తిరస్కరించు” నొక్కితే వీటిలో ఏదీ లోడ్ కాదు, వెబ్‌సైట్ అలాగే పని చేస్తుంది.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · థర్డ్-పార్టీ iframeతో ఉన్న విడ్జెట్; ఇది sessionStorageలో <code>startupbar:sid</code> నిల్వ చేస్తుంది (ట్యాబ్ మూసే వరకు), ఇంప్రెషన్ సంకేతం పంపుతుంది. వెబ్‌సైట్‌లోని ప్రతి పేజీ దీన్ని లోడ్ చేస్తుంది.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · సంప్రదింపు పేజీలోని లైబ్రరీ, jsDelivr అందిస్తుంది.</li>
                     </ul>
                 </div>
             </div>

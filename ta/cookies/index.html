@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>குக்கீ கொள்கை · Lecturameter</title>
     <meta name="description" content="Lecturameter இணையதளம் உங்கள் உலாவியில் எதைச் சேமிக்கிறது, எதற்காக, உங்கள் தேர்வை எப்படி மாற்றுவது. குக்கீ இல்லாத சொந்த வருகை எண்ணி; விளம்பரம் இல்லை.">
     <meta property="og:title" content="குக்கீ கொள்கை · Lecturameter">
@@ -285,7 +287,6 @@
                     <p>“ஏற்கிறேன்” அழுத்தினால் இந்த மூன்றாம் தரப்பு கூறுகள் ஏற்றப்படும். “நிராகரி” அழுத்தினால் இவற்றில் எதுவும் ஏற்றப்படாது, இணையதளம் அதேபோல் செயல்படும்.</p>
                     <ul style="padding-inline-start:18px;">
                         <li><strong>StartupBar</strong> (startupbar.co) · மூன்றாம் தரப்பு iframe கொண்ட விட்ஜெட்; இது sessionStorage-இல் <code>startupbar:sid</code> சேமிக்கும் (தாவலை மூடும் வரை) மற்றும் இம்ப்ரெஷன் சமிக்ஞையை அனுப்பும். இணையதளத்தின் ஒவ்வொரு பக்கமும் இதை ஏற்றுகிறது.</li>
-                        <li><strong>EmailJS</strong> (cdn.jsdelivr.net) · தொடர்புப் பக்கத்தில் உள்ள நூலகம், jsDelivr வழங்குகிறது.</li>
                     </ul>
                 </div>
             </div>
