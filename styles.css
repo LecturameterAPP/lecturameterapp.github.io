@@ -1288,7 +1288,8 @@ html[lang="es"] .fn-en, html:not([lang="es"]) .fn-es { display: none; }
 
 /* ─── PAGI FAQ ─── */
 .faq-head { position: relative; }
-.section-head.faq-head { padding: 0; margin: 0; height: 0; }
+.section-head.faq-head { margin-bottom: 24px; }
+#faq.band { padding-top: 32px; }
 .pagi-faq {
     position: absolute;
     bottom: 0;
@@ -1761,6 +1762,8 @@ html[lang="es"] .fn-en, html:not([lang="es"]) .fn-es { display: none; }
 .differences { background: var(--bg); }
 .differences h2 { margin-bottom: 0.5rem; }
 .differences > .container > p { margin-bottom: 1.25rem; opacity: 0.85; }
+.differences > .container > p:last-child { margin-bottom: 0; }
+.band.differences { padding-bottom: 32px; }
 .differences-details {
   border: 1px solid rgba(128,128,128,0.2);
   border-radius: 12px;
