@@ -524,6 +524,9 @@ def bilingual_marker(prefix, key, variables, strings, where, errors, live, depth
     if prefix == '@t:':
         if a == b:
             return a
+        if '<' in a or '<' in b:
+            # texto con HTML (enlaces): no cabe en data-en/es (setLang usa textContent); un span por idioma, styles.css .fn-en/.fn-es
+            return '<span class="fn-en">%s</span><span class="fn-es">%s</span>' % (a, b)
         return '<span data-en="%s" data-es="%s">%s</span>' % (a, b, a)
     if prefix == '@href:':
         out = 'href="%s"' % a
