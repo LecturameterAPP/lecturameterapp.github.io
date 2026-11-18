@@ -117,6 +117,15 @@ def render_page(cfg, loc, avail, tpl_name, slug, strings_common, strings_blog, e
     for s_, a_ in ALIAS.items():
         v['post_' + a_] = B.rel(here, target(loc, s_))
     v['shot_lang'] = 'es' if loc['code'] == 'es' else 'en'
+    # Asistente de importacion: capturas 3.9 del idioma de la pagina -> las 3.9 en en -> las antiguas de la raiz (es/en).
+    def _imp(c, key):
+        a = os.path.join(ROOT, *('capturas/3.9/%s/importar_%s_claro.jpg' % (c, key)).split('/'))
+        return os.path.exists(a) and os.path.exists(a.replace('_claro.jpg', '_oscuro.jpg'))
+    for key, old in (('bienvenida', 'welcome'), ('asistente', 'wizard')):
+        src = [c for c in (loc['code'], 'en') if _imp(c, key)]
+        for th_new, th_old in (('claro', 'light'), ('oscuro', 'dark')):
+            v['imp_%s_%s' % (old, th_old)] = ('capturas/3.9/%s/importar_%s_%s.jpg' % (src[0], key, th_new) if src
+                                              else 'import_%s_%s_%s.jpg' % (old, v['shot_lang'], th_old))
     v['page_url'] = cfg['site_url'] + base
     v['code'] = loc['code']
     v['head_redirect'] = ''
