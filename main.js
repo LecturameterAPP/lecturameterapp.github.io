@@ -56,6 +56,11 @@
             var n = i < 0 ? (fwd ? 0 : list.length - 1) : (i + (fwd ? 1 : -1) + list.length) % list.length;
             list[n].focus();
         });
+        // Estar en una pagina de un idioma (no la raiz en ingles) fija ese idioma: las paginas legales antiguas y la raiz `/` lo respetan.
+        var cur = panel.querySelector('a.current');
+        if (cur && cur.getAttribute('data-code') !== 'en') {
+            try { localStorage.setItem('lm_lang', cur.getAttribute('data-code')); } catch (err) {}
+        }
         links.forEach(function (a) {
             a.addEventListener('click', function () {
                 try { localStorage.setItem('lm_lang', a.getAttribute('data-code')); } catch (err) {}
@@ -629,7 +634,7 @@
     })();
 
     // ─── SUBPAGE LANGUAGE TOGGLE (setLang — global for privacy/contact/precios) ───
-    window.setLang = function (lang) {
+    window.setLang = function (lang, auto) {
         if (lang !== 'es' && lang !== 'en') lang = 'es';
         document.documentElement.lang = lang;
         document.querySelectorAll('.lang-content').forEach(function (el) {
@@ -650,7 +655,8 @@
             var href = el.getAttribute('data-href-' + lang);
             if (href != null) el.setAttribute('href', href);
         });
-        try { localStorage.setItem('lm_lang', lang); } catch (e) {}
+        // Solo una eleccion explicita (boton ES/EN) guarda el idioma; la carga automatica no pisa el que eligio el usuario.
+        if (!auto) { try { localStorage.setItem('lm_lang', lang); } catch (e) {} }
     };
     (function () {
         if (!document.querySelector('.lang-content')) return;
@@ -660,7 +666,7 @@
         try { urlLang = new URLSearchParams(location.search).get('lang'); } catch (e) {}
         // Default EN; ES only if explicitly requested via URL or saved preference.
         var lang = urlLang || saved || 'en';
-        window.setLang(lang);
+        window.setLang(lang, true);
         // #eventos: el ancla de la politica existe en ES (eventos) y en EN (events); salta al del idioma activo.
         if (location.hash === '#eventos') {
             var evAnchor = document.getElementById(lang === 'es' ? 'eventos' : 'events');
