@@ -220,11 +220,19 @@ def update_sitemap(cfg, gen_locs, avail, changed_files):
     block_re = re.compile(r'  <url>\n.*?\n  </url>\n', re.S)
     old_chunk = chunk_re.search(text)
     old = {}
-    if old_chunk:
-        for m in block_re.finditer(old_chunk.group(1)):
-            old[re.search(r'<loc>(.*?)</loc>', m.group(0)).group(1)] = m.group(0)
-        text = text[:old_chunk.start()] + text[old_chunk.end():]
     site = cfg['site_url']
+    blog_urls = set(site + target(o, sl) for sl in [None] + SLUGS for o in gen_locs)
+    if old_chunk:
+        keep = ''
+        for m in block_re.finditer(old_chunk.group(1)):
+            u0 = re.search(r'<loc>(.*?)</loc>', m.group(0)).group(1)
+            if u0 in blog_urls:
+                old[u0] = m.group(0)
+            else:
+                # entrada que NO es del blog (la escribio build.py): se conserva fuera del bloque generado;
+                # si no, desaparecia con cada ejecucion de build_blog.py (el sitemap bajaba de ~800 a ~450 URL)
+                keep += m.group(0)
+        text = text[:old_chunk.start()] + keep + text[old_chunk.end():]
     today = datetime.date.today().isoformat()
     en_blocks = {}
     for m in block_re.finditer(text):

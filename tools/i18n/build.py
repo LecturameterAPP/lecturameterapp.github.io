@@ -798,7 +798,8 @@ def inject_chrome(cfg, locales, strings_by, errors):
                 j = j if j >= 0 else out.index('</body>', i)
                 out = out[:j] + foot + out[j:]
             out = OLD_FOOT_RE.sub('', out)
-            out = re.sub(r'(styles\.css|main\.js|hit\.js)\?v=[0-9.]+', r'\1?v=8.0', out)
+            out = re.sub(r'(main\.js|hit\.js)\?v=[0-9.]+', r'\1?v=8.0', out)
+            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=8.4', out)
             if ent.get('noindex'):
                 out = out.replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex, follow">')
             if bil:
