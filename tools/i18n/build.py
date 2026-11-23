@@ -213,7 +213,13 @@ def resolve_shot99(loc, name):
         return own
     if sub:
         return 'capturas-1999/%s/%s/%s' % (sub, loc['img'], fname)
-    return 'capturas-1999/' + loc['shots99'] + fname
+    fb = 'capturas-1999/' + loc['shots99'] + fname
+    if not os.path.exists(os.path.join(ROOT, *fb.split('/'))):
+        # sin el .png de siempre: usa el .webp del mismo directorio si existe
+        alt = 'capturas-1999/' + loc['shots99'] + base + '.webp'
+        if os.path.exists(os.path.join(ROOT, *alt.split('/'))):
+            return alt
+    return fb
 
 
 def _pair_ok(rel_path):
