@@ -819,11 +819,18 @@ def inject_chrome(cfg, locales, strings_by, errors):
                 sb = '    <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>' + chr(10)
                 out = out[:hend] + sb + tail
 
-            if 'speculationrules' not in out:
+            hend = out.index('</head>')
+            if 'speculationrules' not in out[:hend]:
+                tail = out[hend:]
+                a = tail.find('<script type="speculationrules">')
+                if a >= 0:
+                    b = tail.index('</script>', a) + len('</script>')
+                    s = tail.rfind(chr(10), 0, a) + 1
+                    e = tail.find(chr(10), b)
+                    tail = tail[:s] + tail[(e + 1 if e >= 0 else b):]
                 spec = '    <script type="speculationrules">' + chr(10) + '    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}' + chr(10) + '    </script>' + chr(10)
-                ms = re.search(r'^[^\n]*startupbar\.co/widget/loader\.js[^\n]*\n', out, re.M)
-                k = ms.end() if ms else out.index('</head>')
-                out = out[:k] + spec + out[k:]
+                out = out[:hend] + spec + tail
+
             if ent.get('noindex'):
                 out = out.replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex, follow">')
             if bil:
