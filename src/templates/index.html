@@ -39,10 +39,13 @@
     <link rel="shortcut icon" href="{{root}}favicon.ico">
 
     <link rel="canonical" href="{{page_url}}">
-{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=8.4">
+{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=8.5">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
+    </script>
     <script src="/consent.js" defer data-policy="{{link_cookies}}"></script>
 
     <script type="application/ld+json">
@@ -238,7 +241,7 @@
         <div class="showcase reveal-up">
             <div class="shot">
                 <div class="phone">
-                    <img src="{{shot:portada_claro.jpg}}" alt="{{home.features.library_with_shelves.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:portada_claro.jpg}}">
+                    <img src="{{shot:portada_claro.jpg}}" alt="{{home.features.library_with_shelves.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:portada_claro.jpg}}">
                 </div>
             </div>
             <div class="info">
@@ -286,7 +289,7 @@
         <div class="showcase reveal-up">
             <div class="shot">
                 <div class="phone">
-                    <img src="{{shot:heatmap_claro.jpg}}" alt="{{home.features.monthly_heatmap.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:heatmap_claro.jpg}}">
+                    <img src="{{shot:heatmap_claro.jpg}}" alt="{{home.features.monthly_heatmap.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:heatmap_claro.jpg}}">
                 </div>
             </div>
             <div class="info">
@@ -322,7 +325,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="{{shot:retos_claro.jpg}}" alt="{{home.showcase.reading_challenges.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:retos_claro.jpg}}">
+                    <img class="shot-cap" src="{{shot:retos_claro.jpg}}" alt="{{home.showcase.reading_challenges.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:retos_claro.jpg}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.reading_challenges}}</h3>
@@ -331,7 +334,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="{{shot:reto_diario_claro.jpg}}" alt="{{home.showcase.daily_challenge.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:reto_diario_claro.jpg}}">
+                    <img class="shot-cap" src="{{shot:reto_diario_claro.jpg}}" alt="{{home.showcase.daily_challenge.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:reto_diario_claro.jpg}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.daily_challenge}}</h3>
@@ -340,7 +343,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="{{shot:bingo_claro.jpg}}" alt="{{home.showcase.reading_bingo.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:bingo_claro.jpg}}">
+                    <img class="shot-cap" src="{{shot:bingo_claro.jpg}}" alt="{{home.showcase.reading_bingo.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:bingo_claro.jpg}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.reading_bingo}}</h3>
@@ -349,7 +352,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="{{shot:resumen_semanal_claro.jpg}}" alt="{{home.showcase.weekly_summary.alt}}" loading="lazy" width="1080" height="2173" data-lbx="{{shot:resumen_semanal_claro.jpg}}">
+                    <img class="shot-cap" src="{{shot:resumen_semanal_claro.jpg}}" alt="{{home.showcase.weekly_summary.alt}}" loading="lazy" decoding="async" width="1080" height="2173" data-lbx="{{shot:resumen_semanal_claro.jpg}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.weekly_summary}}</h3>
@@ -358,7 +361,7 @@
             </div>
             <div class="grid-card" id="monthly">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="{{shot:resumen_mensual_claro.jpg}}" alt="{{home.showcase.monthly_recap.alt}}" loading="lazy" width="720" height="1510" data-lbx="{{shot:resumen_mensual_claro.jpg}}">
+                    <img class="shot-cap" src="{{shot:resumen_mensual_claro.jpg}}" alt="{{home.showcase.monthly_recap.alt}}" loading="lazy" decoding="async" width="720" height="1510" data-lbx="{{shot:resumen_mensual_claro.jpg}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.monthly_recap}}</h3>
@@ -367,7 +370,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="{{shot:widget_bingo_claro.png}}" alt="{{home.showcase.bingo_widget.alt}}" loading="lazy" width="1096" height="1797" data-lbx="{{shot:widget_bingo_claro.png}}">
+                    <img src="{{shot:widget_bingo_claro.png}}" alt="{{home.showcase.bingo_widget.alt}}" loading="lazy" decoding="async" width="1096" height="1797" data-lbx="{{shot:widget_bingo_claro.png}}">
                 </div>
                 <div class="grid-card-body">
                     <h3>{{home.showcase.bingo_widget}} <span class="pro-tag">{{home.showcase.pro}}</span></h3>
@@ -377,7 +380,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="{{shot:widget_libro_claro.png}}" alt="{{home.showcase.book_widget.alt}}" loading="lazy" width="1384" height="406" data-lbx="{{shot:widget_libro_claro.png}}">
+                        <img src="{{shot:widget_libro_claro.png}}" alt="{{home.showcase.book_widget.alt}}" loading="lazy" decoding="async" width="1384" height="406" data-lbx="{{shot:widget_libro_claro.png}}">
                     </div>
                     <div class="grid-card-body">
                         <h3>{{home.showcase.book_widget}} <span class="tag-free">{{home.showcase.free}}</span></h3>
@@ -386,7 +389,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="{{shot:widget_pro_claro.png}}" alt="{{home.showcase.monthly_comparison_widget.alt}}" loading="lazy" width="1384" height="870" data-lbx="{{shot:widget_pro_claro.png}}" class="widget-pro-img">
+                        <img src="{{shot:widget_pro_claro.png}}" alt="{{home.showcase.monthly_comparison_widget.alt}}" loading="lazy" decoding="async" width="1384" height="870" data-lbx="{{shot:widget_pro_claro.png}}" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>{{home.showcase.monthly_comparison}} <span class="pro-tag">{{home.showcase.pro}}</span></h3>
@@ -395,7 +398,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="{{shot:widget_retos_claro.png}}" alt="{{home.showcase.challenges_widget.alt}}" loading="lazy" width="1096" height="408" data-lbx="{{shot:widget_retos_claro.png}}">
+                        <img src="{{shot:widget_retos_claro.png}}" alt="{{home.showcase.challenges_widget.alt}}" loading="lazy" decoding="async" width="1096" height="408" data-lbx="{{shot:widget_retos_claro.png}}">
                     </div>
                     <div class="grid-card-body">
                         <h3>{{home.showcase.challenges_widget}} <span class="pro-tag">{{home.showcase.pro}}</span></h3>
@@ -588,38 +591,38 @@
 
         <div class="themes-gallery">
             <figure class="theme-card">
-                <img src="{{shot:tema_claro.jpg}}" alt="{{home.themes.light_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_claro.jpg}}">
+                <img src="{{shot:tema_claro.jpg}}" alt="{{home.themes.light_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_claro.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#41755A"></span>{{home.themes.light_2}} <span class="tag-free">{{home.themes.free}}</span></figcaption>
             </figure>
             <figure class="theme-card">
-                <img src="{{shot:tema_oscuro.jpg}}" alt="{{home.themes.dark_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_oscuro.jpg}}">
+                <img src="{{shot:tema_oscuro.jpg}}" alt="{{home.themes.dark_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_oscuro.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#4B3DE8"></span>{{home.themes.dark_2}} <span class="tag-free">{{home.themes.free}}</span></figcaption>
             </figure>
             <figure class="theme-card">
-                <img src="{{shot:tema_aurora.jpg}}" alt="{{home.themes.aurora_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_aurora.jpg}}">
+                <img src="{{shot:tema_aurora.jpg}}" alt="{{home.themes.aurora_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_aurora.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#C08CE8"></span>{{home.themes.aurora_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
             <figure class="theme-card">
-                <img src="{{shot:tema_oled.jpg}}" alt="{{home.themes.oled_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_oled.jpg}}">
+                <img src="{{shot:tema_oled.jpg}}" alt="{{home.themes.oled_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_oled.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#C9CDD2"></span>{{home.themes.oled_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
             <figure class="theme-card">
-                <img src="{{shot:tema_cuero.jpg}}" alt="{{home.themes.leather_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_cuero.jpg}}">
+                <img src="{{shot:tema_cuero.jpg}}" alt="{{home.themes.leather_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_cuero.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#E0A93F"></span>{{home.themes.leather_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
             <figure class="theme-card">
-                <img src="{{shot:tema_ocaso.jpg}}" alt="{{home.themes.dusk_theme.alt}}" loading="lazy" width="360" height="715" data-lbx="{{shot:tema_ocaso.jpg}}">
+                <img src="{{shot:tema_ocaso.jpg}}" alt="{{home.themes.dusk_theme.alt}}" loading="lazy" decoding="async" width="360" height="715" data-lbx="{{shot:tema_ocaso.jpg}}">
                 <figcaption><span class="theme-swatch" style="background: linear-gradient(to bottom, #4A6FC8 0%, #6B4FC1 30%, #985FA3 52%, #D88B38 75%, #F08E3A 100%)"></span>{{home.themes.dusk_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
 {{#if has_shot_tema_cuaderno}}
             <figure class="theme-card">
-                <img src="{{shot:tema_cuaderno.jpg}}" alt="{{home.themes.notebook_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_cuaderno.jpg}}">
+                <img src="{{shot:tema_cuaderno.jpg}}" alt="{{home.themes.notebook_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_cuaderno.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#8C2F3A"></span>{{home.themes.notebook_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
 {{/if}}
 {{#if has_shot_tema_floresta}}
             <figure class="theme-card">
-                <img src="{{shot:tema_floresta.jpg}}" alt="{{home.themes.woodland_theme.alt}}" loading="lazy" width="360" height="713" data-lbx="{{shot:tema_floresta.jpg}}">
+                <img src="{{shot:tema_floresta.jpg}}" alt="{{home.themes.woodland_theme.alt}}" loading="lazy" decoding="async" width="360" height="713" data-lbx="{{shot:tema_floresta.jpg}}">
                 <figcaption><span class="theme-swatch" style="background:#549264"></span>{{home.themes.woodland_2}} <span class="pro-tag">{{home.themes.pro}}</span></figcaption>
             </figure>
 {{/if}}
@@ -636,12 +639,12 @@
         </div>
         <div class="pricing-grid">
             <div class="pricing-card universe-card">
-                <img src="{{root}}ic_launcher_round.png" alt="{{common.nav.lecturameter.alt}}" class="pricing-icon" width="56" height="56" loading="lazy">
+                <img src="{{root}}ic_launcher_round.png" alt="{{common.nav.lecturameter.alt}}" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
                 <div class="pricing-name">{{common.nav.lecturameter}}</div>
                 <p class="price-note">{{home.universe.lm}}</p>
             </div>
             <div class="pricing-card pro universe-card">
-                <img src="{{root}}ic_launcher_1999.png" alt="{{common.footer.lecturameter_1999}}" class="pricing-icon" width="56" height="56" loading="lazy">
+                <img src="{{root}}ic_launcher_1999.png" alt="{{common.footer.lecturameter_1999}}" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
                 <div class="pricing-name">{{common.footer.lecturameter_1999}}</div>
                 <p class="price-note">{{home.universe.lm99}}</p>
                 <div class="universe-actions">
@@ -662,7 +665,7 @@
         </div>
         <div class="pricing-grid">
             <div class="pricing-card">
-                <img src="{{root}}ic_launcher_round.png" alt="{{home.pricing.lecturameter.alt}}" class="pricing-icon" width="56" height="56" loading="lazy">
+                <img src="{{root}}ic_launcher_round.png" alt="{{home.pricing.lecturameter.alt}}" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
                 <div class="pricing-name">{{home.pricing.free}}</div>
                 <div class="price-row"><span class="price-free">{{home.pricing.0}}</span></div>
                 <p class="price-note">{{home.pricing.the_whole_app_free_forever}}</p>
@@ -682,7 +685,7 @@
                 <div class="pricing-foot">{{home.pricing.these_will_never_become_pro}}</div>
             </div>
             <div class="pricing-card pro">
-                <img src="{{root}}ic_launcher_pro.png" alt="{{home.pricing.lecturameter_pro.alt}}" class="pricing-icon" width="56" height="56" loading="lazy">
+                <img src="{{root}}ic_launcher_pro.png" alt="{{home.pricing.lecturameter_pro.alt}}" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
                 <div class="pricing-name">{{home.pricing.lecturameter_pro}}</div>
                 <div class="price-row">
                     <span class="price-new">{{home.pricing.4_99}}<span class="price-asterisk">*</span></span>

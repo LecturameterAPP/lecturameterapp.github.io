@@ -30,9 +30,12 @@
     <link rel="shortcut icon" href="{{root}}favicon.ico">
 
     <link rel="canonical" href="{{page_url}}">
-{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=8.4">
+{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=8.5">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
+    </script>
     <script src="/consent.js" defer></script>
     <style>
         .only-light,.only-dark{display:none;}
@@ -99,22 +102,22 @@
         <p>{{blog.egl.p_03}}</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="{{root}}{{imp_welcome_light}}" alt="{{blog.egl.alt_01}}" loading="lazy" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="{{root}}{{imp_welcome_light}}" alt="{{blog.egl.alt_01}}" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">{{blog.egl.figcaption_01}}</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="{{root}}{{imp_welcome_dark}}" alt="{{blog.egl.alt_02}}" loading="lazy" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="{{root}}{{imp_welcome_dark}}" alt="{{blog.egl.alt_02}}" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">{{blog.egl.figcaption_02}}</figcaption>
             </figure>
         </div>
         <p>{{blog.egl.p_04}}</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="{{root}}{{imp_wizard_light}}" alt="{{blog.egl.alt_03}}" loading="lazy" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="{{root}}{{imp_wizard_light}}" alt="{{blog.egl.alt_03}}" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">{{blog.egl.figcaption_03}}</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="{{root}}{{imp_wizard_dark}}" alt="{{blog.egl.alt_04}}" loading="lazy" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="{{root}}{{imp_wizard_dark}}" alt="{{blog.egl.alt_04}}" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">{{blog.egl.figcaption_04}}</figcaption>
             </figure>
         </div>

@@ -799,13 +799,18 @@ def inject_chrome(cfg, locales, strings_by, errors):
                 out = out[:j] + foot + out[j:]
             out = OLD_FOOT_RE.sub('', out)
             out = re.sub(r'(main\.js|hit\.js)\?v=[0-9.]+', r'\1?v=8.0', out)
-            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=8.4', out)
+            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=8.5', out)
             if 'startupbar.co/widget/loader.js' not in out:
                 # widget de StartupBar: se carga siempre (sin esperar al consentimiento), antes de consent.js o al cierre del head
                 sb = '    <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>\n'
                 mc = re.search(r'^[ 	]*<script src="/consent\.js"', out, re.M)
                 k = mc.start() if mc else out.index('</head>')
                 out = out[:k] + sb + out[k:]
+            if 'speculationrules' not in out:
+                spec = '    <script type="speculationrules">' + chr(10) + '    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}' + chr(10) + '    </script>' + chr(10)
+                ms = re.search(r'^[^\n]*startupbar\.co/widget/loader\.js[^\n]*\n', out, re.M)
+                k = ms.end() if ms else out.index('</head>')
+                out = out[:k] + spec + out[k:]
             if ent.get('noindex'):
                 out = out.replace('<meta name="robots" content="index, follow">', '<meta name="robots" content="noindex, follow">')
             if bil:

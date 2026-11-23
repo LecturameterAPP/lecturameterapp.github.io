@@ -2146,3 +2146,8 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 .shot-capped { display: block; margin-inline: auto; max-width: 300px; width: 100%; height: auto; border-radius: 12px; }
 /* Escritorio: botones de descarga algo separados del borde derecho */
 @media (min-width: 900px) { .nav-inner { padding-inline-end: 48px; } }
+
+/* Transiciones entre paginas (navegacion normal del mismo origen); solo con movimiento permitido */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+}
