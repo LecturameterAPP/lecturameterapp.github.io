@@ -128,7 +128,6 @@
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
     <link rel="stylesheet" href="../../styles.css?v=8.5">
-    <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -272,7 +271,7 @@
 
             <div class="privacy-highlight">
                 <div class="title">Коротко</div>
-                <div class="desc">Этот сайт не использует собственные аналитические или рекламные cookie. Он хранит в твоём браузере твои настройки (тему, язык, закрытое уведомление) и твой выбор по этой политике. Сторонний виджет StartupBar загружается на каждой странице.</div>
+                <div class="desc">Этот сайт не использует собственные cookie для аналитики или рекламы. Он сохраняет в твоём браузере твои настройки (тема, язык, закрытое уведомление) и твой выбор по этой политике. Сторонний виджет StartupBar загружается, только если ты нажмёшь «Принять».</div>
             </div>
 
             <div class="section" id="cookies">
@@ -287,23 +286,23 @@
                         <li><code>promo-dismissed</code> · localStorage · запоминает, что ты закрыл верхнюю панель · пока ты не очистишь.</li>
                         <li><code>lm_consent</code> · localStorage · хранит твой выбор в уведомлении о cookie вместе с версией и датой · пока ты не изменишь или не очистишь.</li>
                     </ul>
-                    <h3 style="margin-top:18px;">Сторонний виджет (загружается всегда)</h3>
-                    <p>Этот сторонний элемент загружается на каждой странице сайта независимо от того, что ты выберешь в уведомлении о cookie.</p>
+                    <h3 style="margin-top:18px;">Только если ты примешь</h3>
+                    <p>Если нажмёшь «Принять», эти сторонние элементы загрузятся. Если нажмёшь «Отклонить», ничего из этого не загрузится, а сайт будет работать так же.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><strong>StartupBar</strong> (startupbar.co) · виджет со сторонним iframe, который хранит <code>startupbar:sid</code> в sessionStorage (пока ты не закроешь вкладку) и отправляет сигнал о показах. Его загружает каждая страница сайта. Как и любой третьей стороне, поставляющей скрипт, StartupBar могут быть доступны твой IP-адрес, user agent твоего браузера, адрес страницы и referrer в соответствии с её собственной политикой.</li>
+                        <li><strong>StartupBar</strong> (startupbar.co) · виджет со сторонним iframe, который хранит <code>startupbar:sid</code> в sessionStorage (пока ты не закроешь вкладку) и отправляет сигнал о показах. Его загружает каждая страница сайта только если ты согласишься; он никогда не загружается, если ты отказался или не сделал выбор. После загрузки, как и любой третьей стороне, поставляющей скрипт, StartupBar могут быть доступны твой IP-адрес, user agent твоего браузера, адрес страницы и referrer в соответствии с её собственной политикой.</li>
                     </ul>
                 </div>
             </div>
 
             <div class="section">
                 <h2>Чего мы не делаем</h2>
-                <div class="privacy-text"><p>Мы не используем сторонную аналитику, рекламу, профилирование и отслеживающие cookie. Единственное, что мы запускаем сами, — это собственный счётчик посещений без cookie (подробности в политике конфиденциальности); кроме того, на каждой странице загружается сторонний виджет StartupBar, описанный выше. Данные мы тоже не продаём. Сайт размещён на GitHub Pages, который может записывать твой IP-адрес при отдаче страниц в соответствии со своей политикой.</p></div>
+                <div class="privacy-text"><p>Мы не используем стороннюю аналитику, рекламу, профилирование и отслеживающие cookie. Единственное, что мы запускаем сами, — это собственный счётчик посещений без cookie (подробности в политике конфиденциальности); кроме того, сторонний виджет StartupBar, описанный выше, загружается только если ты согласишься. Данные мы тоже не продаём. Сайт размещён на GitHub Pages, который может записывать твой IP-адрес при отдаче страниц в соответствии со своей политикой.</p></div>
             </div>
 
             <div class="section">
                 <h2>Измени свой выбор</h2>
                 <div class="privacy-text">
-                    <p>Ты можешь в любой момент изменить свой выбор в уведомлении о cookie через «Настройки cookie» в футере любой страницы. Также можно удалить данные этого сайта в настройках браузера. Ни то, ни другое не останавливает загрузку виджета StartupBar.</p>
+                    <p>Его можно изменить в любой момент через «Настройки cookie» внизу любой страницы. Данные этого сайта можно также удалить в настройках браузера. Если отзовёшь согласие, страница перезагрузится без сторонних элементов.</p>
                     <p style="margin-top:12px;"><a href="#" data-lm-cookie-prefs class="btn btn-sm">Настройки cookie</a></p>
                 </div>
             </div>
@@ -393,7 +392,7 @@
                     <a href="https://linktr.ee/lecturameter" target="_blank" rel="noopener" aria-label="Linktree">
                         <svg viewBox="0 0 24 24" fill="#43E660"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.741 5.769-2.325-2.325 4.229-4.108H2.226V8.121h5.909l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.472zm-3.472 10.306h3.472V24h-3.472z"/></svg>
                     </a>
-                    <a class="footer-badge" href="https://upstartradar.com/?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
+                    <a class="footer-badge" href="https://upstartradar.com/p/lecturameter-reading-diary?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12L18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
                         <span>UpstartRadar</span>
                     </a>
@@ -410,7 +409,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi тебе аплодирует!", "Сияй, звёздочка!", "Тсс, я читаю.", "Pagi за тобой наблюдает…"], "pagi_angry": ["Ай! Больно же!", "Хватит кликать!", "Грр, оставь меня в покое.", "Уже не смешно."], "consent_title": "Cookie и хранилище", "consent_body": "Мы используем сторонний виджет (StartupBar), который хранит данные в твоём браузере и считает показы; он загружается на каждой странице. Твоя тема, язык и закрытое уведомление сохраняются без запроса, потому что ты сам их выбрал.", "consent_accept": "Принять", "consent_reject": "Отклонить", "consent_policy": "Политика cookie", "consent_prefs": "Настройки cookie"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi тебе аплодирует!", "Сияй, звёздочка!", "Тсс, я читаю.", "Pagi за тобой наблюдает…"], "pagi_angry": ["Ай! Больно же!", "Хватит кликать!", "Грр, оставь меня в покое.", "Уже не смешно."], "consent_title": "Cookie и хранилище", "consent_body": "Мы используем сторонний виджет (StartupBar), который хранит данные в твоём браузере и считает показы. Он загружается только если ты согласишься, и тогда может получать твой IP-адрес, user agent твоего браузера, адрес страницы и referrer. Твоя тема, язык и закрытое уведомление сохраняются без запроса, потому что ты сам их выбрал.", "consent_accept": "Принять", "consent_reject": "Отклонить", "consent_policy": "Политика cookie", "consent_prefs": "Настройки cookie"}</script>
 <script src="../../main.js?v=8.1" defer></script>
 <script src="../../hit.js?v=8.0" defer></script>
 </body>

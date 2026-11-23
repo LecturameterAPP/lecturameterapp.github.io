@@ -128,7 +128,6 @@
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
     <link rel="stylesheet" href="../../styles.css?v=8.5">
-    <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -272,7 +271,7 @@
 
             <div class="privacy-highlight">
                 <div class="title">W skrócie</div>
-                <div class="desc">Ta strona nie używa własnych plików cookie do analityki ani reklam. Zapisuje w Twojej przeglądarce Twoje ustawienia (motyw, język, zamknięte powiadomienie) oraz Twój wybór dotyczący tej polityki. Widżet podmiotu trzeciego, StartupBar, ładuje się na każdej stronie.</div>
+                <div class="desc">Ta strona nie używa własnych plików cookie do analityki ani reklam. Zapisuje w przeglądarce Twoje preferencje (motyw, język, zamknięte powiadomienie) i Twój wybór dotyczący tej polityki. Widżet firmy trzeciej, StartupBar, ładuje się tylko po naciśnięciu „Akceptuję”.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -287,23 +286,23 @@
                         <li><code>promo-dismissed</code> · localStorage · zapamiętuje, że zamknąłeś górny pasek · dopóki go nie wyczyścisz.</li>
                         <li><code>lm_consent</code> · localStorage · zapisuje Twój wybór w informacji o plikach cookie, razem z jej wersją i datą · dopóki go nie zmienisz lub nie wyczyścisz.</li>
                     </ul>
-                    <h3 style="margin-top:18px;">Widżet podmiotu trzeciego (ładuje się zawsze)</h3>
-                    <p>Ten element podmiotu trzeciego ładuje się na każdej stronie serwisu, niezależnie od tego, co wybierzesz w powiadomieniu o cookies.</p>
+                    <h3 style="margin-top:18px;">Tylko jeśli zaakceptujesz</h3>
+                    <p>Jeśli naciśniesz „Akceptuję”, załadują się te elementy firm trzecich. Jeśli naciśniesz „Odrzucam”, nic z tego się nie ładuje, a strona działa tak samo.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><strong>StartupBar</strong> (startupbar.co) · widżet z iframe podmiotu trzeciego, który zapisuje <code>startupbar:sid</code> w sessionStorage (do zamknięcia karty) i wysyła sygnał wyświetlenia. Ładuje go każda strona serwisu. Jak każdy podmiot trzeci dostarczający skrypt, StartupBar może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający, zgodnie z własną polityką.</li>
+                        <li><strong>StartupBar</strong> (startupbar.co) · widżet z iframe podmiotu trzeciego, który zapisuje <code>startupbar:sid</code> w sessionStorage (do zamknięcia karty) i wysyła sygnał wyświetlenia. Ładuje go każda strona serwisu tylko wtedy, gdy wyrazisz zgodę; nigdy się nie ładuje, jeśli odrzucisz lub nie dokonasz wyboru. Po załadowaniu, jak każdy podmiot trzeci dostarczający skrypt, StartupBar może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający, zgodnie z własną polityką.</li>
                     </ul>
                 </div>
             </div>
 
             <div class="section">
                 <h2>Czego nie robimy</h2>
-                <div class="privacy-text"><p>Nie używamy zewnętrznej analityki, reklam, profilowania ani plików cookie do śledzenia. Jedyne, co prowadzimy sami, to własny licznik odwiedzin bez plików cookie (szczegóły w polityce prywatności); poza tym na każdej stronie ładuje się opisany wyżej widżet StartupBar od zewnętrznego dostawcy. Nie sprzedajemy też danych. Strona jest hostowana na GitHub Pages, które podczas udostępniania stron może zapisywać Twój adres IP zgodnie z własną polityką.</p></div>
+                <div class="privacy-text"><p>Nie używamy zewnętrznej analityki, reklam, profilowania ani plików cookie do śledzenia. Jedyne, co prowadzimy sami, to własny licznik odwiedzin bez plików cookie (szczegóły w polityce prywatności); poza tym opisany wyżej widżet StartupBar od zewnętrznego dostawcy ładuje się tylko wtedy, gdy wyrazisz zgodę. Nie sprzedajemy też danych. Strona jest hostowana na GitHub Pages, które podczas udostępniania stron może zapisywać Twój adres IP zgodnie z własną polityką.</p></div>
             </div>
 
             <div class="section">
                 <h2>Zmień swój wybór</h2>
                 <div class="privacy-text">
-                    <p>Swój wybór w powiadomieniu o cookies możesz zmienić w każdej chwili przez „Preferencje plików cookie” w stopce dowolnej strony. Możesz też wyczyścić dane tej strony w ustawieniach przeglądarki. Żadne z tych działań nie powstrzyma ładowania widżetu StartupBar.</p>
+                    <p>Możesz go zmienić w każdej chwili przez „Preferencje plików cookie” w stopce dowolnej strony. Możesz też wyczyścić dane tej strony w ustawieniach przeglądarki. Jeśli wycofasz zgodę, strona załaduje się ponownie bez elementów firm trzecich.</p>
                     <p style="margin-top:12px;"><a href="#" data-lm-cookie-prefs class="btn btn-sm">Preferencje plików cookie</a></p>
                 </div>
             </div>
@@ -393,7 +392,7 @@
                     <a href="https://linktr.ee/lecturameter" target="_blank" rel="noopener" aria-label="Linktree">
                         <svg viewBox="0 0 24 24" fill="#43E660"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.741 5.769-2.325-2.325 4.229-4.108H2.226V8.121h5.909l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.472zm-3.472 10.306h3.472V24h-3.472z"/></svg>
                     </a>
-                    <a class="footer-badge" href="https://upstartradar.com/?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
+                    <a class="footer-badge" href="https://upstartradar.com/p/lecturameter-reading-diary?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12L18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
                         <span>UpstartRadar</span>
                     </a>
@@ -410,7 +409,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia; ładuje się na każdej stronie. Twój motyw, język i zamknięte powiadomienie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój motyw, język i zamknięte powiadomienie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie"}</script>
 <script src="../../main.js?v=8.1" defer></script>
 <script src="../../hit.js?v=8.0" defer></script>
 </body>

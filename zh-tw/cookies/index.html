@@ -128,7 +128,6 @@
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
     <link rel="stylesheet" href="../../styles.css?v=8.5">
-    <script async src="https://startupbar.co/widget/loader.js" data-startup-id="95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e"></script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -272,7 +271,7 @@
 
             <div class="privacy-highlight">
                 <div class="title">簡而言之</div>
-                <div class="desc">本網站本身不使用任何分析或廣告 Cookie。它會在你的瀏覽器中儲存你的偏好設定(主題、語言、已關閉的通知)以及你對本政策的選擇。第三方小工具 StartupBar 會在每個頁面載入。</div>
+                <div class="desc">本網站不使用自己的分析或廣告 Cookie。它會在你的瀏覽器中儲存你的偏好（主題、語言、已關閉的提示）以及你對本政策的選擇。第三方小工具 StartupBar 只有在你點選「接受」後才會載入。</div>
             </div>
 
             <div class="section" id="cookies">
@@ -287,23 +286,23 @@
                         <li><code>promo-dismissed</code> · localStorage · 記住你已關閉頂部列 · 直到你清除。</li>
                         <li><code>lm_consent</code> · localStorage · 連同版本和日期，儲存你在 Cookie 提示中的選擇 · 直到你更改或清除。</li>
                     </ul>
-                    <h3 style="margin-top:18px;">第三方小工具(一律載入)</h3>
-                    <p>無論你在 Cookie 通知中如何選擇,這個第三方項目都會在網站的每個頁面載入。</p>
+                    <h3 style="margin-top:18px;">僅在你接受時</h3>
+                    <p>點選「接受」後，會載入這些第三方內容。點選「拒絕」後，這些都不會載入，網站照常運作。</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><strong>StartupBar</strong>(startupbar.co)· 一個帶有第三方 iframe 的小工具,它會將 <code>startupbar:sid</code> 儲存在 sessionStorage 中(直到你關閉分頁),並傳送曝光訊號。網站的每個頁面都會載入它。如同任何提供指令碼的第三方,StartupBar 可能會依據其自身政策接收你的 IP 位址、瀏覽器的 user agent、頁面網址和 referrer。</li>
+                        <li><strong>StartupBar</strong>(startupbar.co)· 一個帶有第三方 iframe 的小元件,它會將 <code>startupbar:sid</code> 儲存在 sessionStorage 中(直到你關閉標籤頁),併傳送展示訊號。只有在你接受時,網站的每個頁面才會載入它;如果你拒絕或沒有做出選擇,它絕不會載入。載入後,與任何提供指令碼的第三方一樣,StartupBar 可能會根據其自身政策接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。</li>
                     </ul>
                 </div>
             </div>
 
             <div class="section">
                 <h2>我們不做的事</h2>
-                <div class="privacy-text"><p>我們不使用第三方分析、廣告、使用者剖析或追蹤類 Cookie。我們自己運行的只有一個自建的訪客計數器,不使用任何 Cookie(詳情請見隱私權政策);除此之外,上文所述的第三方 StartupBar 小工具會在每個頁面載入。我們也不會出售資料。本網站託管於 GitHub Pages,其在提供頁面時可能會依照自身政策記錄你的 IP。</p></div>
+                <div class="privacy-text"><p>我們不使用第三方分析、廣告、使用者畫像或跟蹤類 Cookie。我們自己執行的只有一個自建的訪問計數器,不使用任何 Cookie(詳情見隱私政策);除此之外,上文所述的第三方 StartupBar 小元件只有在你接受時才會載入。我們也不會出售資料。本網站託管於 GitHub Pages,其在提供頁面時可能會根據自身政策記錄你的 IP。</p></div>
             </div>
 
             <div class="section">
                 <h2>更改你的選擇</h2>
                 <div class="privacy-text">
-                    <p>你可以隨時透過任一頁面頁尾的「Cookie 偏好設定」變更你在 Cookie 通知中的選擇。你也可以在瀏覽器設定中清除本網站的資料。這兩種方式都無法阻止 StartupBar 小工具載入。</p>
+                    <p>你可以隨時透過任意頁面頁尾的「Cookie 偏好設定」更改。也可以在瀏覽器設定中清除本網站的資料。若撤回同意，頁面會重新載入，不再包含第三方內容。</p>
                     <p style="margin-top:12px;"><a href="#" data-lm-cookie-prefs class="btn btn-sm">Cookie 偏好設定</a></p>
                 </div>
             </div>
@@ -393,7 +392,7 @@
                     <a href="https://linktr.ee/lecturameter" target="_blank" rel="noopener" aria-label="Linktree">
                         <svg viewBox="0 0 24 24" fill="#43E660"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.741 5.769-2.325-2.325 4.229-4.108H2.226V8.121h5.909l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.472zm-3.472 10.306h3.472V24h-3.472z"/></svg>
                     </a>
-                    <a class="footer-badge" href="https://upstartradar.com/?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
+                    <a class="footer-badge" href="https://upstartradar.com/p/lecturameter-reading-diary?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12L18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
                         <span>UpstartRadar</span>
                     </a>
@@ -410,7 +409,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小工具(StartupBar),它會在你的瀏覽器中儲存資料並統計曝光次數,而且每個頁面都會載入。你的主題、語言和已關閉的通知會直接儲存,不會另外詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的主題、語言和已關閉的通知會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定"}</script>
 <script src="../../main.js?v=8.1" defer></script>
 <script src="../../hit.js?v=8.0" defer></script>
 </body>
