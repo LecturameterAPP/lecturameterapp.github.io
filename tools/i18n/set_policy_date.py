@@ -22,6 +22,10 @@ import os
 import re
 import subprocess
 import sys
+try:
+    sys.stdout.reconfigure(encoding="utf-8")  # --dry-run imprime meses no ASCII (consola cp1252 de Windows)
+except Exception:
+    pass
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 KEYS = ('legal.privacy.p_002', 'legal.privacy.p_006')
