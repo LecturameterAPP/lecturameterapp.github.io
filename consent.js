@@ -1,6 +1,6 @@
 /* Lecturameter web: consentimiento de cookies y almacenamiento no esencial.
  *
- * - StartupBar (widget de terceros) se carga siempre desde el <head> de cada pagina, sin esperar al consentimiento; este script ya no lo carga.
+ * - Sin consentimiento NO se carga nada de terceros (StartupBar) ni se escribe su almacenamiento.
  * - La eleccion se guarda en localStorage["lm_consent"] = {v, ts, third_party}. Si sube CONSENT_VERSION se vuelve a preguntar.
  * - Las preferencias pedidas por el usuario (lm-theme, lm_lang, promo-dismissed) estan exentas y no pasan por aqui.
  * - Textos: claves js.consent_* del idioma (script#lm-i18n); si faltan, respaldo ES/EN integrado.
@@ -10,11 +10,13 @@
     'use strict';
     var KEY = 'lm_consent';
     var CONSENT_VERSION = 1;
+    var STARTUPBAR_SRC = 'https://startupbar.co/widget/loader.js';
+    var STARTUPBAR_ID = '95bfcbaf-c0bf-4c7b-bd09-b012c0b19d1e';
 
     var FALLBACK = {
         es: {
             title: 'Cookies y almacenamiento',
-            body: 'Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y mide impresiones; se carga en todas las páginas. Tu tema, tu idioma y el aviso cerrado se guardan sin pedirte nada, porque los has elegido tú.',
+            body: 'Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y mide impresiones. Solo se carga si aceptas y, entonces, puede recibir tu dirección IP, el user agent de tu navegador, la dirección de la página y el referrer. Tu tema, tu idioma y el aviso cerrado se guardan sin pedirte nada, porque los has elegido tú.',
             accept: 'Aceptar',
             reject: 'Rechazar',
             policy: 'Política de cookies',
@@ -22,7 +24,7 @@
         },
         en: {
             title: 'Cookies and storage',
-            body: 'We use a third-party widget (StartupBar) that stores data in your browser and counts impressions; it loads on every page. Your theme, language and dismissed notice are saved without asking, because you chose them.',
+            body: 'We use a third-party widget (StartupBar) that stores data in your browser and counts impressions. It only loads if you accept, and then it may receive your IP address, your browser\'s user agent, the address of the page and the referrer. Your theme, language and dismissed notice are saved without asking, because you chose them.',
             accept: 'Accept',
             reject: 'Reject',
             policy: 'Cookie policy',
@@ -53,6 +55,17 @@
         try {
             localStorage.setItem(KEY, JSON.stringify({ v: CONSENT_VERSION, ts: new Date().toISOString(), third_party: value }));
         } catch (e) {}
+    }
+
+    var loaded = false;
+    function loadThirdParty() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = STARTUPBAR_SRC;
+        s.setAttribute('data-startup-id', STARTUPBAR_ID);
+        document.head.appendChild(s);
     }
 
     var bar = null;
@@ -90,8 +103,16 @@
     }
 
     function choose(accepted) {
+        var prev = read();
         write(accepted);
         close();
+        if (accepted) {
+            loadThirdParty();
+        } else if (loaded || (prev && prev.third_party)) {
+            // retirada del consentimiento: borrar lo que dejo el widget y recargar sin el
+            try { sessionStorage.removeItem('startupbar:sid'); } catch (e) {}
+            location.reload();
+        }
     }
 
     function show(fromPrefs) {
@@ -147,6 +168,7 @@
         wirePrefs();
         var c = read();
         if (!c) show(false);
+        else if (c.third_party) loadThirdParty();
     }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
