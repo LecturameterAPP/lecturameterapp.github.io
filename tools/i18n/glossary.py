@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Glosario por idioma sacado de los strings de la app (solo lectura de C:/Refrac/lm-tronco).
+"""Glosario por idioma sacado de los strings de la app (solo lectura del repo de la app, variable de entorno LM_APP_REPO).
 
 Para cada termino EN de TERMS busca en los strings.xml EN las claves cuyo texto es exactamente ese
 termino y toma, en cada idioma, la traduccion mas frecuente entre esas claves. Escribe
@@ -13,9 +13,18 @@ import html
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-APP = 'C:/Refrac/lm-tronco'
+APP = None  # se resuelve en collect() desde LM_APP_REPO
+
+
+def env_dir(name, que):
+    """Carpeta externa al repo indicada por una variable de entorno; error claro si falta."""
+    v = os.environ.get(name)
+    if not v or not os.path.isdir(v):
+        sys.exit('Falta la variable de entorno %s (%s) o no apunta a una carpeta existente.' % (name, que))
+    return v.replace(chr(92), '/')
 OUT = os.path.join(ROOT, 'tools', 'i18n', 'work', 'glossary')
 
 # codigo web -> sufijos de carpeta values-<sufijo> (en = 'values' sin sufijo + values-en)
@@ -81,7 +90,8 @@ def clean(v):
 def collect():
     """{sufijo: {clave: texto}} de todos los values*/ *.xml del repo (sin build/)."""
     res = collections.defaultdict(dict)
-    for f in glob.glob(APP + '/**/values*/*.xml', recursive=True):
+    app = env_dir('LM_APP_REPO', 'raiz del repo de la app con los strings.xml')
+    for f in glob.glob(app + '/**/values*/*.xml', recursive=True):
         n = f.replace('\\', '/')
         if '/build/' in n or 'releaseTestpro' in n or '/iosApp' in n or '/worker/' in n:
             continue

@@ -80,7 +80,7 @@ Los 47 idiomas nuevos ya estan dados de alta en `i18n/locales.json`, pero un idi
    `clave#0`, tarjetas como `clave#0.title`). Excluye URLs, numeros, nombres propios y claves de config
    (esas las copia `apply.py` del ingles). Incluye las claves `legal.*` y `legal.disclaimer*`.
 2. `python tools/i18n/glossary.py` -> `work/glossary/<codigo>.json` (terminos EN -> texto de la app en ese
-   idioma, sacado de los strings de `C:/Refrac/lm-tronco`). La carpeta `work/` no se commitea.
+   idioma, sacado de los strings del repo de la app, variable `LM_APP_REPO`). La carpeta `work/` no se commitea.
 3. El workflow de traduccion escribe `tools/i18n/work/out/<codigo>.json`: plano `clave -> texto`, mismas
    claves que `source.json`, conservando etiquetas HTML, `href`, marcadores (`{{x}}`, `%s`, `{0}`), URLs y numeros.
 4. `python tools/i18n/apply.py --all` (o `apply.py <codigo>`) valida y escribe `i18n/<codigo>.json`. Si hay claves
@@ -97,9 +97,19 @@ y sus claves EN/ES se derivaron con `make_legal.py` (solo repetirlo si cambia el
 Los enlaces del pie (`link_privacy`, `link_privacy99`, `link_terms`) apuntan al original en es/en y a la
 traduccion en el resto.
 
+### Variables de entorno (rutas fuera del repo)
+
+Los scripts de `tools/i18n` no llevan rutas personales; lo que vive fuera del repo se indica con variables
+de entorno y, si falta la que el script necesita, termina con un error claro:
+
+- `LM_APP_REPO`: raiz del repo de la app (con los `strings.xml`). Lo usa `glossary.py`.
+- `LM_CAPTURAS_DIR`: carpeta con las capturas 3.8 en bruto, una subcarpeta por idioma (`<loc>/0N_*.png`). Lo usa `make_shots.py`.
+- `LM_RECURSOS_DIR`: carpeta de recursos que contiene `lm1999/capturas_play` y `lm1999/capturas_landing`. Lo usa `make_shots.py`.
+- `LM_FICHAS_DIR`: carpeta con las fichas de la App Store (`<idioma>.json`). La usa `seo_map.py` (o se pasa como argumento).
+
 ### Capturas por idioma
 
-`python tools/i18n/make_shots.py` convierte a WebP 720 px (solo idiomas nuevos) desde `C:/Refrac`:
+`python tools/i18n/make_shots.py` convierte a WebP 720 px (solo idiomas nuevos) desde carpetas externas al repo (variables `LM_CAPTURAS_DIR` y `LM_RECURSOS_DIR`):
 - 3.8: `capturas/3.8/<codigo>/{portada,retos,estadisticas}.webp` (mapeo en `screenshots.3.8.localized`; el resto
   de huecos usa la imagen EN de siempre).
 - 1999: `capturas-1999/<codigo>/`, `capturas-1999/temas/<codigo>/`, `capturas-1999/salvapantallas/<codigo>/`

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Convierte las capturas por idioma (fuera del repo, solo lectura) a WebP 720 px de ancho.
 
-- Lecturameter 3.8: C:/Refrac/lm-qa-1910/capt38/raw_mi11/<loc>/0N_*.png  ->  capturas/3.8/<code>/<nombre>.webp
-- Lecturameter 1999: C:/Refrac/Recursos LM/lm1999/capturas_play/<loc>/lm99_*.png ->
+- Lecturameter 3.8: $LM_CAPTURAS_DIR/<loc>/0N_*.png  ->  capturas/3.8/<code>/<nombre>.webp
+- Lecturameter 1999: $LM_RECURSOS_DIR/lm1999/capturas_play/<loc>/lm99_*.png ->
   capturas-1999/<code>/, capturas-1999/temas/<code>/, capturas-1999/salvapantallas/<code>/
 3.8: solo los idiomas nuevos (no en/es). 1999: todos los idiomas, es y en incluidos (en usa en-rUS).
   Ademas, para es y en, las capturas de la landing (temas y salvapantallas) desde
-  C:/Refrac/Recursos LM/lm1999/capturas_landing/{temas,salvapantallas}/<code>/*.png. Requiere Pillow. Uso: python tools/i18n/make_shots.py
+  $LM_RECURSOS_DIR/lm1999/capturas_landing/{temas,salvapantallas}/<code>/*.png. Requiere Pillow.
+Variables de entorno (ver README): LM_CAPTURAS_DIR, LM_RECURSOS_DIR. Uso: python tools/i18n/make_shots.py
 """
 import json
 import os
@@ -14,9 +15,7 @@ import sys
 from PIL import Image
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-RAW38 = 'C:/Refrac/lm-qa-1910/capt38/raw_mi11'
-RAW99 = 'C:/Refrac/Recursos LM/lm1999/capturas_play'
-RAWLAND99 = 'C:/Refrac/Recursos LM/lm1999/capturas_landing'
+RAW38 = RAW99 = RAWLAND99 = None  # se resuelven en main() desde LM_CAPTURAS_DIR y LM_RECURSOS_DIR
 # pantalla de la app (raw 3.8) -> nombre en capturas/3.8/<code>/ (ver screenshots.3.8.localized en locales.json)
 MAP38 = {'01_portada.png': 'portada.webp', '05_retos.png': 'retos.webp', '04_estadisticas.png': 'estadisticas.webp'}
 # captura del 1999 -> (subcarpeta, nombre en la web)
@@ -43,7 +42,20 @@ def conv(src, dst, quality=80):
     return os.path.getsize(dst)
 
 
+def env_dir(name, que):
+    """Carpeta externa al repo indicada por una variable de entorno; error claro si falta."""
+    v = os.environ.get(name)
+    if not v or not os.path.isdir(v):
+        sys.exit('Falta la variable de entorno %s (%s) o no apunta a una carpeta existente.' % (name, que))
+    return v
+
+
 def main():
+    global RAW38, RAW99, RAWLAND99
+    RAW38 = env_dir('LM_CAPTURAS_DIR', 'carpeta con las capturas 3.8 en bruto, una subcarpeta por idioma')
+    recursos = env_dir('LM_RECURSOS_DIR', 'carpeta de recursos con lm1999/')
+    RAW99 = os.path.join(recursos, 'lm1999', 'capturas_play')
+    RAWLAND99 = os.path.join(recursos, 'lm1999', 'capturas_landing')
     cfg = json.load(open(os.path.join(ROOT, 'i18n', 'locales.json'), encoding='utf-8'))
     total = 0
     missing = []
