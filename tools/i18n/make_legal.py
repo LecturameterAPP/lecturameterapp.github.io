@@ -113,6 +113,7 @@ FOOT = '''    </div>
             <a href="{{link_privacy}}">{{common.footer.privacy_policy}}</a>
             <a href="{{link_terms}}">{{common.footer.terms_of_service}}</a>
             <a href="{{root}}contact.html">{{common.footer.contact}}</a>
+            <a href="https://startupbar.co" target="_blank" rel="noopener">StartupBar</a>
         </div>
     </div>
 </footer>
