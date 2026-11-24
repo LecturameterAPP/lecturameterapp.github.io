@@ -805,7 +805,7 @@ def inject_chrome(cfg, locales, strings_by, errors):
                 out = out[:j] + foot + out[j:]
             out = OLD_FOOT_RE.sub('', out)
             out = re.sub(r'(main\.js|hit\.js)\?v=[0-9.]+', r'\1?v=8.0', out)
-            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=8.5', out)
+            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=8.6', out)
             hend = out.index('</head>')
             if 'speculationrules' not in out[:hend]:
                 tail = out[hend:]
