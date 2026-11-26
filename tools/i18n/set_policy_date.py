@@ -132,8 +132,10 @@ def main():
     def fn_html(raw):
         raw = raw.replace('%d de %s de 2026' % (old, MONTHS[old_month]['es'][0]),
                           '%d de %s de 2026' % (day, MONTHS[month]['es'][0]))
-        return raw.replace('%s %d, 2026' % (MONTHS[old_month]['en'][0], old),
-                           '%s %d, 2026' % (MONTHS[month]['en'][0], day))
+        raw = raw.replace('%s %d, 2026' % (MONTHS[old_month]['en'][0], old),
+                          '%s %d, 2026' % (MONTHS[month]['en'][0], day))
+        # JSON-LD de la pagina: la misma fecha (antes se quedaba en 2026-11-01)
+        return re.sub(r'"dateModified": "2026-\d{2}-\d{2}"', '"dateModified": "2026-%02d-%02d"' % (month, day), raw)
     rw(os.path.join(ROOT, 'privacidad.html'), fn_html, dry)
     if dry:
         for code in sorted(shown):

@@ -18,7 +18,9 @@
     var kids = Array.prototype.slice.call(box.children);
     var heads = kids.filter(isHead);
     if (heads.length < 3) return;
-    var lang = document.documentElement.lang.slice(0, 2).toLowerCase();
+    /* privacidad.html lleva es y en a la vez (#content-es / #content-en): el idioma es el del bloque, no el de <html> */
+    var holder = box.closest('[id^="content-"]');
+    var lang = (holder ? holder.id.slice(8) : document.documentElement.lang).slice(0, 2).toLowerCase();
     var toc = document.createElement('details');
     toc.className = 'pp-toc';
     if (window.matchMedia('(min-width: 641px)').matches) toc.open = true;
