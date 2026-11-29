@@ -904,6 +904,22 @@ def make_ctx(lang, guides, posts, published):
     return {'lang': lang, 'link': link}
 
 
+def drop_try_section(blocks):
+    """Quita la seccion «Pruébalo» / «Try it» (h2 + lista de enlaces de tienda): el pie ya trae el
+    CTA de descarga y Víctor no quiere dos llamadas a descargar seguidas (29-11-2026)."""
+    out, skip = [], False
+    for b in blocks:
+        if b.get('type') == 'h2' and M.html.unescape(b.get('text', '')).strip() in ('Pruébalo', 'Try it'):
+            skip = True
+            continue
+        if skip and b.get('type') == 'list':
+            skip = False
+            continue
+        skip = False
+        out.append(b)
+    return out
+
+
 def resolve_figures(blocks, lang, order, where, used, missing):
     """_captura -> figura (src) si el fichero existe en ese idioma; si no, se omite."""
     out = []
@@ -1023,6 +1039,7 @@ def main():
                    'og_description': M.html.unescape(M.inline(d['meta']['description'])),
                    'short_title': SHORT[lang][alias], 'tagline': TAGLINE[lang][alias]}
             blocks = ([{'type': 'p', 'text': d['intro']}] if d['intro'] else []) + d['blocks']
+            blocks = drop_try_section(blocks)
             new['blocks'] = resolve_figures(blocks, lang, None, lang + '/' + alias, used, missing)
             posts[lang][alias] = new
             figcount[(lang, alias)] = json.dumps(new['blocks']).count('"type": "figure"')

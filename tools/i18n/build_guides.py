@@ -28,7 +28,7 @@ import content_pages as CP  # noqa: E402
 ROOT = B.ROOT
 PRESS_DIR = os.path.join(ROOT, 'i18n', 'press')
 ZIP_REL = 'press/lecturameter-press-kit.zip'
-UI_KEYS = ('site_title', 'eyebrow', 'index_title', 'index_description', 'index_og_description', 'h1', 'tagline',
+UI_KEYS = ('site_title', 'eyebrow', 'platforms', 'index_title', 'index_description', 'index_og_description', 'h1', 'tagline',
            'search_label', 'search_placeholder', 'no_results', 'soon', 'all_guides', 'on_this_page', 'related',
            'cta_title', 'cta_text')
 SITEMAP_MARKER = 'guides-i18n'
@@ -96,6 +96,7 @@ def render_index(cfg, by_code, data, code, strings_common, errors, blog_path):
                                'website'))
     v['head_extra'] = ''
     v['guides_eyebrow'] = ui['eyebrow']
+    v['guides_platforms'] = ui['platforms']
     v['guides_h1'] = ui['h1']
     v['guides_tagline'] = ui['tagline']
     v['guides_search_label'] = CP.esc(ui['search_label'])
@@ -149,6 +150,7 @@ def render_guide(cfg, by_code, data, code, gid, strings_common, errors, blog_pat
     cat = [c['title'] for c in d['categories'] if c['id'] == g['category']][0]
     v['guides_index'] = B.rel(here, CP.guide_path(cfg, data, code, None))
     v['guides_all'] = ui['all_guides']
+    v['guides_platforms'] = ui['platforms']
     v['guide_category'] = CP.esc(cat)
     v['guide_intro'] = g['intro']
     v['guide_body'] = body.html
