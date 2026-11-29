@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Welcome screen, dark theme</figcaption>
             </figure>
         </div>
-        <p>The wizard is a list of sources. You tap the one you use, hand it the file, and Lecturameter reads the schema. Same wizard also lives in Settings, Import, so you can run it later.</p>
+        <p>The wizard is a list of sources. You tap the one you use, hand it the file, and Lecturameter reads it. The same wizard also lives in Settings › “Data and backups” › “Backups” › “Bring books from another app”, so you can open it later.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../capturas/3.9/en/importar_asistente_claro.jpg" alt="Bring my library wizard, step 1 of 5 (light theme)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../capturas/3.9/en/importar_asistente_claro.jpg" alt="Bring my library wizard, step 1 of 4 (light theme)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Import wizard, light theme</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../capturas/3.9/en/importar_asistente_oscuro.jpg" alt="Bring my library wizard, step 1 of 5 (dark theme)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../capturas/3.9/en/importar_asistente_oscuro.jpg" alt="Bring my library wizard, step 1 of 4 (dark theme)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Import wizard, dark theme</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph exports from the web too. Go to <em>app.thestorygraph.com</em>, open Settings, then Manage Account, and use the Export option. You get a CSV with your books, shelves, ratings, review text, dates and tags. Lecturameter reads it directly and maps the fields.</p>
+        <p>StoryGraph exports from the web too. Go to <em>app.thestorygraph.com</em>, open Manage account › Import/Export and tap Export STG Library: you get a CSV with your books. Lecturameter reads it with its generic CSV reader (the Goodreads-style format) and the app tells you so in the wizard, so it is worth checking the result before you import.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Inside Bookmory open Settings, then Backup, then "Export to Excel". You get an .xlsx with separate sheets for books, ratings and reading sessions. Lecturameter reads the xlsx directly; you do not need to convert it.</p>
+        <p>Export your Bookmory library to Excel (.xlsx) and save the file on your phone. In the wizard, tap the Bookmory card and then “I have an Excel file (.xlsx)”. Your books come across with their pages, status, start and finish dates, rereads and rating. Bookmory reading sessions are not imported.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV via extension)</h2>
         </div>
-        <p>Fable itself does not have an export button. The community project <em>ShelfBridge</em> is a browser extension that reads your Fable data and produces a Fable-compatible CSV. Lecturameter accepts that file in the Fable / ShelfBridge slot of the wizard.</p>
+        <p>Fable itself does not have an export button. The community project <em>ShelfBridge</em> is a browser extension that reads your Fable data and produces a Goodreads-style CSV. Lecturameter accepts that file in the Fable / ShelfBridge card of the wizard and reads it with its generic CSV reader.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Open Book Tracker, go to <strong>Settings &gt; Export</strong> and pick CSV. You get a file with your books, ratings, dates and shelves. Drop it in the Book Tracker slot of the wizard and Lecturameter reads it.</p>
+        <p>If Book Tracker lets you export your library as a CSV, save the file on your phone and pick it in the “Other apps” card of the wizard. Lecturameter reads it with its generic CSV reader.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Other apps</h2>
         </div>
-        <p>The wizard also has an "Other apps" slot for Babelio, Pagebound, Bookshelf, Delibrista and similar. If the app you use can produce a CSV or an XLSX, Lecturameter tries to detect the schema automatically.</p>
+        <p>The “Other apps” card is for Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista and similar. If the app you use can produce a CSV, Lecturameter reads it with its generic reader (the Goodreads-style format).</p>
         <p>If yours is not recognised, the fallback is easy: open the file in a spreadsheet, keep the columns for title, author, rating, dates and shelf, save it as CSV, and import it as Goodreads. The Goodreads reader is the most permissive of the lot.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>After the import</h2>
         </div>
-        <p>If you skipped the wizard on first launch, the import also lives in Settings, Import. It reads the shelves in your file and asks which ones you want to bring across. Ratings, dates and notes come with the books. Nothing goes to a server. Your library ends up on your phone.</p>
+        <p>If you skipped the wizard on first launch, you will find it in Settings › “Data and backups” › “Backups” › “Open the assistant”. Before importing it shows you “This is what I will bring in”, with the new books, the ones already in your library (they are left untouched) and the ones worth reviewing. Ratings, dates and notes come with the books. Nothing leaves your phone: your library ends up on your device.</p>
     </div>
 </section>
 

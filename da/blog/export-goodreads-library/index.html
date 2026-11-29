@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Velkomstskærm, mørkt tema</figcaption>
             </figure>
         </div>
-        <p>Guiden er en liste over kilder. Du trykker på den, du bruger, giver den filen, og Lecturameter læser skemaet. Den samme guide findes også under Indstillinger, Importér, så du kan køre den senere.</p>
+        <p>Guiden er en liste over kilder. Du trykker på den, du bruger, giver den filen, og Lecturameter læser den. Den samme guide findes også under Indstillinger › »Data og sikkerhedskopier« › »Importér / Eksportér / Gendan« › »Hent bøger fra en anden app«, så du kan åbne den senere.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/da/importar_asistente_claro.jpg" alt="Guide til at flytte mit bibliotek, trin 1 / 5 (lyst tema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/da/importar_asistente_claro.jpg" alt="Guiden »Hent mit bibliotek«, trin 1 af 4 (lyst tema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Importguide, lyst tema</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/da/importar_asistente_oscuro.jpg" alt="Guide til at flytte mit bibliotek, trin 1 / 5 (mørkt tema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/da/importar_asistente_oscuro.jpg" alt="Guiden »Hent mit bibliotek«, trin 1 af 4 (mørkt tema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Importguide, mørkt tema</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph eksporterer også fra nettet. Gå til <em>app.thestorygraph.com</em>, åbn Settings, derefter Manage Account og brug muligheden Export. Du får en CSV med dine bøger, hylder, bedømmelser, anmeldelsestekst, datoer og tags. Lecturameter læser den direkte og kortlægger felterne.</p>
+        <p>StoryGraph eksporterer også fra nettet. Gå til <em>app.thestorygraph.com</em>, åbn Manage account › Import/Export og tryk på Export STG Library: du får en CSV med dine bøger. Lecturameter læser den med sin generiske CSV-læser (formatet à la Goodreads), og appen fortæller dig det i guiden, så det er værd at tjekke resultatet, før du importerer.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>I Bookmory åbner du Settings, derefter Backup, derefter »Export to Excel«. Du får en .xlsx med separate ark til bøger, bedømmelser og læsesessioner. Lecturameter læser xlsx-filen direkte; du behøver ikke konvertere den.</p>
+        <p>Eksportér dit Bookmory-bibliotek til Excel (.xlsx), og gem filen på din telefon. I guiden trykker du på Bookmory-kortet og derefter på »Jeg har en Excel-fil (.xlsx)«. Dine bøger kommer med sider, status, start- og slutdatoer, genlæsninger og bedømmelse. Læsesessioner fra Bookmory importeres ikke.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV via udvidelse)</h2>
         </div>
-        <p>Fable har ikke selv en eksportknap. Fællesskabsprojektet <em>ShelfBridge</em> er en browserudvidelse, der læser dine Fable-data og producerer en Fable-kompatibel CSV. Lecturameter accepterer den fil i pladsen Fable / ShelfBridge i guiden.</p>
+        <p>Fable har ikke selv en eksportknap. Fællesskabsprojektet <em>ShelfBridge</em> er en browserudvidelse, der læser dine Fable-data og producerer en CSV à la Goodreads. Lecturameter accepterer den fil i kortet Fable / ShelfBridge i guiden og læser den med sin generiske CSV-læser.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Åbn Book Tracker, gå til <strong>Settings &gt; Export</strong> og vælg CSV. Du får en fil med dine bøger, bedømmelser, datoer og hylder. Slip den i pladsen Book Tracker i guiden, så læser Lecturameter den.</p>
+        <p>Hvis Book Tracker lader dig eksportere dit bibliotek som CSV, så gem filen på din telefon og vælg den i kortet »Andre apps« i guiden. Lecturameter læser den med sin generiske CSV-læser.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Andre apps</h2>
         </div>
-        <p>Guiden har også en plads »Andre apps« til Babelio, Pagebound, Bookshelf, Delibrista og lignende. Hvis den app, du bruger, kan producere en CSV eller en XLSX, forsøger Lecturameter at genkende skemaet automatisk.</p>
+        <p>Kortet »Andre apps« er til Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista og lignende. Hvis den app, du bruger, kan producere en CSV, læser Lecturameter den med sin generiske læser (formatet à la Goodreads).</p>
         <p>Hvis din ikke bliver genkendt, er løsningen enkel: åbn filen i et regneark, behold kolonnerne til titel, forfatter, bedømmelse, datoer og hylde, gem den som CSV og importér den som Goodreads. Goodreads-læseren er den mest tilladende af dem alle.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>Efter importen</h2>
         </div>
-        <p>Hvis du sprang guiden over ved første start, findes importen også under Indstillinger, Importér. Den læser hylderne i din fil og spørger, hvilke du vil tage med. Bedømmelser, datoer og noter følger med bøgerne. Intet sendes til en server. Dit bibliotek ender på din telefon.</p>
+        <p>Hvis du sprang guiden over ved første start, finder du den under Indstillinger › »Data og sikkerhedskopier« › »Importér / Eksportér / Gendan« › »Åbn guiden«. Før importen viser den dig »Det her tager jeg med«, med de nye bøger, dem der allerede er i dit bibliotek (dem rører den ikke) og dem, der er værd at gennemgå. Bedømmelser, datoer og noter følger med bøgerne. Intet forlader din telefon: dit bibliotek ender på din enhed.</p>
     </div>
 </section>
 

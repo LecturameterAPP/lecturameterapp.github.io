@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">ウェルカム画面、ダークテーマ</figcaption>
             </figure>
         </div>
-        <p>ウィザードはサービスの一覧です。お使いのものをタップして、ファイルを渡すと、Lecturameter が形式を読み取ります。同じウィザードは「設定」の「インポート」にもあるので、あとから実行することもできます。</p>
+        <p>ウィザードはサービスの一覧です。お使いのものをタップして、ファイルを渡すと、Lecturameter が読み込みます。同じウィザードは、設定 › 「データとバックアップ」 › 「インポート / エクスポート / 復元」 › 「ほかのアプリから本を移行」にもあるので、あとから開くこともできます。</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ja/importar_asistente_claro.jpg" alt="ライブラリ移行ウィザード、5ステップのうち1(ライトテーマ)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ja/importar_asistente_claro.jpg" alt="「ライブラリを取り込む」ウィザード、4ステップのうち1(ライトテーマ)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">インポートウィザード、ライトテーマ</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ja/importar_asistente_oscuro.jpg" alt="ライブラリ移行ウィザード、5ステップのうち1(ダークテーマ)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ja/importar_asistente_oscuro.jpg" alt="「ライブラリを取り込む」ウィザード、4ステップのうち1(ダークテーマ)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">インポートウィザード、ダークテーマ</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph もウェブからエクスポートできます。<em>app.thestorygraph.com</em> にアクセスして、Settings、Manage Account の順に開き、Export の項目を使います。本、本棚、評価、レビュー本文、日付、タグが入った CSV が手に入ります。Lecturameter はそれを直接読み込み、項目を対応づけます。</p>
+        <p>StoryGraph もウェブからエクスポートできます。<em>app.thestorygraph.com</em> にアクセスして、Manage account › Import/Export を開き、Export STG Library をタップします。本が入った CSV が手に入ります。Lecturameter はそれを汎用の CSV リーダー(Goodreads 形式)で読み込み、アプリがウィザードでその旨を知らせるので、インポートする前に結果を確認しておくと安心です。</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Bookmory で Settings、Backup、「Export to Excel」の順に開きます。本、評価、読書セッションが別々のシートに分かれた .xlsx が手に入ります。Lecturameter は xlsx を直接読み込むので、変換する必要はありません。</p>
+        <p>Bookmory のライブラリを Excel(.xlsx)にエクスポートして、ファイルをスマホに保存します。ウィザードで Bookmory のカードをタップし、「Excel ファイル(.xlsx)を持っています」を選びます。本は、ページ数、ステータス、開始日と終了日、再読、評価といっしょに取り込まれます。Bookmory の読書セッションは取り込まれません。</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (拡張機能経由の CSV)</h2>
         </div>
-        <p>Fable 自体にはエクスポートボタンがありません。コミュニティのプロジェクト <em>ShelfBridge</em> は、Fable のデータを読み取って Fable 互換の CSV を作る、ブラウザの拡張機能です。Lecturameter は、ウィザードの Fable / ShelfBridge の枠で、そのファイルを受け付けます。</p>
+        <p>Fable 自体にはエクスポートボタンがありません。コミュニティのプロジェクト <em>ShelfBridge</em> は、Fable のデータを読み取って Goodreads 形式の CSV を作る、ブラウザの拡張機能です。Lecturameter は、ウィザードの Fable / ShelfBridge のカードでそのファイルを受け付け、汎用の CSV リーダーで読み込みます。</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Book Tracker を開いて、<strong>Settings &gt; Export</strong> に進み、CSV を選びます。本、評価、日付、本棚が入ったファイルが手に入ります。それをウィザードの Book Tracker の枠に渡せば、Lecturameter が読み込みます。</p>
+        <p>Book Tracker でライブラリを CSV としてエクスポートできるなら、ファイルをスマホに保存して、ウィザードの「その他のアプリ」のカードで選びます。Lecturameter は汎用の CSV リーダーで読み込みます。</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>その他のアプリ</h2>
         </div>
-        <p>ウィザードには、Babelio、Pagebound、Bookshelf、Delibrista などのための「その他のアプリ」の枠もあります。お使いのアプリが CSV か XLSX を出力できるなら、Lecturameter は形式を自動で見つけようとします。</p>
+        <p>「その他のアプリ」のカードは、Babelio、Pagebound、Book Tracker、Bookshelf、Delibrista などのためのものです。お使いのアプリが CSV を出力できるなら、Lecturameter は汎用リーダー(Goodreads 形式)で読み込みます。</p>
         <p>お使いのものが認識されなかった場合の代替策は簡単です。ファイルを表計算ソフトで開き、タイトル、著者、評価、日付、本棚の列だけを残して、CSV として保存し、Goodreads としてインポートします。Goodreads の読み込みは、すべての中でいちばん寛容です。</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>インポートのあと</h2>
         </div>
-        <p>最初の起動時にウィザードをスキップした場合も、インポートは「設定」の「インポート」にあります。ファイルにある本棚を読み取り、どれを移したいかを尋ねます。評価、日付、メモは本と一緒に移ります。サーバーには何も送られません。ライブラリは、あなたのスマホの中に収まります。</p>
+        <p>最初の起動時にウィザードをスキップした場合は、設定 › 「データとバックアップ」 › 「インポート / エクスポート / 復元」 › 「ガイドを開く」にあります。インポートの前に「取り込む内容はこちらです」が表示され、新しい本、すでにライブラリにある本(そのまま残ります)、確認したほうがよい本が分かります。評価、日付、メモは本といっしょに取り込まれます。データがスマホの外に出ることはありません。ライブラリは、あなたの端末に収まります。</p>
     </div>
 </section>
 

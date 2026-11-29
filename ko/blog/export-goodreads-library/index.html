@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">환영 화면, 다크 테마</figcaption>
             </figure>
         </div>
-        <p>마법사는 출처의 목록입니다. 쓰고 있는 것을 탭하고 파일을 건네면 Lecturameter가 구조를 읽습니다. 같은 마법사가 설정의 가져오기에도 있으니 나중에 실행해도 됩니다.</p>
+        <p>마법사는 출처의 목록입니다. 쓰고 있는 것을 탭하고 파일을 건네면 Lecturameter가 읽습니다. 같은 마법사가 설정 › 「데이터 및 백업」 › 「가져오기 / 내보내기 / 복원」 › 「다른 앱에서 책 가져오기」에도 있으니 나중에 열어도 됩니다.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ko/importar_asistente_claro.jpg" alt="내 서재 가져오기 마법사, 5단계 중 1단계(라이트 테마)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ko/importar_asistente_claro.jpg" alt="「내 서재 가져오기」 마법사, 4단계 중 1단계(라이트 테마)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">가져오기 마법사, 라이트 테마</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ko/importar_asistente_oscuro.jpg" alt="내 서재 가져오기 마법사, 5단계 중 1단계(다크 테마)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ko/importar_asistente_oscuro.jpg" alt="「내 서재 가져오기」 마법사, 4단계 중 1단계(다크 테마)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">가져오기 마법사, 다크 테마</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph도 웹에서 내보냅니다. <em>app.thestorygraph.com</em>에 가서 Settings를 열고, Manage Account를 연 다음 Export 옵션을 사용하세요. 책, 책장, 점수, 리뷰 텍스트, 날짜, 태그가 담긴 CSV를 받게 됩니다. Lecturameter는 이것을 바로 읽고 필드를 대응시킵니다.</p>
+        <p>StoryGraph도 웹에서 내보냅니다. <em>app.thestorygraph.com</em>에 가서 Manage account › Import/Export를 열고 Export STG Library를 탭하세요. 책이 담긴 CSV를 받게 됩니다. Lecturameter는 이것을 범용 CSV 리더(Goodreads 형식)로 읽고, 앱이 마법사에서 그 사실을 알려 주니, 가져오기 전에 결과를 확인해 보는 것이 좋습니다.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Bookmory에서 Settings를 열고, Backup을 연 다음 「Export to Excel」을 선택합니다. 책, 점수, 독서 세션이 따로 시트로 나뉜 .xlsx를 받게 됩니다. Lecturameter는 xlsx를 바로 읽으므로 변환할 필요가 없습니다.</p>
+        <p>Bookmory 서재를 Excel(.xlsx)로 내보내고 파일을 휴대폰에 저장하세요. 마법사에서 Bookmory 카드를 탭한 다음 「Excel 파일(.xlsx)이 있어요」를 누릅니다. 책은 페이지 수, 상태, 시작일과 종료일, 다시 읽기, 별점과 함께 들어옵니다. Bookmory의 독서 세션은 가져오지 않습니다.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (확장 프로그램을 통한 CSV)</h2>
         </div>
-        <p>Fable 자체에는 내보내기 버튼이 없습니다. 커뮤니티 프로젝트 <em>ShelfBridge</em>는 Fable 데이터를 읽어 Fable 호환 CSV를 만들어 주는 브라우저 확장 프로그램입니다. Lecturameter는 마법사의 Fable / ShelfBridge 칸에서 그 파일을 받습니다.</p>
+        <p>Fable 자체에는 내보내기 버튼이 없습니다. 커뮤니티 프로젝트 <em>ShelfBridge</em>는 Fable 데이터를 읽어 Goodreads 형식의 CSV를 만들어 주는 브라우저 확장 프로그램입니다. Lecturameter는 마법사의 Fable / ShelfBridge 카드에서 그 파일을 받아 범용 CSV 리더로 읽습니다.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Book Tracker를 열고 <strong>Settings &gt; Export</strong>로 가서 CSV를 고릅니다. 책, 점수, 날짜, 책장이 담긴 파일을 받게 됩니다. 그것을 마법사의 Book Tracker 칸에 넣으면 Lecturameter가 읽습니다.</p>
+        <p>Book Tracker에서 서재를 CSV로 내보낼 수 있다면, 파일을 휴대폰에 저장하고 마법사의 「다른 앱」 카드에서 선택하세요. Lecturameter가 범용 CSV 리더로 읽습니다.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>다른 앱</h2>
         </div>
-        <p>마법사에는 Babelio, Pagebound, Bookshelf, Delibrista 같은 앱을 위한 「다른 앱」 칸도 있습니다. 쓰고 있는 앱이 CSV나 XLSX를 만들 수 있다면, Lecturameter가 구조를 자동으로 감지해 봅니다.</p>
+        <p>「다른 앱」 카드는 Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista 같은 앱을 위한 것입니다. 쓰고 있는 앱이 CSV를 만들 수 있다면, Lecturameter가 범용 리더(Goodreads 형식)로 읽습니다.</p>
         <p>인식되지 않는다면 대안은 간단합니다. 스프레드시트에서 파일을 열고, 제목, 저자, 점수, 날짜, 책장 열만 남기고 CSV로 저장한 다음 Goodreads로 가져오는 겁니다. Goodreads 리더가 그중 가장 관대합니다.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>가져온 뒤</h2>
         </div>
-        <p>처음 실행할 때 마법사를 건너뛰었다면, 가져오기는 설정의 가져오기에도 있습니다. 파일에 있는 책장을 읽고 어느 것을 가져올지 묻습니다. 점수, 날짜, 노트는 책과 함께 옵니다. 서버로는 아무것도 가지 않습니다. 서재는 휴대폰에 자리 잡습니다.</p>
+        <p>처음 실행할 때 마법사를 건너뛰었다면 설정 › 「데이터 및 백업」 › 「가져오기 / 내보내기 / 복원」 › 「마법사 열기」에서 찾을 수 있습니다. 가져오기 전에 「이렇게 가져올게요」가 표시되어, 새 책, 이미 서재에 있는 책(그대로 둡니다), 확인해 볼 만한 책을 보여 줍니다. 별점, 날짜, 메모는 책과 함께 옵니다. 데이터는 휴대폰 밖으로 나가지 않습니다. 서재는 기기 안에 자리 잡습니다.</p>
     </div>
 </section>
 

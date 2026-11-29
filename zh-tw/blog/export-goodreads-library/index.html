@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">歡迎畫面，深色主題</figcaption>
             </figure>
         </div>
-        <p>精靈是一份來源清單。你點選自己用的那一個，把檔案交給它，Lecturameter 就會讀取其結構。同一個精靈也在「設定」的「匯入」裡，所以你可以之後再執行。</p>
+        <p>精靈是一份來源清單。你點選自己使用的那一個，把檔案交給它，Lecturameter 就會讀取。同一個精靈也在「設定」›「資料與備份」›「備份」›「從其他應用程式匯入書籍」中，所以你可以稍後再開啟。</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/zh-tw/importar_asistente_claro.jpg" alt="遷移書庫精靈，第 1 步，共 5 步（淺色主題）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/zh-tw/importar_asistente_claro.jpg" alt="「匯入我的書庫」精靈，第 1 步，共 4 步（淺色主題）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">匯入精靈，淺色主題</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/zh-tw/importar_asistente_oscuro.jpg" alt="遷移書庫精靈，第 1 步，共 5 步（深色主題）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/zh-tw/importar_asistente_oscuro.jpg" alt="「匯入我的書庫」精靈，第 1 步，共 4 步（深色主題）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">匯入精靈，深色主題</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph 同樣可以在網頁上匯出。開啟 <em>app.thestorygraph.com</em>，進入 Settings，再進入 Manage Account，使用 Export 選項。你會得到一個包含書籍、書架、評分、書評文字、日期和標籤的 CSV。Lecturameter 直接讀取它並對應欄位。</p>
+        <p>StoryGraph 也可以從網頁匯出。前往 <em>app.thestorygraph.com</em>，開啟 Manage account › Import/Export，點選 Export STG Library：你會得到一個包含你的書籍的 CSV。Lecturameter 以它的通用 CSV 讀取器（類似 Goodreads 的格式）讀取它，App 也會在精靈中告訴你這一點，所以匯入前最好先檢查結果。</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>在 Bookmory 裡開啟 Settings，然後是 Backup，再選「Export to Excel」。你會得到一個 .xlsx 檔案，書籍、評分和閱讀會話分別在不同的工作表裡。Lecturameter 直接讀取 xlsx，你不需要轉換它。</p>
+        <p>將你的 Bookmory 書庫匯出為 Excel(.xlsx)，並把檔案儲存在手機上。在精靈中，點選 Bookmory 卡片，然後點選「我有一個 Excel 檔案(.xlsx)」。你的書籍會連同頁數、狀態、開始與完成日期、重讀次數和評分一起匯入。Bookmory 的閱讀紀錄不會被匯入。</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge（透過擴充功能取得的 CSV）</h2>
         </div>
-        <p>Fable 本身沒有匯出按鈕。社群專案 <em>ShelfBridge</em> 是一個瀏覽器擴充功能，它讀取你的 Fable 資料，並產生與 Fable 相容的 CSV。Lecturameter 在精靈的 Fable / ShelfBridge 位置接受這個檔案。</p>
+        <p>Fable 本身沒有匯出按鈕。社群專案 <em>ShelfBridge</em> 是一個瀏覽器擴充功能，它讀取你的 Fable 資料，並產生類似 Goodreads 的 CSV。Lecturameter 在精靈的 Fable / ShelfBridge 卡片中接受該檔案，並以它的通用 CSV 讀取器讀取。</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>開啟 Book Tracker，進入 <strong>Settings &gt; Export</strong>，選擇 CSV。你會得到一個包含書籍、評分、日期和書架的檔案。把它放進精靈的 Book Tracker 位置，Lecturameter 就會讀取它。</p>
+        <p>如果 Book Tracker 允許你把書庫匯出為 CSV，請把檔案儲存在手機上，並在精靈的「其他 App」卡片中選擇它。Lecturameter 以它的通用 CSV 讀取器讀取。</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>其他應用程式</h2>
         </div>
-        <p>精靈裡還有一個「其他應用程式」位置，適用於 Babelio、Pagebound、Bookshelf、Delibrista 以及類似的應用程式。如果你用的應用程式可以產生 CSV 或 XLSX，Lecturameter 會嘗試自動辨識其結構。</p>
+        <p>「其他 App」卡片適用於 Babelio、Pagebound、Book Tracker、Bookshelf、Delibrista 以及類似的應用程式。如果你使用的 App 可以產生 CSV，Lecturameter 會以它的通用讀取器（類似 Goodreads 的格式）讀取。</p>
         <p>如果你的沒有被辨識，退路也很簡單：用試算表開啟檔案，保留標題、作者、評分、日期和書架這幾欄，另存為 CSV，然後按 Goodreads 匯入。Goodreads 的讀取器是其中最寬容的一個。</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>匯入之後</h2>
         </div>
-        <p>如果你在首次啟動時跳過了精靈，匯入功能也在「設定」的「匯入」裡。它會讀取你檔案裡的書架，並詢問你想帶過來哪些。評分、日期和筆記會隨書一起過來。沒有任何內容會傳送到伺服器。你的書庫最終會留在你的手機上。</p>
+        <p>如果你在第一次啟動時略過了精靈，可以在「設定」›「資料與備份」›「備份」›「開啟向導」中找到它。匯入之前，它會向你顯示「這是我要匯入的內容」，包括新書、你的書庫中已有的書（不會被更動）以及值得檢查的書。評分、日期和筆記會隨書一起匯入。沒有任何內容會離開你的手機：你的書庫最終保存在你的裝置上。</p>
     </div>
 </section>
 

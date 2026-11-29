@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Welkomstscherm, donker thema</figcaption>
             </figure>
         </div>
-        <p>De wizard is een lijst met bronnen. Je tikt op degene die je gebruikt, geeft hem het bestand, en Lecturameter leest het schema. Dezelfde wizard staat ook in Instellingen, Importeren, dus je kunt hem later uitvoeren.</p>
+        <p>De wizard is een lijst met bronnen. Je tikt op degene die je gebruikt, geeft hem het bestand en Lecturameter leest het. Dezelfde wizard staat ook in Instellingen › „Gegevens en back-ups” › „Importeren / Exporteren / Herstellen” › „Boeken uit een andere app halen”, dus je kunt hem later openen.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/nl/importar_asistente_claro.jpg" alt="Wizard Mijn bibliotheek meenemen, stap 1 van 5 (licht thema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/nl/importar_asistente_claro.jpg" alt="Wizard „Mijn bibliotheek ophalen”, stap 1 van 4 (licht thema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Importwizard, licht thema</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/nl/importar_asistente_oscuro.jpg" alt="Wizard Mijn bibliotheek meenemen, stap 1 van 5 (donker thema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/nl/importar_asistente_oscuro.jpg" alt="Wizard „Mijn bibliotheek ophalen”, stap 1 van 4 (donker thema)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Importwizard, donker thema</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph exporteert ook via het web. Ga naar <em>app.thestorygraph.com</em>, open Settings, dan Manage Account, en gebruik de optie Export. Je krijgt een CSV met je boeken, planken, scores, recensietekst, datums en tags. Lecturameter leest hem direct en wijst de velden toe.</p>
+        <p>StoryGraph exporteert ook via het web. Ga naar <em>app.thestorygraph.com</em>, open Manage account › Import/Export en tik op Export STG Library: je krijgt een CSV met je boeken. Lecturameter leest die met zijn generieke CSV-lezer (het Goodreads-achtige formaat) en de app vertelt je dat in de wizard, dus het is verstandig het resultaat te controleren voordat je importeert.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Open in Bookmory Settings, dan Backup, dan „Export to Excel“. Je krijgt een .xlsx met aparte bladen voor boeken, scores en leessessies. Lecturameter leest de xlsx direct; je hoeft hem niet te converteren.</p>
+        <p>Exporteer je Bookmory-bibliotheek naar Excel (.xlsx) en bewaar het bestand op je telefoon. Tik in de wizard op de Bookmory-kaart en daarna op „Ik heb een Excel-bestand (.xlsx)”. Je boeken komen mee met hun pagina's, status, start- en einddatums, herlezingen en beoordeling. Bookmory-leessessies worden niet geïmporteerd.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV via extensie)</h2>
         </div>
-        <p>Fable zelf heeft geen exportknop. Het communityproject <em>ShelfBridge</em> is een browserextensie die je Fable-data leest en een Fable-compatibele CSV maakt. Lecturameter accepteert dat bestand in het vak Fable / ShelfBridge van de wizard.</p>
+        <p>Fable zelf heeft geen exportknop. Het communityproject <em>ShelfBridge</em> is een browserextensie die je Fable-gegevens leest en een Goodreads-achtige CSV maakt. Lecturameter accepteert dat bestand in de kaart Fable / ShelfBridge van de wizard en leest het met zijn generieke CSV-lezer.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Open Book Tracker, ga naar <strong>Settings &gt; Export</strong> en kies CSV. Je krijgt een bestand met je boeken, scores, datums en planken. Zet het in het vak Book Tracker van de wizard en Lecturameter leest het.</p>
+        <p>Als Book Tracker je bibliotheek als CSV laat exporteren, bewaar het bestand dan op je telefoon en kies het in de kaart „Andere apps” van de wizard. Lecturameter leest het met zijn generieke CSV-lezer.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Andere apps</h2>
         </div>
-        <p>De wizard heeft ook een vak „Andere apps“ voor Babelio, Pagebound, Bookshelf, Delibrista en vergelijkbare. Als de app die je gebruikt een CSV of XLSX kan maken, probeert Lecturameter het schema automatisch te herkennen.</p>
+        <p>De kaart „Andere apps” is voor Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista en vergelijkbare apps. Als de app die je gebruikt een CSV kan maken, leest Lecturameter die met zijn generieke lezer (het Goodreads-achtige formaat).</p>
         <p>Als de jouwe niet wordt herkend, is de noodoplossing eenvoudig: open het bestand in een spreadsheet, houd de kolommen voor titel, auteur, score, datums en plank, sla het op als CSV en importeer het als Goodreads. De Goodreads-lezer is de meest toegeeflijke van allemaal.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>Na de import</h2>
         </div>
-        <p>Als je de wizard bij de eerste start hebt overgeslagen, staat de import ook in Instellingen, Importeren. Hij leest de planken in je bestand en vraagt welke je wilt meenemen. Scores, datums en notities komen mee met de boeken. Er gaat niets naar een server. Je bibliotheek belandt op je telefoon.</p>
+        <p>Als je de wizard bij de eerste start hebt overgeslagen, vind je hem in Instellingen › „Gegevens en back-ups” › „Importeren / Exporteren / Herstellen” › „Wizard openen”. Voordat je importeert, laat hij je „Dit ga ik binnenhalen” zien, met de nieuwe boeken, de boeken die al in je bibliotheek staan (die blijven ongemoeid) en de boeken die het controleren waard zijn. Beoordelingen, datums en notities komen mee met de boeken. Er verlaat niets je telefoon: je bibliotheek komt op je toestel terecht.</p>
     </div>
 </section>
 

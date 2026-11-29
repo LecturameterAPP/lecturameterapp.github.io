@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Écran d'accueil, thème sombre</figcaption>
             </figure>
         </div>
-        <p>L'assistant est une liste de sources. Tu touches celle que tu utilises, tu lui donnes le fichier, et Lecturameter lit le schéma. Le même assistant se trouve aussi dans Paramètres, Importer, tu peux donc le lancer plus tard.</p>
+        <p>L'assistant est une liste de sources. Tu touches celle que tu utilises, tu lui donnes le fichier, et Lecturameter le lit. Le même assistant se trouve aussi dans Paramètres › « Données et sauvegardes » › « Importer / Exporter / Restaurer » › « Importer des livres depuis une autre app », tu peux donc l'ouvrir plus tard.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/fr/importar_asistente_claro.jpg" alt="Assistant Importer ma bibliothèque, étape 1 sur 5 (thème clair)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/fr/importar_asistente_claro.jpg" alt="Assistant « Importer ma bibliothèque », étape 1 sur 4 (thème clair)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Assistant d'import, thème clair</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/fr/importar_asistente_oscuro.jpg" alt="Assistant Importer ma bibliothèque, étape 1 sur 5 (thème sombre)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/fr/importar_asistente_oscuro.jpg" alt="Assistant « Importer ma bibliothèque », étape 1 sur 4 (thème sombre)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Assistant d'import, thème sombre</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph exporte aussi depuis le web. Va sur <em>app.thestorygraph.com</em>, ouvre Settings, puis Manage Account, et utilise l'option Export. Tu obtiens un CSV avec tes livres, étagères, notes, texte des critiques, dates et tags. Lecturameter le lit directement et associe les champs.</p>
+        <p>StoryGraph exporte aussi depuis le web. Va sur <em>app.thestorygraph.com</em>, ouvre Manage account › Import/Export et touche Export STG Library : tu obtiens un CSV avec tes livres. Lecturameter le lit avec son lecteur CSV générique (le format de type Goodreads) et l'app te le signale dans l'assistant, donc mieux vaut vérifier le résultat avant d'importer.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Dans Bookmory, ouvre Settings, puis Backup, puis « Export to Excel ». Tu obtiens un .xlsx avec des feuilles séparées pour les livres, les notes et les sessions de lecture. Lecturameter lit directement le xlsx ; pas besoin de le convertir.</p>
+        <p>Exporte ta bibliothèque Bookmory vers Excel (.xlsx) et enregistre le fichier sur ton téléphone. Dans l'assistant, touche la carte Bookmory puis « J'ai un fichier Excel (.xlsx) ». Tes livres arrivent avec leurs pages, leur statut, leurs dates de début et de fin, leurs relectures et leur note. Les sessions de lecture de Bookmory ne sont pas importées.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV via extension)</h2>
         </div>
-        <p>Fable lui-même n'a pas de bouton d'export. Le projet communautaire <em>ShelfBridge</em> est une extension de navigateur qui lit tes données Fable et produit un CSV compatible Fable. Lecturameter accepte ce fichier dans l'emplacement Fable / ShelfBridge de l'assistant.</p>
+        <p>Fable lui-même n'a pas de bouton d'export. Le projet communautaire <em>ShelfBridge</em> est une extension de navigateur qui lit tes données Fable et produit un CSV de type Goodreads. Lecturameter accepte ce fichier dans la carte Fable / ShelfBridge de l'assistant et le lit avec son lecteur CSV générique.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Ouvre Book Tracker, va dans <strong>Settings &gt; Export</strong> et choisis CSV. Tu obtiens un fichier avec tes livres, notes, dates et étagères. Dépose-le dans l'emplacement Book Tracker de l'assistant et Lecturameter le lit.</p>
+        <p>Si Book Tracker te permet d'exporter ta bibliothèque en CSV, enregistre le fichier sur ton téléphone et choisis-le dans la carte « Autres apps » de l'assistant. Lecturameter le lit avec son lecteur CSV générique.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Autres applis</h2>
         </div>
-        <p>L'assistant a aussi un emplacement « Autres applis » pour Babelio, Pagebound, Bookshelf, Delibrista et similaires. Si l'appli que tu utilises peut produire un CSV ou un XLSX, Lecturameter essaie de détecter le schéma automatiquement.</p>
+        <p>La carte « Autres apps » est pour Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista et similaires. Si l'app que tu utilises peut produire un CSV, Lecturameter le lit avec son lecteur générique (le format de type Goodreads).</p>
         <p>Si la tienne n'est pas reconnue, la solution de repli est simple : ouvre le fichier dans un tableur, garde les colonnes titre, auteur, note, dates et étagère, enregistre-le en CSV et importe-le comme Goodreads. Le lecteur Goodreads est le plus permissif de tous.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>Après l'import</h2>
         </div>
-        <p>Si tu as sauté l'assistant au premier lancement, l'import se trouve aussi dans Paramètres, Importer. Il lit les étagères de ton fichier et te demande lesquelles tu veux importer. Les notes, dates et annotations viennent avec les livres. Rien ne part vers un serveur. Ta bibliothèque se retrouve sur ton téléphone.</p>
+        <p>Si tu as sauté l'assistant au premier lancement, tu le trouveras dans Paramètres › « Données et sauvegardes » › « Importer / Exporter / Restaurer » › « Ouvrir l'assistant ». Avant d'importer, il te montre « Voici ce que je vais importer », avec les nouveaux livres, ceux qui sont déjà dans ta bibliothèque (ils ne sont pas touchés) et ceux qui méritent d'être vérifiés. Les notes, dates et annotations viennent avec les livres. Rien ne quitte ton téléphone : ta bibliothèque se retrouve sur ton appareil.</p>
     </div>
 </section>
 

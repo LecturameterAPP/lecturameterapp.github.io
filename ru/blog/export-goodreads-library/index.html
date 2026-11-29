@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Экран приветствия, тёмная тема</figcaption>
             </figure>
         </div>
-        <p>Мастер это список источников. Вы касаетесь того, которым пользуетесь, передаёте ему файл, и Lecturameter считывает схему. Тот же мастер есть и в разделе Настройки, Импорт, так что его можно запустить позже.</p>
+        <p>Мастер — это список источников. Вы нажимаете на тот, которым пользуетесь, передаёте ему файл, и Lecturameter его считывает. Тот же мастер есть и в разделе Настройки › «Данные и копии» › «Импорт / Экспорт / Восстановление» › «Перенести книги из другого приложения», так что его можно открыть позже.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ru/importar_asistente_claro.jpg" alt="Мастер переноса моей библиотеки, шаг 1 из 5 (светлая тема)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ru/importar_asistente_claro.jpg" alt="Мастер «Перенести мою библиотеку», шаг 1 из 4 (светлая тема)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Мастер импорта, светлая тема</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/ru/importar_asistente_oscuro.jpg" alt="Мастер переноса моей библиотеки, шаг 1 из 5 (тёмная тема)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/ru/importar_asistente_oscuro.jpg" alt="Мастер «Перенести мою библиотеку», шаг 1 из 4 (тёмная тема)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Мастер импорта, тёмная тема</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph тоже экспортирует через веб. Перейдите на <em>app.thestorygraph.com</em>, откройте Settings, затем Manage Account и воспользуйтесь опцией Export. Вы получите CSV с вашими книгами, полками, оценками, текстом отзывов, датами и тегами. Lecturameter читает его напрямую и сопоставляет поля.</p>
+        <p>StoryGraph тоже экспортирует через веб. Перейдите на <em>app.thestorygraph.com</em>, откройте Manage account › Import/Export и нажмите Export STG Library: вы получите CSV со своими книгами. Lecturameter читает его своим универсальным CSV-ридером (формат в стиле Goodreads), и приложение сообщает об этом в мастере, так что результат стоит проверить перед импортом.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>В Bookmory откройте Settings, затем Backup, затем «Export to Excel». Вы получите .xlsx с отдельными листами для книг, оценок и сессий чтения. Lecturameter читает xlsx напрямую; конвертировать его не нужно.</p>
+        <p>Экспортируйте свою библиотеку из Bookmory в Excel (.xlsx) и сохраните файл на телефоне. В мастере нажмите карточку Bookmory, а затем «У меня есть файл Excel (.xlsx)». Книги переносятся вместе со страницами, статусом, датами начала и окончания, перечитываниями и оценкой. Сессии чтения из Bookmory не импортируются.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV через расширение)</h2>
         </div>
-        <p>В самом Fable нет кнопки экспорта. Проект сообщества <em>ShelfBridge</em> это расширение для браузера, которое считывает ваши данные из Fable и создаёт CSV, совместимый с Fable. Lecturameter принимает этот файл в слоте Fable / ShelfBridge мастера.</p>
+        <p>В самом Fable нет кнопки экспорта. Проект сообщества <em>ShelfBridge</em> — это расширение для браузера, которое считывает ваши данные из Fable и создаёт CSV в стиле Goodreads. Lecturameter принимает этот файл на карточке Fable / ShelfBridge в мастере и читает его своим универсальным CSV-ридером.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Откройте Book Tracker, перейдите в <strong>Settings &gt; Export</strong> и выберите CSV. Вы получите файл с вашими книгами, оценками, датами и полками. Поместите его в слот Book Tracker мастера, и Lecturameter его прочитает.</p>
+        <p>Если Book Tracker позволяет экспортировать библиотеку в CSV, сохраните файл на телефоне и выберите его на карточке «Другие приложения» в мастере. Lecturameter читает его своим универсальным CSV-ридером.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Другие приложения</h2>
         </div>
-        <p>В мастере есть также слот «Другие приложения» для Babelio, Pagebound, Bookshelf, Delibrista и подобных. Если приложение, которым вы пользуетесь, умеет создавать CSV или XLSX, Lecturameter пытается определить схему автоматически.</p>
+        <p>Карточка «Другие приложения» предназначена для Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista и подобных. Если приложение, которым вы пользуетесь, умеет создавать CSV, Lecturameter читает его своим универсальным ридером (формат в стиле Goodreads).</p>
         <p>Если ваше не распознано, запасной путь простой: откройте файл в электронной таблице, оставьте столбцы с названием, автором, оценкой, датами и полкой, сохраните как CSV и импортируйте как Goodreads. Считыватель Goodreads самый нетребовательный из всех.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>После импорта</h2>
         </div>
-        <p>Если вы пропустили мастер при первом запуске, импорт есть и в разделе Настройки, Импорт. Он читает полки в вашем файле и спрашивает, какие вы хотите перенести. Оценки, даты и заметки приходят вместе с книгами. Ничего не отправляется на сервер. Ваша библиотека оказывается на вашем телефоне.</p>
+        <p>Если вы пропустили мастер при первом запуске, он находится в Настройки › «Данные и копии» › «Импорт / Экспорт / Восстановление» › «Открыть помощник». Перед импортом он показывает «Вот что я импортирую»: новые книги, те, что уже есть в вашей библиотеке (их он не трогает), и те, которые стоит проверить. Оценки, даты и заметки приходят вместе с книгами. Ничто не покидает ваш телефон: библиотека оказывается на вашем устройстве.</p>
     </div>
 </section>
 

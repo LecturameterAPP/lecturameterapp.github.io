@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Layar selamat datang, tema gelap</figcaption>
             </figure>
         </div>
-        <p>Wizard-nya berupa daftar sumber. Kamu mengetuk yang kamu pakai, memberikan berkasnya, dan Lecturameter membaca skemanya. Wizard yang sama juga ada di Pengaturan, Impor, jadi kamu bisa menjalankannya nanti.</p>
+        <p>Wizard-nya berupa daftar sumber. Kamu mengetuk yang kamu pakai, memberikan berkasnya, dan Lecturameter membacanya. Wizard yang sama juga ada di Pengaturan › «Data dan cadangan» › «Impor / Ekspor / Pulihkan» › «Bawa buku dari aplikasi lain», jadi kamu bisa membukanya nanti.</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/id/importar_asistente_claro.jpg" alt="Wizard bawa perpustakaanku, langkah 1 dari 5 (tema terang)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/id/importar_asistente_claro.jpg" alt="Wizard «Bawa perpustakaanku», langkah 1 dari 4 (tema terang)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Wizard impor, tema terang</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/id/importar_asistente_oscuro.jpg" alt="Wizard bawa perpustakaanku, langkah 1 dari 5 (tema gelap)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/id/importar_asistente_oscuro.jpg" alt="Wizard «Bawa perpustakaanku», langkah 1 dari 4 (tema gelap)" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">Wizard impor, tema gelap</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph (CSV)</h2>
         </div>
-        <p>StoryGraph juga mengekspor dari web. Buka <em>app.thestorygraph.com</em>, buka Pengaturan, lalu Kelola Akun, dan gunakan opsi Ekspor. Kamu mendapat CSV berisi buku, rak, skor, teks ulasan, tanggal, dan tag. Lecturameter membacanya langsung dan memetakan bidangnya.</p>
+        <p>StoryGraph juga mengekspor dari web. Buka <em>app.thestorygraph.com</em>, buka Manage account › Import/Export dan ketuk Export STG Library: kamu mendapat CSV berisi bukumu. Lecturameter membacanya dengan pembaca CSV generiknya (format ala Goodreads) dan aplikasi memberitahumu soal itu di wizard, jadi sebaiknya periksa hasilnya sebelum mengimpor.</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory (XLSX)</h2>
         </div>
-        <p>Di dalam Bookmory buka Pengaturan, lalu Cadangan, lalu «Ekspor ke Excel». Kamu mendapat berkas .xlsx dengan lembar terpisah untuk buku, skor, dan sesi membaca. Lecturameter membaca xlsx itu langsung; kamu tidak perlu mengonversinya.</p>
+        <p>Ekspor perpustakaan Bookmory-mu ke Excel (.xlsx) dan simpan berkasnya di ponsel. Di wizard, ketuk kartu Bookmory lalu «Aku punya file Excel (.xlsx)». Bukumu masuk lengkap dengan halaman, status, tanggal mulai dan selesai, bacaan ulang, dan skor. Sesi membaca Bookmory tidak diimpor.</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge (CSV lewat ekstensi)</h2>
         </div>
-        <p>Fable sendiri tidak punya tombol ekspor. Proyek komunitas <em>ShelfBridge</em> adalah ekstensi peramban yang membaca data Fable-mu dan menghasilkan CSV yang kompatibel dengan Fable. Lecturameter menerima berkas itu di slot Fable / ShelfBridge pada wizard.</p>
+        <p>Fable sendiri tidak punya tombol ekspor. Proyek komunitas <em>ShelfBridge</em> adalah ekstensi peramban yang membaca data Fable-mu dan menghasilkan CSV ala Goodreads. Lecturameter menerima berkas itu di kartu Fable / ShelfBridge pada wizard dan membacanya dengan pembaca CSV generiknya.</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker (CSV)</h2>
         </div>
-        <p>Buka Book Tracker, masuk ke <strong>Settings &gt; Export</strong> dan pilih CSV. Kamu mendapat berkas berisi buku, skor, tanggal, dan rak. Letakkan di slot Book Tracker pada wizard dan Lecturameter membacanya.</p>
+        <p>Jika Book Tracker memungkinkanmu mengekspor perpustakaan sebagai CSV, simpan berkasnya di ponsel dan pilih di kartu «Aplikasi lain» pada wizard. Lecturameter membacanya dengan pembaca CSV generiknya.</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>Aplikasi lain</h2>
         </div>
-        <p>Wizard juga punya slot «Aplikasi lain» untuk Babelio, Pagebound, Bookshelf, Delibrista, dan sejenisnya. Jika aplikasi yang kamu pakai bisa menghasilkan CSV atau XLSX, Lecturameter mencoba mendeteksi skemanya secara otomatis.</p>
+        <p>Kartu «Aplikasi lain» untuk Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista, dan sejenisnya. Jika aplikasi yang kamu pakai bisa menghasilkan CSV, Lecturameter membacanya dengan pembaca generiknya (format ala Goodreads).</p>
         <p>Jika punyamu tidak dikenali, solusinya mudah: buka berkas di spreadsheet, pertahankan kolom judul, penulis, skor, tanggal, dan rak, simpan sebagai CSV, lalu impor seperti Goodreads. Pembaca Goodreads adalah yang paling toleran dari semuanya.</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>Setelah impor</h2>
         </div>
-        <p>Kalau kamu melewati wizard saat pertama kali membuka aplikasi, impor juga ada di Pengaturan, Impor. Ia membaca rak-rak di berkasmu dan menanyakan mana yang ingin kamu bawa. Skor, tanggal, dan catatan ikut bersama bukunya. Tidak ada yang dikirim ke server. Perpustakaanmu berakhir di ponselmu.</p>
+        <p>Kalau kamu melewati wizard saat pertama kali membuka aplikasi, kamu akan menemukannya di Pengaturan › «Data dan cadangan» › «Impor / Ekspor / Pulihkan» › «Buka panduan». Sebelum mengimpor, ia menampilkan «Ini yang akan kubawa masuk», berisi buku baru, buku yang sudah ada di perpustakaanmu (tidak disentuh), dan yang perlu diperiksa. Skor, tanggal, dan catatan ikut bersama bukunya. Tidak ada yang keluar dari ponselmu: perpustakaanmu berakhir di perangkatmu.</p>
     </div>
 </section>
 

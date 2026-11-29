@@ -330,14 +330,14 @@
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">欢迎界面，深色主题</figcaption>
             </figure>
         </div>
-        <p>向导是一份来源列表。你点按自己用的那一个，把文件交给它，Lecturameter 就会读取其结构。同一个向导也在「设置」的「导入」里，所以你可以以后再运行。</p>
+        <p>向导是一份来源列表。你点按自己使用的那一个，把文件交给它，Lecturameter 就会读取。同一个向导也在「设置」›「数据与备份」›「导入 / 导出 / 恢复」›「从其他应用导入书籍」中，所以你可以稍后再打开。</p>
         <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1.5rem 0;">
             <figure class="only-light" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/zh-cn/importar_asistente_claro.jpg" alt="迁移书库向导，第 1 步，共 5 步（浅色主题）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/zh-cn/importar_asistente_claro.jpg" alt="「导入我的书库」向导，第 1 步，共 4 步（浅色主题）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">导入向导，浅色主题</figcaption>
             </figure>
             <figure class="only-dark" style="margin:0;text-align:center;">
-                <img src="../../../capturas/3.9/zh-cn/importar_asistente_oscuro.jpg" alt="迁移书库向导，第 1 步，共 5 步（深色主题）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
+                <img src="../../../capturas/3.9/zh-cn/importar_asistente_oscuro.jpg" alt="「导入我的书库」向导，第 1 步，共 4 步（深色主题）" loading="lazy" decoding="async" style="max-width:280px;width:100%;height:auto;border-radius:14px;">
                 <figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem;">导入向导，深色主题</figcaption>
             </figure>
         </div>
@@ -367,7 +367,7 @@
         <div class="section-head">
             <h2>StoryGraph（CSV）</h2>
         </div>
-        <p>StoryGraph 同样可以在网页上导出。打开 <em>app.thestorygraph.com</em>，进入 Settings，再进入 Manage Account，使用 Export 选项。你会得到一个包含书籍、书架、评分、书评文字、日期和标签的 CSV。Lecturameter 直接读取它并映射字段。</p>
+        <p>StoryGraph 也可以在网页上导出。打开 <em>app.thestorygraph.com</em>，进入 Manage account › Import/Export，点按 Export STG Library：你会得到一个包含你的书籍的 CSV。Lecturameter 用它的通用 CSV 读取器（类似 Goodreads 的格式）读取它，应用也会在向导中告诉你这一点，所以导入前最好检查一下结果。</p>
     </div>
 </section>
 
@@ -376,7 +376,7 @@
         <div class="section-head">
             <h2>Bookmory（XLSX）</h2>
         </div>
-        <p>在 Bookmory 里打开 Settings，然后是 Backup，再选「Export to Excel」。你会得到一个 .xlsx 文件，书籍、评分和阅读会话分别在不同的工作表里。Lecturameter 直接读取 xlsx，你不需要转换它。</p>
+        <p>将你的 Bookmory 书库导出为 Excel(.xlsx)，并把文件保存在手机上。在向导中，点按 Bookmory 卡片，然后点按「我有一个 Excel 文件(.xlsx)」。你的书籍会连同页数、状态、开始和完成日期、重读次数和评分一起导入。Bookmory 的阅读记录不会被导入。</p>
     </div>
 </section>
 
@@ -385,7 +385,7 @@
         <div class="section-head">
             <h2>Fable / ShelfBridge（通过扩展得到的 CSV）</h2>
         </div>
-        <p>Fable 本身没有导出按钮。社区项目 <em>ShelfBridge</em> 是一个浏览器扩展，它读取你的 Fable 数据，并生成与 Fable 兼容的 CSV。Lecturameter 在向导的 Fable / ShelfBridge 位置接受这个文件。</p>
+        <p>Fable 本身没有导出按钮。社区项目 <em>ShelfBridge</em> 是一个浏览器扩展，它读取你的 Fable 数据，并生成类似 Goodreads 的 CSV。Lecturameter 在向导的 Fable / ShelfBridge 卡片中接受该文件，并用它的通用 CSV 读取器读取。</p>
     </div>
 </section>
 
@@ -394,7 +394,7 @@
         <div class="section-head">
             <h2>Book Tracker（CSV）</h2>
         </div>
-        <p>打开 Book Tracker，进入 <strong>Settings &gt; Export</strong>，选择 CSV。你会得到一个包含书籍、评分、日期和书架的文件。把它放进向导的 Book Tracker 位置，Lecturameter 就会读取它。</p>
+        <p>如果 Book Tracker 允许你把书库导出为 CSV，请把文件保存在手机上，并在向导的「其他应用」卡片中选择它。Lecturameter 用它的通用 CSV 读取器读取。</p>
     </div>
 </section>
 
@@ -403,7 +403,7 @@
         <div class="section-head">
             <h2>其他应用</h2>
         </div>
-        <p>向导里还有一个「其他应用」位置，适用于 Babelio、Pagebound、Bookshelf、Delibrista 以及类似的应用。如果你用的应用可以生成 CSV 或 XLSX，Lecturameter 会尝试自动识别其结构。</p>
+        <p>「其他应用」卡片适用于 Babelio、Pagebound、Book Tracker、Bookshelf、Delibrista 以及类似的应用。如果你使用的应用可以生成 CSV，Lecturameter 会用它的通用读取器（类似 Goodreads 的格式）读取。</p>
         <p>如果你的没有被识别，退路也很简单：用电子表格打开文件，保留标题、作者、评分、日期和书架这几列，另存为 CSV，然后按 Goodreads 导入。Goodreads 的读取器是其中最宽容的一个。</p>
     </div>
 </section>
@@ -423,7 +423,7 @@
         <div class="section-head">
             <h2>导入之后</h2>
         </div>
-        <p>如果你在首次启动时跳过了向导，导入功能也在「设置」的「导入」里。它会读取你文件里的书架，并询问你想带过来哪些。评分、日期和笔记会随书一起过来。没有任何内容会发往服务器。你的书库最终会留在你的手机上。</p>
+        <p>如果你在首次启动时跳过了向导，可以在「设置」›「数据与备份」›「导入 / 导出 / 恢复」›「打开向导」中找到它。导入之前，它会向你展示「这是我要导入的内容」，包括新书、你的书库中已有的书（不会被改动）以及值得检查的书。评分、日期和笔记会随书一起导入。没有任何内容会离开你的手机：你的书库最终保存在你的设备上。</p>
     </div>
 </section>
 
