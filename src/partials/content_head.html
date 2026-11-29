@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="{{code}}" dir="{{dir}}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>{{doc_title}}</title>
+    <meta name="description" content="{{page_description}}">
+    <meta property="og:title" content="{{page_title}}">
+    <meta property="og:description" content="{{og_description}}">
+    <meta property="og:type" content="{{og_type}}">
+    <meta property="og:url" content="{{page_url}}">
+    <meta property="og:image" content="{{site_url}}social_card.jpg?v=260807">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{page_title}}">
+    <meta property="og:locale" content="{{og_locale}}">
+{{og_locale_alternates}}    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{page_title}}">
+    <meta name="twitter:description" content="{{og_description}}">
+    <meta name="twitter:image" content="{{site_url}}social_card.jpg?v=260807">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121212">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="{{root}}favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{root}}favicon-16x16.png">
+    <link rel="apple-touch-icon" href="{{root}}apple-touch-icon.png">
+    <link rel="manifest" href="{{root}}site.webmanifest">
+    <link rel="shortcut icon" href="{{root}}favicon.ico">
+
+    <link rel="canonical" href="{{page_url}}">
+{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=8.6">
+    <link rel="stylesheet" href="{{root}}guides.css?v=1">
+    <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
+    </script>
+    <script src="/consent.js" defer></script>
+    <style>
+        .only-light,.only-dark{display:none;}
+        :root[data-theme="light"] .only-light{display:block;}
+        :root[data-theme="dark"] .only-dark{display:block;}
+        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
+        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+    </style>
+{{head_extra}}</head>
+<body>
+
+<!-- PROMO BAR -->
+<div id="promo-bar" class="promo-bar">
+    <span class="promo-pill">{{common.promo.free}}</span>
+    <span>{{common.promo.lecturameter_is_free_forever_no}}</span>
+    <button class="promo-close" aria-label="{{common.promo.close.aria-label}}" onclick="dismissPromo()">&#xD7;</button>
+</div>
