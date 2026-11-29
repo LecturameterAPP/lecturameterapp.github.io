@@ -12,6 +12,7 @@ Cada bloque es un objeto con "type". Tipos:
   figure   {"type":"figure","shot":"importar_asistente","alt":"...","caption":"..."(opc)}
              par claro/oscuro: capturas/3.9/<codigo>/<shot>_claro.jpg + _oscuro.jpg (ext "jpg" por defecto, "ext":"png")
            {"type":"figure","image":"portada.webp","alt":"...","caption":"..."}   una sola imagen, sin pareja
+           {"type":"figure","src":"capturas/3.9-guias/es/x.webp","alt":"..."}      una sola imagen, ruta desde la raiz del sitio
   steps    {"type":"steps","items":[{"title":"...","text":"HTML","figure":{...},"callout":{...},"blocks":[...]}]}
   related  {"type":"related","title":"..."(opc),"items":[{"post":"egl"},{"guide":"import-library"},
                                                          {"href":"...","title":"...","text":"..."}]}
@@ -69,6 +70,9 @@ def _figure(b, where, errors):
                        % (cls, b['shot'], tok, ext, alt, capt))
         out.append('</div>')
         return '\n'.join(out)
+    if 'src' in b:    # ruta desde la raiz del sitio (p. ej. capturas/3.9-guias/es/x.webp), sin resolver por version
+        return ('<div class="gx-figs"><figure class="gx-fig"><img src="{{root}}%s" alt="%s" loading="lazy" decoding="async">%s'
+                '</figure></div>' % (b['src'], alt, capt))
     if 'image' in b:
         return ('<div class="gx-figs"><figure class="gx-fig"><img src="{{shot:%s}}" alt="%s" loading="lazy" decoding="async">%s'
                 '</figure></div>' % (b['image'], alt, capt))
