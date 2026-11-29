@@ -3,10 +3,10 @@
     "site_title": "Guías de Lecturameter",
     "eyebrow": "Guías",
     "index_title": "Guías",
-    "index_description": "Guías paso a paso de Lecturameter: añadir libros, cronometrar sesiones, leer tus estadísticas, importar desde Goodreads y más.",
+    "index_description": "Guías paso a paso de Lecturameter: añadir libros, cronometrar sesiones, importar tu biblioteca, hacer copias y conectar tu e-reader.",
     "index_og_description": "Guías paso a paso de Lecturameter.",
     "h1": "Guías de Lecturameter",
-    "tagline": "Respuestas cortas y paso a paso para todo lo que hace la app.",
+    "tagline": "Guías cortas y prácticas para sacar partido a Lecturameter, paso a paso y con las etiquetas reales de la app. Busca por tema o recorre las siete secciones.",
     "search_label": "Buscar en las guías",
     "search_placeholder": "Buscar guías (p. ej. importar, cronómetro, Pro)",
     "no_results": "Ninguna guía coincide con tu búsqueda.",
@@ -53,290 +53,811 @@
       "category": "getting-started",
       "slug": "anadir-un-libro",
       "title": "Cómo añadir un libro",
-      "summary": "Busca en el catálogo en línea, escanea el ISBN o añádelo a mano.",
-      "keywords": "añadir libro buscar escanear isbn manual catálogo"
+      "summary": "busca en el catálogo, escanea el ISBN o añádelo a mano.",
+      "keywords": "añadir libro, escanear ISBN, buscar libro, catálogo, nuevo libro",
+      "intro": "Tres formas de añadir un libro: buscarlo en el catálogo en línea, escanear su ISBN con la cámara o crearlo a mano.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Buscar en el catálogo"
+        },
+        {
+          "type": "p",
+          "text": "La forma más rápida si conoces el título o el autor. En la hoja «Añadir un libro» es la opción marcada como Recomendado."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Pulsa «+» en la cabecera del inicio. Se abre la hoja «Añadir un libro» («Elige cómo quieres empezar.»)."
+            },
+            {
+              "text": "Elige «Buscar en el catálogo»."
+            },
+            {
+              "text": "Escribe el título, el autor o el ISBN en «Título, autor, ISBN…» y pulsa «Buscar». Arriba tienes las pestañas «Libros», «Cómic / manga» y «Audiolibro», cada una con su contador."
+            },
+            {
+              "text": "Mira los resultados: cada uno trae portada, páginas, año y, si hay varias, «N ediciones». Pulsa «+» en el que quieras. La lista puede tardar unos segundos en completarse."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/anadir_menu.webp",
+          "alt": "Hoja «Añadir un libro» con sus cuatro opciones",
+          "caption": "Hoja «Añadir un libro» con sus cuatro opciones"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/anadir_resultados.webp",
+          "alt": "Resultados de buscar «Don Quijote» en el catálogo",
+          "caption": "Resultados de buscar «Don Quijote» en el catálogo"
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Buscar libros nuevos en el catálogo necesita conexión a internet. El resto de la app funciona casi todo sin red."
+        },
+        {
+          "type": "h2",
+          "text": "Escanear el ISBN"
+        },
+        {
+          "type": "p",
+          "text": "Útil cuando tienes el libro en la mano y quieres la edición exacta."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Pulsa «+» y elige «Escanear código de barras» («Apunta al ISBN del libro con la cámara»). También puedes usar «Escanear ISBN», en el grupo HERRAMIENTAS de la barra lateral del inicio o del Menú rápido (···)."
+            },
+            {
+              "text": "La primera vez, la app pide permiso con «Permiso de cámara» («Necesitamos acceso a la cámara para escanear el código de barras de tus libros y añadirlos automáticamente.»). Pulsa «Continuar»."
+            },
+            {
+              "text": "Apunta la cámara al código de barras. La app te dice: «Apunta al ISBN del libro»."
+            },
+            {
+              "text": "Si lo reconoce, verás «ISBN escaneado» y la ficha lista para guardar. Si no hay coincidencia, verás «Edición no encontrada»: prueba la búsqueda por título o añade el libro a mano."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/escanear_isbn.webp",
+          "alt": "Permiso de cámara que pide la primera vez que escaneas",
+          "caption": "Permiso de cámara que pide la primera vez que escaneas"
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Escanear el ISBN también necesita red para encontrar la edición en el catálogo."
+        },
+        {
+          "type": "h2",
+          "text": "Añadirlo a mano"
+        },
+        {
+          "type": "p",
+          "text": "Para ediciones que no están en el catálogo (ediciones raras, fanzines, libros propios)."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Pulsa «+» y elige «Añadirlo a mano». Se abre «Nuevo libro», que avisa: «Se guarda en el formato en el que estés al guardar.»"
+            },
+            {
+              "text": "Elige el formato en las pestañas (Libros, Cómic / manga, Audiolibro) y, si quieres, pulsa «+ Añadir portada»."
+            },
+            {
+              "text": "Rellena los datos: «Título *» (obligatorio), «Autor», «Saga» y «Nº», «Páginas (opcional)», «Páginas funcionales (opcional)» (con «Primera página» y «Última página»), «Género (hasta 2)», «Idioma de la edición», «País de la edición», «ISBN (para portada automática)» y «Comentario»."
+            },
+            {
+              "text": "En «Estado» elige el estado (por defecto, «Quiero leer») y pulsa «Guardar libro»."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/anadir_manual.webp",
+          "alt": "Formulario «Nuevo libro» para añadirlo a mano",
+          "caption": "Formulario «Nuevo libro» para añadirlo a mano"
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "Un libro creado a mano no trae la portada de la edición por sí solo: para que se rellene sola, escribe el ISBN en «ISBN (para portada automática)», o añade tu propia portada."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "La cuarta opción de la hoja, «Añadir varios», sirve para escanear seguido, pegar una lista o marcar varios resultados."
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "change-book-status"
+            },
+            {
+              "guide": "time-a-reading-session"
+            },
+            {
+              "guide": "book-formats"
+            },
+            {
+              "guide": "book-editions"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "change-book-status",
       "category": "getting-started",
       "slug": "cambiar-estado-libro",
       "title": "Cómo cambiar el estado de un libro",
-      "summary": "Leyendo, Leído, Quiero leer, Pausado o Abandonado.",
-      "keywords": "estado leyendo leído quiero leer pausado abandonado"
+      "summary": "pasa un libro a Leyendo, Leído, Releyendo, Quiero leer, Pausado o Abandonado.",
+      "keywords": "estado, leyendo, leído, quiero leer, pausado, abandonado",
+      "intro": "Pasa un libro de Quiero leer a Leyendo, Leído, Pausado o Abandonado desde la ficha del libro o desde sus acciones.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Los seis estados"
+        },
+        {
+          "type": "p",
+          "text": "Cada libro está siempre en uno de estos estados, que ves como pestañas en el inicio (cada una con su contador):"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Leyendo",
+            "Leído",
+            "Releyendo",
+            "Quiero leer",
+            "Pausado (nuevo en la 3.9)",
+            "Abandonado"
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "«Pausado» es para los libros que dejas aparcados sin darlos por perdidos. En la 3.9 llegó junto con la lectura no lineal, pensada para antologías y libros que no lees de principio a fin."
+        },
+        {
+          "type": "h2",
+          "text": "Cambiar el estado desde la ficha"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Abre el libro desde tu biblioteca."
+            },
+            {
+              "text": "Toca la píldora de estado, arriba a la derecha: muestra el estado actual (por ejemplo, «Leyendo»)."
+            },
+            {
+              "text": "En el menú «Cambiar estado» elige el nuevo: Leyendo, Leído, Releyendo, Quiero leer, Pausado o Abandonado."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/libro_estado.webp",
+          "alt": "Ficha del libro con la píldora de estado arriba a la derecha",
+          "caption": "Ficha del libro con la píldora de estado arriba a la derecha"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/libro_cambiar_estado.webp",
+          "alt": "Menú «Cambiar estado» con los seis estados",
+          "caption": "Menú «Cambiar estado» con los seis estados"
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "«Cambiar estado» no está en el menú de acciones (⋮) de la ficha: se abre siempre con la píldora."
+        },
+        {
+          "type": "h2",
+          "text": "Abandonar un libro"
+        },
+        {
+          "type": "p",
+          "text": "El menú ⋮ («ACCIONES») tiene «Abandonar libro», en rojo, junto a «Compartir este libro», «Compartir estadísticas», «Mostrar en widget», «Cambiar formato», «Menú rápido» y «Eliminar libro»."
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/libro_acciones.webp",
+          "alt": "Menú de acciones (⋮) de la ficha del libro",
+          "caption": "Menú de acciones (⋮) de la ficha del libro"
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "«Eliminar libro», también en rojo, no es lo mismo que abandonarlo: léelo bien antes de confirmar."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "En las pruebas, tras iniciar, pausar, reanudar, detener y guardar una sesión en un libro que estaba en «Leyendo», el estado siguió en «Leyendo»."
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "non-linear-reading"
+            },
+            {
+              "guide": "add-a-book"
+            },
+            {
+              "guide": "time-a-reading-session"
+            },
+            {
+              "guide": "rate-a-book"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "navigate-the-app",
       "category": "getting-started",
       "slug": "moverte-por-la-app",
       "title": "Moverte por la app",
-      "summary": "El inicio en 3 grupos y el Menú rápido.",
-      "keywords": "navegación inicio menú rápido grupos metas herramientas"
+      "summary": "el inicio en tres grupos y el Menú rápido.",
+      "keywords": "navegación, inicio, menú rápido, metas, mis lecturas, herramientas"
     },
     {
       "id": "book-formats",
       "category": "getting-started",
       "slug": "formatos-de-libro",
       "title": "Libros, cómics, manga y audiolibros",
-      "summary": "Cada formato es un libro de primera, con su forma de registrar el progreso.",
-      "keywords": "formatos cómics manga audiolibro ebook papel"
+      "summary": "cómo registrar cada formato, en páginas, porcentaje o tiempo.",
+      "keywords": "formatos, cómic, manga, audiolibro, porcentaje, páginas"
     },
     {
       "id": "time-a-reading-session",
       "category": "timer-and-sessions",
       "slug": "cronometrar-una-sesion",
       "title": "Cómo cronometrar una sesión",
-      "summary": "Pon en marcha el cronómetro, lee y guarda páginas y tiempo.",
-      "keywords": "cronómetro sesión empezar pausar retomar tiempo ritmo"
+      "summary": "empieza, pausa y guarda una sesión para obtener tu ritmo de lectura.",
+      "keywords": "cronómetro, sesión de lectura, ritmo, páginas por minuto, tiempo de lectura",
+      "intro": "Usa el cronómetro para medir cuánto lees, guardar la sesión y ver tu ritmo real en páginas por minuto en cada libro.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Empezar la sesión"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Pulsa el icono del cronómetro en la cabecera del inicio. Se abre «Iniciar sesión de lectura» con la lista de tus libros."
+            },
+            {
+              "text": "Pulsa el play verde del libro que vas a leer. (También puedes empezar desde la ficha del libro, con el botón de play del bloque «Crono de lectura».)"
+            },
+            {
+              "text": "En «¿Cómo quieres leer?» («Elige el tipo de sesión.») elige «Sesión normal» («El crono de siempre, en la ficha del libro.»). La «Sesión inmersiva» es Pro y tiene su propia guía."
+            },
+            {
+              "text": "La primera vez aparece «Un ajuste importante»: «Desactiva la optimización de batería para que el cronómetro nunca se detenga.» Puedes elegir «Ahora no» o «Abrir ajustes de batería»."
+            },
+            {
+              "text": "El cronómetro arranca: la hoja pasa a «Sesión de lectura» y la ficha del libro muestra un reloj, el tiempo y el texto «Leyendo…»."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_tipo.webp",
+          "alt": "«¿Cómo quieres leer?»: sesión normal o inmersiva (PRO)",
+          "caption": "«¿Cómo quieres leer?»: sesión normal o inmersiva (PRO)"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_bateria.webp",
+          "alt": "Aviso «Un ajuste importante» sobre la batería",
+          "caption": "Aviso «Un ajuste importante» sobre la batería"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_leyendo.webp",
+          "alt": "Cronómetro en la ficha del libro con el estado «Leyendo…»",
+          "caption": "Cronómetro en la ficha del libro con el estado «Leyendo…»"
+        },
+        {
+          "type": "h2",
+          "text": "Pausar y reanudar"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Para parar un momento, pulsa el botón naranja de pausa. El estado pasa a «Pausado» y el tiempo se pone naranja."
+            },
+            {
+              "text": "Para seguir, pulsa el botón verde de play."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_pausado.webp",
+          "alt": "Cronómetro en pausa, con el estado «Pausado»",
+          "caption": "Cronómetro en pausa, con el estado «Pausado»"
+        },
+        {
+          "type": "h2",
+          "text": "Detener y guardar la sesión"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Pulsa el botón rojo (el cuadrado) para detener el cronómetro. Se abre «Buena sesión de lectura»."
+            },
+            {
+              "text": "Comprueba la «Fecha» y elige cómo registras el avance: «Páginas» o «Porcentaje (%)». Verás el «Tiempo registrado»."
+            },
+            {
+              "text": "«Página inicial» viene rellena con la última página que leíste; escribe la «Página final». Al hacerlo la app calcula el ritmo de la sesión (por ejemplo, «6 páginas · 6,0 págs/min»)."
+            },
+            {
+              "text": "Si has terminado el libro, marca «Lo he terminado»."
+            },
+            {
+              "text": "Con los chips «Comentario de sesión», «Notas» y «Citas» puedes apuntar lo que te llamó la atención; el campo «Comentario (opcional)» pregunta «¿Cómo ha ido esta sesión?»."
+            },
+            {
+              "text": "Pulsa «Guardar». Verás «Sesión guardada» y la sesión aparece en el «Historial de sesiones» del libro."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_guardar.webp",
+          "alt": "Diálogo «Buena sesión de lectura» al detener el cronómetro",
+          "caption": "Diálogo «Buena sesión de lectura» al detener el cronómetro"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_guardada.webp",
+          "alt": "Aviso «Sesión guardada»",
+          "caption": "Aviso «Sesión guardada»"
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "«Descartar» (en rojo) sale sin guardar: la app pregunta antes si quieres salir sin guardar la sesión o seguir editando, y dice que podrás recuperarla la próxima vez que intentes guardar una sesión."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Registras el avance en páginas o en porcentaje. En audiolibros, además, puedes anotar el tiempo escuchado."
+        },
+        {
+          "type": "h2",
+          "text": "Retomar un cronómetro en marcha"
+        },
+        {
+          "type": "p",
+          "text": "Si la sesión se queda sin guardar, al volver la app pregunta «¿Retomar el cronómetro?». Tienes dos caminos: «Retomar (…)» para seguir con la sesión donde estaba, o «Empezar de cero»."
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "«Empezar de cero» descarta el tiempo que llevaba la sesión anterior. Pulsa con cuidado."
+        },
+        {
+          "type": "h2",
+          "text": "Después de guardar"
+        },
+        {
+          "type": "p",
+          "text": "Si te equivocaste de página o de minutos, abre el «Historial de sesiones» del libro y toca el lápiz de la sesión: se abre «Editar sesión», con «Fecha (dd-MM-aaaa)», «Página inicio», «Página fin», «Minutos (opcional)» y «Nota (opcional)». Las notas y citas se apuntan al guardar la sesión, no aquí."
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/editar_sesion.webp",
+          "alt": "Pantalla «Editar sesión»",
+          "caption": "Pantalla «Editar sesión»"
+        },
+        {
+          "type": "h2",
+          "text": "Tu ritmo por libro"
+        },
+        {
+          "type": "p",
+          "text": "Con cada sesión (tiempo y páginas) Lecturameter calcula tu ritmo en páginas por minuto en ese libro. Con él te dice cuánto te falta: «A tu ritmo, ≈ X para terminarlo»."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "El ritmo es por libro, no global: leer un manga y una novela densa da velocidades muy distintas, y mezclarlas no dice nada útil."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Cuantas más sesiones cronometradas tengas, más fiable es la estimación."
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "immersive-mode"
+            },
+            {
+              "guide": "add-session-manually"
+            },
+            {
+              "guide": "edit-a-session"
+            },
+            {
+              "guide": "log-progress-percent"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "immersive-mode",
       "category": "timer-and-sessions",
       "slug": "modo-inmersivo",
-      "title": "Cómo usar el modo inmersivo (Pro)",
-      "summary": "Un cronómetro a pantalla completa, sin distracciones.",
-      "keywords": "modo inmersivo pro no molestar concentración cronómetro"
-    },
-    {
-      "id": "add-session-manually",
-      "category": "timer-and-sessions",
-      "slug": "anadir-sesion-a-mano",
-      "title": "Añadir una sesión a mano",
-      "summary": "¿Olvidaste el cronómetro? Registra la sesión después.",
-      "keywords": "sesión manual añadir registrar olvidé cronómetro"
-    },
-    {
-      "id": "edit-a-session",
-      "category": "timer-and-sessions",
-      "slug": "editar-una-sesion",
-      "title": "Editar una sesión",
-      "summary": "Corrige el tiempo, las páginas, las notas o las citas de una sesión.",
-      "keywords": "editar sesión corregir borrar"
-    },
-    {
-      "id": "log-progress-percent",
-      "category": "timer-and-sessions",
-      "slug": "registrar-en-porcentaje",
-      "title": "Registrar el progreso en porcentaje",
-      "summary": "Registra por porcentaje en lugar de páginas (útil en ebooks y audiolibros).",
-      "keywords": "porcentaje progreso páginas ebook audiolibro"
-    },
-    {
-      "id": "notes-and-quotes",
-      "category": "library-and-notes",
-      "slug": "notas-y-citas",
-      "title": "Notas y citas",
-      "summary": "Guarda ideas y pasajes mientras lees.",
-      "keywords": "notas citas subrayados pasajes"
-    },
-    {
-      "id": "rate-a-book",
-      "category": "library-and-notes",
-      "slug": "valorar-un-libro",
-      "title": "Cómo valorar un libro",
-      "summary": "De Muy malo a Obra maestra.",
-      "keywords": "valoración valorar estrellas reseña"
-    },
-    {
-      "id": "tags",
-      "category": "library-and-notes",
-      "slug": "etiquetas",
-      "title": "Etiquetas",
-      "summary": "Organiza tu biblioteca a tu manera.",
-      "keywords": "etiquetas organizar filtrar estanterías"
-    },
-    {
-      "id": "book-editions",
-      "category": "library-and-notes",
-      "slug": "ediciones-de-un-libro",
-      "title": "Ediciones de un libro",
-      "summary": "Lee el mismo libro en distintas ediciones sin mezclar los datos.",
-      "keywords": "ediciones isbn releer ejemplar"
-    },
-    {
-      "id": "non-linear-reading",
-      "category": "library-and-notes",
-      "slug": "lectura-no-lineal",
-      "title": "Lectura no lineal",
-      "summary": "Antologías y libros que lees sin orden.",
-      "keywords": "no lineal antología sin orden recopilatorios"
-    },
-    {
-      "id": "reading-statistics",
-      "category": "statistics",
-      "slug": "estadisticas-de-lectura",
-      "title": "Estadísticas de lectura",
-      "summary": "Tiempo, páginas y ritmo, por día, mes y año.",
-      "keywords": "estadísticas gráficas ritmo páginas tiempo"
-    },
-    {
-      "id": "reading-heatmap",
-      "category": "statistics",
-      "slug": "mapa-de-calor",
-      "title": "Mapa de calor",
-      "summary": "Mira qué días y a qué horas lees más.",
-      "keywords": "mapa de calor calendario días horas hábito"
-    },
-    {
-      "id": "weekly-monthly-summary",
-      "category": "statistics",
-      "slug": "resumen-semanal-y-mensual",
-      "title": "Resumen semanal y mensual",
-      "summary": "Cómo fue tu semana y tu mes.",
-      "keywords": "resumen semanal mensual balance"
-    },
-    {
-      "id": "reading-wrapped",
-      "category": "statistics",
-      "slug": "wrapped",
-      "title": "Wrapped",
-      "summary": "Tu año de lectura en un resumen para compartir.",
-      "keywords": "wrapped año resumen anual"
-    },
-    {
-      "id": "share-cards",
-      "category": "statistics",
-      "slug": "mis-tarjetas",
-      "title": "Mis tarjetas",
-      "summary": "Convierte tus estadísticas y libros en imágenes para compartir.",
-      "keywords": "tarjetas compartir imagen redes"
-    },
-    {
-      "id": "create-a-challenge",
-      "category": "challenges-and-events",
-      "slug": "crear-un-reto",
-      "title": "Crear un reto",
-      "summary": "Ponte una meta de libros, páginas o tiempo.",
-      "keywords": "reto meta libros páginas tiempo anual"
-    },
-    {
-      "id": "daily-goal-streaks",
-      "category": "challenges-and-events",
-      "slug": "reto-diario-y-rachas",
-      "title": "Reto diario y rachas",
-      "summary": "Crea el hábito de leer, un día tras otro.",
-      "keywords": "reto diario racha hábito recordatorio"
-    },
-    {
-      "id": "reading-bingo",
-      "category": "challenges-and-events",
-      "slug": "bingo",
-      "title": "Bingo de lectura",
-      "summary": "Rellena un cartón con retos de lectura.",
-      "keywords": "bingo cartón plantillas retos"
-    },
-    {
-      "id": "join-an-event",
-      "category": "challenges-and-events",
-      "slug": "eventos",
-      "title": "Participar en un evento",
-      "summary": "Retos globales y Lecturameter Quest.",
-      "keywords": "eventos reto global quest comunidad"
-    },
-    {
-      "id": "import-library",
-      "category": "import-backups-ereaders",
-      "slug": "traer-tu-biblioteca",
-      "title": "Trae tu biblioteca de otra app",
-      "summary": "El asistente paso a paso: Goodreads, StoryGraph, Bookmory, Fable y más.",
-      "keywords": "importar goodreads storygraph bookmory fable csv xlsx migrar cambiar",
-      "intro": "¿Vienes de otra app de lectura? Lecturameter tiene un asistente paso a paso: eliges de dónde vienen tus libros, lee el archivo, revisas el resultado e importas. [[BORRADOR]]",
+      "title": "Modo inmersivo (Pro)",
+      "summary": "el cronómetro a pantalla completa y el aviso de no molestar.",
+      "keywords": "modo inmersivo, pantalla completa, no molestar, Pro, concentración",
+      "intro": "El cronómetro inmersivo es una función Pro: pantalla limpia para leer sin distracciones. Cómo activarlo, usarlo y probarlo 7 días gratis.",
       "blocks": [
-        {
-          "type": "callout",
-          "kind": "warning",
-          "title": "[[BORRADOR]]",
-          "text": "Texto provisional hecho con los datos de la app 3.9. El texto final llega del copywriter."
-        },
         {
           "type": "h2",
           "text": "Qué necesitas"
         },
         {
           "type": "p",
-          "text": "Un archivo exportado de tu app anterior (un CSV de Goodreads o StoryGraph, un archivo de Bookmory, un CSV de otro gestor). No hace falta cuenta de Lecturameter: el archivo se queda en tu móvil."
+          "text": "El cronómetro inmersivo es una función Pro. Pro es una compra única de 4,99 €, no una suscripción, y vale igual en Android y en iPhone. Dentro de la app tienes 7 días de prueba gratis, sin tarjeta."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "El cronómetro normal es gratis. La «Sesión inmersiva» («Pantalla completa con música») lleva la etiqueta PRO."
         },
         {
           "type": "h2",
-          "text": "Abre el asistente de importación"
+          "text": "Cómo llegar a la sesión inmersiva"
         },
         {
           "type": "steps",
           "items": [
             {
-              "title": "Desde la pantalla de bienvenida",
-              "text": "La primera vez que abres la app, Pagi te pregunta de dónde vienes. Elige <strong>Vengo de otra app</strong>.",
-              "figure": {
-                "type": "figure",
-                "shot": "importar_bienvenida",
-                "alt": "Pantalla de bienvenida de Lecturameter con la opción Vengo de otra app",
-                "caption": "Pantalla de bienvenida"
-              }
+              "text": "Pulsa el icono del cronómetro en la cabecera del inicio. Se abre «Iniciar sesión de lectura»."
             },
             {
-              "title": "O más tarde, desde Ajustes",
-              "text": "Ve a Ajustes &rarr; <strong>Copias de seguridad</strong> &rarr; grupo <em>Traer libros de otra app</em> &rarr; <strong>Traer libros de otra app</strong> (<em>Te guiamos paso a paso según la app de origen</em>) &rarr; <strong>Abrir el asistente</strong>. También hay un atajo: <em>Seleccionar un archivo CSV directamente</em>."
+              "text": "Pulsa el play verde del libro que vas a leer."
             },
             {
-              "title": "Elige de dónde vienen tus libros",
-              "text": "La cabecera dice <em>Paso 1 de 4</em>. Elige la fuente: Goodreads (exportación CSV), StoryGraph (exportación CSV), Bookmory (archivo XLSX), Fable / ShelfBridge (CSV mediante extensión), Otras apps (Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista&hellip;) o Un CSV de Lecturameter.",
-              "figure": {
-                "type": "figure",
-                "shot": "importar_asistente",
-                "alt": "Asistente de importación con la lista de fuentes",
-                "caption": "Paso 1 de 4: elige la app de la que vienes"
-              }
+              "text": "En «¿Cómo quieres leer?» elige «Sesión inmersiva»."
             },
             {
-              "title": "Sigue las instrucciones de esa app",
-              "text": "El asistente te enseña los pasos para exportar desde la fuente que elegiste. Vuelve a Lecturameter y elige el archivo."
-            },
-            {
-              "title": "Revisa e importa",
-              "text": "Antes de importar ves cuántos libros son nuevos, cuáles ya estaban y cuáles hay que revisar. Los que ya tenías no se tocan. Si faltan portadas, fechas o reseñas, tus libros entran igual y la app te avisa de lo que queda pendiente."
+              "text": "Si todavía no tienes Pro, se abre la pantalla «Lecturameter Pro» («Pago único · sin suscripción · sin anuncios»), con la lista «QUÉ DESBLOQUEA», donde figura la sesión inmersiva."
             }
           ]
         },
         {
-          "type": "callout",
-          "kind": "info",
-          "title": "Conviene saber",
-          "text": "Goodreads y Bookmory (copia .bookmory y Excel .xlsx) tienen lector propio. StoryGraph, Fable, Otras apps y un CSV de Lecturameter se leen con el lector genérico de CSV (formato tipo Goodreads), y la app te lo avisa."
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/crono_tipo.webp",
+          "alt": "«¿Cómo quieres leer?»: sesión normal o inmersiva (PRO)",
+          "caption": "«¿Cómo quieres leer?»: sesión normal o inmersiva (PRO)"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/inmersivo.webp",
+          "alt": "Pantalla «Lecturameter Pro» que se abre al elegir «Sesión inmersiva» sin Pro",
+          "caption": "Pantalla «Lecturameter Pro» que se abre al elegir «Sesión inmersiva» sin Pro"
         },
         {
           "type": "h2",
-          "text": "Qué viaja y qué no"
+          "text": "Durante la sesión"
+        },
+        {
+          "type": "p",
+          "text": "Estas son las etiquetas que usa la pantalla inmersiva:"
         },
         {
           "type": "list",
+          "ordered": false,
           "items": [
-            "Libros, estanterías y estados, valoraciones, fechas, y reseñas y notas personales si el archivo las trae.",
-            "No vienen en los archivos de exportación, así que no pueden viajar: amigos, comentarios, likes, grupos y seguidos."
+            "«SESIÓN DE LECTURA»: pulsa «Iniciar» para empezar.",
+            "«LEYENDO»: el estado mientras lees.",
+            "«¿No molestar mientras lees?»: puedes elegir «Activar» o «No, gracias».",
+            "«Pausar»: para parar un momento.",
+            "«Terminar sesión»: para acabar; al guardar verás «Sesión guardada».",
+            "«Cerrar»: para salir de la pantalla inmersiva."
           ]
         },
         {
           "type": "related",
-          "title": "Guías paso a paso para cada app",
           "items": [
             {
-              "post": "egl"
+              "guide": "time-a-reading-session"
             },
             {
-              "post": "igr"
+              "guide": "pro-and-themes"
             },
             {
-              "post": "isg"
+              "guide": "edit-a-session"
             },
             {
-              "post": "ibm"
+              "guide": "change-theme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add-session-manually",
+      "category": "timer-and-sessions",
+      "slug": "anadir-sesion-a-mano",
+      "title": "Añadir una sesión a mano",
+      "summary": "registra una sesión que no cronometraste.",
+      "keywords": "sesión manual, añadir sesión, registrar lectura, olvidé el cronómetro"
+    },
+    {
+      "id": "edit-a-session",
+      "category": "timer-and-sessions",
+      "slug": "editar-una-sesion",
+      "title": "Editar una sesión",
+      "summary": "corrige el tiempo, las páginas o las notas de una sesión guardada.",
+      "keywords": "editar sesión, corregir tiempo, corregir páginas, historial"
+    },
+    {
+      "id": "log-progress-percent",
+      "category": "timer-and-sessions",
+      "slug": "registrar-en-porcentaje",
+      "title": "Registrar en porcentaje",
+      "summary": "lleva el progreso de un libro en porcentaje en vez de páginas.",
+      "keywords": "porcentaje, progreso, libro electrónico, sin páginas, registrar avance"
+    },
+    {
+      "id": "notes-and-quotes",
+      "category": "library-and-notes",
+      "slug": "notas-y-citas",
+      "title": "Notas y citas",
+      "summary": "guarda notas y citas desde la sesión o la ficha del libro.",
+      "keywords": "notas, citas, subrayar, apuntes, frases"
+    },
+    {
+      "id": "rate-a-book",
+      "category": "library-and-notes",
+      "slug": "valorar-un-libro",
+      "title": "Valorar un libro",
+      "summary": "de Muy malo a Obra maestra.",
+      "keywords": "valoración, puntuar, nota, reseña, estrellas"
+    },
+    {
+      "id": "tags",
+      "category": "library-and-notes",
+      "slug": "etiquetas",
+      "title": "Etiquetas",
+      "summary": "organiza tu biblioteca con etiquetas propias.",
+      "keywords": "etiquetas, organizar, categorías, géneros, filtrar"
+    },
+    {
+      "id": "book-editions",
+      "category": "library-and-notes",
+      "slug": "ediciones-de-un-libro",
+      "title": "Ediciones de un libro",
+      "summary": "gestiona distintas ediciones del mismo libro.",
+      "keywords": "ediciones, edición, ISBN, portada, formato"
+    },
+    {
+      "id": "non-linear-reading",
+      "category": "library-and-notes",
+      "slug": "lectura-no-lineal",
+      "title": "Lectura no lineal",
+      "summary": "lleva antologías y libros que no lees de principio a fin.",
+      "keywords": "no lineal, antología, relatos, leer salteado, progreso"
+    },
+    {
+      "id": "reading-statistics",
+      "category": "statistics",
+      "slug": "estadisticas-de-lectura",
+      "title": "Estadísticas de lectura",
+      "summary": "qué mide la app y cómo leerlo.",
+      "keywords": "estadísticas, datos de lectura, ritmo, tiempo leído, resumen"
+    },
+    {
+      "id": "reading-heatmap",
+      "category": "statistics",
+      "slug": "mapa-de-calor",
+      "title": "Mapa de calor",
+      "summary": "tus días de lectura de un vistazo.",
+      "keywords": "mapa de calor, calendario, días leídos, constancia"
+    },
+    {
+      "id": "weekly-monthly-summary",
+      "category": "statistics",
+      "slug": "resumen-semanal-y-mensual",
+      "title": "Resumen semanal y mensual",
+      "summary": "tu semana y tu mes de lectura.",
+      "keywords": "resumen semanal, resumen mensual, balance, semana, mes"
+    },
+    {
+      "id": "reading-wrapped",
+      "category": "statistics",
+      "slug": "wrapped",
+      "title": "Wrapped",
+      "summary": "el resumen de tu año lector.",
+      "keywords": "Wrapped, resumen anual, año de lectura, balance del año"
+    },
+    {
+      "id": "share-cards",
+      "category": "statistics",
+      "slug": "mis-tarjetas",
+      "title": "Mis tarjetas",
+      "summary": "crea tarjetas para compartir tus lecturas.",
+      "keywords": "tarjetas, compartir, imagen, redes sociales, Mis tarjetas"
+    },
+    {
+      "id": "create-a-challenge",
+      "category": "challenges-and-events",
+      "slug": "crear-un-reto",
+      "title": "Crear un reto",
+      "summary": "define una meta de lectura y sigue tu avance.",
+      "keywords": "reto, meta de lectura, objetivo anual, libros al año"
+    },
+    {
+      "id": "daily-goal-streaks",
+      "category": "challenges-and-events",
+      "slug": "reto-diario-y-rachas",
+      "title": "Reto diario y rachas",
+      "summary": "lee un poco cada día y mantén la racha.",
+      "keywords": "reto diario, racha, constancia, hábito, minutos al día"
+    },
+    {
+      "id": "reading-bingo",
+      "category": "challenges-and-events",
+      "slug": "bingo",
+      "title": "Bingo de lectura",
+      "summary": "completa casillas con tus lecturas.",
+      "keywords": "Bingo, casillas, desafío, lecturas"
+    },
+    {
+      "id": "join-an-event",
+      "category": "challenges-and-events",
+      "slug": "eventos",
+      "title": "Eventos",
+      "summary": "el reto global y Lecturameter Quest.",
+      "keywords": "eventos, reto global, Quest, participar, comunidad"
+    },
+    {
+      "id": "import-library",
+      "category": "import-backups-ereaders",
+      "slug": "traer-tu-biblioteca",
+      "title": "Traer tu biblioteca de otra app",
+      "summary": "el asistente de importación y enlaces a la guía de cada app de origen.",
+      "keywords": "importar, Goodreads, StoryGraph, Bookmory, Fable, CSV, traer biblioteca",
+      "intro": "Cómo importar tus libros desde Goodreads, StoryGraph, Bookmory, Fable u otras apps con el asistente de Lecturameter, paso a paso.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Dónde empezar"
+        },
+        {
+          "type": "p",
+          "text": "Hay dos formas de abrir el asistente de importación."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "<strong>En la bienvenida.</strong> Al abrir la app por primera vez, Pagi te pregunta qué quieres hacer. Elige «Vengo de otra app»."
             },
             {
-              "post": "ifb"
+              "text": "<strong>Más tarde, desde Ajustes.</strong> Ve a Ajustes → «Datos y copias» → «Copias de seguridad», busca el grupo «TRAER LIBROS DE OTRA APP», pulsa «Traer libros de otra app» («Te guiamos paso a paso según la app de origen») y después «Abrir el asistente»."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/copias_traer.webp",
+          "alt": "«TRAER LIBROS DE OTRA APP» en Copias de seguridad",
+          "caption": "«TRAER LIBROS DE OTRA APP» en Copias de seguridad"
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Si ya tienes el archivo CSV a mano, hay un atajo: «Seleccionar un archivo CSV directamente»."
+        },
+        {
+          "type": "h2",
+          "text": "Elige de dónde vienes"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "El asistente abre el «Paso 1 de 4» («Dime dónde guardas tus lecturas y yo me encargo del resto») con una tarjeta por fuente: - Goodreads (Exportación CSV) - StoryGraph (Exportación CSV) - Bookmory (Archivo XLSX) - Fable / ShelfBridge (CSV mediante extensión) - Otras apps (Babelio, Pagebound, Book Tracker, Bookshelf, Delibrista…) - Un CSV de Lecturameter"
             },
             {
-              "post": "vgr"
+              "text": "Toca la tarjeta de tu app. Llegas al «Paso 2 de 4», titulado «Así se exporta desde…», con cuatro pasos numerados y el botón «Elegir archivo CSV». En Bookmory, el botón que aparece es «Tengo un Excel (.xlsx)»."
+            },
+            {
+              "text": "Elige el archivo. En el «Paso 3 de 4», «Esto es lo que voy a traer», ves tres recuadros: «Nuevos», «Ya en tu biblioteca» y «Revisar», con la lista de libros debajo."
+            },
+            {
+              "text": "Pulsa «Importar N libros». Si te has equivocado de archivo, pulsa «Elegir otro archivo»."
+            },
+            {
+              "text": "La app pasa a «¡Listo!» («Ya tienes tus N libros de… en Lecturameter.») con el botón «Ver mi biblioteca»."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/asistente_fuentes.webp",
+          "alt": "Paso 1 del asistente: elige de dónde vienes",
+          "caption": "Paso 1 del asistente: elige de dónde vienes"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/asistente_revisar.webp",
+          "alt": "Paso 3: «Esto es lo que voy a traer»",
+          "caption": "Paso 3: «Esto es lo que voy a traer»"
+        },
+        {
+          "type": "h2",
+          "text": "Lo que hay que saber"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Goodreads y Bookmory (Excel .xlsx) tienen lector propio.",
+            "StoryGraph, Fable, Otras apps y el CSV de Lecturameter se leen con el lector genérico de CSV (formato tipo Goodreads). La app lo avisa: «Aún estamos ajustando esta fuente; el archivo se leerá con nuestro parser genérico.»",
+            "Viajan libros, estados o estanterías, valoraciones, fechas y, si el fichero las trae, reseñas y notas personales.",
+            "No viajan amigos, comentarios, likes ni grupos: no están en los ficheros de exportación.",
+            "No hace falta cuenta. El fichero se queda en tu móvil."
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "Los libros que ya tenías no se tocan: aparecen como «Ya en tu biblioteca» («No se importan y no se cambia nada»). Si faltan portadas, fechas o reseñas, los libros entran igual y la app te avisa de lo que quede pendiente."
+        },
+        {
+          "type": "h2",
+          "text": "Guías por app"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Importar Goodreads",
+            "Importar StoryGraph",
+            "Importar Bookmory",
+            "Importar Fable y otras apps"
+          ]
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "backup-restore"
             },
             {
               "guide": "export-csv"
+            },
+            {
+              "post": "egl"
             }
           ]
         }
@@ -347,64 +868,284 @@
       "category": "import-backups-ereaders",
       "slug": "copia-de-seguridad",
       "title": "Copia de seguridad",
-      "summary": "Una copia completa de todos tus datos y ajustes.",
-      "keywords": "copia seguridad restaurar datos automática"
+      "summary": "haz una copia completa de tus datos y actívala en automático.",
+      "keywords": "copia de seguridad, backup, restaurar, copia automática, guardar datos",
+      "intro": "Tus datos viven en el móvil y en tus copias, así que conviene tener una. Todo está en Ajustes → «Datos y copias» → «Copias de seguridad».",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Copia completa"
+        },
+        {
+          "type": "p",
+          "text": "La «Copia completa» guarda «Todos tus datos y configuraciones de Lecturameter». Debajo ves el recuento de libros y sesiones y la «Última copia»."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Abre Ajustes → «Datos y copias» → «Copias de seguridad»."
+            },
+            {
+              "text": "Baja hasta «COPIA DE SEGURIDAD COMPLETA»."
+            },
+            {
+              "text": "Pulsa «Guardar localmente» para guardarla en tu carpeta de copias, o «Compartir» para enviarla a otra app."
+            },
+            {
+              "text": "Cuando se guarda en el móvil, la app avisa con «Copia guardada en el móvil»."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/copias_completa.webp",
+          "alt": "Bloque «COPIA DE SEGURIDAD COMPLETA»",
+          "caption": "Bloque «COPIA DE SEGURIDAD COMPLETA»"
+        },
+        {
+          "type": "h2",
+          "text": "Copia automática"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "En el mismo bloque, activa «Activar copia de seguridad automática» («Cada 2h, en tu carpeta de copias»). En un móvil con la 3.9, el interruptor aparecía ya activado."
+            },
+            {
+              "text": "Para cambiar cada cuánto se hace, ve a Ajustes → «Datos y copias» → «FRECUENCIAS» → «Frecuencias de copia de seguridad» y elige 2h, 4h, 6h, 8h o 10h (por defecto, 2h)."
+            },
+            {
+              "text": "En «Carpeta de copias» ves dónde se guardan."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/copias_frecuencias.webp",
+          "alt": "«Datos y copias» con las frecuencias de copia",
+          "caption": "«Datos y copias» con las frecuencias de copia"
+        },
+        {
+          "type": "h2",
+          "text": "Google Drive"
+        },
+        {
+          "type": "p",
+          "text": "Si quieres una copia fuera del móvil, usa el bloque «GOOGLE DRIVE»: «Copia en Google Drive» («Copia automática cada 2h + persiste tras reinstalar») con el botón «Conectar con Google». Una vez conectada la cuenta, «Subir copia ahora» sube una copia. Los pasos completos están en la guía Copia en Google Drive."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Subir copias a la nube necesita conexión a internet."
+        },
+        {
+          "type": "h2",
+          "text": "Tus libros en CSV"
+        },
+        {
+          "type": "p",
+          "text": "El grupo «MIS LIBROS (CSV)» tiene «Exportar a CSV» («Formato compatible con Goodreads y Storygraph»), con el recuento de Terminados, Leyendo, Pendientes y Total, y los botones «Compartir» y «Guardar localmente». También puedes activar «Activar copia CSV automática» («Con cada copia JSON, en tu carpeta de copias»). Más detalle en Exportar CSV."
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "El CSV guarda tus libros, no toda la configuración. Para guardarlo todo, usa la copia completa."
+        },
+        {
+          "type": "h2",
+          "text": "Restaurar"
+        },
+        {
+          "type": "p",
+          "text": "El botón «Restaurar copia de seguridad» está en el bloque «COPIA DE SEGURIDAD COMPLETA», bajo «Compartir» y «Guardar localmente». <mark class=\"gx-falta\">FALTA: flujo exacto de restaurar en 3.9</mark>"
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "Si tienes copias o datos que no quieres perder, haz una copia nueva antes de restaurar otra."
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "drive-backup"
+            },
+            {
+              "guide": "export-csv"
+            },
+            {
+              "guide": "import-library"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "drive-backup",
       "category": "import-backups-ereaders",
       "slug": "copia-en-google-drive",
       "title": "Copia en Google Drive",
-      "summary": "Sube tu copia a la nube.",
-      "keywords": "google drive copia nube subir"
+      "summary": "sube tus copias a la nube.",
+      "keywords": "Google Drive, copia en la nube, subir copia, respaldo"
     },
     {
       "id": "export-csv",
       "category": "import-backups-ereaders",
       "slug": "exportar-csv",
-      "title": "Exportar tus libros a CSV",
-      "summary": "Un CSV compatible con Goodreads y StoryGraph.",
-      "keywords": "exportar csv goodreads storygraph hoja de cálculo"
+      "title": "Exportar a CSV",
+      "summary": "saca tus libros en un CSV compatible con Goodreads y StoryGraph.",
+      "keywords": "exportar, CSV, Goodreads, StoryGraph, mis libros, hoja de cálculo"
     },
     {
       "id": "connect-koreader",
       "category": "import-backups-ereaders",
       "slug": "conectar-koreader",
-      "title": "Conectar KOReader (y otros e-readers)",
-      "summary": "Sincroniza tu posición y el tiempo exacto de lectura con KOSync.",
-      "keywords": "koreader kosync e-reader kindle kobo plugin sincronizar crosspoint"
+      "title": "Conectar KOReader",
+      "summary": "sincroniza tu e-reader por KOSync y añade el plugin de tiempo exacto.",
+      "keywords": "KOReader, KOSync, e-reader, Kindle, Kobo, plugin, sincronizar",
+      "intro": "Sincroniza tu e-reader con Lecturameter mediante KOSync: asistente de 5 pasos, plugin de tiempo exacto de lectura y cómo desconectar.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "El asistente en 5 pasos"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "<strong>Elige lector:</strong> «KOReader» (Android, Kindle, Kobo y más), «CrossPoint» (firmware abierto para el Xteink X4) u «Otro con KOSync»."
+            },
+            {
+              "text": "<strong>Usuario:</strong> «Crea tu usuario de sincronización» o «Entra con tu usuario». Tiene de 3 a 32 caracteres (letras, números, punto, guion y guion bajo)."
+            },
+            {
+              "text": "<strong>«Configura KOReader»:</strong> en KOReader, menú superior → Herramientas › Sincronización de progreso → «Servidor de sincronización personalizado». Escribe la dirección que muestra la app (mantén pulsada para copiarla). Pulsa «Iniciar sesión» con el mismo usuario y contraseña y activa la sincronización automática. En CrossPoint: Ajustes › KOReader Sync. Luego toca «Ya lo he puesto»."
+            },
+            {
+              "text": "<strong>«Probando la conexión»:</strong> abre un libro en el e-reader y pasa de página. Si no llega nada, revisa «¿Mismo usuario en el e-reader?»."
+            },
+            {
+              "text": "<strong>«Vincula tus libros»:</strong> elige a qué libro de Lecturameter corresponde cada libro del e-reader. Puedes hacerlo luego desde Ajustes › E-reader."
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/ereader_paso1.webp",
+          "alt": "Paso 1 de «Conectar mi e-reader»: elige tu lector",
+          "caption": "Paso 1 de «Conectar mi e-reader»: elige tu lector"
+        },
+        {
+          "type": "figure",
+          "src": "capturas/3.9-guias/es/ereader_paso2.webp",
+          "alt": "Paso 2: crea tu usuario de sincronización",
+          "caption": "Paso 2: crea tu usuario de sincronización"
+        },
+        {
+          "type": "callout",
+          "kind": "info",
+          "text": "Ese usuario solo sirve para sincronizar: no pide email ni datos personales y no es una cuenta de Lecturameter."
+        },
+        {
+          "type": "h2",
+          "text": "Qué llega a la app"
+        },
+        {
+          "type": "p",
+          "text": "Lecturameter recibe la posición de lectura (página o %). Si el e-reader va por delante, la app pregunta: «Añadir una sesión con lo leído», «Solo poner el libro al …» o «Dejarlo como está»."
+        },
+        {
+          "type": "h2",
+          "text": "Plugin de tiempo exacto"
+        },
+        {
+          "type": "p",
+          "text": "El plugin opcional «Tiempo exacto de lectura» rellena las sesiones con el tiempo real."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "text": "Descarga <code>lecturameter.koplugin.zip</code> desde la app o desde https://lecturameterapp.github.io/koreader/lecturameter.koplugin.zip."
+            },
+            {
+              "text": "Copia la carpeta <code>lecturameter.koplugin</code> dentro de <code>koreader/plugins/</code>."
+            },
+            {
+              "text": "Reinicia KOReader. Aparecerá «Lecturameter» en Herramientas."
+            },
+            {
+              "text": "Lee y cierra un libro, o ve a Herramientas › Lecturameter › «Enviar tiempo de lectura ahora»."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "text": "Requiere KOSync con método de hash «binario». El plugin envía el tiempo al cerrar el libro y al suspender, y su menú está en español."
+        },
+        {
+          "type": "h2",
+          "text": "Desconectar"
+        },
+        {
+          "type": "p",
+          "text": "Desde Ajustes › E-reader, elige desconectar: «¿Desconectar el e-reader?». Marca «Borrar también mis datos del servidor» si quieres eliminarlos."
+        },
+        {
+          "type": "h2",
+          "text": "Privacidad"
+        },
+        {
+          "type": "p",
+          "text": "El servidor es propio de Lecturameter, en Cloudflare (Europa occidental). Guarda un historial de 30 días solo para rellenar la duración de las sesiones."
+        },
+        {
+          "type": "related",
+          "items": [
+            {
+              "guide": "time-a-reading-session"
+            },
+            {
+              "guide": "backup-restore"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "change-theme",
       "category": "personalization-and-pro",
       "slug": "cambiar-de-tema",
       "title": "Cambiar de tema",
-      "summary": "Claro, oscuro y los temas Pro.",
-      "keywords": "tema oscuro claro aurora oled cuero apariencia"
+      "summary": "elige el aspecto de la app.",
+      "keywords": "tema, modo oscuro, aspecto, colores, OLED"
     },
     {
       "id": "widgets",
       "category": "personalization-and-pro",
       "slug": "widgets",
       "title": "Widgets",
-      "summary": "Lleva tu libro, tus retos y tus estadísticas a la pantalla de inicio (Android).",
-      "keywords": "widgets pantalla de inicio android"
+      "summary": "widgets en la pantalla de inicio de Android.",
+      "keywords": "widgets, pantalla de inicio, Android, estadísticas"
     },
     {
       "id": "reminders",
       "category": "personalization-and-pro",
       "slug": "recordatorios",
       "title": "Recordatorios",
-      "summary": "Un aviso para leer a la hora que te venga bien.",
-      "keywords": "recordatorios notificaciones diario"
+      "summary": "avisos para no olvidar tu rato de lectura.",
+      "keywords": "recordatorios, avisos, notificaciones, hora de lectura"
     },
     {
       "id": "pro-and-themes",
       "category": "personalization-and-pro",
       "slug": "pro-y-temas",
-      "title": "Pro y temas sueltos",
-      "summary": "Compra única de Pro, o temas sueltos.",
-      "keywords": "pro compra precio temas lote prueba"
+      "title": "Pro y temas",
+      "summary": "qué incluye Pro, la compra única y los temas sueltos.",
+      "keywords": "Pro, compra única, temas, prueba gratis, precio"
     }
   ]
 }
