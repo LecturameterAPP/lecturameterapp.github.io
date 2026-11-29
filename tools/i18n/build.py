@@ -431,6 +431,13 @@ def nav_vars(cfg, loc, strings, here, is_home, current=''):
         else:
             v['link_page_' + sl] = base + '#' + fallback[sl]
             v['show_' + sl] = '1' if sl != 'roadmap' else ''
+    # Guias y Prensa (pie, grupo Recursos): solo en los idiomas de cfg['extra_pages'] (por ahora en y es)
+    for sl, paths in cfg.get('extra_pages', {}).items():
+        if loc['code'] in paths:
+            v['link_' + sl] = rel(here, paths[loc['code']])
+            v['show_' + sl] = '1'
+        else:
+            v['show_' + sl] = ''
     for c in CUR_KEYS:
         v['cur_' + c] = ' aria-current="page"' if c == current else ''
     return v

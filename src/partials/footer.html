@@ -29,6 +29,9 @@
             <div class="footer-col">
                 <h4>{{@t:common.nav.resources}}</h4>
                 <a {{@href:link_blog}}>{{@t:common.footer.blog}}</a>
+{{#if show_guides}}
+                <a {{@href:link_guides}}>{{@t:common.footer.guides}}</a>
+{{/if}}
 {{#if show_news}}
                 <a {{@href:link_page_news}}>{{@t:common.nav.news}}</a>
 {{/if}}
@@ -40,6 +43,9 @@
 {{/if}}
 {{#if show_platforms}}
                 <a {{@href:link_page_platforms}}>{{@t:common.nav.platforms}}</a>
+{{/if}}
+{{#if show_press}}
+                <a {{@href:link_press}}>{{@t:common.footer.press}}</a>
 {{/if}}
                 <a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener">{{@t:common.nav.discord}}</a>
             </div>
