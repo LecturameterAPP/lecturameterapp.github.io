@@ -1,0 +1,86 @@
+{{> content_head}}
+
+{{> nav}}
+
+<main class="subpage-body page-press">
+<section class="band band-hero">
+    <div class="container">
+        <div class="hero" style="grid-template-columns:1fr;">
+            <div class="hero-copy" style="max-width:820px;margin:0 auto;text-align:center;">
+                <p class="hero-eyebrow reveal-up in-view">{{press.eyebrow}}</p>
+                <h1 class="reveal-up in-view d1">{{press.h1}}</h1>
+                <p class="hero-tagline reveal-up in-view d2" style="margin-left:auto;margin-right:auto;">{{press.tagline}}</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="band">
+    <div class="container gx-container">
+        <div class="gx-download">
+            <h2>{{press.kit.h2}}</h2>
+            <p>{{press.kit.p}}</p>
+            <a class="btn" href="{{press_zip_href}}" download>{{press.kit.button}}</a>
+            <small>{{press_kit_meta}}</small>
+        </div>
+    </div>
+</section>
+
+<section class="band band-alt">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="fact-sheet">{{press.facts.h2}}</h2></div>
+        <div class="gx-table-wrap"><table class="gx-table gx-facts">
+            <tbody>
+{{press_facts_html}}
+            </tbody>
+        </table></div>
+    </div>
+</section>
+
+<section class="band">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="descriptions">{{press.desc.h2}}</h2></div>
+        <div class="gx-copy"><span class="gx-copy-label">{{press.desc.short.label}}</span><p>{{press.desc.short.text}}</p></div>
+        <div class="gx-copy"><span class="gx-copy-label">{{press.desc.medium.label}}</span><p>{{press.desc.medium.text}}</p></div>
+        <div class="gx-copy"><span class="gx-copy-label">{{press.desc.long.label}}</span>{{press_desc_long_html}}</div>
+    </div>
+</section>
+
+<section class="band band-alt">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="whats-new">{{press.new.h2}}</h2></div>
+        <p>{{press.new.note}}</p>
+        <ul>
+{{notes_new_items}}
+        </ul>
+    </div>
+</section>
+
+<section class="band">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="about-the-author">{{press.author.h2}}</h2></div>
+{{press_author_html}}
+    </div>
+</section>
+
+<section class="band band-alt">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="kit-contents">{{press.use.h2}}</h2></div>
+        <ul>
+{{press_contents_html}}
+        </ul>
+        <p>{{press.use.text}}</p>
+    </div>
+</section>
+
+<section class="band">
+    <div class="container gx-container">
+        <div class="section-head"><h2 id="contact">{{press.contact.h2}}</h2></div>
+        <p>{{press.contact.text}}</p>
+    </div>
+</section>
+</main>
+
+{{> footer}}
+
+{{> content_foot}}

@@ -114,3 +114,33 @@ de entorno y, si falta la que el script necesita, termina con un error claro:
   de huecos usa la imagen EN de siempre).
 - 1999: `capturas-1999/<codigo>/`, `capturas-1999/temas/<codigo>/`, `capturas-1999/salvapantallas/<codigo>/`
   (marcador `{{shot99:...}}`, con respaldo a las EN si falta).
+
+## Guias, prensa y entradas nuevas del blog (contenido por bloques)
+
+Tres piezas que se anadieron sin tocar lo anterior (el menu superior no cambia; solo hay enlaces «Guias»/«Prensa» en el
+grupo «Recursos» del pie, y solo en en y es, via `extra_pages` en `i18n/locales.json`). Estilos nuevos en `guides.css`
+(clases `.gx-*`, variables de tema de `styles.css`). Generan con `build.py`, `build_blog.py` y `build_guides.py`.
+
+### Bloques (guias y entradas nuevas)
+Lista JSON; cada bloque lleva `type`. Ver la cabecera de `tools/i18n/blocks.py` para todos los campos.
+`p`, `h2` (abre seccion y entra en «En esta pagina»), `h3`, `list` (`ordered`, `items`), `table` (`head`, `rows`),
+`callout` (`kind` info|warning|tip, `title`, `text`), `figure` (`shot` = par claro/oscuro de `capturas/3.9/<codigo>/<shot>_claro.jpg`
+y `_oscuro.jpg`; o `image` = una sola), `steps` (`items`: `title`, `text`, `figure`, `callout`, `blocks`) y `related`
+(`items`: `{"post":"egl"}`, `{"guide":"import-library"}` o `{"href","title","text"}`; lo que aun no existe en ese idioma se omite con WARNING).
+Los textos admiten HTML; `title`/`description`/`summary` son texto plano (se escapan al generar).
+
+### Anadir una guia
+`i18n/guides/en.json` es la fuente: lista las 32 guias (`id`, `category`, `slug`, `title`, `summary`, `keywords`). Para publicar
+una, anadir en ese idioma `intro` y `blocks` (sin `blocks` sale en el indice como «Proximamente»). Cada idioma lleva sus
+propios `slug`, titulos y `ui`. Un idioma nuevo: `i18n/guides/<codigo>.json` con los mismos ids + su ruta en `extra_pages.guides`.
+Las guias se publican en los idiomas donde tengan `blocks`; hreflang y selector de idioma solo enlazan a esos.
+
+### Anadir una entrada de blog
+`i18n/blog_posts/<codigo>.json`: `{"posts": {"<alias>": {"slug","date","title","description","og_description","short_title","tagline","blocks":[...]}}}`.
+`en.json` manda (alias, `date`); `es.json` repite el alias con su `slug`. Solo existe en los idiomas que traigan el alias:
+el indice y el sitemap de los demas idiomas no la listan. Las 6 entradas antiguas (`SLUGS`/`ALIAS`/`SLUG_ES`) siguen igual.
+
+### Prensa
+`i18n/press/<codigo>.json` (claves planas; `press.facts` es una lista `{label, value}`) + `src/templates/press.html`.
+`python tools/i18n/make_press_zip.py` crea `press/lecturameter-press-kit.zip` (reproducible; luego `build_guides.py` para
+actualizar el tamano que muestra la pagina). Marcadores `[[BORRADOR]]` y `[[FALTA: ...]]` en los textos pendientes.
