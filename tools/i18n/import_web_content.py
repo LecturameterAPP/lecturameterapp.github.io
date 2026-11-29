@@ -692,7 +692,7 @@ El grupo \u00abMIS LIBROS (CSV)\u00bb tiene \u00abExportar a CSV\u00bb (\u00abFo
 
 ## Restaurar
 
-El bot\u00f3n \u00abRestaurar copia de seguridad\u00bb est\u00e1 en el bloque \u00abCOPIA DE SEGURIDAD COMPLETA\u00bb, bajo \u00abCompartir\u00bb y \u00abGuardar localmente\u00bb. [[FALTA: flujo exacto de restaurar en 3.9]]
+El bot\u00f3n \u00abRestaurar copia de seguridad\u00bb est\u00e1 en el bloque \u00abCOPIA DE SEGURIDAD COMPLETA\u00bb, bajo \u00abCompartir\u00bb y \u00abGuardar localmente\u00bb. Al pulsarlo eliges el archivo de la copia; la app te muestra «Elige qué restaurar» y, al pulsar «Restaurar», termina con «Todo de vuelta.» y «Tu Lecturameter está como lo dejaste el…». Pulsa «Entrar en mi biblioteca». Si guardaste la copia en Google Drive, usa «Restaurar desde Drive».
 
 \u26a0 Si tienes copias o datos que no quieres perder, haz una copia nueva antes de restaurar otra.
 
@@ -734,7 +734,7 @@ The \u201cMY BOOKS (CSV)\u201d group has \u201cExport to CSV\u201d, with the cou
 
 ## Restore
 
-The \u201cRestore from backup\u201d button is in the full backup block, below \u201cShare\u201d and \u201cSave locally\u201d. [[FALTA: flujo exacto de restaurar en 3.9]]
+The \u201cRestore from backup\u201d button is in the full backup block, below \u201cShare\u201d and \u201cSave locally\u201d. Tap it and pick the backup file; the app shows “Choose what to restore” and, after you tap “Restore”, finishes with “Back in one piece.” and “Your Lecturameter is right where you left it on…”. Tap “Enter my library”. If you saved the backup to Google Drive, use “Restore from Drive”.
 
 \u26a0 If you have backups or data you do not want to lose, make a new backup before restoring another one.
 
