@@ -54,7 +54,7 @@
 
 .gx-figs { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin: 1.2rem 0; }
 .gx-fig { margin: 0; text-align: center; }
-.gx-fig img { max-width: 280px; width: 100%; height: auto; border-radius: 14px; }
+.gx-fig img { display: block; margin: 0 auto; max-width: 280px; width: 100%; height: auto; border-radius: 14px; }
 .gx-fig figcaption { font-size: 0.85em; color: var(--text-muted); margin-top: 0.5rem; }
 
 .gx-callout { display: flex; gap: 12px; margin: 18px 0; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); border-left-width: 4px; background: var(--card); }
@@ -100,7 +100,3 @@
 
 /* Huecos pendientes de dato (FALTA): bien visibles en la vista previa para el propietario */
 mark.gx-falta { background: #ffe600; color: #000; padding: 1px 6px; border-radius: 4px; font-weight: 600; }
-
-/* Capturas centradas en la columna aunque vayan dentro de un paso numerado (29-11) */
-.gx-step .gx-figs { margin-left: -52px; }
-[dir="rtl"] .gx-step .gx-figs { margin-left: 0; margin-right: -52px; }
