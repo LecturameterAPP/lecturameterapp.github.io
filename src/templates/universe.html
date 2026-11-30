@@ -14,15 +14,15 @@
     <div class="container">
 {{> breadcrumb}}
         <div class="page-hero">
-            <h1 class="page-heading">{{home.universe.title}}</h1>
-            <p class="tagline">{{home.universe.sub}}</p>
+            <h1 class="page-heading">{{universe.page.title}}</h1>
+            <p class="tagline">{{universe.page.sub}}</p>
         </div>
     </div>
 </section>
 
 <section class="band">
     <div class="container">
-        <div class="pricing-grid">
+        <div class="pricing-grid pricing-grid-3">
             <div class="pricing-card universe-card">
                 <img src="{{root}}ic_launcher_round.png" alt="{{common.nav.lecturameter.alt}}" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
                 <div class="pricing-name">{{common.nav.lecturameter}}</div>
@@ -42,6 +42,14 @@
                     <a href="{{link_1999}}" class="btn">{{common.footer.lecturameter_1999}}</a>
                     <a data-track="cta-play99" href="{{play_1999_url}}" target="_blank" rel="noopener" class="btn">{{common.footer.get_on_google_play}}</a>
                     <a data-track="cta-appstore99" href="{{app_store_1999_url}}" target="_blank" rel="noopener" class="btn">{{home.home.try_on_iphone@live}}</a>
+                </div>
+            </div>
+            <div class="pricing-card universe-card">
+                <img src="{{root}}ic_drakehold.png" alt="Drakehold" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Drakehold</div>
+                <p class="price-note">{{common.nav.drakehold_line}}</p>
+                <div class="universe-actions">
+                    <a href="https://drakehold.pages.dev/?utm_source=lecturameter&amp;utm_medium=web&amp;utm_campaign=universe" target="_blank" rel="noopener" class="btn">Drakehold</a>
                 </div>
             </div>
         </div>

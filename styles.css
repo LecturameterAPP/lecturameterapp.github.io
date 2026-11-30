@@ -967,6 +967,12 @@ html:not([data-theme="light"]) .tag-free {
 .price-old { font-size: 16px; color: var(--text-muted); text-decoration: line-through; }
 .price-new, .price-free { font-size: 34px; font-weight: 800; color: var(--text-strong); letter-spacing: -0.02em; }
 .price-note { font-size: 12.5px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.5; }
+/* Aviso oficial de descarga: separado de los botones verdes que tiene encima */
+.hero-cta + .price-note, .universe-actions + .price-note { margin-top: 22px; }
+/* Pagina /universe/: tres tarjetas (la rejilla de precios sigue en dos columnas) */
+.pricing-grid.pricing-grid-3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .pricing-grid.pricing-grid-3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 768px) { .pricing-grid.pricing-grid-3 { grid-template-columns: 1fr; } }
 .price-trial {
     font-size: 12.5px;
     color: var(--green);
@@ -1705,6 +1711,16 @@ html[lang="es"] .fn-en, html:not([lang="es"]) .fn-es { display: none; }
     color: var(--text);
 }
 .nav-pills .nav-dropdown a:hover { background: var(--accent-soft); color: var(--accent-text); }
+/* Desplegable «Otras apps»: icono de la app + nombre + una linea */
+.nav-pills .nav-dropdown-apps { min-width: 270px; max-width: 320px; }
+.nav-pills .nav-dropdown .nav-app a { display: flex; align-items: center; gap: 12px; white-space: normal; padding: 8px 12px; }
+.nav-app-icon { width: 32px; height: 32px; flex: 0 0 32px; border-radius: 8px; display: block; }
+.nav-app-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; text-align: start; }
+.nav-app-text strong { font-weight: 700; font-size: 13.5px; line-height: 1.25; }
+.nav-app-text small { font-size: 12px; line-height: 1.35; color: var(--text-muted); }
+.nav-pills .nav-dropdown .nav-app a:hover .nav-app-text small { color: inherit; opacity: 0.85; }
+[dir="rtl"] .nav-pills .nav-dropdown .nav-app a { text-align: right; }
+@media (max-width: 768px) { .nav-pills.open .nav-dropdown-apps { max-width: none; } .nav-pills.open .nav-dropdown .nav-app a { justify-content: center; } }
 @media (max-width: 768px) {
     .nav-pills.open .has-dropdown { display: block; }
     .nav-pills.open .nav-dropdown {

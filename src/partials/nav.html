@@ -19,11 +19,11 @@
             <li><a {{@href:link_themes}}>{{@t:common.nav.themes}}</a></li>
             <li><a {{@href:link_page_pro}}{{cur_pro}}>{{@t:common.nav.pro}}</a></li>
             <li class="has-dropdown">
-                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">{{@t:common.nav.universe}} <span class="caret" aria-hidden="true">&#x25BE;</span></button>
-                <ul class="nav-dropdown">
-                    <li><a {{@href:link_page_universe}}{{cur_universe}}>{{@t:common.nav.universe_portal}}</a></li>
-                    <li><a {{@href:link_home}}{{cur_home}}>{{common.nav.lecturameter}}</a></li>
-                    <li><a {{@href:link_1999}}{{cur_lm99}}>{{@t:common.footer.lecturameter_1999}}</a></li>
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">{{@t:common.nav.other_apps}} <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown nav-dropdown-apps">
+                    <li class="nav-app"><a {{@href:link_1999}}{{cur_lm99}}><img src="{{root}}ic_launcher_1999.png" alt="" class="nav-app-icon" width="32" height="32" loading="lazy" decoding="async"><span class="nav-app-text"><strong>{{@t:common.footer.lecturameter_1999}}</strong><small>{{@t:home.universe.lm99}}</small></span></a></li>
+                    <li class="nav-app"><a href="https://drakehold.pages.dev/?utm_source=lecturameter&amp;utm_medium=web&amp;utm_campaign=header" target="_blank" rel="noopener"><img src="{{root}}ic_drakehold.png" alt="" class="nav-app-icon" width="32" height="32" loading="lazy" decoding="async"><span class="nav-app-text"><strong>Drakehold</strong><small>{{@t:common.nav.drakehold_line}}</small></span></a></li>
+                    <li class="nav-dd-all"><a {{@href:link_page_universe}}{{cur_universe}}>{{@t:common.nav.other_apps_all}}</a></li>
                 </ul>
             </li>
             <li class="has-dropdown">
