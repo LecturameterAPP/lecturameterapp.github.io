@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>كيف تستورد مكتبتك من Bookmory إلى Lecturameter &middot; مدونة Lecturameter</title>
+    <meta name="description" content="انقل مكتبتك من Bookmory إلى Lecturameter باستخدام النسخة الاحتياطية .bookmory أو ملف Excel (.xlsx). الخطوات، وما الذي ينتقل، والمشكلات الشائعة.">
+    <meta property="og:title" content="كيف تستورد مكتبتك من Bookmory إلى Lecturameter">
+    <meta property="og:description" content="انقل مكتبتك من Bookmory إلى Lecturameter باستخدام النسخة الاحتياطية .bookmory أو ملف Excel (.xlsx). الخطوات، وما الذي ينتقل، والمشكلات الشائعة.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lecturameterapp.github.io/ar/blog/import-bookmory-to-lecturameter/">
+    <meta property="og:image" content="https://lecturameterapp.github.io/social_card.jpg?v=260807">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="كيف تستورد مكتبتك من Bookmory إلى Lecturameter">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="bg_BG">
+    <meta property="og:locale:alternate" content="ca_ES">
+    <meta property="og:locale:alternate" content="cs_CZ">
+    <meta property="og:locale:alternate" content="da_DK">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="el_GR">
+    <meta property="og:locale:alternate" content="et_EE">
+    <meta property="og:locale:alternate" content="fa_IR">
+    <meta property="og:locale:alternate" content="fi_FI">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="he_IL">
+    <meta property="og:locale:alternate" content="hr_HR">
+    <meta property="og:locale:alternate" content="hu_HU">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="og:locale:alternate" content="is_IS">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="lt_LT">
+    <meta property="og:locale:alternate" content="lv_LV">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta property="og:locale:alternate" content="nb_NO">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:locale:alternate" content="pt_PT">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="sk_SK">
+    <meta property="og:locale:alternate" content="sl_SI">
+    <meta property="og:locale:alternate" content="sv_SE">
+    <meta property="og:locale:alternate" content="sw_KE">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="ur_PK">
+    <meta property="og:locale:alternate" content="vi_VN">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zu_ZA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="كيف تستورد مكتبتك من Bookmory إلى Lecturameter">
+    <meta name="twitter:description" content="انقل مكتبتك من Bookmory إلى Lecturameter باستخدام النسخة الاحتياطية .bookmory أو ملف Excel (.xlsx). الخطوات، وما الذي ينتقل، والمشكلات الشائعة.">
+    <meta name="twitter:image" content="https://lecturameterapp.github.io/social_card.jpg?v=260807">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121212">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+    <link rel="manifest" href="../../../site.webmanifest">
+    <link rel="shortcut icon" href="../../../favicon.ico">
+
+    <link rel="canonical" href="https://lecturameterapp.github.io/ar/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="en" href="https://lecturameterapp.github.io/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="es" href="https://lecturameterapp.github.io/es/blog/importar-bookmory-a-lecturameter/">
+    <link rel="alternate" hreflang="ar" href="https://lecturameterapp.github.io/ar/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="bg" href="https://lecturameterapp.github.io/bg/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ca" href="https://lecturameterapp.github.io/ca/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="cs" href="https://lecturameterapp.github.io/cs/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="da" href="https://lecturameterapp.github.io/da/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="de" href="https://lecturameterapp.github.io/de/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="el" href="https://lecturameterapp.github.io/el/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="et" href="https://lecturameterapp.github.io/et/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="fa" href="https://lecturameterapp.github.io/fa/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="fi" href="https://lecturameterapp.github.io/fi/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="fr" href="https://lecturameterapp.github.io/fr/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="he" href="https://lecturameterapp.github.io/he/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="hr" href="https://lecturameterapp.github.io/hr/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="hu" href="https://lecturameterapp.github.io/hu/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="id" href="https://lecturameterapp.github.io/id/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="is" href="https://lecturameterapp.github.io/is/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="it" href="https://lecturameterapp.github.io/it/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ja" href="https://lecturameterapp.github.io/ja/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ko" href="https://lecturameterapp.github.io/ko/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="lt" href="https://lecturameterapp.github.io/lt/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="lv" href="https://lecturameterapp.github.io/lv/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="nl" href="https://lecturameterapp.github.io/nl/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="no" href="https://lecturameterapp.github.io/no/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="pl" href="https://lecturameterapp.github.io/pl/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="pt-PT" href="https://lecturameterapp.github.io/pt/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="pt-BR" href="https://lecturameterapp.github.io/pt-br/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ro" href="https://lecturameterapp.github.io/ro/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ru" href="https://lecturameterapp.github.io/ru/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="sk" href="https://lecturameterapp.github.io/sk/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="sl" href="https://lecturameterapp.github.io/sl/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="sv" href="https://lecturameterapp.github.io/sv/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="sw" href="https://lecturameterapp.github.io/sw/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="tr" href="https://lecturameterapp.github.io/tr/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="uk" href="https://lecturameterapp.github.io/uk/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="ur" href="https://lecturameterapp.github.io/ur/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="vi" href="https://lecturameterapp.github.io/vi/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="zh-CN" href="https://lecturameterapp.github.io/zh-cn/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-bookmory-to-lecturameter/">
+    <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-bookmory-to-lecturameter/">
+    <link rel="stylesheet" href="../../../styles.css?v=8.6">
+    <link rel="stylesheet" href="../../../guides.css?v=1">
+    <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
+    </script>
+    <script src="/consent.js" defer></script>
+    <style>
+        .only-light,.only-dark{display:none;}
+        :root[data-theme="light"] .only-light{display:block;}
+        :root[data-theme="dark"] .only-dark{display:block;}
+        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
+        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "كيف تستورد مكتبتك من Bookmory إلى Lecturameter",
+  "description": "انقل مكتبتك من Bookmory إلى Lecturameter باستخدام النسخة الاحتياطية .bookmory أو ملف Excel (.xlsx). الخطوات، وما الذي ينتقل، والمشكلات الشائعة.",
+  "inLanguage": "ar",
+  "datePublished": "2026-11-29",
+  "author": {
+    "@type": "Organization",
+    "name": "Lecturameter"
+  },
+  "image": "https://lecturameterapp.github.io/social_card.jpg?v=260807",
+  "mainEntityOfPage": "https://lecturameterapp.github.io/ar/blog/import-bookmory-to-lecturameter/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lecturameter",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://lecturameterapp.github.io/ic_launcher_pro.png"
+    }
+  }
+}
+    </script>
+</head>
+<body>
+
+<!-- PROMO BAR -->
+<div id="promo-bar" class="promo-bar">
+    <span class="promo-pill">مجاني</span>
+    <span>Lecturameter مجاني إلى الأبد &#xB7; بلا إعلانات</span>
+    <button class="promo-close" aria-label="إغلاق" onclick="dismissPromo()">&#xD7;</button>
+</div>
+
+<nav class="nav-bar">
+    <div class="nav-inner">
+        <a href="../../" class="nav-brand">
+            <img src="../../../ic_launcher_round.png" alt="Lecturameter" width="28" height="28">
+            Lecturameter
+        </a>
+        <ul class="nav-pills">
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">الميزات <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../../../en/features/reading-timer/">مؤقّت القراءة</a></li>
+                    <li><a href="../../../en/features/reading-tracker/">متتبّع القراءة</a></li>
+                    <li><a href="../../../en/features/reading-statistics/">إحصاءات القراءة</a></li>
+                    <li><a href="../../../en/features/goodreads-alternative/">بديل Goodreads</a></li>
+                    <li><a href="../../../en/features/book-catalog/">فهرس الكتب</a></li>
+                    <li class="nav-dd-all"><a href="../../#features">كل الميزات</a></li>
+                </ul>
+            </li>
+            <li><a href="../../#themes">السمات</a></li>
+            <li><a href="../../pro/">Pro</a></li>
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">العالم <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../../universe/">بوابة الكون</a></li>
+                    <li><a href="../../">Lecturameter</a></li>
+                    <li><a href="../../lecturameter-1999/">Lecturameter 1999</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">الموارد <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../" aria-current="page">المدوّنة</a></li>
+                    <li><a href="../../news/">الأخبار</a></li>
+                    <li><a href="../../roadmap/">خارطة الطريق</a></li>
+                    <li><a href="../../faq/">FAQ</a></li>
+                    <li><a href="../../platforms/">المنصات</a></li>
+                    <li><a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener">مجتمع Discord</a></li>
+                    <li class="nav-dd-label" role="presentation">قانوني</li>
+                    <li class="nav-dd-sub"><a href="../../privacy/">سياسة الخصوصية</a></li>
+                    <li class="nav-dd-sub"><a href="../../terms/">شروط الخدمة</a></li>
+                    <li class="nav-dd-sub"><a href="../../../cookies/">سياسة ملفات تعريف الارتباط</a></li>
+                    <li class="nav-dd-all"><a href="../../../contact.html">التواصل</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-theme-btn" aria-label="تبديل السمة">&#x263E;</button>
+            <div class="lang-picker">
+                <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="اللغة">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+                    <span class="long">العربية</span><span class="short">AR</span> <span aria-hidden="true">▾</span>
+                </button>
+                <div class="lang-panel" id="lang-panel" hidden>
+                    <input type="search" class="lang-search" placeholder="ابحث عن لغة…" aria-label="ابحث عن لغة…" autocomplete="off">
+                    <div class="lang-grid">
+                        <a href="../../../blog/import-bookmory-to-lecturameter/" lang="en" hreflang="en" data-code="en" data-search="english en">English</a>
+                        <a href="../../../es/blog/importar-bookmory-a-lecturameter/" lang="es" hreflang="es" data-code="es" data-search="español es">Español</a>
+                        <a href="./" lang="ar" hreflang="ar" data-code="ar" data-search="العربية ar" class="current" aria-current="true">العربية</a>
+                        <a href="../../../bg/blog/import-bookmory-to-lecturameter/" lang="bg" hreflang="bg" data-code="bg" data-search="български bg">Български</a>
+                        <a href="../../../ca/blog/import-bookmory-to-lecturameter/" lang="ca" hreflang="ca" data-code="ca" data-search="català ca">Català</a>
+                        <a href="../../../cs/blog/import-bookmory-to-lecturameter/" lang="cs" hreflang="cs" data-code="cs" data-search="čeština cs">Čeština</a>
+                        <a href="../../../da/blog/import-bookmory-to-lecturameter/" lang="da" hreflang="da" data-code="da" data-search="dansk da">Dansk</a>
+                        <a href="../../../de/blog/import-bookmory-to-lecturameter/" lang="de" hreflang="de" data-code="de" data-search="deutsch de">Deutsch</a>
+                        <a href="../../../el/blog/import-bookmory-to-lecturameter/" lang="el" hreflang="el" data-code="el" data-search="ελληνικά el">Ελληνικά</a>
+                        <a href="../../../et/blog/import-bookmory-to-lecturameter/" lang="et" hreflang="et" data-code="et" data-search="eesti et">Eesti</a>
+                        <a href="../../../fa/blog/import-bookmory-to-lecturameter/" lang="fa" hreflang="fa" data-code="fa" data-search="فارسی fa">فارسی</a>
+                        <a href="../../../fi/blog/import-bookmory-to-lecturameter/" lang="fi" hreflang="fi" data-code="fi" data-search="suomi fi">Suomi</a>
+                        <a href="../../../fr/blog/import-bookmory-to-lecturameter/" lang="fr" hreflang="fr" data-code="fr" data-search="français fr">Français</a>
+                        <a href="../../../he/blog/import-bookmory-to-lecturameter/" lang="he" hreflang="he" data-code="he" data-search="עברית he">עברית</a>
+                        <a href="../../../hr/blog/import-bookmory-to-lecturameter/" lang="hr" hreflang="hr" data-code="hr" data-search="hrvatski hr">Hrvatski</a>
+                        <a href="../../../hu/blog/import-bookmory-to-lecturameter/" lang="hu" hreflang="hu" data-code="hu" data-search="magyar hu">Magyar</a>
+                        <a href="../../../id/blog/import-bookmory-to-lecturameter/" lang="id" hreflang="id" data-code="id" data-search="bahasa indonesia id">Bahasa Indonesia</a>
+                        <a href="../../../is/blog/import-bookmory-to-lecturameter/" lang="is" hreflang="is" data-code="is" data-search="íslenska is">Íslenska</a>
+                        <a href="../../../it/blog/import-bookmory-to-lecturameter/" lang="it" hreflang="it" data-code="it" data-search="italiano it">Italiano</a>
+                        <a href="../../../ja/blog/import-bookmory-to-lecturameter/" lang="ja" hreflang="ja" data-code="ja" data-search="日本語 ja">日本語</a>
+                        <a href="../../../ko/blog/import-bookmory-to-lecturameter/" lang="ko" hreflang="ko" data-code="ko" data-search="한국어 ko">한국어</a>
+                        <a href="../../../lt/blog/import-bookmory-to-lecturameter/" lang="lt" hreflang="lt" data-code="lt" data-search="lietuvių lt">Lietuvių</a>
+                        <a href="../../../lv/blog/import-bookmory-to-lecturameter/" lang="lv" hreflang="lv" data-code="lv" data-search="latviešu lv">Latviešu</a>
+                        <a href="../../../nl/blog/import-bookmory-to-lecturameter/" lang="nl" hreflang="nl" data-code="nl" data-search="nederlands nl">Nederlands</a>
+                        <a href="../../../no/blog/import-bookmory-to-lecturameter/" lang="no" hreflang="no" data-code="no" data-search="norsk no">Norsk</a>
+                        <a href="../../../pl/blog/import-bookmory-to-lecturameter/" lang="pl" hreflang="pl" data-code="pl" data-search="polski pl">Polski</a>
+                        <a href="../../../pt/blog/import-bookmory-to-lecturameter/" lang="pt" hreflang="pt-PT" data-code="pt" data-search="português (portugal) pt">Português (Portugal)</a>
+                        <a href="../../../pt-br/blog/import-bookmory-to-lecturameter/" lang="pt-br" hreflang="pt-BR" data-code="pt-br" data-search="português (brasil) pt-br">Português (Brasil)</a>
+                        <a href="../../../ro/blog/import-bookmory-to-lecturameter/" lang="ro" hreflang="ro" data-code="ro" data-search="română ro">Română</a>
+                        <a href="../../../ru/blog/import-bookmory-to-lecturameter/" lang="ru" hreflang="ru" data-code="ru" data-search="русский ru">Русский</a>
+                        <a href="../../../sk/blog/import-bookmory-to-lecturameter/" lang="sk" hreflang="sk" data-code="sk" data-search="slovenčina sk">Slovenčina</a>
+                        <a href="../../../sl/blog/import-bookmory-to-lecturameter/" lang="sl" hreflang="sl" data-code="sl" data-search="slovenščina sl">Slovenščina</a>
+                        <a href="../../../sv/blog/import-bookmory-to-lecturameter/" lang="sv" hreflang="sv" data-code="sv" data-search="svenska sv">Svenska</a>
+                        <a href="../../../sw/blog/import-bookmory-to-lecturameter/" lang="sw" hreflang="sw" data-code="sw" data-search="kiswahili sw">Kiswahili</a>
+                        <a href="../../../tr/blog/import-bookmory-to-lecturameter/" lang="tr" hreflang="tr" data-code="tr" data-search="türkçe tr">Türkçe</a>
+                        <a href="../../../uk/blog/import-bookmory-to-lecturameter/" lang="uk" hreflang="uk" data-code="uk" data-search="українська uk">Українська</a>
+                        <a href="../../../ur/blog/import-bookmory-to-lecturameter/" lang="ur" hreflang="ur" data-code="ur" data-search="اردو ur">اردو</a>
+                        <a href="../../../vi/blog/import-bookmory-to-lecturameter/" lang="vi" hreflang="vi" data-code="vi" data-search="tiếng việt vi">Tiếng Việt</a>
+                        <a href="../../../zh-cn/blog/import-bookmory-to-lecturameter/" lang="zh-cn" hreflang="zh-CN" data-code="zh-cn" data-search="简体中文 zh-cn">简体中文</a>
+                        <a href="../../../zh-tw/blog/import-bookmory-to-lecturameter/" lang="zh-tw" hreflang="zh-TW" data-code="zh-tw" data-search="繁體中文 zh-tw">繁體中文</a>
+                        <a href="../../../zu/blog/import-bookmory-to-lecturameter/" lang="zu" hreflang="zu" data-code="zu" data-search="isizulu zu">isiZulu</a>
+                    </div>
+                </div>
+            </div>
+            <a data-track="nav-play" href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" class="nav-cta desktop-only" aria-label="احصل عليه من Google Play">
+                <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm.91-.52l2.79-1.61c.52-.3.52-1.06 0-1.36l-2.79-1.61-2.47 2.29 2.47 2.29zM6.05 2.66l10.76 6.22-2.27 2.27L6.05 2.66z"/></svg>
+                تنزيل
+            </a>
+            <a data-track="nav-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="nav-cta desktop-only" aria-label="نزّله من App Store">
+                <svg viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+                تنزيل
+            </a>
+        </div>
+        <button class="nav-hamburger" aria-label="القائمة" aria-expanded="false">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+    </div>
+</nav>
+
+<main class="subpage-body page-blog">
+<section class="band band-hero">
+    <div class="container">
+        <div class="hero" style="grid-template-columns:1fr;">
+            <div class="hero-copy" style="max-width:820px;margin:0 auto;text-align:center;">
+                <p class="hero-eyebrow reveal-up in-view"><a href="../" style="color:inherit;text-decoration:none;">المدوّنة</a> &middot; 2026-11-29</p>
+                <h1 class="reveal-up in-view d1">كيف تستورد مكتبتك من Bookmory إلى Lecturameter</h1>
+                <p class="hero-tagline reveal-up in-view d2" style="margin-left:auto;margin-right:auto;">انقل مكتبتك من Bookmory بمساعدة المساعد، خطوة بخطوة.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<p>إذا كنت تتابع قراءتك في Bookmory وتريد نقلها إلى Lecturameter، فيمكنك ذلك عبر النسخة الاحتياطية من Bookmory (ملف .bookmory) أو عبر ملف Excel (.xlsx). يضم Lecturameter قارئًا مخصصًا لـ Bookmory يدعم الصيغتين.</p>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion">ما تحتاج إليه</h2></div>
+<ul>
+<li>هاتفك وعليه Lecturameter، وBookmory على الهاتف إذا كنت ستصدّر من التطبيق.</li>
+<li>ملف التصدير: النسخة الاحتياطية .bookmory أو ملف Excel مُصدَّر.</li>
+</ul>
+<p>لا تحتاج إلى حساب في Lecturameter. يبقى الملف على هاتفك.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="1-bookmory">الخطوة 1: التصدير من Bookmory</h2></div>
+<ol class="gx-steps">
+<li class="gx-step">
+<p>افتح Bookmory على هاتفك.</p>
+</li>
+<li class="gx-step">
+<p>اذهب إلى «الإعدادات ← النسخ الاحتياطي ← تصدير (.bookmory)».</p>
+</li>
+<li class="gx-step">
+<p>شارك الملف أو احفظه على هذا الجهاز.</p>
+</li>
+<li class="gx-step">
+<p>عد إلى Lecturameter واختر ذلك الملف (أو ملف Excel مُصدَّر).</p>
+</li>
+</ol>
+<aside class="gx-callout gx-callout-info" role="note"><span class="gx-callout-icon" aria-hidden="true">&#x2139;</span><div class="gx-callout-body"><p>إذا كنت تفضّل استخدام ملف Excel، فالمساعد يقبله أيضًا: في خطوة اختيار الملف ستجد الخيار «لدي ملف Excel (.xlsx)».</p></div></aside>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="2-lecturameter">الخطوة 2: الاستيراد إلى Lecturameter</h2></div>
+<p>افتح المساعد من شاشة الترحيب عندما يسألك Pagi عما تريد فعله (اختر «أتيت من تطبيق آخر»)، أو لاحقًا من الإعدادات ← «البيانات والنسخ» ← «النسخ الاحتياطي» ← مجموعة «جلب كتب من تطبيق آخر» ← «جلب كتب من تطبيق آخر» ← «فتح المساعد».</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/copias_traer.webp" alt="«جلب كتب من تطبيق آخر» في النسخ الاحتياطي" loading="lazy" decoding="async"><figcaption>«جلب كتب من تطبيق آخر» في النسخ الاحتياطي</figcaption></figure></div>
+<p>يعرض الشريط العلوي تقدّمك: «الخطوة N من 4». اختر بطاقة Bookmory (ملف XLSX). في تلك الشاشة يظهر الزر «لدي ملف Excel (.xlsx)»: اضغط عليه واختر ملفك.</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/asistente_bookmory.webp" alt="الخطوة 2: كيف تصدّر من Bookmory" loading="lazy" decoding="async"><figcaption>الخطوة 2: كيف تصدّر من Bookmory</figcaption></figure></div>
+<p>أثناء قراءة الملف تظهر الرسالة: «أتعرّف على كتبك. أسرع من قراءة فصل»، مع عدّادات للكتب التي عُثر عليها وتلك التي تم التعرّف عليها وتلك التي يُبحث عن أغلفتها والتي تحتاج إلى مراجعة.</p>
+<p>بعد ذلك تظهر شاشة «هذا ما سأجلبه»، وفيها الشارات «جديد» و«موجودة في مكتبتك» و«المراجعة». إذا كانت بعض الكتب بلا تاريخ بدء، فسترى «N كتب بلا تاريخ بدء» مع «الحل دفعة واحدة ‹» (الخيارات «اليوم» أو «قبل شهر» أو «نفس تاريخ الانتهاء»). وعندما تكون راضيًا عن النتيجة، اضغط «استيراد N كتب». «الـ N التي كانت لديك أصلًا لن تُمَسّ.»</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/asistente_revisar.webp" alt="الخطوة 3: «هذا ما سأجلبه»" loading="lazy" decoding="async"><figcaption>الخطوة 3: «هذا ما سأجلبه»</figcaption></figure></div>
+<p>عند الضغط على «استيراد N كتب» ينتقل التطبيق مباشرة تقريبًا إلى «جاهز!»، مع رسالة من نوع «كتبك الـ N من Bookmory أصبحت في Lecturameter.» وزر «عرض مكتبتي». ويظهر أيضًا إشعار «اكتمل الاستيراد».</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-2">ما الذي ينتقل وما الذي لا ينتقل</h2></div>
+<p>ما ينتقل: الكتب والأرفف والحالات والتقييمات والتواريخ، والمراجعات والملاحظات الشخصية إذا كانت موجودة في الملف.</p>
+<p>البيانات غير الموجودة في ملف التصدير لا يمكن نقلها. في التطبيقات الاجتماعية قد يشمل ذلك الأصدقاء والتعليقات والإعجابات والمجموعات والمتابعات؛ ورغم أن Bookmory لا يتضمن ميزات اجتماعية في صفحته، فالمبدأ نفسه: ما ليس في الملف لا يمكن جلبه. جلسات القراءة في Bookmory (الوقت والصفحات في كل جلسة) لا تُستورد: تنتقل كتبك مع صفحاتها وحالتها وتاريخي البدء والانتهاء وإعادات القراءة بتواريخها والتقييم.</p>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-3">بعد الاستيراد</h2></div>
+<p>ينتهي الاستيراد عند «جاهز!». وإذا بقي شيء لإكماله، مثل تواريخ البدء أو الأغلفة المعلّقة، يشير إليه التطبيق ضمن «بانتظار المراجعة» ويمكنك إكماله على مهلك من مكتبتك. وقد تستمر الأغلفة في التحميل في الخلفية.</p>
+<p>إذا كانت هناك أغلفة أو تواريخ أو مراجعات ناقصة، فسيتم استيراد كتبك على أي حال. وسأخبرك بما بقي معلّقًا.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-4">المشكلات الشائعة</h2></div>
+<ul>
+<li><strong>لا أعرف أي زر أضغط.</strong> في شاشة Bookmory، الزر هو «لدي ملف Excel (.xlsx)».</li>
+<li><strong>الأغلفة ناقصة بعد الاستيراد مباشرة.</strong> إنها تستمر في التنزيل في الخلفية؛ ولهذا يطلب منك التطبيق ألا تغلقه بعد.</li>
+<li><strong>المساعد لا يتعرّف على الملف.</strong> إذا حدث ذلك، راسلني على lecturameter.app@gmail.com.</li>
+</ul>
+</div>
+</section>
+
+<section class="band blog-related">
+<div class="container">
+<div class="section-head" style="text-align:center;"><h2>تابع القراءة</h2></div>
+<div class="gx-cards">
+<a class="gx-card" href="../export-goodreads-library/"><h3>كيف تنقل مكتبتك من Goodreads (وStoryGraph وBookmory وFable…) إلى Lecturameter</h3><p>يستورد Lecturameter المكتبات من Goodreads وStoryGraph وBookmory وFable/ShelfBridge وتطبيقات قراءة أخرى. إليك كيف يعمل كل تصدير وما الذي ينتقل.</p></a>
+<a class="gx-card" href="../import-goodreads-to-lecturameter/"><h3>كيف تستورد مكتبة Goodreads إلى Lecturameter</h3><p>صدّر مكتبتك من Goodreads كملف CSV من الموقع الإلكتروني، ثم أحضرها إلى Lecturameter بمساعدة المعالج خطوة بخطوة. ما الذي ينتقل وما الذي لا ينتقل.</p></a>
+<a class="gx-card" href="../import-storygraph-to-lecturameter/"><h3>كيف تستورد مكتبتك من StoryGraph إلى Lecturameter</h3><p>صدّر مكتبتك من StoryGraph بصيغة CSV واستوردها إلى Lecturameter. القارئ المستخدم عام (ملف CSV بنمط Goodreads): إليك ما يمكنك توقعه وما عليك التحقق منه.</p></a>
+<a class="gx-card" href="../../guides/import-library/"><h3>انقل مكتبتك من تطبيق آخر</h3><p>معالج الاستيراد، مع روابط إلى دليل كل تطبيق مصدر.</p></a>
+</div>
+</div>
+</section>
+
+<section class="band band-alt">
+    <div class="container" style="text-align:center;">
+        <p style="margin-top:1.5rem;font-size:0.95em;opacity:0.85;">
+            مجاني للأبد &middot; بلا إعلانات &middot; بلا حساب &middot; قياس عن بُعد اختياري باسم مستعار
+        </p>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-cta">
+            <h3>ابدأ تتبّع قراءتك بجد.</h3>
+            <a data-track="cta-play" href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" class="btn">احصل عليه من Google Play</a>
+            <a data-track="cta-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">نزّله من App Store</a>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>المنتج</h4>
+                <a href="../../#features">الميزات</a>
+                <a href="../../../en/features/reading-timer/">مؤقّت القراءة</a>
+                <a href="../../../en/features/reading-tracker/">متتبّع القراءة</a>
+                <a href="../../../en/features/reading-statistics/">إحصاءات القراءة</a>
+                <a href="../../../en/features/goodreads-alternative/">بديل Goodreads</a>
+                <a href="../../../en/features/book-catalog/">فهرس الكتب</a>
+                <a href="../../#themes">السمات</a>
+                <a href="../../#events">الفعاليات</a>
+                <a href="../../pro/">الأسعار</a>
+                <a href="../../../precios-regionales.html">الأسعار حسب المنطقة</a>
+            </div>
+            <div class="footer-col">
+                <h4>العالم</h4>
+                <a href="../../universe/">بوابة الكون</a>
+                <a href="../../">Lecturameter</a>
+                <a href="../../lecturameter-1999/">Lecturameter 1999</a>
+            </div>
+            <div class="footer-col">
+                <h4>الموارد</h4>
+                <a href="../">المدوّنة</a>
+                <a href="../../guides/">الأدلة</a>
+                <a href="../../news/">الأخبار</a>
+                <a href="../../roadmap/">خارطة الطريق</a>
+                <a href="../../faq/">FAQ</a>
+                <a href="../../platforms/">المنصات</a>
+                <a href="../../press/">الصحافة</a>
+                <a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener">مجتمع Discord</a>
+            </div>
+            <div class="footer-col">
+                <h4>القانونية والتواصل</h4>
+                <a href="../../privacy/">سياسة الخصوصية</a>
+                <a href="../../terms/">شروط الخدمة</a>
+                <a href="../../../cookies/">سياسة ملفات تعريف الارتباط</a>
+                <a href="#" data-lm-cookie-prefs>تفضيلات ملفات تعريف الارتباط</a>
+                <a href="../../../contact.html">التواصل</a>
+                <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a>
+                <div class="donate-row">
+                    <a href="https://ko-fi.com/lecturameter" target="_blank" rel="noopener" class="donate-btn kofi" aria-label="Ko-fi">
+                        <img src="../../../kofi_logo.svg?v=1" alt="Ko-fi" width="738" height="202" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://paypal.me/Lecturameter" target="_blank" rel="noopener" class="donate-btn paypal" aria-label="PayPal">
+                        <img src="../../../paypal_logo.svg?v=1" alt="PayPal" width="124" height="33" loading="lazy" decoding="async">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>التواصل الاجتماعي</h4>
+                <div class="footer-social">
+                    <a href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" aria-label="Google Play">
+                        <svg viewBox="0 0 24 24"><path d="M1 2.571C1 1.804 1.459 1.2 2.144.988L12.233 12 2.144 23.012C1.46 22.8 1 22.196 1 21.429V2.571z" fill="#4285F4"/><path d="M2.144 23.012L14.396 12l3.167 3.096L5.07 22.47a2.325 2.325 0 01-2.926.542z" fill="#EA4335"/><path d="M22.14 10.693l-4.578 2.636L14.396 12l3.166-3.096 4.578 2.636c.86.495.86 1.658 0 2.153z" fill="#FBBC04"/><path d="M2.144.988A2.325 2.325 0 015.07 1.53l12.492 7.374L14.396 12 2.144.988z" fill="#34A853"/></svg>
+                    </a>
+                    <a href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" aria-label="App Store">
+                        <svg viewBox="0 0 24 24" fill="var(--text)"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+                    </a>
+                    <a href="https://x.com/LecturameterAPP" target="_blank" rel="noopener" aria-label="X / Twitter">
+                        <svg viewBox="0 0 24 24" fill="var(--text)"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                    </a>
+                    <a href="https://www.reddit.com/user/LM_Reader_Dev/" target="_blank" rel="noopener" aria-label="Reddit">
+                        <svg viewBox="0 0 24 24"><path fill="#FF4500" d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/lecturameter.app/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="5%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#ig)"/><path fill="#fff" d="M12 3.8c2.67 0 2.987.01 4.04.058 2.71.124 3.98 1.407 4.102 4.102.048 1.053.058 1.37.058 4.04 0 2.672-.01 2.988-.058 4.042-.124 2.692-1.39 3.977-4.102 4.1-1.053.05-1.37.06-4.04.06-2.67 0-2.987-.01-4.04-.06-2.717-.123-3.977-1.412-4.102-4.1-.048-1.054-.058-1.37-.058-4.041 0-2.67.01-2.986.058-4.04.127-2.694 1.39-3.978 4.102-4.102 1.053-.047 1.37-.058 4.04-.058zM12 2c-2.716 0-3.056.012-4.123.06-3.6.164-5.613 2.174-5.777 5.777C2.012 8.944 2 9.284 2 12s.012 3.057.06 4.123c.164 3.6 2.174 5.614 5.777 5.777 1.067.049 1.407.06 4.123.06s3.057-.011 4.123-.06c3.6-.163 5.615-2.174 5.777-5.777.049-1.066.06-1.407.06-4.123s-.011-3.056-.06-4.122c-.163-3.604-2.174-5.614-5.777-5.778C15.056 2.012 14.716 2 12 2zm0 4.865a5.135 5.135 0 1 0 0 10.27 5.135 5.135 0 0 0 0-10.27zm0 8.468a3.333 3.333 0 1 1 0-6.666 3.333 3.333 0 0 1 0 6.666zm5.338-9.87a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+                    </a>
+                    <a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener" aria-label="Lecturameter على Discord">
+                        <svg viewBox="0 0 24 24" fill="#5865F2"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.07.07 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                    </a>
+                    <a href="https://linktr.ee/lecturameter" target="_blank" rel="noopener" aria-label="Linktree">
+                        <svg viewBox="0 0 24 24" fill="#43E660"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.741 5.769-2.325-2.325 4.229-4.108H2.226V8.121h5.909l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.472zm-3.472 10.306h3.472V24h-3.472z"/></svg>
+                    </a>
+                    <a class="footer-badge" href="https://upstartradar.com/p/lecturameter-reading-diary?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12L18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+                        <span>UpstartRadar</span>
+                    </a>
+                    <a class="footer-badge" href="https://startupbar.co" target="_blank" rel="noopener">StartupBar</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-signature">صُنع بين الكتب في ليالٍ طويلة كثيرة.</p>
+        <p class="footer-note">من المطوّر نفسه: <strong>Drakehold</strong>، أرشيفك الشخصي الذي ينظّم نفسه بنفسه. <a href="https://drakehold.pages.dev/?utm_source=lecturameter" target="_blank" rel="noopener">انضم إلى قائمة الانتظار ←</a></p>
+        <p class="footer-note">لا يتوفر Lecturameter رسميًا إلا على Google Play وApp Store. لا تربط Lecturameter ولا أيًّا من تطبيقاتي الأخرى أي صلة بمواقع الأطراف الثالثة التي ترفع التطبيقات أو ملفات APK.</p>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Lecturameter &middot; مشروع مستقل</span>
+        </div>
+    </div>
+</footer>
+
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi يصفّق لك!", "تألّق يا نجمي الصغير!", "صه، أنا أقرأ.", "Pagi يراقب…"], "pagi_angry": ["آخ! هذا يؤلم!", "كفى نقرًا!", "غرر، اتركني وشأني.", "لم يعد الأمر مضحكًا."], "consent_title": "ملفات تعريف الارتباط والتخزين", "consent_body": "نستخدم أداة (widget) من جهة خارجية (StartupBar) تخزّن بيانات في متصفحك وتحسب مرات الظهور. لا تُحمَّل إلا إذا وافقت، وعندها قد تستلم عنوان IP الخاص بك ووكيل المستخدم (user agent) في متصفحك وعنوان الصفحة والمُحيل (referrer). يتم حفظ المظهر واللغة والإشعار الذي أغلقته دون أن نسألك، لأنك أنت من اخترتها.", "consent_accept": "أوافق", "consent_reject": "أرفض", "consent_policy": "سياسة ملفات تعريف الارتباط", "consent_prefs": "تفضيلات ملفات تعريف الارتباط"}</script>
+<script src="../../../main.js?v=8.2" defer></script>
+<script src="../../../hit.js?v=8.0" defer></script>
+</body>
+</html>

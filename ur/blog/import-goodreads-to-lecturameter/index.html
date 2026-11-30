@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں &middot; Lecturameter بلاگ</title>
+    <meta name="description" content="ویب سائٹ سے اپنی Goodreads لائبریری کو CSV کی شکل میں برآمد کریں اور مرحلہ وار وزرڈ کے ذریعے Lecturameter میں لے آئیں۔ کیا کچھ منتقل ہوتا ہے اور کیا نہیں۔">
+    <meta property="og:title" content="اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں">
+    <meta property="og:description" content="ویب سائٹ سے اپنی Goodreads لائبریری کو CSV کی شکل میں برآمد کریں اور مرحلہ وار وزرڈ کے ذریعے Lecturameter میں لے آئیں۔ کیا کچھ منتقل ہوتا ہے اور کیا نہیں۔">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://lecturameterapp.github.io/ur/blog/import-goodreads-to-lecturameter/">
+    <meta property="og:image" content="https://lecturameterapp.github.io/social_card.jpg?v=260807">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں">
+    <meta property="og:locale" content="ur_PK">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="ar_AR">
+    <meta property="og:locale:alternate" content="bg_BG">
+    <meta property="og:locale:alternate" content="ca_ES">
+    <meta property="og:locale:alternate" content="cs_CZ">
+    <meta property="og:locale:alternate" content="da_DK">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="el_GR">
+    <meta property="og:locale:alternate" content="et_EE">
+    <meta property="og:locale:alternate" content="fa_IR">
+    <meta property="og:locale:alternate" content="fi_FI">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="he_IL">
+    <meta property="og:locale:alternate" content="hr_HR">
+    <meta property="og:locale:alternate" content="hu_HU">
+    <meta property="og:locale:alternate" content="id_ID">
+    <meta property="og:locale:alternate" content="is_IS">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="lt_LT">
+    <meta property="og:locale:alternate" content="lv_LV">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta property="og:locale:alternate" content="nb_NO">
+    <meta property="og:locale:alternate" content="pl_PL">
+    <meta property="og:locale:alternate" content="pt_PT">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="ro_RO">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="sk_SK">
+    <meta property="og:locale:alternate" content="sl_SI">
+    <meta property="og:locale:alternate" content="sv_SE">
+    <meta property="og:locale:alternate" content="sw_KE">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="vi_VN">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="zu_ZA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں">
+    <meta name="twitter:description" content="ویب سائٹ سے اپنی Goodreads لائبریری کو CSV کی شکل میں برآمد کریں اور مرحلہ وار وزرڈ کے ذریعے Lecturameter میں لے آئیں۔ کیا کچھ منتقل ہوتا ہے اور کیا نہیں۔">
+    <meta name="twitter:image" content="https://lecturameterapp.github.io/social_card.jpg?v=260807">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#121212">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../favicon-16x16.png">
+    <link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+    <link rel="manifest" href="../../../site.webmanifest">
+    <link rel="shortcut icon" href="../../../favicon.ico">
+
+    <link rel="canonical" href="https://lecturameterapp.github.io/ur/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="en" href="https://lecturameterapp.github.io/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="es" href="https://lecturameterapp.github.io/es/blog/importar-goodreads-a-lecturameter/">
+    <link rel="alternate" hreflang="ar" href="https://lecturameterapp.github.io/ar/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="bg" href="https://lecturameterapp.github.io/bg/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ca" href="https://lecturameterapp.github.io/ca/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="cs" href="https://lecturameterapp.github.io/cs/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="da" href="https://lecturameterapp.github.io/da/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="de" href="https://lecturameterapp.github.io/de/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="el" href="https://lecturameterapp.github.io/el/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="et" href="https://lecturameterapp.github.io/et/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="fa" href="https://lecturameterapp.github.io/fa/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="fi" href="https://lecturameterapp.github.io/fi/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="fr" href="https://lecturameterapp.github.io/fr/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="he" href="https://lecturameterapp.github.io/he/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="hr" href="https://lecturameterapp.github.io/hr/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="hu" href="https://lecturameterapp.github.io/hu/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="id" href="https://lecturameterapp.github.io/id/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="is" href="https://lecturameterapp.github.io/is/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="it" href="https://lecturameterapp.github.io/it/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ja" href="https://lecturameterapp.github.io/ja/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ko" href="https://lecturameterapp.github.io/ko/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="lt" href="https://lecturameterapp.github.io/lt/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="lv" href="https://lecturameterapp.github.io/lv/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="nl" href="https://lecturameterapp.github.io/nl/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="no" href="https://lecturameterapp.github.io/no/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="pl" href="https://lecturameterapp.github.io/pl/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="pt-PT" href="https://lecturameterapp.github.io/pt/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="pt-BR" href="https://lecturameterapp.github.io/pt-br/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ro" href="https://lecturameterapp.github.io/ro/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ru" href="https://lecturameterapp.github.io/ru/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="sk" href="https://lecturameterapp.github.io/sk/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="sl" href="https://lecturameterapp.github.io/sl/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="sv" href="https://lecturameterapp.github.io/sv/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="sw" href="https://lecturameterapp.github.io/sw/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="tr" href="https://lecturameterapp.github.io/tr/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="uk" href="https://lecturameterapp.github.io/uk/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="ur" href="https://lecturameterapp.github.io/ur/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="vi" href="https://lecturameterapp.github.io/vi/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="zh-CN" href="https://lecturameterapp.github.io/zh-cn/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-goodreads-to-lecturameter/">
+    <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-goodreads-to-lecturameter/">
+    <link rel="stylesheet" href="../../../styles.css?v=8.6">
+    <link rel="stylesheet" href="../../../guides.css?v=1">
+    <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
+    </script>
+    <script src="/consent.js" defer></script>
+    <style>
+        .only-light,.only-dark{display:none;}
+        :root[data-theme="light"] .only-light{display:block;}
+        :root[data-theme="dark"] .only-dark{display:block;}
+        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
+        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں",
+  "description": "ویب سائٹ سے اپنی Goodreads لائبریری کو CSV کی شکل میں برآمد کریں اور مرحلہ وار وزرڈ کے ذریعے Lecturameter میں لے آئیں۔ کیا کچھ منتقل ہوتا ہے اور کیا نہیں۔",
+  "inLanguage": "ur",
+  "datePublished": "2026-11-29",
+  "author": {
+    "@type": "Organization",
+    "name": "Lecturameter"
+  },
+  "image": "https://lecturameterapp.github.io/social_card.jpg?v=260807",
+  "mainEntityOfPage": "https://lecturameterapp.github.io/ur/blog/import-goodreads-to-lecturameter/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Lecturameter",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://lecturameterapp.github.io/ic_launcher_pro.png"
+    }
+  }
+}
+    </script>
+</head>
+<body>
+
+<!-- PROMO BAR -->
+<div id="promo-bar" class="promo-bar">
+    <span class="promo-pill">مفت</span>
+    <span>Lecturameter ہمیشہ کے لیے مفت ہے &#xB7; کوئی اشتہار نہیں</span>
+    <button class="promo-close" aria-label="بند کریں" onclick="dismissPromo()">&#xD7;</button>
+</div>
+
+<nav class="nav-bar">
+    <div class="nav-inner">
+        <a href="../../" class="nav-brand">
+            <img src="../../../ic_launcher_round.png" alt="Lecturameter" width="28" height="28">
+            Lecturameter
+        </a>
+        <ul class="nav-pills">
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">خصوصیات <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../../../en/features/reading-timer/">مطالعے کی اسٹاپ واچ</a></li>
+                    <li><a href="../../../en/features/reading-tracker/">مطالعے کا ٹریکر</a></li>
+                    <li><a href="../../../en/features/reading-statistics/">مطالعے کے اعداد و شمار</a></li>
+                    <li><a href="../../../en/features/goodreads-alternative/">Goodreads کا متبادل</a></li>
+                    <li><a href="../../../en/features/book-catalog/">کتابوں کا کیٹلاگ</a></li>
+                    <li class="nav-dd-all"><a href="../../#features">تمام خصوصیات</a></li>
+                </ul>
+            </li>
+            <li><a href="../../#themes">تھیمز</a></li>
+            <li><a href="../../pro/">Pro</a></li>
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">کائنات <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../../universe/">کائنات پورٹل</a></li>
+                    <li><a href="../../">Lecturameter</a></li>
+                    <li><a href="../../lecturameter-1999/">Lecturameter 1999</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false">وسائل <span class="caret" aria-hidden="true">&#x25BE;</span></button>
+                <ul class="nav-dropdown">
+                    <li><a href="../" aria-current="page">بلاگ</a></li>
+                    <li><a href="../../news/">خبریں</a></li>
+                    <li><a href="../../roadmap/">روڈ میپ</a></li>
+                    <li><a href="../../faq/">FAQ</a></li>
+                    <li><a href="../../platforms/">پلیٹ فارمز</a></li>
+                    <li><a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener">Discord کمیونٹی</a></li>
+                    <li class="nav-dd-label" role="presentation">قانونی</li>
+                    <li class="nav-dd-sub"><a href="../../privacy/">رازداری کی پالیسی</a></li>
+                    <li class="nav-dd-sub"><a href="../../terms/">شرائطِ استعمال</a></li>
+                    <li class="nav-dd-sub"><a href="../../../cookies/">کوکی پالیسی</a></li>
+                    <li class="nav-dd-all"><a href="../../../contact.html">رابطہ</a></li>
+                </ul>
+            </li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-theme-btn" aria-label="تھیم بدلیں">&#x263E;</button>
+            <div class="lang-picker">
+                <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="زبان">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+                    <span class="long">اردو</span><span class="short">UR</span> <span aria-hidden="true">▾</span>
+                </button>
+                <div class="lang-panel" id="lang-panel" hidden>
+                    <input type="search" class="lang-search" placeholder="زبان تلاش کریں…" aria-label="زبان تلاش کریں…" autocomplete="off">
+                    <div class="lang-grid">
+                        <a href="../../../blog/import-goodreads-to-lecturameter/" lang="en" hreflang="en" data-code="en" data-search="english en">English</a>
+                        <a href="../../../es/blog/importar-goodreads-a-lecturameter/" lang="es" hreflang="es" data-code="es" data-search="español es">Español</a>
+                        <a href="../../../ar/blog/import-goodreads-to-lecturameter/" lang="ar" hreflang="ar" data-code="ar" data-search="العربية ar">العربية</a>
+                        <a href="../../../bg/blog/import-goodreads-to-lecturameter/" lang="bg" hreflang="bg" data-code="bg" data-search="български bg">Български</a>
+                        <a href="../../../ca/blog/import-goodreads-to-lecturameter/" lang="ca" hreflang="ca" data-code="ca" data-search="català ca">Català</a>
+                        <a href="../../../cs/blog/import-goodreads-to-lecturameter/" lang="cs" hreflang="cs" data-code="cs" data-search="čeština cs">Čeština</a>
+                        <a href="../../../da/blog/import-goodreads-to-lecturameter/" lang="da" hreflang="da" data-code="da" data-search="dansk da">Dansk</a>
+                        <a href="../../../de/blog/import-goodreads-to-lecturameter/" lang="de" hreflang="de" data-code="de" data-search="deutsch de">Deutsch</a>
+                        <a href="../../../el/blog/import-goodreads-to-lecturameter/" lang="el" hreflang="el" data-code="el" data-search="ελληνικά el">Ελληνικά</a>
+                        <a href="../../../et/blog/import-goodreads-to-lecturameter/" lang="et" hreflang="et" data-code="et" data-search="eesti et">Eesti</a>
+                        <a href="../../../fa/blog/import-goodreads-to-lecturameter/" lang="fa" hreflang="fa" data-code="fa" data-search="فارسی fa">فارسی</a>
+                        <a href="../../../fi/blog/import-goodreads-to-lecturameter/" lang="fi" hreflang="fi" data-code="fi" data-search="suomi fi">Suomi</a>
+                        <a href="../../../fr/blog/import-goodreads-to-lecturameter/" lang="fr" hreflang="fr" data-code="fr" data-search="français fr">Français</a>
+                        <a href="../../../he/blog/import-goodreads-to-lecturameter/" lang="he" hreflang="he" data-code="he" data-search="עברית he">עברית</a>
+                        <a href="../../../hr/blog/import-goodreads-to-lecturameter/" lang="hr" hreflang="hr" data-code="hr" data-search="hrvatski hr">Hrvatski</a>
+                        <a href="../../../hu/blog/import-goodreads-to-lecturameter/" lang="hu" hreflang="hu" data-code="hu" data-search="magyar hu">Magyar</a>
+                        <a href="../../../id/blog/import-goodreads-to-lecturameter/" lang="id" hreflang="id" data-code="id" data-search="bahasa indonesia id">Bahasa Indonesia</a>
+                        <a href="../../../is/blog/import-goodreads-to-lecturameter/" lang="is" hreflang="is" data-code="is" data-search="íslenska is">Íslenska</a>
+                        <a href="../../../it/blog/import-goodreads-to-lecturameter/" lang="it" hreflang="it" data-code="it" data-search="italiano it">Italiano</a>
+                        <a href="../../../ja/blog/import-goodreads-to-lecturameter/" lang="ja" hreflang="ja" data-code="ja" data-search="日本語 ja">日本語</a>
+                        <a href="../../../ko/blog/import-goodreads-to-lecturameter/" lang="ko" hreflang="ko" data-code="ko" data-search="한국어 ko">한국어</a>
+                        <a href="../../../lt/blog/import-goodreads-to-lecturameter/" lang="lt" hreflang="lt" data-code="lt" data-search="lietuvių lt">Lietuvių</a>
+                        <a href="../../../lv/blog/import-goodreads-to-lecturameter/" lang="lv" hreflang="lv" data-code="lv" data-search="latviešu lv">Latviešu</a>
+                        <a href="../../../nl/blog/import-goodreads-to-lecturameter/" lang="nl" hreflang="nl" data-code="nl" data-search="nederlands nl">Nederlands</a>
+                        <a href="../../../no/blog/import-goodreads-to-lecturameter/" lang="no" hreflang="no" data-code="no" data-search="norsk no">Norsk</a>
+                        <a href="../../../pl/blog/import-goodreads-to-lecturameter/" lang="pl" hreflang="pl" data-code="pl" data-search="polski pl">Polski</a>
+                        <a href="../../../pt/blog/import-goodreads-to-lecturameter/" lang="pt" hreflang="pt-PT" data-code="pt" data-search="português (portugal) pt">Português (Portugal)</a>
+                        <a href="../../../pt-br/blog/import-goodreads-to-lecturameter/" lang="pt-br" hreflang="pt-BR" data-code="pt-br" data-search="português (brasil) pt-br">Português (Brasil)</a>
+                        <a href="../../../ro/blog/import-goodreads-to-lecturameter/" lang="ro" hreflang="ro" data-code="ro" data-search="română ro">Română</a>
+                        <a href="../../../ru/blog/import-goodreads-to-lecturameter/" lang="ru" hreflang="ru" data-code="ru" data-search="русский ru">Русский</a>
+                        <a href="../../../sk/blog/import-goodreads-to-lecturameter/" lang="sk" hreflang="sk" data-code="sk" data-search="slovenčina sk">Slovenčina</a>
+                        <a href="../../../sl/blog/import-goodreads-to-lecturameter/" lang="sl" hreflang="sl" data-code="sl" data-search="slovenščina sl">Slovenščina</a>
+                        <a href="../../../sv/blog/import-goodreads-to-lecturameter/" lang="sv" hreflang="sv" data-code="sv" data-search="svenska sv">Svenska</a>
+                        <a href="../../../sw/blog/import-goodreads-to-lecturameter/" lang="sw" hreflang="sw" data-code="sw" data-search="kiswahili sw">Kiswahili</a>
+                        <a href="../../../tr/blog/import-goodreads-to-lecturameter/" lang="tr" hreflang="tr" data-code="tr" data-search="türkçe tr">Türkçe</a>
+                        <a href="../../../uk/blog/import-goodreads-to-lecturameter/" lang="uk" hreflang="uk" data-code="uk" data-search="українська uk">Українська</a>
+                        <a href="./" lang="ur" hreflang="ur" data-code="ur" data-search="اردو ur" class="current" aria-current="true">اردو</a>
+                        <a href="../../../vi/blog/import-goodreads-to-lecturameter/" lang="vi" hreflang="vi" data-code="vi" data-search="tiếng việt vi">Tiếng Việt</a>
+                        <a href="../../../zh-cn/blog/import-goodreads-to-lecturameter/" lang="zh-cn" hreflang="zh-CN" data-code="zh-cn" data-search="简体中文 zh-cn">简体中文</a>
+                        <a href="../../../zh-tw/blog/import-goodreads-to-lecturameter/" lang="zh-tw" hreflang="zh-TW" data-code="zh-tw" data-search="繁體中文 zh-tw">繁體中文</a>
+                        <a href="../../../zu/blog/import-goodreads-to-lecturameter/" lang="zu" hreflang="zu" data-code="zu" data-search="isizulu zu">isiZulu</a>
+                    </div>
+                </div>
+            </div>
+            <a data-track="nav-play" href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" class="nav-cta desktop-only" aria-label="Google Play سے حاصل کریں">
+                <svg viewBox="0 0 24 24"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.24-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm.91-.52l2.79-1.61c.52-.3.52-1.06 0-1.36l-2.79-1.61-2.47 2.29 2.47 2.29zM6.05 2.66l10.76 6.22-2.27 2.27L6.05 2.66z"/></svg>
+                ڈاؤن لوڈ کریں
+            </a>
+            <a data-track="nav-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="nav-cta desktop-only" aria-label="App Store سے ڈاؤن لوڈ کریں">
+                <svg viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+                ڈاؤن لوڈ کریں
+            </a>
+        </div>
+        <button class="nav-hamburger" aria-label="مینو" aria-expanded="false">
+            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+    </div>
+</nav>
+
+<main class="subpage-body page-blog">
+<section class="band band-hero">
+    <div class="container">
+        <div class="hero" style="grid-template-columns:1fr;">
+            <div class="hero-copy" style="max-width:820px;margin:0 auto;text-align:center;">
+                <p class="hero-eyebrow reveal-up in-view"><a href="../" style="color:inherit;text-decoration:none;">بلاگ</a> &middot; 2026-11-29</p>
+                <h1 class="reveal-up in-view d1">اپنی Goodreads لائبریری کو Lecturameter میں کیسے درآمد کریں</h1>
+                <p class="hero-tagline reveal-up in-view d2" style="margin-left:auto;margin-right:auto;">Goodreads کی ویب سائٹ سے CSV برآمد کریں اور اسسٹنٹ کے ذریعے مرحلہ وار درآمد کریں۔</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<p>اگر آپ اپنا مطالعہ Goodreads پر ریکارڈ کرتے ہیں اور اسے Lecturameter میں منتقل کرنا چاہتے ہیں تو اس کے لیے صرف دو مراحل درکار ہیں: Goodreads کی ویب سائٹ سے CSV برآمد کریں، پھر اسے ایپ کے درآمدی وزرڈ کے حوالے کر دیں۔ Lecturameter میں Goodreads کی فائلوں کے لیے ایک مخصوص ریڈر موجود ہے، اس لیے یہ سب سے براہِ راست راستوں میں سے ایک ہے۔</p>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion">آپ کو کیا چاہیے</h2></div>
+<ul>
+<li>آپ کا فون (Android یا iPhone) جس میں Lecturameter انسٹال ہو۔</li>
+<li>Goodreads کی برآمد شدہ فائل، یعنی CSV۔</li>
+<li>ایک براؤزر، کمپیوٹر پر یا خود فون پر: Goodreads صرف ویب سائٹ سے برآمد کرنے کی سہولت دیتا ہے، اپنی ایپ سے نہیں۔</li>
+</ul>
+<p>آپ کو Lecturameter اکاؤنٹ کی ضرورت نہیں۔ فائل آپ کے فون ہی میں رہتی ہے۔</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="1-goodreads">مرحلہ 1: Goodreads سے برآمد کریں</h2></div>
+<ol class="gx-steps">
+<li class="gx-step">
+<p>اپنے براؤزر میں goodreads.com پر جائیں۔</p>
+</li>
+<li class="gx-step">
+<p>“My Books → Import and export” کھولیں۔</p>
+</li>
+<li class="gx-step">
+<p>“Export Library” دبائیں اور CSV ڈاؤن لوڈ کریں۔</p>
+</li>
+<li class="gx-step">
+<p>Lecturameter میں واپس آئیں اور وہی فائل منتخب کریں۔</p>
+</li>
+</ol>
+<aside class="gx-callout gx-callout-info" role="note"><span class="gx-callout-icon" aria-hidden="true">&#x2139;</span><div class="gx-callout-body"><p>Goodreads برآمد کی سہولت صرف ویب سائٹ سے دیتا ہے، اپنی ایپ سے نہیں۔ اگر آپ فون پر ہیں تو براؤزر میں goodreads.com کھولیں۔</p></div></aside>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="2-lecturameter">مرحلہ 2: Lecturameter میں درآمد کریں</h2></div>
+<p>وزرڈ کھولنے کے دو طریقے ہیں: ویلکم اسکرین پر، جب Pagi پوچھے کہ آپ کیا کرنا چاہتے ہیں (“میں کسی اور ایپ سے آیا ہوں” منتخب کریں)، یا بعد میں ترتیبات ← “ڈیٹا اور بیک اپ” ← “بیک اپس” ← “کسی دوسری ایپ سے کتابیں لائیں” گروپ ← “کسی دوسری ایپ سے کتابیں لائیں” ← “اسسٹنٹ کھولیں” میں۔</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/copias_traer.webp" alt="بیک اپس میں “کسی دوسری ایپ سے کتابیں لائیں”" loading="lazy" decoding="async"><figcaption>بیک اپس میں “کسی دوسری ایپ سے کتابیں لائیں”</figcaption></figure></div>
+<p>اوپر کی پٹی بتاتی ہے کہ آپ کہاں ہیں: “Step N of 4”۔ Goodreads کا کارڈ (CSV برآمد) منتخب کریں اور ڈاؤن لوڈ کی ہوئی فائل چننے کے لیے “CSV فائل منتخب کریں” دبائیں۔</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/asistente_goodreads.webp" alt="مرحلہ 2: Goodreads سے برآمد کیسے کریں" loading="lazy" decoding="async"><figcaption>مرحلہ 2: Goodreads سے برآمد کیسے کریں</figcaption></figure></div>
+<p>فائل پڑھے جانے کے دوران آپ کو “میں آپ کی کتابیں پہچان رہا ہوں۔ ایک باب سے بھی کم وقت لگے گا۔” نظر آئے گا، ساتھ ہی ملنے والی، پہچانی گئی، سرورق کی تلاش میں اور جائزہ طلب کتابوں کے شمار کنندے بھی۔</p>
+<p>اس کے بعد “یہ وہ ہے جو میں لانے والا ہوں” آتا ہے، جس میں تین چپس ہیں: “نیا”، “پہلے سے آپ کی لائبریری میں” اور “جائزہ”۔ اگر کچھ کتابوں کی شروعات کی تاریخ نہ ہو تو ایک نوٹس “N books without start date” کے ساتھ “ایک ساتھ حل کریں” دکھاتا ہے، جہاں آپ “آج”، “ایک مہینہ پہلے” یا “اختتام کے برابر” منتخب کر سکتے ہیں۔ جب آپ مطمئن ہوں تو “Import N books” دبائیں۔ جو کتابیں پہلے سے آپ کے پاس تھیں انہیں چھیڑا نہیں جاتا: “The N you already had won't be touched.”</p>
+<div class="gx-figs"><figure class="gx-fig"><img src="../../../capturas/3.9-guias/en/asistente_revisar.webp" alt="مرحلہ 3: “یہ وہ ہے جو میں لانے والا ہوں”" loading="lazy" decoding="async"><figcaption>مرحلہ 3: “یہ وہ ہے جو میں لانے والا ہوں”</figcaption></figure></div>
+<p>جب آپ “Import N books” پر ٹیپ کرتے ہیں تو ایپ تقریباً سیدھی “تیار!” پر پہنچ جاتی ہے، جس کے ساتھ ایسا پیغام ہوتا ہے جیسے “Your N books from Goodreads are in Lecturameter.” اور “میری لائبریری دیکھیں” کا بٹن۔ ایک “Import finished” نوٹس بھی ظاہر ہوتا ہے۔</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-2">کیا منتقل ہوتا ہے اور کیا نہیں</h2></div>
+<p>منتقل ہوتا ہے: کتابیں، شیلفیں اور حالتیں، درجہ بندیاں، تاریخیں، اور ذاتی تبصرے و نوٹس اگر فائل میں شامل ہوں۔</p>
+<p>منتقل نہیں ہوتا: دوست، تبصرے، لائکس، گروپس اور فالوز۔ یہ Lecturameter کی کوئی حد نہیں: یہ ڈیٹا Goodreads کی برآمد شدہ فائل میں ہوتا ہی نہیں، اس لیے منتقل کرنے کو کچھ نہیں۔</p>
+</div>
+</section>
+
+<section class="band band-alt">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-3">درآمد کے بعد</h2></div>
+<p>درآمد “تیار!” پر ختم ہوتی ہے۔ اگر کچھ مکمل کرنا باقی ہو، جیسے شروعات کی تاریخیں یا زیرِ التوا سرورق، تو ایپ “جائزہ لینا باقی ہے” کے تحت اس کی نشاندہی کرتی ہے اور آپ اپنی لائبریری سے اپنی رفتار سے اسے مکمل کر سکتے ہیں۔ سرورق پس منظر میں لوڈ ہوتے رہ سکتے ہیں۔</p>
+<p>اگر سرورق، تاریخیں یا تبصرے غائب ہوں تو بھی آپ کی کتابیں درآمد ہو جاتی ہیں۔ جو باقی رہ جائے گا میں آپ کو بتا دوں گا۔</p>
+</div>
+</section>
+
+<section class="band">
+<div class="container gx-container">
+<div class="section-head"><h2 id="seccion-4">عام مسائل</h2></div>
+<ul>
+<li><strong>مجھے Goodreads ایپ میں برآمد کا آپشن نہیں مل رہا۔</strong> وہ موجود ہی نہیں: Goodreads صرف ویب سائٹ سے برآمد کرتا ہے۔ اپنے براؤزر میں goodreads.com کھولیں اور “My Books → Import and export” پر جائیں۔</li>
+<li><strong>درآمد کے فوراً بعد سرورق غائب ہیں۔</strong> سرورق پس منظر میں ڈاؤن لوڈ ہوتے رہتے ہیں؛ اسی لیے ایپ “آپ کی لائبریری محفوظ ہو رہی ہے” پر آپ سے اسے ابھی بند نہ کرنے کو کہتی ہے۔</li>
+<li><strong>کچھ کتابیں “جائزہ” میں نظر آتی ہیں۔</strong> یہ وہ کتابیں ہیں جنہیں ایپ اعتماد کے ساتھ پہچان نہیں سکی۔ “Import N books” دبانے سے پہلے انہیں چیک کر لیں۔</li>
+</ul>
+<p>اگر وزرڈ فائل کو نہ پہچانے تو آپ مجھے lecturameter.app@gmail.com پر لکھ سکتے ہیں۔</p>
+</div>
+</section>
+
+<section class="band blog-related">
+<div class="container">
+<div class="section-head" style="text-align:center;"><h2>پڑھتے رہیں</h2></div>
+<div class="gx-cards">
+<a class="gx-card" href="../export-goodreads-library/"><h3>اپنی Goodreads (اور StoryGraph، Bookmory، Fable…) لائبریری کو Lecturameter میں کیسے لائیں</h3><p>Lecturameter Goodreads، StoryGraph، Bookmory، Fable/ShelfBridge اور دیگر مطالعہ ایپس سے لائبریریاں درآمد کرتا ہے۔ یہاں دیکھیں کہ ہر برآمد کیسے کام کرتی ہے اور کیا منتقل ہوتا ہے۔</p></a>
+<a class="gx-card" href="../import-storygraph-to-lecturameter/"><h3>اپنی StoryGraph لائبریری کو Lecturameter میں کیسے درآمد کریں</h3><p>اپنی The StoryGraph لائبریری کو CSV کے طور پر برآمد کریں اور Lecturameter میں لے آئیں۔ ریڈر عمومی ہے (Goodreads طرز کی CSV): جانیے کیا توقع رکھنی ہے اور کیا جانچنا ہے۔</p></a>
+<a class="gx-card" href="../import-bookmory-to-lecturameter/"><h3>اپنی Bookmory لائبریری کو Lecturameter میں کیسے درآمد کریں</h3><p>اپنی Bookmory لائبریری کو .bookmory بیک اپ یا Excel (.xlsx) فائل کے ذریعے Lecturameter میں لائیں۔ مراحل، کیا کچھ منتقل ہوتا ہے، اور عام مسائل۔</p></a>
+<a class="gx-card" href="../../guides/import-library/"><h3>کسی دوسری ایپ سے اپنی لائبریری لائیں</h3><p>درآمد کا اسسٹنٹ، اور ہر ماخذ ایپ کی گائیڈ کے لنکس کے ساتھ۔</p></a>
+</div>
+</div>
+</section>
+
+<section class="band band-alt">
+    <div class="container" style="text-align:center;">
+        <p style="margin-top:1.5rem;font-size:0.95em;opacity:0.85;">
+            ہمیشہ مفت &middot; اشتہارات کے بغیر &middot; اکاؤنٹ کے بغیر &middot; اختیاری فرضی نام والی ٹیلی میٹری
+        </p>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-cta">
+            <h3>اپنے مطالعے کو سچ مچ ٹریک کرنا شروع کریں۔</h3>
+            <a data-track="cta-play" href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" class="btn">Google Play سے حاصل کریں</a>
+            <a data-track="cta-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">App Store سے ڈاؤن لوڈ کریں</a>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>پروڈکٹ</h4>
+                <a href="../../#features">خصوصیات</a>
+                <a href="../../../en/features/reading-timer/">مطالعے کی اسٹاپ واچ</a>
+                <a href="../../../en/features/reading-tracker/">مطالعے کا ٹریکر</a>
+                <a href="../../../en/features/reading-statistics/">مطالعے کے اعداد و شمار</a>
+                <a href="../../../en/features/goodreads-alternative/">Goodreads کا متبادل</a>
+                <a href="../../../en/features/book-catalog/">کتابوں کا کیٹلاگ</a>
+                <a href="../../#themes">تھیمز</a>
+                <a href="../../#events">ایونٹس</a>
+                <a href="../../pro/">قیمتیں</a>
+                <a href="../../../precios-regionales.html">علاقائی قیمتیں</a>
+            </div>
+            <div class="footer-col">
+                <h4>کائنات</h4>
+                <a href="../../universe/">کائنات پورٹل</a>
+                <a href="../../">Lecturameter</a>
+                <a href="../../lecturameter-1999/">Lecturameter 1999</a>
+            </div>
+            <div class="footer-col">
+                <h4>وسائل</h4>
+                <a href="../">بلاگ</a>
+                <a href="../../guides/">گائیڈز</a>
+                <a href="../../news/">خبریں</a>
+                <a href="../../roadmap/">روڈ میپ</a>
+                <a href="../../faq/">FAQ</a>
+                <a href="../../platforms/">پلیٹ فارمز</a>
+                <a href="../../press/">پریس</a>
+                <a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener">Discord کمیونٹی</a>
+            </div>
+            <div class="footer-col">
+                <h4>قانونی اور رابطہ</h4>
+                <a href="../../privacy/">رازداری کی پالیسی</a>
+                <a href="../../terms/">شرائطِ استعمال</a>
+                <a href="../../../cookies/">کوکی پالیسی</a>
+                <a href="#" data-lm-cookie-prefs>کوکی ترجیحات</a>
+                <a href="../../../contact.html">رابطہ</a>
+                <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a>
+                <div class="donate-row">
+                    <a href="https://ko-fi.com/lecturameter" target="_blank" rel="noopener" class="donate-btn kofi" aria-label="Ko-fi">
+                        <img src="../../../kofi_logo.svg?v=1" alt="Ko-fi" width="738" height="202" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://paypal.me/Lecturameter" target="_blank" rel="noopener" class="donate-btn paypal" aria-label="PayPal">
+                        <img src="../../../paypal_logo.svg?v=1" alt="PayPal" width="124" height="33" loading="lazy" decoding="async">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>سوشل</h4>
+                <div class="footer-social">
+                    <a href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb" target="_blank" rel="noopener" aria-label="Google Play">
+                        <svg viewBox="0 0 24 24"><path d="M1 2.571C1 1.804 1.459 1.2 2.144.988L12.233 12 2.144 23.012C1.46 22.8 1 22.196 1 21.429V2.571z" fill="#4285F4"/><path d="M2.144 23.012L14.396 12l3.167 3.096L5.07 22.47a2.325 2.325 0 01-2.926.542z" fill="#EA4335"/><path d="M22.14 10.693l-4.578 2.636L14.396 12l3.166-3.096 4.578 2.636c.86.495.86 1.658 0 2.153z" fill="#FBBC04"/><path d="M2.144.988A2.325 2.325 0 015.07 1.53l12.492 7.374L14.396 12 2.144.988z" fill="#34A853"/></svg>
+                    </a>
+                    <a href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" aria-label="App Store">
+                        <svg viewBox="0 0 24 24" fill="var(--text)"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+                    </a>
+                    <a href="https://x.com/LecturameterAPP" target="_blank" rel="noopener" aria-label="X / Twitter">
+                        <svg viewBox="0 0 24 24" fill="var(--text)"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+                    </a>
+                    <a href="https://www.reddit.com/user/LM_Reader_Dev/" target="_blank" rel="noopener" aria-label="Reddit">
+                        <svg viewBox="0 0 24 24"><path fill="#FF4500" d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/lecturameter.app/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0%" stop-color="#fdf497"/><stop offset="5%" stop-color="#fdf497"/><stop offset="45%" stop-color="#fd5949"/><stop offset="60%" stop-color="#d6249f"/><stop offset="90%" stop-color="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#ig)"/><path fill="#fff" d="M12 3.8c2.67 0 2.987.01 4.04.058 2.71.124 3.98 1.407 4.102 4.102.048 1.053.058 1.37.058 4.04 0 2.672-.01 2.988-.058 4.042-.124 2.692-1.39 3.977-4.102 4.1-1.053.05-1.37.06-4.04.06-2.67 0-2.987-.01-4.04-.06-2.717-.123-3.977-1.412-4.102-4.1-.048-1.054-.058-1.37-.058-4.041 0-2.67.01-2.986.058-4.04.127-2.694 1.39-3.978 4.102-4.102 1.053-.047 1.37-.058 4.04-.058zM12 2c-2.716 0-3.056.012-4.123.06-3.6.164-5.613 2.174-5.777 5.777C2.012 8.944 2 9.284 2 12s.012 3.057.06 4.123c.164 3.6 2.174 5.614 5.777 5.777 1.067.049 1.407.06 4.123.06s3.057-.011 4.123-.06c3.6-.163 5.615-2.174 5.777-5.777.049-1.066.06-1.407.06-4.123s-.011-3.056-.06-4.122c-.163-3.604-2.174-5.614-5.777-5.778C15.056 2.012 14.716 2 12 2zm0 4.865a5.135 5.135 0 1 0 0 10.27 5.135 5.135 0 0 0 0-10.27zm0 8.468a3.333 3.333 0 1 1 0-6.666 3.333 3.333 0 0 1 0 6.666zm5.338-9.87a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+                    </a>
+                    <a href="https://discord.gg/9GphpJfHQ3" target="_blank" rel="noopener" aria-label="Discord پر Lecturameter">
+                        <svg viewBox="0 0 24 24" fill="#5865F2"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.07.07 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+                    </a>
+                    <a href="https://linktr.ee/lecturameter" target="_blank" rel="noopener" aria-label="Linktree">
+                        <svg viewBox="0 0 24 24" fill="#43E660"><path d="M13.736 5.853l4.005-4.117 2.325 2.38-4.2 4.005h5.908v3.305h-5.937l4.229 4.108-2.325 2.334-5.74-5.769-5.741 5.769-2.325-2.325 4.229-4.108H2.226V8.121h5.909l-4.2-4.004 2.324-2.381 4.005 4.117V0h3.472zm-3.472 10.306h3.472V24h-3.472z"/></svg>
+                    </a>
+                    <a class="footer-badge" href="https://upstartradar.com/p/lecturameter-reading-diary?utm_source=upstartradar&amp;utm_medium=link&amp;utm_campaign=upstartradar" target="_blank" rel="noopener" aria-label="Lecturameter on UpstartRadar" title="Lecturameter on UpstartRadar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12L18.4 5.6"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg>
+                        <span>UpstartRadar</span>
+                    </a>
+                    <a class="footer-badge" href="https://startupbar.co" target="_blank" rel="noopener">StartupBar</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="footer-signature">کتابوں کے بیچ، کئی دیر رات کی راتوں میں بنائی گئی۔</p>
+        <p class="footer-note">اسی تخلیق کار کی طرف سے: <strong>Drakehold</strong>، آپ کا ذاتی آرکائیو جو خود کو خود ترتیب دیتا ہے۔ <a href="https://drakehold.pages.dev/?utm_source=lecturameter" target="_blank" rel="noopener">انتظار کی فہرست میں شامل ہوں ←</a></p>
+        <p class="footer-note">Lecturameter سرکاری طور پر صرف Google Play اور App Store سے ڈاؤن لوڈ کیا جا سکتا ہے۔ نہ Lecturameter اور نہ ہی میری کوئی دوسری ایپ ان تیسرے فریق کی ویب سائٹس سے کوئی تعلق رکھتی ہے جو ایپس یا APK اپ لوڈ کرتی ہیں۔</p>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Lecturameter &middot; آزاد پروجیکٹ</span>
+        </div>
+    </div>
+</footer>
+
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi آپ کے لیے تالیاں بجاتا ہے!", "چمکو، ننھے ستارے!", "ششش، میں پڑھ رہا ہوں۔", "Pagi دیکھ رہا ہے…"], "pagi_angry": ["آؤچ! درد ہوا!", "بس کرو، اتنے کلک!", "گرر، مجھے اکیلا چھوڑ دو۔", "اب مزاحیہ نہیں رہا۔"], "consent_title": "کوکیز اور اسٹوریج", "consent_body": "ہم ایک تھرڈ پارٹی وجیٹ (StartupBar) استعمال کرتے ہیں جو آپ کے براؤزر میں ڈیٹا محفوظ کرتا ہے اور امپریشنز گنتا ہے۔ یہ صرف اسی صورت میں لوڈ ہوتا ہے جب آپ قبول کریں، اور پھر یہ آپ کا IP ایڈریس، آپ کے براؤزر کا user agent، صفحے کا ایڈریس اور referrer وصول کر سکتا ہے۔ آپ کی تھیم، زبان اور بند کیا گیا نوٹس بغیر پوچھے محفوظ ہو جاتے ہیں، کیونکہ آپ نے خود انہیں منتخب کیا ہے۔", "consent_accept": "قبول کریں", "consent_reject": "مسترد کریں", "consent_policy": "کوکی پالیسی", "consent_prefs": "کوکی ترجیحات"}</script>
+<script src="../../../main.js?v=8.2" defer></script>
+<script src="../../../hit.js?v=8.0" defer></script>
+</body>
+</html>
