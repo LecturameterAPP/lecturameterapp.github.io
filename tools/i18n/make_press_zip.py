@@ -6,8 +6,8 @@ Uso:
 
 Contenido (solo libreria estandar):
   screenshots/es, screenshots/en   capturas/3.9/<es|en>/*.jpg|png|webp
-  icons/                           ic_launcher_round.png, ic_launcher_pro.png, apple-touch-icon.png
-  pagi/                            pagi/*.svg
+  icons/                           press/kit/icons/*.png (icono clasico + 6 Pro, 512 px, fondo transparente)
+  pagi/                            press/kit/pagi/*.png (Pagi normal y celebrando en los 8 temas, fondo transparente)
   FACT_SHEET.txt                   ficha en EN + ES, generada de i18n/press/{en,es}.json (press.facts)
 El zip es reproducible (fechas y orden fijos): si no cambia el contenido, no cambia el fichero.
 Despues ejecuta build_guides.py para que la pagina muestre el tamano actual.
@@ -22,7 +22,7 @@ import zipfile
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(ROOT, 'press', 'lecturameter-press-kit.zip')
 SHOT_EXT = ('.jpg', '.jpeg', '.png', '.webp')
-ICONS = ('ic_launcher_round.png', 'ic_launcher_pro.png', 'apple-touch-icon.png')
+KIT = os.path.join(ROOT, 'press', 'kit')
 STAMP = (2026, 11, 29, 0, 0, 0)
 MAX_MB = 25
 
@@ -59,12 +59,11 @@ def entries():
         for name in sorted(os.listdir(d)):
             if name.lower().endswith(SHOT_EXT):
                 add_file('screenshots/%s/%s' % (code, name), os.path.join(d, name))
-    for name in ICONS:
-        add_file('icons/' + name, os.path.join(ROOT, name))
-    d = os.path.join(ROOT, 'pagi')
-    for name in sorted(os.listdir(d)):
-        if name.lower().endswith('.svg'):
-            add_file('pagi/' + name, os.path.join(d, name))
+    for sub in ('icons', 'pagi'):
+        d = os.path.join(KIT, sub)
+        for name in sorted(os.listdir(d)):
+            if name.lower().endswith('.png'):
+                add_file('%s/%s' % (sub, name), os.path.join(d, name))
     out.append(('FACT_SHEET.txt', fact_sheet().encode('utf-8')))
     return sorted(out, key=lambda e: e[0])
 
