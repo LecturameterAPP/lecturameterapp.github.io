@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lecturameter</title>
+<link rel="canonical" href="https://lecturameterapp.github.io/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<style>
+  :root { --bg:#faf7f2; --fg:#2b2620; --mut:#6b6258; --acc:#b5651d; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1a17; --fg:#f1ece4; --mut:#a89f93; --acc:#e09a52; } }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; background:var(--bg); color:var(--fg);
+         font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-align:center; padding:16px; box-sizing:border-box; }
+  img { width:96px; height:96px; border-radius:22px; }
+  a { display:block; margin:12px auto; padding:12px 18px; max-width:260px; border-radius:12px; background:var(--acc); color:#fff; text-decoration:none; font-weight:600; }
+  a.sec { background:transparent; color:var(--acc); border:1px solid var(--acc); }
+  p { color:var(--mut); }
+</style>
+</head>
+<body>
+<main>
+  <img src="/ic_launcher_round.png" alt="">
+  <h1>Lecturameter</h1>
+  <p id="msg">…</p>
+  <a id="play" data-track="play" href="https://play.google.com/store/apps/details?id=com.lecturameter.public&amp;referrer=utm_source%3Dapp%26utm_medium%3Dshare%26utm_campaign%3Devergreen_share">Google Play</a>
+  <a id="ios" data-track="appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711?ct=evergreen_share">App Store</a>
+  <a class="sec" id="web" href="/">lecturameterapp.github.io</a>
+</main>
+<!--
+  /get/ (2-12-2026, carril C): destino del botón «Compartir Lecturameter» de la app (Ajustes > Acerca de).
+  La app comparte https://lecturameterapp.github.io/get/?utm_source=app&utm_medium=share&utm_campaign=evergreen_share&utm_content=android|ios
+  - hit.js cuenta la visita con su UTM (Intel > Landing > Canales/Campañas) y propaga el UTM al referrer de los enlaces de Play.
+  - Android -> Play (con referrer = UTM, lo lee el Install Referrer de la app); iPhone/iPad -> App Store (ct = campaña);
+    escritorio u otros -> se queda aquí con los dos botones y el enlace a la portada.
+-->
+<script src="/hit.js?v=8.0"></script>
+<script>
+(function () {
+  'use strict';
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var es = /^es\b/i.test(navigator.language || '');
+  var msg = document.getElementById('msg');
+  msg.textContent = (isAndroid || isIOS)
+    ? (es ? 'Abriendo la tienda…' : 'Opening the store…')
+    : (es ? 'Descárgala gratis en tu móvil:' : 'Get it free on your phone:');
+  var webA = document.getElementById('web');
+  try { webA.setAttribute('href', '/' + location.search); } catch (e) {}
+  if (!isAndroid && !isIOS) return;
+  var target = document.getElementById(isAndroid ? 'play' : 'ios');
+  // hit.js reescribe el href de Play en DOMContentLoaded con el UTM de la página: se lee el href en el momento del salto.
+  // La espera deja salir la visita a Intel antes de abandonar la página.
+  setTimeout(function () { location.replace(target.href); }, 700);
+})();
+</script>
+</body>
+</html>
