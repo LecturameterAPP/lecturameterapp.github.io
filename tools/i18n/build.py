@@ -739,7 +739,7 @@ CRLF = '\r\n'
 LF = '\n'
 
 
-NAV_RE = re.compile(r'<nav class="nav-bar">.*?</nav>\n', re.S)
+NAV_RE = re.compile(r'<nav class="nav-bar">.*?</nav>\n(?:<!-- MAC-STRIP -->.*?<!-- /MAC-STRIP -->\n)?', re.S)
 FOOT_RE = re.compile(r'<footer class="site-footer">.*?</footer>\n', re.S)
 OLD_FOOT_RE = re.compile(r'\n[ \t]*<div class="footer">[^\n]*</div>(?=\n)')
 CTRL_RE = re.compile(r'nav-theme-btn[^>]*>[^<]*</button>\s*(.*?)\s*<a (?:data-track="[^"]*" )?href="https://play\.google', re.S)

@@ -12,6 +12,9 @@
  *   href de los enlaces a play.google.com cambiando su parametro "referrer" por encodeURIComponent("utm_source=..&utm_medium=..&utm_campaign=..").
  *   Lo que falte se rellena con lo que el enlace ya traia (hoy utm_source=landing&utm_medium=web) y se conservan utm_content / utm_term del referrer.
  *   Sin UTM en la pagina los enlaces no se tocan. Esto ocurre ANTES de las salidas por No rastrear y por lm_owner porque no envia nada a ningun servidor.
+ * - Franja «¿Te interesaria una version para Mac?» (data-mac-interest, en la cabecera comun): un clic envia {t:"click", target:"mac-interest"}
+ *   UNA sola vez por navegador. El boton pasa a «Gracias» y se recuerda en localStorage "lm_mac_interest" (solo el estado del boton, no se envia ni identifica a nadie).
+ *   Con No rastrear o marca de propietario el boton funciona igual pero no se envia nada.
  * - Clics: target = data-track del enlace (o de un ancestro); si no, se deduce del href:
  *   play / appstore / lm99-play / lm99-appstore / blog / outbound:<host>. Otros enlaces internos no se cuentan.
  */
@@ -27,6 +30,26 @@
         var us = clean(q.get('utm_source')), um = clean(q.get('utm_medium')), uc = clean(q.get('utm_campaign'));
         if (us || um || uc) utm = { s: us, m: um, c: uc };
     } catch (e) {}
+
+    // Franja de interes por una version para Mac (ver cabecera). El envio real lo enchufa mas abajo send(); antes de eso (o con DNT/propietario) no hace nada.
+    var macSend = function () {};
+    function macInit() {
+        try {
+            var b = document.querySelector('[data-mac-interest]');
+            if (!b) return;
+            var mark = function () { b.disabled = true; b.classList.add('done'); };
+            var done = false;
+            try { done = localStorage.getItem('lm_mac_interest') === '1'; } catch (e) {}
+            if (done) { mark(); return; }
+            b.addEventListener('click', function () {
+                if (b.disabled) return;
+                mark();
+                try { localStorage.setItem('lm_mac_interest', '1'); } catch (e) {}
+                macSend();
+            });
+        } catch (e) {}
+    }
+    macInit();
 
     // Propagacion de UTM a Google Play (ver cabecera). Va ANTES de las salidas de abajo: no envia nada a ningun servidor.
     function tagPlayLinks() {
@@ -85,6 +108,8 @@
     }
 
     function lang() { return document.documentElement.getAttribute('lang') || ''; }
+
+    macSend = function () { send({ t: 'click', path: location.pathname, target: 'mac-interest', lang: lang() }); };
 
     var view = { t: 'view', path: location.pathname, lang: lang(), ref: document.referrer || '' };
     if (utm) view.utm = utm;

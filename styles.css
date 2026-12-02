@@ -2167,3 +2167,20 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 @media (prefers-reduced-motion: no-preference) {
     @view-transition { navigation: auto; }
 }
+
+/* Franja «¿Te interesaría una versión para Mac?» (2-12-2026): en el flujo de la página, justo bajo la cabecera fija; discreta, sin cierre. */
+.mac-strip {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px;
+    padding: 7px 16px; font-size: 13px; line-height: 1.4; text-align: center;
+    background: var(--bg-soft); color: var(--text-muted); border-bottom: 1px solid var(--line);
+}
+.mac-strip-btn {
+    font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+    padding: 3px 12px; border-radius: 20px; border: 1px solid var(--accent); background: transparent; color: var(--accent-text);
+}
+.mac-strip-btn:hover { background: var(--accent-soft); }
+.mac-strip-btn .mac-ok { display: none; }
+.mac-strip-btn.done { cursor: default; border-color: var(--line); color: var(--text-muted); background: transparent; }
+.mac-strip-btn.done .mac-ask { display: none; }
+.mac-strip-btn.done .mac-ok { display: inline; }
+@media (max-width: 768px) { .mac-strip-btn { min-height: 36px; padding-inline: 16px; } }
