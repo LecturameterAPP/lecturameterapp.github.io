@@ -284,6 +284,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Saya tertarik</span><span class="mac-ok">Terima kasih!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Terima kasih!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Apakah kamu ingin Lecturameter merekomendasikan buku sesuai seleramu dan bacaan sebelumnya?</span><span class="reco-sub">Kamu bisa menemukan bacaan baru berdasarkan buku yang sudah kamu baca, penilaianmu, dan genre favoritmu.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ya, aku sangat suka.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mungkin tertarik, tergantung cara kerjanya.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Aku tidak akan menggunakannya.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Aku belum yakin.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Apa yang ingin kamu agar diperhitungkan?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Buku-buku dengan nilai tertinggi dariku.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Genre dan penulis favoritku.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seri yang aku ikuti.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Bacaan terbaruku.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinasi dari semuanya.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
 
 <main class="subpage-body">
 <section class="band band-hero">

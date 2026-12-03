@@ -146,6 +146,19 @@ document.addEventListener('DOMContentLoaded', function () {
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask"><span data-en="I'm interested" data-es="Me interesa">I'm interested</span></span><span class="mac-ok"><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text"><span data-en="Would you like Lecturameter to recommend books based on your tastes and past reading?" data-es="¿Te gustaría que Lecturameter te recomendase libros según tus gustos y lecturas anteriores?">Would you like Lecturameter to recommend books based on your tastes and past reading?</span></span><span class="reco-sub"><span data-en="You could discover new reads based on the books you've read, your ratings and your favorite genres." data-es="Podrías descubrir nuevas lecturas basadas en los libros que has leído, tus valoraciones y tus géneros favoritos.">You could discover new reads based on the books you've read, your ratings and your favorite genres.</span></span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes"><span data-en="Yes, I'd love that." data-es="Sí, me encantaría.">Yes, I'd love that.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe"><span data-en="I might be interested, depending on how it works." data-es="Me podría interesar, según cómo funcione.">I might be interested, depending on how it works.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no"><span data-en="I wouldn't use it." data-es="No lo utilizaría.">I wouldn't use it.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure"><span data-en="I'm not sure." data-es="No estoy seguro/a.">I'm not sure.</span></button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text"><span data-en="What would you like it to take into account?" data-es="¿Qué te gustaría que tuviese en cuenta?">What would you like it to take into account?</span></span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated"><span data-en="My highest-rated books." data-es="Mis libros mejor valorados.">My highest-rated books.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites"><span data-en="My favorite genres and authors." data-es="Mis géneros y autores favoritos.">My favorite genres and authors.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series"><span data-en="The series I follow." data-es="Las sagas que sigo.">The series I follow.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent"><span data-en="My recent reads." data-es="Mis lecturas recientes.">My recent reads.</span></button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix"><span data-en="A combination of everything." data-es="Una combinación de todo.">A combination of everything.</span></button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
 
 <div class="subpage-container">
 

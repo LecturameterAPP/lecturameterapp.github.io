@@ -284,6 +284,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jag är intresserad</span><span class="mac-ok">Tack!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Tack!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Skulle du vilja att Lecturameter rekommenderar böcker utifrån din smak och dina tidigare läsningar?</span><span class="reco-sub">Du kan upptäcka nya böcker baserat på böckerna du har läst, dina betyg och dina favoritgenrer.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, det skulle jag älska.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Jag kan vara intresserad, beroende på hur det fungerar.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Jag skulle inte använda det.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Jag är inte säker.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Vad vill du att den ska ta hänsyn till?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mina högst betygsatta böcker.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mina favoritgenrer och favoritförfattare.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serierna jag följer.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mina senaste läsningar.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">En kombination av allt.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
 
 <main class="subpage-body">
 <section class="band band-hero">

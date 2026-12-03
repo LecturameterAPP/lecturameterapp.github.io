@@ -80,3 +80,16 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">{{@t:common.mac.button}}</span><span class="mac-ok">{{@t:common.mac.thanks}}</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>{{@t:common.mac.thanks}}</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">{{@t:common.reco.q1}}</span><span class="reco-sub">{{@t:common.reco.support}}</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">{{@t:common.reco.a1}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">{{@t:common.reco.a2}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">{{@t:common.reco.a3}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">{{@t:common.reco.a4}}</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">{{@t:common.reco.q2}}</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">{{@t:common.reco.b1}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">{{@t:common.reco.b2}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">{{@t:common.reco.b3}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">{{@t:common.reco.b4}}</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">{{@t:common.reco.b5}}</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->

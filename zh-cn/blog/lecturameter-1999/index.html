@@ -300,6 +300,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我感兴趣</span><span class="mac-ok">谢谢!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>谢谢!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">你希望 Lecturameter 根据你的口味和过往阅读为你推荐书籍吗？</span><span class="reco-sub">你可以根据读过的书、你的评分和喜爱的类型发现新的读物。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">是的，我很期待。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">视其运作方式，我可能会感兴趣。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">我不会使用。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">我不确定。</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">你希望它考虑哪些因素？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">我评分最高的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">我喜爱的类型和作者。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">我追的系列。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">我最近读的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">综合以上所有。</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
 
 <main class="subpage-body page-blog">
 <section class="band band-hero">

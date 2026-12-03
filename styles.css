@@ -2184,3 +2184,15 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 .mac-strip-btn.done .mac-ask { display: none; }
 .mac-strip-btn.done .mac-ok { display: inline; }
 @media (max-width: 768px) { .mac-strip-btn { min-height: 36px; padding-inline: 16px; } }
+
+/* Franja «recomendaciones personalizadas» (3-12-2026): misma piel que la de Mac, justo debajo; dos preguntas de respuesta unica. */
+.reco-strip { flex-direction: column; gap: 6px; padding-block: 9px; }
+.reco-block { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 14px; }
+.reco-block[hidden], .reco-thanks[hidden] { display: none; }
+.reco-text { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.reco-text .mac-strip-text { font-weight: 600; color: var(--text); }
+.reco-sub { font-size: 12px; }
+.reco-opts { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; }
+.reco-opt { text-align: center; }
+.reco-thanks { font-size: 12px; font-weight: 600; color: var(--accent-text); }
+@media (max-width: 768px) { .reco-opt { min-height: 36px; } }

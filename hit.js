@@ -15,6 +15,10 @@
  * - Franja «¿Te interesaria una version para Mac?» (data-mac-interest, en la cabecera comun): un clic envia {t:"click", target:"mac-interest"}
  *   UNA sola vez por navegador. El boton pasa a «Gracias» y se recuerda en localStorage "lm_mac_interest" (solo el estado del boton, no se envia ni identifica a nadie).
  *   Con No rastrear o marca de propietario el boton funciona igual pero no se envia nada.
+ * - Franja de recomendaciones personalizadas (id reco-strip, bajo la de Mac): dos preguntas de respuesta unica. Cada respuesta envia UN clic
+ *   {t:"click", target:"reco-q1-<yes|maybe|no|unsure>"} y, si se contesta la segunda (opcional), {target:"reco-q2-<rated|favorites|series|recent|mix>"}.
+ *   Mismo envio que la de Mac (solo path e idioma, sin UTM ni datos personales). Se recuerda en localStorage "lm_reco_q1" / "lm_reco_q2" (solo
+ *   para no volver a preguntar; no se envia). Con No rastrear o marca de propietario funciona igual pero no se envia nada.
  * - Clics: target = data-track del enlace (o de un ancestro); si no, se deduce del href:
  *   play / appstore / lm99-play / lm99-appstore / blog / outbound:<host>. Otros enlaces internos no se cuentan.
  */
@@ -50,6 +54,32 @@
         } catch (e) {}
     }
     macInit();
+
+    // Franja de recomendaciones (ver cabecera). Pregunta 1 -> pregunta 2 opcional -> gracias. Quien ya contesto la 1 no la vuelve a ver.
+    var recoSend = function () {};
+    function recoInit() {
+        try {
+            var root = document.getElementById('reco-strip');
+            if (!root) return;
+            var s1 = root.querySelector('[data-reco-step="1"]'), s2 = root.querySelector('[data-reco-step="2"]'), th = root.querySelector('.reco-thanks');
+            var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+            var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
+            if (get('lm_reco_q1')) { root.hidden = true; return; }
+            var answer = function (step, key, next) {
+                return function (ev) {
+                    var b = ev.target.closest ? ev.target.closest('[data-reco-a]') : null;
+                    if (!b || b.disabled) return;
+                    var a = b.getAttribute('data-reco-a');
+                    set(key, a);
+                    recoSend('reco-q' + step + '-' + a);
+                    next();
+                };
+            };
+            s1.addEventListener('click', answer(1, 'lm_reco_q1', function () { s1.hidden = true; th.hidden = false; s2.hidden = false; }));
+            s2.addEventListener('click', answer(2, 'lm_reco_q2', function () { s2.hidden = true; }));
+        } catch (e) {}
+    }
+    recoInit();
 
     // Propagacion de UTM a Google Play (ver cabecera). Va ANTES de las salidas de abajo: no envia nada a ningun servidor.
     function tagPlayLinks() {
@@ -110,6 +140,7 @@
     function lang() { return document.documentElement.getAttribute('lang') || ''; }
 
     macSend = function () { send({ t: 'click', path: location.pathname, target: 'mac-interest', lang: lang() }); };
+    recoSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
 
     var view = { t: 'view', path: location.pathname, lang: lang(), ref: document.referrer || '' };
     if (utm) view.utm = utm;
