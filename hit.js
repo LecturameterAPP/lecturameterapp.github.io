@@ -19,6 +19,11 @@
  *   {t:"click", target:"reco-q1-<yes|maybe|no|unsure>"} y, si se contesta la segunda (opcional), {target:"reco-q2-<rated|favorites|series|recent|mix>"}.
  *   Mismo envio que la de Mac (solo path e idioma, sin UTM ni datos personales). Se recuerda en localStorage "lm_reco_q1" / "lm_reco_q2" (solo
  *   para no volver a preguntar; no se envia). Con No rastrear o marca de propietario funciona igual pero no se envia nada.
+ * - Franja de copias en mas sitios (id backup-strip, bajo la de recomendaciones): botones de seleccion MULTIPLE (webdav, nas, dropbox, onedrive, nextcloud,
+ *   mega, other). Marcar uno envia UN clic {t:"click", target:"backup-dest-<id>"} por navegador y opcion (solo path e idioma, sin UTM ni datos personales).
+ *   El boton queda marcado y se recuerda en localStorage "lm_backup_dest" (lista de ids, solo el estado de los botones; no se envia). Desmarcar no envia
+ *   nada ni borra el clic: para no reenviar al volver a marcar se guarda tambien "lm_backup_dest_sent" (ids ya enviados; tampoco se envia).
+ *   Tras marcar al menos uno sale un «Gracias» discreto sin ocultar los botones. Con No rastrear o marca de propietario funciona igual pero no se envia nada.
  * - Clics: target = data-track del enlace (o de un ancestro); si no, se deduce del href:
  *   play / appstore / lm99-play / lm99-appstore / blog / outbound:<host>. Otros enlaces internos no se cuentan.
  */
@@ -81,6 +86,39 @@
     }
     recoInit();
 
+    // Franja de copias en mas sitios (ver cabecera). Seleccion multiple: marcar envia una vez por opcion; desmarcar no envia nada.
+    var backupSend = function () {};
+    function backupInit() {
+        try {
+            var root = document.getElementById('backup-strip');
+            if (!root) return;
+            var th = root.querySelector('.reco-thanks');
+            var read = function (k) { try { var v = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(v) ? v.filter(function (x) { return typeof x === 'string'; }) : []; } catch (e) { return []; } };
+            var write = function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+            var on = read('lm_backup_dest'), sent = read('lm_backup_dest_sent');
+            var sync = function () {
+                var btns = root.querySelectorAll('[data-backup-dest]');
+                for (var i = 0; i < btns.length; i++) {
+                    var marked = on.indexOf(btns[i].getAttribute('data-backup-dest')) >= 0;
+                    btns[i].classList.toggle('done', marked);
+                    btns[i].setAttribute('aria-pressed', marked ? 'true' : 'false');
+                }
+                if (th) th.hidden = on.length === 0;
+            };
+            sync();
+            root.addEventListener('click', function (ev) {
+                var b = ev.target.closest ? ev.target.closest('[data-backup-dest]') : null;
+                if (!b) return;
+                var id = b.getAttribute('data-backup-dest');
+                var i = on.indexOf(id);
+                if (i >= 0) { on.splice(i, 1); write('lm_backup_dest', on); sync(); return; }
+                on.push(id); write('lm_backup_dest', on); sync();
+                if (sent.indexOf(id) < 0) { sent.push(id); write('lm_backup_dest_sent', sent); backupSend('backup-dest-' + id); }
+            });
+        } catch (e) {}
+    }
+    backupInit();
+
     // Propagacion de UTM a Google Play (ver cabecera). Va ANTES de las salidas de abajo: no envia nada a ningun servidor.
     function tagPlayLinks() {
         if (!utm) return;
@@ -141,6 +179,7 @@
 
     macSend = function () { send({ t: 'click', path: location.pathname, target: 'mac-interest', lang: lang() }); };
     recoSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
+    backupSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
 
     var view = { t: 'view', path: location.pathname, lang: lang(), ref: document.referrer || '' };
     if (utm) view.utm = utm;
