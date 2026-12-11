@@ -302,12 +302,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Apakah Anda tertarik dengan versi Lecturameter untuk Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Saya tertarik</span><span class="mac-ok">Terima kasih!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Bantu kami memutuskan apa yang hadir berikutnya</span><span class="survey-sub">Pertanyaan singkat dan anonim. Jawab hanya jika Anda mau.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Terima kasih!</span>
@@ -330,6 +328,29 @@
     <span class="reco-thanks" hidden>Terima kasih!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Apakah Anda tertarik dengan versi Lecturameter untuk Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Saya tertarik</span><span class="mac-ok">Terima kasih!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Apakah Anda orang tua, wali, atau guru? Maukah Anda versi anak dari Lecturameter agar anak-anak membaca lebih banyak dan lebih baik?</span><span class="reco-sub">Ini baru ide awal.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ya</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Tidak</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Pendapat Anda (opsional). Jangan sertakan data pribadi." aria-label="Pendapat Anda (opsional). Jangan sertakan data pribadi."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Kirim</button>
+    </form>
+    <span class="reco-sub kids-contact">Jika Anda ingin membahasnya, tulis kepada saya di <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Terima kasih!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-blog">
 <section class="band band-hero">

@@ -344,12 +344,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Zaujímala by vás verzia Lecturameter pre Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mám záujem</span><span class="mac-ok">Ďakujeme!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Pomôžte nám rozhodnúť, čo príde ďalej</span><span class="survey-sub">Krátke anonymné otázky. Odpovedajte, len ak chcete.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Ďakujeme!</span>
@@ -372,6 +370,29 @@
     <span class="reco-thanks" hidden>Ďakujeme!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Zaujímala by vás verzia Lecturameter pre Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mám záujem</span><span class="mac-ok">Ďakujeme!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ste rodič, poručník alebo učiteľ? Chceli by ste detskú verziu Lecturameteru, aby deti čítali viac a lepšie?</span><span class="reco-sub">Ide o prvý nápad.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Áno</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nie</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Váš názor (nepovinné). Neuvádzajte osobné údaje." aria-label="Váš názor (nepovinné). Neuvádzajte osobné údaje."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Odoslať</button>
+    </form>
+    <span class="reco-sub kids-contact">Ak to chcete prebrať, napíšte mi na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">

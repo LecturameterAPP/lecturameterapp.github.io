@@ -142,12 +142,10 @@ document.addEventListener('DOMContentLoaded', function () {
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text"><span data-en="Would you be interested in a Lecturameter version for Mac?" data-es="¿Te interesaría una versión de Lecturameter para Mac?">Would you be interested in a Lecturameter version for Mac?</span></span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask"><span data-en="I'm interested" data-es="Me interesa">I'm interested</span></span><span class="mac-ok"><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title"><span data-en="Help us decide what comes next" data-es="Ayúdanos a decidir qué viene después">Help us decide what comes next</span></span><span class="survey-sub"><span data-en="Short, anonymous questions. Answer only if you want to." data-es="Preguntas breves y anónimas. Responde solo si quieres.">Short, anonymous questions. Answer only if you want to.</span></span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span>
@@ -170,6 +168,29 @@ document.addEventListener('DOMContentLoaded', function () {
     <span class="reco-thanks" hidden><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text"><span data-en="Would you be interested in a Lecturameter version for Mac?" data-es="¿Te interesaría una versión de Lecturameter para Mac?">Would you be interested in a Lecturameter version for Mac?</span></span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask"><span data-en="I'm interested" data-es="Me interesa">I'm interested</span></span><span class="mac-ok"><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text"><span data-en="Are you a parent, guardian or teacher? Would you like a children's version of Lecturameter so kids read more and better?" data-es="¿Eres padre, madre, tutor o profesor? ¿Te gustaría una versión infantil de Lecturameter para que los niños lean más y mejor?">Are you a parent, guardian or teacher? Would you like a children's version of Lecturameter so kids read more and better?</span></span><span class="reco-sub"><span data-en="This is an early idea." data-es="Es una idea temprana.">This is an early idea.</span></span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false"><span data-en="Yes" data-es="Sí">Yes</span></button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Your thoughts (optional). Please don't include personal details." aria-label="Your thoughts (optional). Please don't include personal details." data-aria-en="Your thoughts (optional). Please don't include personal details." data-aria-es="Tu opinión (opcional). No incluyas datos personales."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send"><span data-en="Send" data-es="Enviar">Send</span></button>
+    </form>
+    <span class="reco-sub kids-contact"><span data-en="If you'd like to talk it over, write to me at" data-es="Si quieres hablarlo conmigo, escríbeme a">If you'd like to talk it over, write to me at</span> <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden><span data-en="Thanks!" data-es="¡Gracias!">Thanks!</span></span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <div class="subpage-container">
 

@@ -278,12 +278,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Hefðir þú áhuga á útgáfu af Lecturameter fyrir Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ég hef áhuga</span><span class="mac-ok">Takk!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Hjálpaðu okkur að ákveða hvað kemur næst</span><span class="survey-sub">Stuttar og nafnlausar spurningar. Svaraðu aðeins ef þú vilt.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Takk!</span>
@@ -306,6 +304,29 @@
     <span class="reco-thanks" hidden>Takk!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Hefðir þú áhuga á útgáfu af Lecturameter fyrir Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ég hef áhuga</span><span class="mac-ok">Takk!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ertu foreldri, forráðamaður eða kennari? Myndir þú vilja barnaútgáfu af Lecturameter svo börn lesi meira og betur?</span><span class="reco-sub">Þetta er snemmbúin hugmynd.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Já</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nei</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Álit þitt (valfrjálst). Vinsamlegast ekki gefa upp persónuupplýsingar." aria-label="Álit þitt (valfrjálst). Vinsamlegast ekki gefa upp persónuupplýsingar."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Senda</button>
+    </form>
+    <span class="reco-sub kids-contact">Ef þú vilt ræða þetta, skrifaðu mér á <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-guides">
 <section class="band band-hero">

@@ -344,12 +344,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">你會對 Mac 版 Lecturameter 感興趣嗎?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我有興趣</span><span class="mac-ok">謝謝!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">請幫我們決定接下來要做什麼</span><span class="survey-sub">幾個簡短的匿名問題，想回答再回答。</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>謝謝!</span>
@@ -372,6 +370,29 @@
     <span class="reco-thanks" hidden>謝謝!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">你會對 Mac 版 Lecturameter 感興趣嗎?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我有興趣</span><span class="mac-ok">謝謝!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">您是家長、監護人或老師嗎？您希望有兒童版的 Lecturameter，讓孩子們讀得更多、讀得更好嗎？</span><span class="reco-sub">這只是一個早期的想法。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="您的想法（選填）。請不要填寫個人資訊。" aria-label="您的想法（選填）。請不要填寫個人資訊。"></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">傳送</button>
+    </form>
+    <span class="reco-sub kids-contact">如果您想和我聊聊，請寄信至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>謝謝!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">

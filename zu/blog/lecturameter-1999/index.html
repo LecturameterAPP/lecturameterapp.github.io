@@ -294,12 +294,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Ungathanda yini inguqulo ye-Lecturameter ye-Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ngiyathakazelela</span><span class="mac-ok">Ngiyabonga!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Siza ukunquma ukuthi kuza ini okulandelayo</span><span class="survey-sub">Imibuzo emifushane engaziwa igama. Phendula uma ufuna kuphela.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Ngiyabonga!</span>
@@ -322,6 +320,29 @@
     <span class="reco-thanks" hidden>Ngiyabonga!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Ungathanda yini inguqulo ye-Lecturameter ye-Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ngiyathakazelela</span><span class="mac-ok">Ngiyabonga!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ingabe ungumzali, umnakekeli noma uthisha? Ungathanda yini inguqulo ye-Lecturameter yezingane ukuze zifunde kakhulu futhi kangcono?</span><span class="reco-sub">Lena umbono wokuqala nje.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Yebo</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Cha</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Umbono wakho (akuphoqelekile). Sicela ungafaki imininingwane yomuntu siqu." aria-label="Umbono wakho (akuphoqelekile). Sicela ungafaki imininingwane yomuntu siqu."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Thumela</button>
+    </form>
+    <span class="reco-sub kids-contact">Uma ufuna ukukhuluma ngalokhu, ngibhalele ku- <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Ngiyabonga!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-blog">
 <section class="band band-hero">

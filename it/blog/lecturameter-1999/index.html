@@ -294,12 +294,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Ti interesserebbe una versione di Lecturameter per Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mi interessa</span><span class="mac-ok">Grazie!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Aiutaci a decidere cosa verrà dopo</span><span class="survey-sub">Domande brevi e anonime. Rispondi solo se vuoi.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Grazie!</span>
@@ -322,6 +320,29 @@
     <span class="reco-thanks" hidden>Grazie!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Ti interesserebbe una versione di Lecturameter per Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mi interessa</span><span class="mac-ok">Grazie!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Sei genitore, tutore o insegnante? Ti piacerebbe una versione per bambini di Lecturameter, perché i più piccoli leggano di più e meglio?</span><span class="reco-sub">È solo un'idea iniziale.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Sì</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="La tua opinione (facoltativa). Non inserire dati personali." aria-label="La tua opinione (facoltativa). Non inserire dati personali."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Invia</button>
+    </form>
+    <span class="reco-sub kids-contact">Se vuoi parlarne, scrivimi a <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Grazie!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-blog">
 <section class="band band-hero">

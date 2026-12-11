@@ -292,12 +292,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac için bir Lecturameter sürümüyle ilgilenir miydiniz?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">İlgileniyorum</span><span class="mac-ok">Teşekkürler!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Sıradaki adıma karar vermemize yardım edin</span><span class="survey-sub">Kısa ve anonim sorular. Yalnızca isterseniz yanıtlayın.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Teşekkürler!</span>
@@ -320,6 +318,29 @@
     <span class="reco-thanks" hidden>Teşekkürler!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac için bir Lecturameter sürümüyle ilgilenir miydiniz?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">İlgileniyorum</span><span class="mac-ok">Teşekkürler!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ebeveyn, vasi ya da öğretmen misiniz? Çocukların daha çok ve daha iyi okuması için Lecturameter'ın çocuklara yönelik bir sürümünü ister misiniz?</span><span class="reco-sub">Bu henüz erken bir fikir.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Evet</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Hayır</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Görüşünüz (isteğe bağlı). Lütfen kişisel bilgi yazmayın." aria-label="Görüşünüz (isteğe bağlı). Lütfen kişisel bilgi yazmayın."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Gönder</button>
+    </form>
+    <span class="reco-sub kids-contact">Bunu konuşmak isterseniz bana şu adresten yazın: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-blog">
 <section class="band band-hero">

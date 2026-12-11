@@ -300,12 +300,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Er du interesseret i en version af Lecturameter til Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interesseret</span><span class="mac-ok">Tak!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Hjælp os med at beslutte, hvad der kommer næste gang</span><span class="survey-sub">Korte, anonyme spørgsmål. Svar kun, hvis du har lyst.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Tak!</span>
@@ -328,6 +326,29 @@
     <span class="reco-thanks" hidden>Tak!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Er du interesseret i en version af Lecturameter til Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interesseret</span><span class="mac-ok">Tak!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Er du forælder, værge eller lærer? Kunne du tænke dig en børneversion af Lecturameter, så børn læser mere og bedre?</span><span class="reco-sub">Det er en tidlig idé.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nej</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Din mening (valgfri). Skriv ikke personlige oplysninger." aria-label="Din mening (valgfri). Skriv ikke personlige oplysninger."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Send</button>
+    </form>
+    <span class="reco-sub kids-contact">Hvis du vil tale om det, så skriv til mig på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Tak!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-guide">
 <section class="band band-hero">

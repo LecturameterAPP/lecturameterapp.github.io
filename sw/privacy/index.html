@@ -161,12 +161,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Je, ungependa toleo la Lecturameter kwa Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Nimevutiwa</span><span class="mac-ok">Asante!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Tusaidie kuamua kinachofuata</span><span class="survey-sub">Maswali mafupi bila kutaja jina. Jibu ikiwa unataka tu.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Asante!</span>
@@ -189,6 +187,29 @@
     <span class="reco-thanks" hidden>Asante!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Je, ungependa toleo la Lecturameter kwa Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Nimevutiwa</span><span class="mac-ok">Asante!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Je, wewe ni mzazi, mlezi au mwalimu? Je, ungependa toleo la Lecturameter kwa ajili ya watoto ili watoto wasome zaidi na vizuri zaidi?</span><span class="reco-sub">Hili ni wazo la awali tu.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ndiyo</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Hapana</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Maoni yako (si lazima). Tafadhali usiweke taarifa binafsi." aria-label="Maoni yako (si lazima). Tafadhali usiweke taarifa binafsi."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Tuma</button>
+    </form>
+    <span class="reco-sub kids-contact">Ukipenda kulijadili, niandikie kupitia <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Asante!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <div class="subpage-container">
     <div class="legal-disclaimer" role="note">

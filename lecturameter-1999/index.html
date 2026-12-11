@@ -293,12 +293,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Would you be interested in a Lecturameter version for Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">I'm interested</span><span class="mac-ok">Thanks!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Help us decide what comes next</span><span class="survey-sub">Short, anonymous questions. Answer only if you want to.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>Thanks!</span>
@@ -321,6 +319,29 @@
     <span class="reco-thanks" hidden>Thanks!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Would you be interested in a Lecturameter version for Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">I'm interested</span><span class="mac-ok">Thanks!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Are you a parent, guardian or teacher? Would you like a children's version of Lecturameter so kids read more and better?</span><span class="reco-sub">This is an early idea.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Yes</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Your thoughts (optional). Please don't include personal details." aria-label="Your thoughts (optional). Please don't include personal details."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">Send</button>
+    </form>
+    <span class="reco-sub kids-contact">If you'd like to talk it over, write to me at <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Thanks!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body lm99-page">
 <section class="band band-hero">

@@ -300,12 +300,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">다음에 무엇을 만들지 함께 정해 주세요</span><span class="survey-sub">짧은 익명 질문입니다. 원하실 때만 답해 주세요.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>감사합니다!</span>
@@ -328,6 +326,29 @@
     <span class="reco-thanks" hidden>감사합니다!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="의견(선택). 개인정보는 적지 말아 주세요." aria-label="의견(선택). 개인정보는 적지 말아 주세요."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">보내기</button>
+    </form>
+    <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body page-guide">
 <section class="band band-hero">

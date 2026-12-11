@@ -298,12 +298,10 @@
         </button>
     </div>
 </nav>
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">શું તમને Mac માટે Lecturameter ના સંસ્કરણમાં રસ છે?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">મને રસ છે</span><span class="mac-ok">આભાર!</span></button>
-</div>
-<!-- /MAC-STRIP -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">આગળ શું આવે તે નક્કી કરવામાં અમને મદદ કરો</span><span class="survey-sub">ટૂંકા અને અનામી પ્રશ્નો. ઇચ્છા હોય તો જ જવાબ આપો.</span></summary>
+<div class="survey-body">
 <!-- RECO-STRIP -->
 <div class="mac-strip reco-strip" id="reco-strip">
     <span class="reco-thanks" hidden>આભાર!</span>
@@ -326,6 +324,29 @@
     <span class="reco-thanks" hidden>આભાર!</span>
 </div>
 <!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">શું તમને Mac માટે Lecturameter ના સંસ્કરણમાં રસ છે?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">મને રસ છે</span><span class="mac-ok">આભાર!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">શું તમે માતા-પિતા, વાલી કે શિક્ષક છો? બાળકો વધુ અને સારું વાંચે તે માટે શું તમને Lecturameterનું બાળકો માટેનું સંસ્કરણ ગમશે?</span><span class="reco-sub">આ એક શરૂઆતનો વિચાર છે.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">હા</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">ના</button></span>
+    </div>
+    <form class="kids-form" hidden>
+        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="તમારો અભિપ્રાય (વૈકલ્પિક). કૃપા કરીને અંગત માહિતી લખશો નહીં." aria-label="તમારો અભિપ્રાય (વૈકલ્પિક). કૃપા કરીને અંગત માહિતી લખશો નહીં."></textarea>
+        <button type="submit" class="mac-strip-btn reco-opt kids-send">મોકલો</button>
+    </form>
+    <span class="reco-sub kids-contact">જો તમે આ વિશે વાત કરવા માંગતા હો, તો મને અહીં લખો: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>આભાર!</span>
+</div>
+<!-- /KIDS-STRIP -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <main class="subpage-body">
 <section class="band">
