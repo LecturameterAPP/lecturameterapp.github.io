@@ -27,7 +27,7 @@
  * - Pregunta «version infantil» (id kids-strip, ultima de la seccion de preguntas): Si/No (una respuesta por navegador) envia UN clic
  *   {t:"click", target:"kids-version-<yes|no>"}; despues sale un campo de texto opcional y, al enviarlo, {t:"feedback", q:"kids_version", a:"yes|no",
  *   text, path, lang} (el texto solo lo escribe quien quiere; no se pide ningun dato personal). Se recuerda en localStorage "lm_kids_version" /
- *   "lm_kids_comment" (solo estado; no se envia). La seccion entera (id survey, <details>) recuerda si se plego en "lm_survey_closed". Con No rastrear
+ *   "lm_kids_comment" (solo estado; no se envia). La seccion entera (id survey, <details>) sale plegada en movil y abierta en escritorio; si el usuario la abre/cierra se recuerda en "lm_survey_closed". Con No rastrear
  *   o marca de propietario funciona igual pero no se envia nada.
  * - Clics: target = data-track del enlace (o de un ancestro); si no, se deduce del href:
  *   play / appstore / lm99-play / lm99-appstore / blog / outbound:<host>. Otros enlaces internos no se cuentan.
@@ -129,7 +129,10 @@
         try {
             var d = document.getElementById('survey');
             if (!d) return;
-            try { if (localStorage.getItem('lm_survey_closed') === '1') d.open = false; } catch (e) {}
+            var saved = null;
+            try { saved = localStorage.getItem('lm_survey_closed'); } catch (e) {}
+            // Sin preferencia guardada: plegado en movil (<= 768 px), abierto en escritorio. Si el usuario lo abre/cierra manda lo que recuerde.
+            if (saved === '1' || (saved === null && window.matchMedia && window.matchMedia('(max-width: 768px)').matches)) d.open = false;
             d.addEventListener('toggle', function () { try { localStorage.setItem('lm_survey_closed', d.open ? '0' : '1'); } catch (e) {} });
         } catch (e) {}
     }
