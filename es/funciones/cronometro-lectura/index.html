@@ -35,7 +35,7 @@
     <link rel="alternate" hreflang="es" href="https://lecturameterapp.github.io/es/funciones/cronometro-lectura/">
     <link rel="alternate" hreflang="en" href="https://lecturameterapp.github.io/en/features/reading-timer/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/en/features/reading-timer/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -238,14 +238,20 @@
         <span class="reco-text"><span class="mac-strip-text">¿Eres padre, madre, tutor o profesor? ¿Te gustaría una versión infantil de Lecturameter para que los niños lean más y mejor?</span><span class="reco-sub">Es una idea temprana.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Sí</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Tu opinión (opcional). No incluyas datos personales." aria-label="Tu opinión (opcional). No incluyas datos personales."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Enviar</button>
-    </form>
     <span class="reco-sub kids-contact">Si quieres hablarlo conmigo, escríbeme a <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>¡Gracias!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="¿Algo que decir sobre alguna de estas preguntas?" aria-label="¿Algo que decir sobre alguna de estas preguntas?"></textarea>
+        <span class="reco-sub survey-hint">No incluyas datos personales.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Enviar</button>
+    </form>
+    <span class="reco-thanks" hidden>¡Gracias!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -469,7 +475,7 @@
     </div>
 </footer>
 
-<script src="../../../main.js?v=8.0" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../main.js?v=8.1" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

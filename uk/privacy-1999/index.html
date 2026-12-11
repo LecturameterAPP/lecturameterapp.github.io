@@ -27,7 +27,7 @@
     <link rel="shortcut icon" href="../../favicon.ico">
 
     <link rel="canonical" href="https://lecturameterapp.github.io/uk/privacy-1999/">
-    <link rel="stylesheet" href="../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../styles.css?v=8.8">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -197,14 +197,20 @@
         <span class="reco-text"><span class="mac-strip-text">Ви батько, мати, опікун чи вчитель? Чи хотіли б ви дитячу версію Lecturameter, щоб діти читали більше й краще?</span><span class="reco-sub">Це поки що рання ідея.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Так</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ні</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Ваша думка (необов'язково). Будь ласка, не вказуйте особисті дані." aria-label="Ваша думка (необов'язково). Будь ласка, не вказуйте особисті дані."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Надіслати</button>
-    </form>
     <span class="reco-sub kids-contact">Якщо хочете обговорити, напишіть мені на <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Дякуємо!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Хочете щось сказати щодо цих запитань?" aria-label="Хочете щось сказати щодо цих запитань?"></textarea>
+        <span class="reco-sub survey-hint">Будь ласка, не вказуйте особисті дані.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Надіслати</button>
+    </form>
+    <span class="reco-thanks" hidden>Дякуємо!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -375,6 +381,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi аплодує тобі!", "Сяй, зіронько!", "Тсс, я читаю.", "Pagi спостерігає…"], "pagi_angry": ["Ой! Боляче!", "Годі клікати!", "Гр-р, дай мені спокій.", "Це вже не смішно."], "consent_title": "Cookie та сховище", "consent_body": "Ми використовуємо сторонній віджет (StartupBar), який зберігає дані у вашому браузері та рахує покази. Він завантажується лише якщо ви погодитеся, і тоді може отримувати вашу IP-адресу, user agent вашого браузера, адресу сторінки та referrer. Вашу тему, мову та закрите сповіщення збережено без запитів, бо ви самі їх вибрали.", "consent_accept": "Прийняти", "consent_reject": "Відхилити", "consent_policy": "Політика cookie", "consent_prefs": "Налаштування cookie"}</script>
 <script src="../../main.js?v=8.2" defer></script>
-<script src="../../hit.js?v=8.0" defer></script>
+<script src="../../hit.js?v=8.1" defer></script>
 </body>
 </html>

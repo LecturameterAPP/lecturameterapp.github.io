@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-1999/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-1999/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-1999/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -332,14 +332,20 @@
         <span class="reco-text"><span class="mac-strip-text">您是家長、監護人或老師嗎？您希望有兒童版的 Lecturameter，讓孩子們讀得更多、讀得更好嗎？</span><span class="reco-sub">這只是一個早期的想法。</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="您的想法（選填）。請不要填寫個人資訊。" aria-label="您的想法（選填）。請不要填寫個人資訊。"></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">傳送</button>
-    </form>
     <span class="reco-sub kids-contact">如果您想和我聊聊，請寄信至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>謝謝!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="對這些問題有什麼想說的嗎？" aria-label="對這些問題有什麼想說的嗎？"></textarea>
+        <span class="reco-sub survey-hint">請不要填寫個人資訊。</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">傳送</button>
+    </form>
+    <span class="reco-thanks" hidden>謝謝!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -618,6 +624,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的主題、語言和已關閉的通知會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

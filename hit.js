@@ -25,9 +25,9 @@
  *   nada ni borra el clic: para no reenviar al volver a marcar se guarda tambien "lm_backup_dest_sent" (ids ya enviados; tampoco se envia).
  *   Tras marcar al menos uno sale un «Gracias» discreto sin ocultar los botones. Con No rastrear o marca de propietario funciona igual pero no se envia nada.
  * - Pregunta «version infantil» (id kids-strip, ultima de la seccion de preguntas): Si/No (una respuesta por navegador) envia UN clic
- *   {t:"click", target:"kids-version-<yes|no>"}; despues sale un campo de texto opcional y, al enviarlo, {t:"feedback", q:"kids_version", a:"yes|no",
- *   text, path, lang} (el texto solo lo escribe quien quiere; no se pide ningun dato personal). Se recuerda en localStorage "lm_kids_version" /
- *   "lm_kids_comment" (solo estado; no se envia). La seccion entera (id survey, <details>) sale plegada en movil y abierta en escritorio; si el usuario la abre/cierra se recuerda en "lm_survey_closed". Con No rastrear
+ *   {t:"click", target:"kids-version-<yes|no>"}. Al final de la seccion hay UN comentario general siempre visible (id survey-comment) que envia
+ *   {t:"feedback", q:"general", a:"", text, path, lang} (el texto solo lo escribe quien quiere; no se pide ningun dato personal). Se recuerda en
+ *   localStorage "lm_kids_version" / "lm_survey_comment" (solo estado; no se envia). La seccion entera (id survey, <details>) sale plegada en movil y abierta en escritorio; si el usuario la abre/cierra se recuerda en "lm_survey_closed". Con No rastrear
  *   o marca de propietario funciona igual pero no se envia nada.
  * - Clics: target = data-track del enlace (o de un ancestro); si no, se deduce del href:
  *   play / appstore / lm99-play / lm99-appstore / blog / outbound:<host>. Otros enlaces internos no se cuentan.
@@ -138,13 +138,13 @@
     }
     surveyInit();
 
-    // Pregunta de version infantil (ver cabecera). Si/No una vez -> comentario opcional -> gracias. El envio real lo enchufan kidsSend/kidsComment mas abajo.
-    var kidsSend = function () {}, kidsComment = function () {};
+    // Pregunta de version infantil (ver cabecera). Si/No una vez -> gracias. El envio real lo enchufa kidsSend mas abajo.
+    var kidsSend = function () {}, surveyComment = function () {};
     function kidsInit() {
         try {
             var root = document.getElementById('kids-strip');
             if (!root) return;
-            var btns = root.querySelectorAll('[data-kids-a]'), form = root.querySelector('.kids-form'), th = root.querySelector('.reco-thanks'), ta = root.querySelector('.kids-text');
+            var btns = root.querySelectorAll('[data-kids-a]'), th = root.querySelector('.reco-thanks');
             var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
             var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
             var answer = get('lm_kids_version');
@@ -156,8 +156,6 @@
                     btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
                     btns[i].disabled = !!answer;
                 }
-                var sent = get('lm_kids_comment') === '1';
-                form.hidden = !answer || sent;
                 th.hidden = !answer;
             };
             render();
@@ -169,18 +167,33 @@
                 kidsSend(answer);
                 render();
             });
+        } catch (e) {}
+    }
+    kidsInit();
+
+    // Comentario general de la seccion de preguntas (ver cabecera): siempre visible, un envio por navegador (lm_survey_comment). El envio real lo enchufa surveyComment mas abajo.
+    function surveyCommentInit() {
+        try {
+            var root = document.getElementById('survey-comment');
+            if (!root) return;
+            var form = root.querySelector('.survey-comment-form'), th = root.querySelector('.reco-thanks'), ta = root.querySelector('.survey-text');
+            var sent = false;
+            try { sent = localStorage.getItem('lm_survey_comment') === '1'; } catch (e) {}
+            var render = function () { form.hidden = sent; th.hidden = !sent; };
+            render();
             form.addEventListener('submit', function (ev) {
                 ev.preventDefault();
                 var text = (ta.value || '').trim();
-                if (!answer || !text) return;
-                set('lm_kids_comment', '1');
-                kidsComment(answer, text.slice(0, 1000));
+                if (sent || !text) return;
+                sent = true;
+                try { localStorage.setItem('lm_survey_comment', '1'); } catch (e) {}
+                surveyComment(text.slice(0, 1000));
                 ta.value = '';
                 render();
             });
         } catch (e) {}
     }
-    kidsInit();
+    surveyCommentInit();
 
     // Propagacion de UTM a Google Play (ver cabecera). Va ANTES de las salidas de abajo: no envia nada a ningun servidor.
     function tagPlayLinks() {
@@ -244,7 +257,7 @@
     recoSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     backupSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     kidsSend = function (a) { send({ t: 'click', path: location.pathname, target: 'kids-version-' + a, lang: lang() }); };
-    kidsComment = function (a, text) { send({ t: 'feedback', q: 'kids_version', a: a, text: text, path: location.pathname, lang: lang() }); };
+    surveyComment = function (text) { send({ t: 'feedback', q: 'general', a: '', text: text, path: location.pathname, lang: lang() }); };
 
     var view = { t: 'view', path: location.pathname, lang: lang(), ref: document.referrer || '' };
     if (utm) view.utm = utm;

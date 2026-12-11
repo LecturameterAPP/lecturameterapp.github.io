@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/platforms/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/platforms/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/platforms/">
-    <link rel="stylesheet" href="../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../styles.css?v=8.8">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -321,14 +321,20 @@
         <span class="reco-text"><span class="mac-strip-text">Jste rodič, poručník nebo učitel? Chtěli byste dětskou verzi Lecturameteru, aby děti četly víc a lépe?</span><span class="reco-sub">Jde o první nápad.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ano</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Váš názor (nepovinné). Neuvádějte osobní údaje." aria-label="Váš názor (nepovinné). Neuvádějte osobní údaje."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Odeslat</button>
-    </form>
     <span class="reco-sub kids-contact">Pokud to chcete probrat, napište mi na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Děkujeme!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Chcete k některé z těchto otázek něco dodat?" aria-label="Chcete k některé z těchto otázek něco dodat?"></textarea>
+        <span class="reco-sub survey-hint">Neuvádějte osobní údaje.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Odeslat</button>
+    </form>
+    <span class="reco-thanks" hidden>Děkujeme!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -497,6 +503,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti tleská!", "Zář, hvězdičko!", "Pst, čtu si.", "Pagi tě sleduje…"], "pagi_angry": ["Au! To bolelo!", "Dost klikání!", "Grr, nech mě být.", "Už to není vtipné."], "consent_title": "Cookies a úložiště", "consent_body": "Používáme widget třetí strany (StartupBar), který ukládá data ve tvém prohlížeči a počítá zobrazení. Načte se jen tehdy, když to přijmeš, a pak může získat tvou IP adresu, user agent tvého prohlížeče, adresu stránky a referrer. Tvůj motiv, jazyk a zavřené upozornění se ukládají bez ptaní, protože sis je vybral(a) ty.", "consent_accept": "Přijmout", "consent_reject": "Odmítnout", "consent_policy": "Zásady cookies", "consent_prefs": "Předvolby cookies"}</script>
 <script src="../../main.js?v=8.2" defer></script>
-<script src="../../hit.js?v=8.0" defer></script>
+<script src="../../hit.js?v=8.1" defer></script>
 </body>
 </html>

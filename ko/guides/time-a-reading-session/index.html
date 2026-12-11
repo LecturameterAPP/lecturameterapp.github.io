@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/time-a-reading-session/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/time-a-reading-session/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/time-a-reading-session/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -338,14 +338,20 @@
         <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="의견(선택). 개인정보는 적지 말아 주세요." aria-label="의견(선택). 개인정보는 적지 말아 주세요."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">보내기</button>
-    </form>
     <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>감사합니다!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="이 질문들에 대해 하고 싶은 말이 있나요?" aria-label="이 질문들에 대해 하고 싶은 말이 있나요?"></textarea>
+        <span class="reco-sub survey-hint">개인정보는 적지 말아 주세요.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">보내기</button>
+    </form>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -584,6 +590,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi가 박수 쳐 줄게요!", "반짝반짝, 작은 별!", "쉿, 책 읽는 중이에요.", "Pagi가 지켜보고 있어요…"], "pagi_angry": ["아야! 아프잖아요!", "그만 좀 눌러요!", "으르릉, 날 좀 내버려 둬요.", "이제 하나도 안 웃겨요."], "consent_title": "쿠키와 저장소", "consent_body": "브라우저에 데이터를 저장하고 노출 수를 집계하는 서드파티 위젯(StartupBar)을 사용해요. 이 위젯은 동의한 경우에만 불러오며, 그때는 IP 주소, 브라우저의 user agent, 페이지 주소, 리퍼러를 받을 수 있어요. 테마, 언어, 닫은 알림은 직접 선택한 것이므로 따로 묻지 않고 저장해요.", "consent_accept": "동의", "consent_reject": "거부", "consent_policy": "쿠키 정책", "consent_prefs": "쿠키 환경설정"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

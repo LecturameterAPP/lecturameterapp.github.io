@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-1999/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-1999/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-1999/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -332,14 +332,20 @@
         <span class="reco-text"><span class="mac-strip-text">Oletko vanhempi, huoltaja tai opettaja? Haluaisitko Lecturameterista lapsille suunnatun version, jotta lapset lukisivat enemmän ja paremmin?</span><span class="reco-sub">Tämä on varhainen ajatus.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Kyllä</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ei</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Mielipiteesi (vapaaehtoinen). Älä kirjoita henkilötietoja." aria-label="Mielipiteesi (vapaaehtoinen). Älä kirjoita henkilötietoja."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Lähetä</button>
-    </form>
     <span class="reco-sub kids-contact">Jos haluat keskustella asiasta, kirjoita minulle osoitteeseen <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Kiitos!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?" aria-label="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?"></textarea>
+        <span class="reco-sub survey-hint">Älä kirjoita henkilötietoja.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Lähetä</button>
+    </form>
+    <span class="reco-thanks" hidden>Kiitos!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -618,6 +624,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi taputtaa sinulle!", "Loista, pikku tähti!", "Shhh, minä luen.", "Pagi pitää silmällä…"], "pagi_angry": ["Auts! Tuo sattui!", "Riittää jo klikkailu!", "Grr, anna minun olla.", "Ei ole enää hauskaa."], "consent_title": "Evästeet ja tallennus", "consent_body": "Käytämme kolmannen osapuolen widgetiä (StartupBar), joka tallentaa tietoja selaimeesi ja laskee näyttökertoja. Se latautuu vain, jos hyväksyt, ja silloin se voi saada IP-osoitteesi, selaimesi user agentin, sivun osoitteen ja viittaajan (referrer). Teemasi, kielesi ja sulkemasi ilmoitus tallennetaan kysymättä, koska valitsit ne itse.", "consent_accept": "Hyväksy", "consent_reject": "Hylkää", "consent_policy": "Evästekäytäntö", "consent_prefs": "Evästeasetukset"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

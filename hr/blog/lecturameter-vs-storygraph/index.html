@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-vs-storygraph/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-vs-storygraph/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-vs-storygraph/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -340,14 +340,20 @@
         <span class="reco-text"><span class="mac-strip-text">Jeste li roditelj, skrbnik ili učitelj? Biste li željeli dječju verziju aplikacije Lecturameter kako bi djeca čitala više i bolje?</span><span class="reco-sub">Ovo je rana ideja.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Vaše mišljenje (neobavezno). Molimo, ne unosite osobne podatke." aria-label="Vaše mišljenje (neobavezno). Molimo, ne unosite osobne podatke."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Pošalji</button>
-    </form>
     <span class="reco-sub kids-contact">Ako želite razgovarati o tome, pišite mi na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Hvala!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Imate li što reći o nekom od ovih pitanja?" aria-label="Imate li što reći o nekom od ovih pitanja?"></textarea>
+        <span class="reco-sub survey-hint">Molimo, ne unosite osobne podatke.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Pošalji</button>
+    </form>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -571,6 +577,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti plješće!", "Sjaj, zvjezdice!", "Pssst, čitam.", "Pagi te gleda…"], "pagi_angry": ["Joj! To je boljelo!", "Dosta klikanja!", "Grr, pusti me na miru.", "Više nije smiješno."], "consent_title": "Kolačići i pohrana", "consent_body": "Koristimo widget treće strane (StartupBar) koji sprema podatke u tvom pregledniku i broji prikaze. Učitava se samo ako prihvatiš, a tada može primiti tvoju IP adresu, user agent tvog preglednika, adresu stranice i referrer. Tvoja tema, jezik i odbačena obavijest spremaju se bez pitanja, jer si ih sam odabrao.", "consent_accept": "Prihvati", "consent_reject": "Odbij", "consent_policy": "Pravila o kolačićima", "consent_prefs": "Postavke kolačića"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/platforms/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/platforms/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/platforms/">
-    <link rel="stylesheet" href="../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../styles.css?v=8.8">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -321,14 +321,20 @@
         <span class="reco-text"><span class="mac-strip-text">Ertu foreldri, forráðamaður eða kennari? Myndir þú vilja barnaútgáfu af Lecturameter svo börn lesi meira og betur?</span><span class="reco-sub">Þetta er snemmbúin hugmynd.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Já</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nei</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Álit þitt (valfrjálst). Vinsamlegast ekki gefa upp persónuupplýsingar." aria-label="Álit þitt (valfrjálst). Vinsamlegast ekki gefa upp persónuupplýsingar."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Senda</button>
-    </form>
     <span class="reco-sub kids-contact">Ef þú vilt ræða þetta, skrifaðu mér á <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Takk!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Viltu segja eitthvað um þessar spurningar?" aria-label="Viltu segja eitthvað um þessar spurningar?"></textarea>
+        <span class="reco-sub survey-hint">Vinsamlegast ekki gefa upp persónuupplýsingar.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Senda</button>
+    </form>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -497,6 +503,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi klappar fyrir þér!", "Skíntu, litla stjarna!", "Uss, ég er að lesa.", "Pagi fylgist með…"], "pagi_angry": ["Á! Þetta var vont!", "Nóg af smellum!", "Grr, láttu mig í friði.", "Þetta er ekki fyndið lengur."], "consent_title": "Vafrakökur og geymsla", "consent_body": "Við notum viðbót frá þriðja aðila (StartupBar) sem vistar gögn í vafranum þínum og telur birtingar. Hún hleðst aðeins inn ef þú samþykkir, og þá getur hún fengið IP-töluna þína, user agent vafrans þíns, vistfang síðunnar og tilvísandi síðu (referrer). Þemað þitt, tungumálið og lokaða tilkynningin eru vistuð án þess að spyrja, því þú valdir þetta sjálf(ur).", "consent_accept": "Samþykkja", "consent_reject": "Hafna", "consent_policy": "Vafrakökustefna", "consent_prefs": "Stillingar vafrakaka"}</script>
 <script src="../../main.js?v=8.2" defer></script>
-<script src="../../hit.js?v=8.0" defer></script>
+<script src="../../hit.js?v=8.1" defer></script>
 </body>
 </html>

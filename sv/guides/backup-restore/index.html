@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/backup-restore/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/backup-restore/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/backup-restore/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -338,14 +338,20 @@
         <span class="reco-text"><span class="mac-strip-text">Är du förälder, vårdnadshavare eller lärare? Skulle du vilja ha en barnversion av Lecturameter så att barn läser mer och bättre?</span><span class="reco-sub">Det här är en tidig idé.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nej</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Din åsikt (valfritt). Ange inga personuppgifter." aria-label="Din åsikt (valfritt). Ange inga personuppgifter."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Skicka</button>
-    </form>
     <span class="reco-sub kids-contact">Om du vill prata om det, skriv till mig på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Tack!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Något du vill säga om någon av dessa frågor?" aria-label="Något du vill säga om någon av dessa frågor?"></textarea>
+        <span class="reco-sub survey-hint">Ange inga personuppgifter.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Skicka</button>
+    </form>
+    <span class="reco-thanks" hidden>Tack!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -551,6 +557,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applåderar dig!", "Lys, lilla stjärna!", "Sch, jag läser.", "Pagi tittar på…"], "pagi_angry": ["Aj! Det där gjorde ont!", "Nu räcker det med klick!", "Grr, lämna mig ifred.", "Inte roligt längre."], "consent_title": "Cookies och lagring", "consent_body": "Vi använder en widget från tredje part (StartupBar) som lagrar data i din webbläsare och räknar visningar. Den laddas bara om du godkänner, och kan då ta emot din IP-adress, din webbläsares user agent, sidans adress och referrern. Ditt tema, språk och stängda meddelande sparas utan att fråga, eftersom du valde dem själv.", "consent_accept": "Godkänn", "consent_reject": "Avvisa", "consent_policy": "Cookiepolicy", "consent_prefs": "Cookieinställningar"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

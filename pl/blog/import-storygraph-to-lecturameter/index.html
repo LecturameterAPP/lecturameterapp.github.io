@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-storygraph-to-lecturameter/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -340,14 +340,20 @@
         <span class="reco-text"><span class="mac-strip-text">Jesteś rodzicem, opiekunem lub nauczycielem? Czy chciał(a)byś dziecięcej wersji Lecturameter, aby dzieci czytały więcej i lepiej?</span><span class="reco-sub">To na razie wczesny pomysł.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Tak</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nie</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Twoja opinia (opcjonalnie). Nie podawaj danych osobowych." aria-label="Twoja opinia (opcjonalnie). Nie podawaj danych osobowych."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Wyślij</button>
-    </form>
     <span class="reco-sub kids-contact">Jeśli chcesz o tym porozmawiać, napisz do mnie na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Dziękujemy!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Chcesz coś dodać na temat któregoś z tych pytań?" aria-label="Chcesz coś dodać na temat któregoś z tych pytań?"></textarea>
+        <span class="reco-sub survey-hint">Nie podawaj danych osobowych.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Wyślij</button>
+    </form>
+    <span class="reco-thanks" hidden>Dziękujemy!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -566,6 +572,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój motyw, język i zamknięte powiadomienie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

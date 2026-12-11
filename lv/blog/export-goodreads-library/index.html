@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/export-goodreads-library/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/export-goodreads-library/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/export-goodreads-library/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -330,14 +330,20 @@
         <span class="reco-text"><span class="mac-strip-text">Vai esat vecāks, aizbildnis vai skolotājs? Vai vēlētos Lecturameter bērnu versiju, lai bērni lasītu vairāk un labāk?</span><span class="reco-sub">Šī ir agrīna ideja.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Jā</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nē</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Jūsu viedoklis (pēc izvēles). Lūdzu, nenorādiet personas datus." aria-label="Jūsu viedoklis (pēc izvēles). Lūdzu, nenorādiet personas datus."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Sūtīt</button>
-    </form>
     <span class="reco-sub kids-contact">Ja vēlaties to pārrunāt, rakstiet man uz <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Paldies!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Vai jums ir ko piebilst par kādu no šiem jautājumiem?" aria-label="Vai jums ir ko piebilst par kādu no šiem jautājumiem?"></textarea>
+        <span class="reco-sub survey-hint">Lūdzu, nenorādiet personas datus.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Sūtīt</button>
+    </form>
+    <span class="reco-thanks" hidden>Paldies!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -614,6 +620,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi tev aplaudē!", "Spīdi, zvaigznīte!", "Šš, es lasu.", "Pagi vēro…"], "pagi_angry": ["Au! Tas sāpēja!", "Pietiek klikšķu!", "Grr, liec mani mierā.", "Vairs nav smieklīgi."], "consent_title": "Sīkdatnes un glabātuve", "consent_body": "Mēs izmantojam trešās puses logrīku (StartupBar), kas glabā datus tavā pārlūkā un skaita parādīšanās reizes. Tas tiek ielādēts tikai tad, ja piekrīti, un tad tas var saņemt tavu IP adresi, pārlūka lietotāja aģentu, lapas adresi un atsauces avotu. Tava tēma, valoda un aizvērtais paziņojums tiek saglabāti, nejautājot, jo tu tos izvēlējies pats.", "consent_accept": "Piekrītu", "consent_reject": "Noraidu", "consent_policy": "Sīkdatņu politika", "consent_prefs": "Sīkdatņu preferences"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

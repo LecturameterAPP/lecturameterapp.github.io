@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-goodreads-to-lecturameter/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-goodreads-to-lecturameter/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-goodreads-to-lecturameter/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -340,14 +340,20 @@
         <span class="reco-text"><span class="mac-strip-text">Bạn là cha mẹ, người giám hộ hay giáo viên? Bạn có muốn một phiên bản Lecturameter dành cho trẻ em để các em đọc nhiều hơn và tốt hơn không?</span><span class="reco-sub">Đây mới chỉ là một ý tưởng ban đầu.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Có</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Không</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Ý kiến của bạn (không bắt buộc). Vui lòng không ghi thông tin cá nhân." aria-label="Ý kiến của bạn (không bắt buộc). Vui lòng không ghi thông tin cá nhân."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Gửi</button>
-    </form>
     <span class="reco-sub kids-contact">Nếu bạn muốn trao đổi, hãy viết cho tôi tại <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Bạn có điều gì muốn nói về những câu hỏi này không?" aria-label="Bạn có điều gì muốn nói về những câu hỏi này không?"></textarea>
+        <span class="reco-sub survey-hint">Vui lòng không ghi thông tin cá nhân.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Gửi</button>
+    </form>
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -568,6 +574,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi vỗ tay cho bạn!", "Tỏa sáng nhé, ngôi sao nhỏ!", "Suỵt, mình đang đọc sách.", "Pagi đang dõi theo bạn…"], "pagi_angry": ["Úi! Đau quá!", "Đủ nhấp chuột rồi đấy!", "Grr, để mình yên.", "Không còn vui nữa đâu."], "consent_title": "Cookie và bộ nhớ", "consent_body": "Chúng tôi dùng một tiện ích của bên thứ ba (StartupBar) lưu dữ liệu trong trình duyệt của bạn và đếm lượt hiển thị. Tiện ích này chỉ tải nếu bạn chấp nhận, và khi đó có thể nhận địa chỉ IP, user agent của trình duyệt, địa chỉ trang và referrer của bạn. Giao diện, ngôn ngữ và thông báo bạn đã đóng được lưu mà không cần hỏi, vì chính bạn đã chọn chúng.", "consent_accept": "Chấp nhận", "consent_reject": "Từ chối", "consent_policy": "Chính sách cookie", "consent_prefs": "Tùy chọn cookie"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

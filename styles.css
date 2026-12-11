@@ -2213,13 +2213,16 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 .survey-body { max-width: 980px; margin: 0 auto; }
 .survey .mac-strip { background: transparent; border-bottom: 0; border-top: 1px solid var(--line); }
 
-/* Pregunta «version infantil»: Si/No, comentario opcional y correo de contacto. */
+/* Pregunta «version infantil»: Si/No y correo de contacto. El comentario general (al final de la seccion) es .survey-comment. */
 .kids-opt.done { cursor: default; border-color: var(--accent); background: var(--accent-soft); color: var(--accent-text); }
 .kids-opt.done::before { content: "\2713\00a0"; }
 .kids-opt:disabled:not(.done) { opacity: .5; cursor: default; }
-.kids-form { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 6px 8px; width: min(100%, 560px); }
-.kids-form[hidden] { display: none; }
-.kids-text { flex: 1 1 260px; min-width: 0; min-height: 38px; font: inherit; font-size: 13px; padding: 7px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); resize: vertical; }
-.kids-text:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.survey-comment { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 16px; border-top: 1px solid var(--line); }
+.survey-comment-form { display: flex; flex-direction: column; align-items: stretch; gap: 6px; width: 100%; }
+.survey-comment-form[hidden] { display: none; }
+.survey-comment-form .survey-send { align-self: center; }
+.survey-text { width: 100%; box-sizing: border-box; min-height: 38px; font: inherit; font-size: 13px; padding: 7px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); resize: vertical; }
+.survey-text:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.survey-hint { text-align: center; }
 .kids-contact a { color: var(--accent-text); text-decoration: underline; overflow-wrap: anywhere; }
-@media (max-width: 768px) { .survey-head { padding: 9px 12px; } .kids-text { font-size: 16px; } }
+@media (max-width: 768px) { .survey-head { padding: 9px 12px; } .survey-text { font-size: 16px; } }

@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-storygraph-to-lecturameter/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -340,14 +340,20 @@
         <span class="reco-text"><span class="mac-strip-text">Er du forelder, verge eller lærer? Ønsker du en barneversjon av Lecturameter, slik at barn leser mer og bedre?</span><span class="reco-sub">Dette er en tidlig idé.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nei</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Din mening (valgfritt). Ikke oppgi personopplysninger." aria-label="Din mening (valgfritt). Ikke oppgi personopplysninger."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Send</button>
-    </form>
     <span class="reco-sub kids-contact">Hvis du vil snakke om det, skriv til meg på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Takk!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Er det noe du vil si om noen av disse spørsmålene?" aria-label="Er det noe du vil si om noen av disse spørsmålene?"></textarea>
+        <span class="reco-sub survey-hint">Ikke oppgi personopplysninger.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Send</button>
+    </form>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -566,6 +572,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applauderer deg!", "Skinn, lille stjerne!", "Sjt, jeg leser.", "Pagi ser på deg…"], "pagi_angry": ["Au! Det gjorde vondt!", "Nok klikking!", "Grr, la meg være i fred.", "Det er ikke morsomt lenger."], "consent_title": "Informasjonskapsler og lagring", "consent_body": "Vi bruker en tredjepartswidget (StartupBar) som lagrer data i nettleseren din og teller visninger. Den lastes bare hvis du godtar, og kan da motta IP-adressen din, nettleserens user agent, adressen til siden og henvisningskilden. Tema, språk og lukket varsel lagres uten å spørre, fordi du har valgt dem selv.", "consent_accept": "Godta", "consent_reject": "Avvis", "consent_policy": "Retningslinjer for informasjonskapsler", "consent_prefs": "Innstillinger for informasjonskapsler"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

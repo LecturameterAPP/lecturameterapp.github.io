@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/connect-koreader/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/connect-koreader/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/connect-koreader/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -338,14 +338,20 @@
         <span class="reco-text"><span class="mac-strip-text">Szülő, gyám vagy tanár vagy? Szeretnél a Lecturameterből gyerekverziót, hogy a gyerekek többet és jobban olvassanak?</span><span class="reco-sub">Ez még csak egy korai ötlet.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nem</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="A véleményed (nem kötelező). Kérjük, ne írj személyes adatokat." aria-label="A véleményed (nem kötelező). Kérjük, ne írj személyes adatokat."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Küldés</button>
-    </form>
     <span class="reco-sub kids-contact">Ha beszélnél róla, írj nekem ide: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Köszönjük!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Van valami mondanivalód ezekről a kérdésekről?" aria-label="Van valami mondanivalód ezekről a kérdésekről?"></textarea>
+        <span class="reco-sub survey-hint">Kérjük, ne írj személyes adatokat.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Küldés</button>
+    </form>
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -560,6 +566,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi megtapsol!", "Ragyogj, kiscsillag!", "Pszt, olvasok.", "Pagi figyel…"], "pagi_angry": ["Jaj! Ez fájt!", "Elég a kattintgatásból!", "Grr, hagyj békén.", "Ez már nem vicces."], "consent_title": "Sütik és tárolás", "consent_body": "Egy külső fél widgetjét (StartupBar) használjuk, amely adatokat tárol a böngésződben és számolja a megjelenéseket. Csak akkor töltődik be, ha elfogadod, és ilyenkor megkaphatja az IP-címedet, a böngésződ user agentjét, az oldal címét és a hivatkozót (referrer). A témád, a nyelved és a bezárt értesítés kérdés nélkül mentésre kerül, mert te választottad őket.", "consent_accept": "Elfogadom", "consent_reject": "Elutasítom", "consent_policy": "Sütiszabályzat", "consent_prefs": "Süti-beállítások"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>

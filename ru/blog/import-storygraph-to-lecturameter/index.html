@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/import-storygraph-to-lecturameter/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/import-storygraph-to-lecturameter/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.7">
+    <link rel="stylesheet" href="../../../styles.css?v=8.8">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -340,14 +340,20 @@
         <span class="reco-text"><span class="mac-strip-text">Вы родитель, опекун или учитель? Хотели бы вы детскую версию Lecturameter, чтобы дети читали больше и лучше?</span><span class="reco-sub">Это пока только идея.</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Да</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Нет</button></span>
     </div>
-    <form class="kids-form" hidden>
-        <textarea class="kids-text" rows="2" maxlength="1000" placeholder="Ваше мнение (необязательно). Пожалуйста, не указывайте личные данные." aria-label="Ваше мнение (необязательно). Пожалуйста, не указывайте личные данные."></textarea>
-        <button type="submit" class="mac-strip-btn reco-opt kids-send">Отправить</button>
-    </form>
     <span class="reco-sub kids-contact">Если хотите обсудить, напишите мне на <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
     <span class="reco-thanks" hidden>Спасибо!</span>
 </div>
 <!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Хотите что-нибудь сказать по поводу этих вопросов?" aria-label="Хотите что-нибудь сказать по поводу этих вопросов?"></textarea>
+        <span class="reco-sub survey-hint">Пожалуйста, не указывайте личные данные.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Отправить</button>
+    </form>
+    <span class="reco-thanks" hidden>Спасибо!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
 </div>
 </details>
 <!-- /SURVEY -->
@@ -566,6 +572,6 @@
 
 <script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi тебе аплодирует!", "Сияй, звёздочка!", "Тсс, я читаю.", "Pagi за тобой наблюдает…"], "pagi_angry": ["Ай! Больно же!", "Хватит кликать!", "Грр, оставь меня в покое.", "Уже не смешно."], "consent_title": "Cookie и хранилище", "consent_body": "Мы используем сторонний виджет (StartupBar), который хранит данные в твоём браузере и считает показы. Он загружается только если ты согласишься, и тогда может получать твой IP-адрес, user agent твоего браузера, адрес страницы и referrer. Твоя тема, язык и закрытое уведомление сохраняются без запроса, потому что ты сам их выбрал.", "consent_accept": "Принять", "consent_reject": "Отклонить", "consent_policy": "Политика cookie", "consent_prefs": "Настройки cookie"}</script>
 <script src="../../../main.js?v=8.2" defer></script>
-<script src="../../../hit.js?v=8.0" defer></script>
+<script src="../../../hit.js?v=8.1" defer></script>
 </body>
 </html>
