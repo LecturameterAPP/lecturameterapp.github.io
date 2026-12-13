@@ -508,7 +508,8 @@ def expand_partials(text, where=''):
             if not os.path.exists(path):
                 raise BuildError('%s: parcial inexistente {{> %s}}' % (where, name))
             with open(path, encoding='utf-8', newline='') as f:
-                PARTIALS[name] = f.read().replace(CRLF, LF)
+                # un parcial puede incluir otros (nav.html -> survey.html)
+                PARTIALS[name] = expand_partials(f.read().replace(CRLF, LF), where)
         return PARTIALS[name]
     return PARTIAL_RE.sub(sub, text)
 
@@ -653,6 +654,11 @@ def main():
         variables.update(release_vars(cfg, strings, where, errors, loc))
         if page_template(page, loc) == 'index.html':
             variables.update(list_vars(strings, where, errors))
+            # portada: la encuesta va antes del pie ({{> survey}} en index.html), no bajo el menu
+            variables['survey_at_foot'] = '1'
+            # resenas: marca «traducida del ...» salvo en el idioma original de cada resena
+            variables['review_fenix_translated'] = '' if loc['code'] == 'es' else '1'
+            variables['review_mags_translated'] = '' if loc['code'] == 'en' else '1'
         variables['__loc'] = loc
         variables['__shot'] = make_shot_resolver(cfg, loc, errors, where)
         variables.update(optional_shot_vars(cfg, loc))
