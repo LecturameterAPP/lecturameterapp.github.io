@@ -344,61 +344,6 @@
         </button>
     </div>
 </nav>
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Pomagajte nam odločiti, kaj sledi</span><span class="survey-sub">Kratka anonimna vprašanja. Odgovorite le, če želite.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Hvala!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ali bi želel/-a, da ti Lecturameter priporoča knjige glede na tvoj okus in prejšnje branje?</span><span class="reco-sub">Odkrivaš lahko nova branja na podlagi prebranih knjig, svojih ocen in priljubljenih žanrov.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, zelo rad/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mogoče me zanima, odvisno od tega, kako deluje.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ne bi ga uporabljal/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nisem prepričan/-a.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Kaj naj upošteva?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najbolje ocenjene knjige.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moji priljubljeni žanri in avtorji.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serije, ki jih spremljam.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moja nedavna branja.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinacija vsega.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ali želite več mest za shranjevanje varnostnih kopij?</span><span class="reco-sub">Danes: Google Drive, iCloud in mapa v telefonu. Označite tiste, ki bi jih uporabili.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Drug oblak</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Bi vas zanimala različica Lecturametra za Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Zanima me</span><span class="mac-ok">Hvala!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ste starš, skrbnik ali učitelj? Bi si želeli otroško različico aplikacije Lecturameter, da bi otroci brali več in bolje?</span><span class="reco-sub">To je šele zgodnja zamisel.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Če se želite pogovoriti, mi pišite na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Imate kaj za povedati o katerem od teh vprašanj?" aria-label="Imate kaj za povedati o katerem od teh vprašanj?"></textarea>
-        <span class="reco-sub survey-hint">Ne navajajte osebnih podatkov.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Pošlji</button>
-    </form>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -407,10 +352,10 @@
             <div class="hero-copy">
                 <p class="hero-eyebrow reveal-up in-view">Tvoj sledilnik branja za Android in iOS.</p>
                 <h1 class="reveal-up in-view d1">Tvoje branje,<br><span class="grad">črko za črko.</span></h1>
-                <p class="hero-tagline reveal-up in-view d2">Meriš čas svojih sej in vidiš, kako res bereš.</p>
+                <p class="hero-tagline reveal-up in-view d2">Bralni dnevnik brez družbenega omrežja, s štoparico in statistiko. Brezplačno, brez računa, za Android in iOS.</p>
                 <p class="hero-privacy reveal-up in-view d3">
                     <svg viewBox="0 0 16 16"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm-2 4a2 2 0 1 1 4 0v2H6V5z"/></svg>
-                    Brez računa. Tvoji podatki ostanejo v telefonu.
+                    Brez računa, podatki v tvojem telefonu, brezplačno, uvoz iz Goodreads
                 </p>
                 <ul class="hero-checks">
                     <li>Brez oglasov</li>
@@ -422,10 +367,6 @@
                     <a data-track="hero-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">Prenesi v App Store</a>
                 </div>
                 <p class="price-note">Lecturameter je uradno na voljo samo v Google Play in App Store. Niti Lecturameter niti katera koli moja druga aplikacija nima nobene povezave s spletnimi mesti tretjih oseb, ki objavljajo aplikacije ali datoteke APK.</p>
-                <div class="testimonial reveal-up in-view d5">
-                    <q>Ta aplikacija je res lepa, dobro organizirana in ima vse, kar bralna aplikacija potrebuje.</q>
-                    <cite>Splošno mnenje iz ocen v trgovini Play</cite>
-                </div>
             </div>
             <div class="hero-visual reveal-up in-view d2">
                 <div class="pagi-hero" aria-hidden="true">
@@ -478,13 +419,53 @@
     </div>
 </section>
 
+<!-- 1b. RESPUESTAS DIRECTAS (ficha rapida, sin boton de descarga) -->
+<section class="band band-answers" id="answers" aria-label="Lecturameter na kratko">
+    <div class="container">
+        <dl class="answers-grid">
+            <div class="answer-card"><dt>Kaj je to</dt><dd><strong>Sledilnik in dnevnik branja</strong><span>Štoparica, statistika, izzivi in zasebna knjižnica.</span></dd></div>
+            <div class="answer-card"><dt>Cena</dt><dd><strong>Brezplačno</strong><span>Neobvezni Pro: &#8364;4.99 z enkratnim plačilom, brez naročnine.</span></dd></div>
+            <div class="answer-card"><dt>Platforme</dt><dd><strong>Android in iOS</strong><span>Google Play in App Store.</span></dd></div>
+            <div class="answer-card"><dt>Zasebnost</dt><dd><strong>Brez računa</strong><span>Tvoji podatki ostanejo v telefonu. Brez oglasov.</span></dd></div>
+            <div class="answer-card"><dt>Uvoz</dt><dd><strong>Iz Goodreads, StoryGraph in Bookmory</strong><span>S tvojim CSV-jem ali izvoženo datoteko.</span></dd></div>
+        </dl>
+    </div>
+</section>
+
+<!-- 1c. RESENAS REALES -->
+<section class="band band-alt band-reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="reviews-title"><a href="https://play.google.com/store/apps/details?id=com.lecturameter.public" target="_blank" rel="noopener">5,0 · 23 ocen v Google Play</a></h2>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card reveal-up">
+                <span class="review-stars" role="img" aria-label="5 od 5 zvezdic">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>Preprosta in praktična aplikacija za pregled nad knjigami. Najboljše je, da ne zahteva ustvarjanja računa in nima oglasov. Vse datoteke so shranjene lokalno in imaš jih popolnoma pod nadzorom.</p></blockquote>
+                <p class="review-tr">Prevedeno iz španščine</p>
+                <figcaption>Fenix Azul · Google Play · 1. okt. 2026</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <span class="review-stars" role="img" aria-label="5 od 5 zvezdic">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>To aplikacijo toplo priporočam. Je čudovita, dobro urejena in ima vse, kar potrebujem za branje. Obožujem jo – hvala ustvarjalcem!</p></blockquote>
+                <p class="review-tr">Prevedeno iz angleščine</p>
+                <figcaption>Mags Rey · Google Play · 5. avg. 2026</figcaption>
+            </figure>
+            <figure class="review-card reveal-up">
+                <blockquote><p>Resno, brat, aplikacija je kot terapija. Od nekaj strani na dan sem prišel na kakšnih 20 strani na dan in še napredujem</p></blockquote>
+                <figcaption>Mnenje uporabnika, poslano po e-pošti</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <blockquote><p>Ta aplikacija je res lepa, dobro organizirana in ima vse, kar bralna aplikacija potrebuje.</p></blockquote>
+                <figcaption>Splošno mnenje iz ocen v trgovini Play</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
-        <div class="testimonial reveal-up" style="margin:0 auto 2.5rem">
-            <q>Resno, brat, aplikacija je kot terapija. Od nekaj strani na dan sem prišel na kakšnih 20 strani na dan in še napredujem</q>
-            <cite>Mnenje uporabnika, poslano po e-pošti</cite>
-        </div>
         <div class="section-head">
             <h2>To spremlja Lecturameter namesto tebe</h2>
             <p>Šest meritev, ki jih aplikacija izračuna iz vsake zabeležene seje. Nič ni izmišljeno: če podatkov še ni, se ne prikaže.</p>
@@ -590,6 +571,50 @@
                 <a href="../en/features/book-catalog/">Katalog knjig</a>
             </p>
         </div>
+    </div>
+</section>
+
+<!-- 5b. TUS DATOS SON TUYOS -->
+<section class="band band-alt" id="data" aria-labelledby="data-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="data-title">Vaši podatki so vaši</h2>
+            <p>Vzemite vse s seboj, kadar koli želite. Lecturameter izvozi vašo knjižnico na tri načine, vsi so v Nastavitvah, pod Varnostne kopije.</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
+                <h3>CSV: vaše knjige v tabeli</h3>
+                <p>Datoteka .csv z vsemi vašimi knjigami v obliki, združljivi z Goodreads in StoryGraph. Priročna za selitev v drugo aplikacijo ali za shranjevanje seznama zunaj telefona.</p>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
+                <h3>Popolna varnostna kopija (JSON)</h3>
+                <p>Vaše knjige, bralne seje, izzivi in nastavitve v eni datoteki, namenjeni obnovitvi vaših podatkov Lecturameter v aplikaciji: uporabite jo, ko zamenjate telefon ali znova namestite aplikacijo. Shranite jo v telefon ali v oblak: Google Drive v Androidu, iCloud v iOS.</p>
+            </div>
+            <div class="data-card data-card-new reveal-up d2">
+                <span class="pricing-badge">Novost v 3.9 / iOS 1.1.0</span>
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
+                <h3>SQLite: celotna zbirka podatkov</h3>
+                <p>Ena sama datoteka zbirke podatkov z 23 tabelami: knjige, izdaje, seje, zapiski, citati, ocene, oznake, izzivi, bingo in letni povzetki ter že pripravljeni pogledi po dnevih, knjigah in letih. Odprite jo z DB Browser for SQLite, Datasette ali z lastnimi skripti.</p>
+                <p class="data-note">Ne vključuje naslovnic in fotografij (samo povezavo do naslovnice), vaših nastavitev ali licence Pro in je ni mogoče obnoviti v aplikaciji: za zamenjavo telefona uporabite popolno varnostno kopijo.</p>
+            </div>
+        </div>
+        <div class="data-grid" style="margin-top:18px;">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+                <h3>Računa ne potrebuješ</h3>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+                <h3>Tvoji podatki ostanejo v telefonu</h3>
+            </div>
+            <div class="data-card reveal-up d2">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>Psevdonimna telemetrija in Google Analytics sta neobvezna: izklopiš ju v Nastavitve &gt; Zasebnost</h3>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Politika zasebnosti</a></p>
     </div>
 </section>
 
@@ -754,50 +779,6 @@
     </div>
 </section>
 
-<!-- 5b. TUS DATOS SON TUYOS -->
-<section class="band band-alt" id="data" aria-labelledby="data-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="data-title">Vaši podatki so vaši</h2>
-            <p>Vzemite vse s seboj, kadar koli želite. Lecturameter izvozi vašo knjižnico na tri načine, vsi so v Nastavitvah, pod Varnostne kopije.</p>
-        </div>
-        <div class="data-grid">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
-                <h3>CSV: vaše knjige v tabeli</h3>
-                <p>Datoteka .csv z vsemi vašimi knjigami v obliki, združljivi z Goodreads in StoryGraph. Priročna za selitev v drugo aplikacijo ali za shranjevanje seznama zunaj telefona.</p>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
-                <h3>Popolna varnostna kopija (JSON)</h3>
-                <p>Vaše knjige, bralne seje, izzivi in nastavitve v eni datoteki, namenjeni obnovitvi vaših podatkov Lecturameter v aplikaciji: uporabite jo, ko zamenjate telefon ali znova namestite aplikacijo. Shranite jo v telefon ali v oblak: Google Drive v Androidu, iCloud v iOS.</p>
-            </div>
-            <div class="data-card data-card-new reveal-up d2">
-                <span class="pricing-badge">Novost v 3.9 / iOS 1.1.0</span>
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
-                <h3>SQLite: celotna zbirka podatkov</h3>
-                <p>Ena sama datoteka zbirke podatkov z 23 tabelami: knjige, izdaje, seje, zapiski, citati, ocene, oznake, izzivi, bingo in letni povzetki ter že pripravljeni pogledi po dnevih, knjigah in letih. Odprite jo z DB Browser for SQLite, Datasette ali z lastnimi skripti.</p>
-                <p class="data-note">Ne vključuje naslovnic in fotografij (samo povezavo do naslovnice), vaših nastavitev ali licence Pro in je ni mogoče obnoviti v aplikaciji: za zamenjavo telefona uporabite popolno varnostno kopijo.</p>
-            </div>
-        </div>
-        <div class="data-grid" style="margin-top:18px;">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
-                <h3>Računa ne potrebuješ</h3>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-                <h3>Tvoji podatki ostanejo v telefonu</h3>
-            </div>
-            <div class="data-card reveal-up d2">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <h3>Psevdonimna telemetrija in Google Analytics sta neobvezna: izklopiš ju v Nastavitve &gt; Zasebnost</h3>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Politika zasebnosti</a></p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band" id="themes">
     <div class="container">
@@ -936,62 +917,6 @@
     </div>
 </section>
 
-<!-- 5. FREE vs PRO -->
-<section class="band band-alt" id="pricing">
-    <div class="container">
-        <div class="section-head">
-            <h2>Za vedno brezplačno. Pro, če želiš več.</h2>
-            <p>Funkcije Pro preizkusi 7 dni brez kartice. Ob koncu preizkusa dobiš brezplačno temo Pro po svoji izbiri, tudi če Pro ne kupiš.</p>
-        </div>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Brezplačno</div>
-                <div class="price-row"><span class="price-free">$0</span></div>
-                <p class="price-note">Celotna aplikacija, za vedno brezplačna.</p>
-                <ul class="pricing-list">
-                    <li>Polna knjižnica</li>
-                    <li>Seje in časovnik</li>
-                    <li>Pripomoček za knjigo na domačem zaslonu</li>
-                    <li>Napredna statistika in toplotni zemljevidi</li>
-                    <li>Letni Wrapped in zgodovina (vedno brezplačno)</li>
-                    <li>Bralni bingo</li>
-                    <li>Bralni izzivi (do 15) z zgodovino</li>
-                    <li>Lokalne varnostne kopije in Google Drive</li>
-                    <li>Sistem oznak (do 3 na knjigo)</li>
-                    <li>Prilagodljivi bralni opomniki (do 3)</li>
-                    <li>Fotografije hrbta in robov tvojih knjig</li>
-                </ul>
-                <div class="pricing-foot">Te funkcije nikoli ne bodo postale Pro.</div>
-            </div>
-            <div class="pricing-card pro">
-                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Lecturameter Pro</div>
-                <div class="price-row">
-                    <span class="price-new">&#8364;4.99<span class="price-asterisk">*</span></span>
-                </div>
-                <p class="price-note">Enkraten nakup, ne naročnina.</p>
-                <p class="price-ios-offer">Uvodna ponudba za iOS: <strong>&#8364;2.99</strong> prvi mesec. Nato &#8364;4.99 (enaka cena kot na Androidu). Še vedno enkraten nakup.</p>
-                <p class="price-note">Enaka cena na Androidu in iOS po uvodnem mesecu.</p>
-                <p class="price-trial">Preizkusi Pro brezplačno 7 dni, v aplikaciji</p>
-                <p class="price-trial">Za preizkus kartica ni potrebna</p>
-                <ul class="pricing-list">
-                    <li>Teme Usnje, Aurora, OLED, Somrak, Zvezek in Gozd</li>
-                    <li>Poglobljeni časovnik</li>
-                    <li>Alternativne ikone</li>
-                    <li>Pripomoček za mesečno primerjavo</li>
-                    <li>Več kot 15 aktivnih izzivov hkrati</li>
-                    <li>Neomejeno izdaj</li>
-                    <li>Neomejeno bralnih opomnikov</li>
-                    <li>Dodatni mesečni bingo 3x3 (težji)</li>
-                </ul>
-                <div class="pricing-foot">Vse ostalo ostane brezplačno. Pro doda samo dodatke.</div>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./pro/" class="btn">Pro podrobno in regionalne cene</a></p>
-    </div>
-</section>
-
 <!-- 6. PATCH NOTES -->
 <section class="band" id="whatsnew">
     <div class="container">
@@ -1020,6 +945,105 @@
         <h2 id="differences-title">Lecturameter na iPhonu in Androidu</h2>
         <p>Različica za iPhone ima enake glavne funkcije kot Android: knjižnico, bralni časovnik, statistiko, izzive, bingo, Pagi in vizualne teme. Tu so razlike.</p>
         <p><a href="./platforms/" class="btn">Poglej vse razlike</a></p>
+    </div>
+</section>
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter v primerjavi z drugimi bralnimi aplikacijami</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>— = ni potrjeno v uradnih virih na dan 13. 12. 2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Račun</th>
+                        <td class="us">Ni potreben; podatki ostanejo v tvojem telefonu</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Družbeno omrežje</th>
+                        <td class="us">Ne</td>
+                        <td>Da</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Oglasi</th>
+                        <td class="us">Brez oglasov</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td>Da (Premium jih odstrani)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cena</th>
+                        <td class="us">Brezplačno; Pro z enkratnim nakupom (&#8364;4.99)</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td class="unk" aria-label="Ni potrjeno">&mdash;</td>
+                        <td>Brezplačno z nakupi v aplikaciji</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- 5. FREE vs PRO -->
+<section class="band band-alt" id="pricing">
+    <div class="container">
+        <div class="section-head">
+            <h2>Za vedno brezplačno. Pro, če želiš več.</h2>
+            <p>Funkcije Pro preizkusi 7 dni brez kartice. Ob koncu preizkusa dobiš brezplačno temo Pro po svoji izbiri, tudi če Pro ne kupiš.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Brezplačno</div>
+                <div class="price-row"><span class="price-free">$0</span></div>
+                <p class="price-note">Celotna aplikacija, za vedno brezplačna.</p>
+                <ul class="pricing-list">
+                    <li>Polna knjižnica</li>
+                    <li>Seje in časovnik</li>
+                    <li>Napredna statistika in toplotni zemljevidi</li>
+                    <li>Letni Wrapped in zgodovina</li>
+                    <li>Izzivi in bralni bingo</li>
+                    <li class="pricing-more">…in še veliko več</li>
+                </ul>
+                <div class="pricing-foot">Te funkcije nikoli ne bodo postale Pro.</div>
+            </div>
+            <div class="pricing-card pro">
+                <span class="pricing-badge">Enkratno plačilo, brez naročnine</span>
+                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Lecturameter Pro</div>
+                <div class="price-row">
+                    <span class="price-new">&#8364;4.99</span>
+                </div>
+                <p class="price-trial">Preizkusi Pro brezplačno 7 dni, v aplikaciji</p>
+                <p class="price-trial">Za preizkus kartica ni potrebna</p>
+                <ul class="pricing-list">
+                    <li>6 tem Pro</li>
+                    <li>Poglobljeni časovnik</li>
+                    <li>Alternativne ikone</li>
+                    <li>Več kot 15 aktivnih izzivov hkrati</li>
+                    <li>Neomejene izdaje in opomniki</li>
+                </ul>
+                <div class="pricing-foot">Vse ostalo ostane brezplačno. Pro doda samo dodatke.</div>
+                <a href="./pro/" class="btn btn-outline pricing-cta">Oglej si vse, kar vključuje Pro</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1060,6 +1084,63 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Poglej vsa vprašanja</a></p>
     </div>
 </section>
+
+<!-- ENCUESTA (en la portada va al final, antes del pie) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Pomagajte nam odločiti, kaj sledi</span><span class="survey-sub">Kratka anonimna vprašanja. Odgovorite le, če želite.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Hvala!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ali bi želel/-a, da ti Lecturameter priporoča knjige glede na tvoj okus in prejšnje branje?</span><span class="reco-sub">Odkrivaš lahko nova branja na podlagi prebranih knjig, svojih ocen in priljubljenih žanrov.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, zelo rad/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mogoče me zanima, odvisno od tega, kako deluje.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ne bi ga uporabljal/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nisem prepričan/-a.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Kaj naj upošteva?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najbolje ocenjene knjige.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moji priljubljeni žanri in avtorji.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serije, ki jih spremljam.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moja nedavna branja.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinacija vsega.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ali želite več mest za shranjevanje varnostnih kopij?</span><span class="reco-sub">Danes: Google Drive, iCloud in mapa v telefonu. Označite tiste, ki bi jih uporabili.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Drug oblak</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Bi vas zanimala različica Lecturametra za Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Zanima me</span><span class="mac-ok">Hvala!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ste starš, skrbnik ali učitelj? Bi si želeli otroško različico aplikacije Lecturameter, da bi otroci brali več in bolje?</span><span class="reco-sub">To je šele zgodnja zamisel.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Če se želite pogovoriti, mi pišite na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Imate kaj za povedati o katerem od teh vprašanj?" aria-label="Imate kaj za povedati o katerem od teh vprašanj?"></textarea>
+        <span class="reco-sub survey-hint">Ne navajajte osebnih podatkov.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Pošlji</button>
+    </form>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

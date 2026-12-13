@@ -344,61 +344,6 @@
         </button>
     </div>
 </nav>
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Помогите нам решить, что делать дальше</span><span class="survey-sub">Короткие анонимные вопросы. Отвечайте, только если хотите.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Спасибо!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Хотели бы вы, чтобы Lecturameter рекомендовал книги с учётом ваших вкусов и прежнего чтения?</span><span class="reco-sub">Вы могли бы открывать для себя новые книги на основе прочитанного, ваших оценок и любимых жанров.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Да, мне бы это очень понравилось.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Возможно, мне было бы интересно — зависит от того, как это работает.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Я бы этим не пользовался(-ась).</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Не уверен(а).</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Что, по-вашему, стоит учитывать?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Мои книги с самыми высокими оценками.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Мои любимые жанры и авторы.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Серии, за которыми я слежу.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Мои недавние прочитанные книги.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Сочетание всего этого.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Хотите больше мест для хранения резервных копий?</span><span class="reco-sub">Сейчас: Google Drive, iCloud и папка на телефоне. Отметьте те, которыми вы бы пользовались.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Другое облако</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Спасибо!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Интересна ли вам версия Lecturameter для Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Мне интересно</span><span class="mac-ok">Спасибо!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Вы родитель, опекун или учитель? Хотели бы вы детскую версию Lecturameter, чтобы дети читали больше и лучше?</span><span class="reco-sub">Это пока только идея.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Да</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Нет</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Если хотите обсудить, напишите мне на <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Спасибо!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Хотите что-нибудь сказать по поводу этих вопросов?" aria-label="Хотите что-нибудь сказать по поводу этих вопросов?"></textarea>
-        <span class="reco-sub survey-hint">Пожалуйста, не указывайте личные данные.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Отправить</button>
-    </form>
-    <span class="reco-thanks" hidden>Спасибо!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -407,10 +352,10 @@
             <div class="hero-copy">
                 <p class="hero-eyebrow reveal-up in-view">Твой трекер чтения для Android и iOS.</p>
                 <h1 class="reveal-up in-view d1">Твоё чтение,<br><span class="grad">буква за буквой.</span></h1>
-                <p class="hero-tagline reveal-up in-view d2">Ты замеряешь сессии и видишь, как читаешь на самом деле.</p>
+                <p class="hero-tagline reveal-up in-view d2">Дневник чтения без соцсети, с секундомером и статистикой. Бесплатно, без аккаунта, для Android и iOS.</p>
                 <p class="hero-privacy reveal-up in-view d3">
                     <svg viewBox="0 0 16 16"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm-2 4a2 2 0 1 1 4 0v2H6V5z"/></svg>
-                    Без аккаунта. Твои данные остаются на телефоне.
+                    Без аккаунта, данные на твоём телефоне, бесплатно, импорт из Goodreads
                 </p>
                 <ul class="hero-checks">
                     <li>Без рекламы</li>
@@ -422,10 +367,6 @@
                     <a data-track="hero-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">Скачать в App Store</a>
                 </div>
                 <p class="price-note">Lecturameter официально скачивается только из Google Play и App Store. Ни Lecturameter, ни другие мои приложения не связаны со сторонними сайтами, которые выкладывают приложения или APK-файлы.</p>
-                <div class="testimonial reveal-up in-view d5">
-                    <q>Это очень приятное, продуманное приложение, в нём есть всё, что нужно для чтения.</q>
-                    <cite>Общее впечатление по отзывам в Play Store</cite>
-                </div>
             </div>
             <div class="hero-visual reveal-up in-view d2">
                 <div class="pagi-hero" aria-hidden="true">
@@ -478,13 +419,53 @@
     </div>
 </section>
 
+<!-- 1b. RESPUESTAS DIRECTAS (ficha rapida, sin boton de descarga) -->
+<section class="band band-answers" id="answers" aria-label="Lecturameter коротко">
+    <div class="container">
+        <dl class="answers-grid">
+            <div class="answer-card"><dt>Что это</dt><dd><strong>Трекер и дневник чтения</strong><span>Секундомер, статистика, вызовы и личная библиотека.</span></dd></div>
+            <div class="answer-card"><dt>Цена</dt><dd><strong>Бесплатно</strong><span>Pro по желанию: &#8364;4.99 разовым платежом, без подписки.</span></dd></div>
+            <div class="answer-card"><dt>Платформы</dt><dd><strong>Android и iOS</strong><span>Google Play и App Store.</span></dd></div>
+            <div class="answer-card"><dt>Конфиденциальность</dt><dd><strong>Без аккаунта</strong><span>Твои данные остаются на телефоне. Без рекламы.</span></dd></div>
+            <div class="answer-card"><dt>Импорт</dt><dd><strong>Из Goodreads, StoryGraph и Bookmory</strong><span>С помощью твоего CSV или экспортированного файла.</span></dd></div>
+        </dl>
+    </div>
+</section>
+
+<!-- 1c. RESENAS REALES -->
+<section class="band band-alt band-reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="reviews-title"><a href="https://play.google.com/store/apps/details?id=com.lecturameter.public" target="_blank" rel="noopener">5,0 · 23 отзыва в Google Play</a></h2>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card reveal-up">
+                <span class="review-stars" role="img" aria-label="5 из 5 звёзд">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>Простое и удобное приложение, чтобы держать свои книги под контролем. Лучшее в нём то, что оно не требует создавать аккаунт и в нём нет рекламы. Все файлы хранятся локально, и ты полностью ими управляешь.</p></blockquote>
+                <p class="review-tr">Переведено с испанского</p>
+                <figcaption>Fenix Azul · Google Play · 1 окт. 2026 г.</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <span class="review-stars" role="img" aria-label="5 из 5 звёзд">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>Очень рекомендую это приложение. Оно красивое, хорошо продуманное, и в нём есть всё, что нужно для чтения. Обожаю его — спасибо создателям!</p></blockquote>
+                <p class="review-tr">Переведено с английского</p>
+                <figcaption>Mags Rey · Google Play · 5 авг. 2026 г.</figcaption>
+            </figure>
+            <figure class="review-card reveal-up">
+                <blockquote><p>Серьёзно, бро, это приложение как терапия. Я перешёл от пары страниц в день к примерно 20 страницам в день и продолжаю расти</p></blockquote>
+                <figcaption>Отзыв пользователя, пришедший по почте</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <blockquote><p>Это очень приятное, продуманное приложение, в нём есть всё, что нужно для чтения.</p></blockquote>
+                <figcaption>Общее впечатление по отзывам в Play Store</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
-        <div class="testimonial reveal-up" style="margin:0 auto 2.5rem">
-            <q>Серьёзно, бро, это приложение как терапия. Я перешёл от пары страниц в день к примерно 20 страницам в день и продолжаю расти</q>
-            <cite>Отзыв пользователя, пришедший по почте</cite>
-        </div>
         <div class="section-head">
             <h2>Вот что Lecturameter считает за тебя</h2>
             <p>Шесть показателей, которые приложение считает само по каждой записанной сессии. Ничего не придумано: если данных ещё нет, показатель не отображается.</p>
@@ -590,6 +571,50 @@
                 <a href="../en/features/book-catalog/">Каталог книг</a>
             </p>
         </div>
+    </div>
+</section>
+
+<!-- 5b. TUS DATOS SON TUYOS -->
+<section class="band band-alt" id="data" aria-labelledby="data-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="data-title">Ваши данные принадлежат вам</h2>
+            <p>Забирайте всё с собой в любой момент. Lecturameter экспортирует вашу библиотеку тремя способами, и все они находятся в Настройках, в разделе «Резервные копии».</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
+                <h3>CSV: ваши книги в таблице</h3>
+                <p>Файл .csv со всеми вашими книгами в формате, совместимом с Goodreads и StoryGraph. Удобно, чтобы перейти в другое приложение или хранить список вне телефона.</p>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
+                <h3>Полная резервная копия (JSON)</h3>
+                <p>Ваши книги, сессии чтения, челленджи и настройки в одном файле, созданном для восстановления ваших данных Lecturameter внутри приложения: используйте его при смене телефона или переустановке приложения. Храните его на телефоне или в облаке: Google Drive на Android, iCloud на iOS.</p>
+            </div>
+            <div class="data-card data-card-new reveal-up d2">
+                <span class="pricing-badge">Новинка в 3.9 / iOS 1.1.0</span>
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
+                <h3>SQLite: вся база данных</h3>
+                <p>Один файл базы данных с 23 таблицами: книги, издания, сессии, заметки, цитаты, рецензии, теги, челленджи, бинго и итоги по годам, а также готовые представления по дням, книгам и годам. Откройте его в DB Browser for SQLite, Datasette или своих скриптах.</p>
+                <p class="data-note">В него не входят обложки и фото (только ссылка на обложку), ваши настройки и лицензия Pro, а восстановить его в приложении нельзя: чтобы сменить телефон, используйте полную резервную копию.</p>
+            </div>
+        </div>
+        <div class="data-grid" style="margin-top:18px;">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+                <h3>Аккаунт не нужен</h3>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+                <h3>Твои данные остаются на твоём телефоне</h3>
+            </div>
+            <div class="data-card reveal-up d2">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>Псевдонимная телеметрия и Google Analytics необязательны: ты отключаешь их в Настройки &gt; Конфиденциальность</h3>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Политика конфиденциальности</a></p>
     </div>
 </section>
 
@@ -754,50 +779,6 @@
     </div>
 </section>
 
-<!-- 5b. TUS DATOS SON TUYOS -->
-<section class="band band-alt" id="data" aria-labelledby="data-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="data-title">Ваши данные принадлежат вам</h2>
-            <p>Забирайте всё с собой в любой момент. Lecturameter экспортирует вашу библиотеку тремя способами, и все они находятся в Настройках, в разделе «Резервные копии».</p>
-        </div>
-        <div class="data-grid">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
-                <h3>CSV: ваши книги в таблице</h3>
-                <p>Файл .csv со всеми вашими книгами в формате, совместимом с Goodreads и StoryGraph. Удобно, чтобы перейти в другое приложение или хранить список вне телефона.</p>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
-                <h3>Полная резервная копия (JSON)</h3>
-                <p>Ваши книги, сессии чтения, челленджи и настройки в одном файле, созданном для восстановления ваших данных Lecturameter внутри приложения: используйте его при смене телефона или переустановке приложения. Храните его на телефоне или в облаке: Google Drive на Android, iCloud на iOS.</p>
-            </div>
-            <div class="data-card data-card-new reveal-up d2">
-                <span class="pricing-badge">Новинка в 3.9 / iOS 1.1.0</span>
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
-                <h3>SQLite: вся база данных</h3>
-                <p>Один файл базы данных с 23 таблицами: книги, издания, сессии, заметки, цитаты, рецензии, теги, челленджи, бинго и итоги по годам, а также готовые представления по дням, книгам и годам. Откройте его в DB Browser for SQLite, Datasette или своих скриптах.</p>
-                <p class="data-note">В него не входят обложки и фото (только ссылка на обложку), ваши настройки и лицензия Pro, а восстановить его в приложении нельзя: чтобы сменить телефон, используйте полную резервную копию.</p>
-            </div>
-        </div>
-        <div class="data-grid" style="margin-top:18px;">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
-                <h3>Аккаунт не нужен</h3>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-                <h3>Твои данные остаются на твоём телефоне</h3>
-            </div>
-            <div class="data-card reveal-up d2">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <h3>Псевдонимная телеметрия и Google Analytics необязательны: ты отключаешь их в Настройки &gt; Конфиденциальность</h3>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Политика конфиденциальности</a></p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band" id="themes">
     <div class="container">
@@ -936,62 +917,6 @@
     </div>
 </section>
 
-<!-- 5. FREE vs PRO -->
-<section class="band band-alt" id="pricing">
-    <div class="container">
-        <div class="section-head">
-            <h2>Бесплатно навсегда. Pro, если хочешь больше.</h2>
-            <p>Попробуй возможности Pro 7 дней без карты. По окончании пробного периода, даже если ты не купишь Pro, ты получишь в подарок одну тему Pro на выбор.</p>
-        </div>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Бесплатно</div>
-                <div class="price-row"><span class="price-free">$0</span></div>
-                <p class="price-note">Всё приложение, бесплатно навсегда.</p>
-                <ul class="pricing-list">
-                    <li>Полная библиотека</li>
-                    <li>Сессии и таймер</li>
-                    <li>Виджет книги на домашнем экране</li>
-                    <li>Расширенная статистика и тепловые карты</li>
-                    <li>Годовой итог (Wrapped) и история (всегда бесплатно)</li>
-                    <li>Bingo для чтения</li>
-                    <li>Читательские вызовы (до 15) с историей</li>
-                    <li>Локальные резервные копии и Google Диск</li>
-                    <li>Система тегов (до 3 на книгу)</li>
-                    <li>Настраиваемые напоминания о чтении (до 3)</li>
-                    <li>Фото корешка и обреза для твоих книг</li>
-                </ul>
-                <div class="pricing-foot">Эти функции никогда не станут Pro.</div>
-            </div>
-            <div class="pricing-card pro">
-                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Lecturameter Pro</div>
-                <div class="price-row">
-                    <span class="price-new">&#8364;4.99<span class="price-asterisk">*</span></span>
-                </div>
-                <p class="price-note">Разовая покупка, не подписка.</p>
-                <p class="price-ios-offer">Стартовое предложение на iOS: <strong>&#8364;2.99</strong> в первый месяц. Потом &#8364;4.99 (та же цена, что на Android). Это по-прежнему разовая покупка.</p>
-                <p class="price-note">Та же цена на Android и iOS после стартового месяца.</p>
-                <p class="price-trial">Попробуй Pro бесплатно 7 дней прямо в приложении</p>
-                <p class="price-trial">Карта не нужна: пробный период не требует платёжных данных</p>
-                <ul class="pricing-list">
-                    <li>Темы «Кожа», «Аврора», OLED, «Сумерки», «Тетрадь» и «Лес»</li>
-                    <li>Таймер в режиме погружения</li>
-                    <li>Альтернативные значки</li>
-                    <li>Виджет сравнения по месяцам</li>
-                    <li>Больше 15 активных вызовов одновременно</li>
-                    <li>Неограниченное число изданий</li>
-                    <li>Неограниченное число напоминаний о чтении</li>
-                    <li>Дополнительное ежемесячное Bingo 3x3 (сложнее)</li>
-                </ul>
-                <div class="pricing-foot">Всё остальное остаётся бесплатным. Pro добавляет только бонусы.</div>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./pro/" class="btn">Pro подробно и региональные цены</a></p>
-    </div>
-</section>
-
 <!-- 6. PATCH NOTES -->
 <section class="band" id="whatsnew">
     <div class="container">
@@ -1020,6 +945,105 @@
         <h2 id="differences-title">Lecturameter на iPhone и Android</h2>
         <p>В версии для iPhone те же основные возможности, что и на Android: библиотека, таймер чтения, статистика, вызовы, Bingo, Pagi и визуальные темы. Вот различия.</p>
         <p><a href="./platforms/" class="btn">Все различия</a></p>
+    </div>
+</section>
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter в сравнении с другими приложениями для чтения</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>— = не подтверждено в официальных источниках на 13.12.2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Аккаунт</th>
+                        <td class="us">Не нужен; данные остаются на твоём телефоне</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Соцсеть</th>
+                        <td class="us">Нет</td>
+                        <td>Да</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Реклама</th>
+                        <td class="us">Без рекламы</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td>Да (Premium её убирает)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Цена</th>
+                        <td class="us">Бесплатно; Pro — разовая покупка (&#8364;4.99)</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td class="unk" aria-label="Не подтверждено">&mdash;</td>
+                        <td>Бесплатно, со встроенными покупками</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- 5. FREE vs PRO -->
+<section class="band band-alt" id="pricing">
+    <div class="container">
+        <div class="section-head">
+            <h2>Бесплатно навсегда. Pro, если хочешь больше.</h2>
+            <p>Попробуй возможности Pro 7 дней без карты. По окончании пробного периода, даже если ты не купишь Pro, ты получишь в подарок одну тему Pro на выбор.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Бесплатно</div>
+                <div class="price-row"><span class="price-free">$0</span></div>
+                <p class="price-note">Всё приложение, бесплатно навсегда.</p>
+                <ul class="pricing-list">
+                    <li>Полная библиотека</li>
+                    <li>Сессии и таймер</li>
+                    <li>Расширенная статистика и тепловые карты</li>
+                    <li>Годовой итог (Wrapped) и история</li>
+                    <li>Вызовы и Bingo для чтения</li>
+                    <li class="pricing-more">…и многое другое</li>
+                </ul>
+                <div class="pricing-foot">Эти функции никогда не станут Pro.</div>
+            </div>
+            <div class="pricing-card pro">
+                <span class="pricing-badge">Разовый платёж, без подписки</span>
+                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Lecturameter Pro</div>
+                <div class="price-row">
+                    <span class="price-new">&#8364;4.99</span>
+                </div>
+                <p class="price-trial">Попробуй Pro бесплатно 7 дней прямо в приложении</p>
+                <p class="price-trial">Карта не нужна: пробный период не требует платёжных данных</p>
+                <ul class="pricing-list">
+                    <li>6 тем Pro</li>
+                    <li>Таймер в режиме погружения</li>
+                    <li>Альтернативные значки</li>
+                    <li>Больше 15 активных вызовов одновременно</li>
+                    <li>Неограниченные издания и напоминания</li>
+                </ul>
+                <div class="pricing-foot">Всё остальное остаётся бесплатным. Pro добавляет только бонусы.</div>
+                <a href="./pro/" class="btn btn-outline pricing-cta">Посмотреть всё, что входит в Pro</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1060,6 +1084,63 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Все вопросы</a></p>
     </div>
 </section>
+
+<!-- ENCUESTA (en la portada va al final, antes del pie) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Помогите нам решить, что делать дальше</span><span class="survey-sub">Короткие анонимные вопросы. Отвечайте, только если хотите.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Спасибо!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Хотели бы вы, чтобы Lecturameter рекомендовал книги с учётом ваших вкусов и прежнего чтения?</span><span class="reco-sub">Вы могли бы открывать для себя новые книги на основе прочитанного, ваших оценок и любимых жанров.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Да, мне бы это очень понравилось.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Возможно, мне было бы интересно — зависит от того, как это работает.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Я бы этим не пользовался(-ась).</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Не уверен(а).</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Что, по-вашему, стоит учитывать?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Мои книги с самыми высокими оценками.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Мои любимые жанры и авторы.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Серии, за которыми я слежу.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Мои недавние прочитанные книги.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Сочетание всего этого.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Хотите больше мест для хранения резервных копий?</span><span class="reco-sub">Сейчас: Google Drive, iCloud и папка на телефоне. Отметьте те, которыми вы бы пользовались.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Другое облако</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Спасибо!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Интересна ли вам версия Lecturameter для Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Мне интересно</span><span class="mac-ok">Спасибо!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Вы родитель, опекун или учитель? Хотели бы вы детскую версию Lecturameter, чтобы дети читали больше и лучше?</span><span class="reco-sub">Это пока только идея.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Да</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Нет</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Если хотите обсудить, напишите мне на <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Спасибо!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Хотите что-нибудь сказать по поводу этих вопросов?" aria-label="Хотите что-нибудь сказать по поводу этих вопросов?"></textarea>
+        <span class="reco-sub survey-hint">Пожалуйста, не указывайте личные данные.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Отправить</button>
+    </form>
+    <span class="reco-thanks" hidden>Спасибо!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

@@ -344,61 +344,6 @@
         </button>
     </div>
 </nav>
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">請幫我們決定接下來要做什麼</span><span class="survey-sub">幾個簡短的匿名問題，想回答再回答。</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>謝謝!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">你希望 Lecturameter 根據你的口味和過往閱讀為你推薦書籍嗎？</span><span class="reco-sub">你可以根據讀過的書、你的評分和喜愛的類型發現新的讀物。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">是的，我很期待。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">視其運作方式，我可能會感興趣。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">我不會使用。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">我不確定。</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">你希望它考慮哪些因素？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">我評分最高的書。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">我喜愛的類型和作者。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">我追的系列。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">我最近讀的書。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">綜合以上所有。</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">想要更多儲存備份的位置嗎？</span><span class="reco-sub">目前支援：Google Drive、iCloud 和手機上的資料夾。勾選你會使用的。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">其他雲端</button></span>
-    </div>
-    <span class="reco-thanks" hidden>謝謝!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">你會對 Mac 版 Lecturameter 感興趣嗎?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我有興趣</span><span class="mac-ok">謝謝!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">您是家長、監護人或老師嗎？您希望有兒童版的 Lecturameter，讓孩子們讀得更多、讀得更好嗎？</span><span class="reco-sub">這只是一個早期的想法。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
-    </div>
-    <span class="reco-sub kids-contact">如果您想和我聊聊，請寄信至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>謝謝!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="對這些問題有什麼想說的嗎？" aria-label="對這些問題有什麼想說的嗎？"></textarea>
-        <span class="reco-sub survey-hint">請不要填寫個人資訊。</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">傳送</button>
-    </form>
-    <span class="reco-thanks" hidden>謝謝!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -407,10 +352,10 @@
             <div class="hero-copy">
                 <p class="hero-eyebrow reveal-up in-view">你的閱讀記錄應用程式，適用於 Android 和 iOS。</p>
                 <h1 class="reveal-up in-view d1">你的閱讀，<br><span class="grad">一字一句。</span></h1>
-                <p class="hero-tagline reveal-up in-view d2">為每次閱讀計時，看清你真實的閱讀方式。</p>
+                <p class="hero-tagline reveal-up in-view d2">沒有社群網路的閱讀日記，附計時器和統計。免費、無需帳號，支援 Android 和 iOS。</p>
                 <p class="hero-privacy reveal-up in-view d3">
                     <svg viewBox="0 0 16 16"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm-2 4a2 2 0 1 1 4 0v2H6V5z"/></svg>
-                    無需帳號。資料只留在你的手機裡。
+                    無需帳號、資料在你的手機裡、免費、可從 Goodreads 匯入
                 </p>
                 <ul class="hero-checks">
                     <li>無廣告</li>
@@ -422,10 +367,6 @@
                     <a data-track="hero-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">在 App Store 下載</a>
                 </div>
                 <p class="price-note">Lecturameter 僅能從 Google Play 和 App Store 官方下載。Lecturameter 以及我的其他應用程式均與上傳應用程式或 APK 的第三方網站沒有任何關係。</p>
-                <div class="testimonial reveal-up in-view d5">
-                    <q>這款應用程式真的很好看，井然有序，閱讀應用程式該有的功能都有。</q>
-                    <cite>來自 Play 商店評論的整體評價</cite>
-                </div>
             </div>
             <div class="hero-visual reveal-up in-view d2">
                 <div class="pagi-hero" aria-hidden="true">
@@ -478,13 +419,53 @@
     </div>
 </section>
 
+<!-- 1b. RESPUESTAS DIRECTAS (ficha rapida, sin boton de descarga) -->
+<section class="band band-answers" id="answers" aria-label="Lecturameter 速覽">
+    <div class="container">
+        <dl class="answers-grid">
+            <div class="answer-card"><dt>這是什麼</dt><dd><strong>閱讀追蹤與閱讀日記</strong><span>計時器、統計、挑戰和私人書庫。</span></dd></div>
+            <div class="answer-card"><dt>價格</dt><dd><strong>免費</strong><span>Pro 可選：&#8364;4.99 一次性付費，無訂閱。</span></dd></div>
+            <div class="answer-card"><dt>平台</dt><dd><strong>Android 和 iOS</strong><span>Google Play 和 App Store。</span></dd></div>
+            <div class="answer-card"><dt>隱私</dt><dd><strong>無需帳號</strong><span>資料只留在你的手機裡。無廣告。</span></dd></div>
+            <div class="answer-card"><dt>匯入</dt><dd><strong>支援 Goodreads、StoryGraph 和 Bookmory</strong><span>使用你的 CSV 或匯出的檔案。</span></dd></div>
+        </dl>
+    </div>
+</section>
+
+<!-- 1c. RESENAS REALES -->
+<section class="band band-alt band-reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="reviews-title"><a href="https://play.google.com/store/apps/details?id=com.lecturameter.public" target="_blank" rel="noopener">5.0 · Google Play 上 23 則評論</a></h2>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card reveal-up">
+                <span class="review-stars" role="img" aria-label="5 顆星（滿分 5 顆星）">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>簡單實用的應用程式，幫你管理自己的書。最棒的是它不要求註冊帳號，也沒有廣告。所有檔案都存在本機，你可以完全掌控。</p></blockquote>
+                <p class="review-tr">譯自西班牙文</p>
+                <figcaption>Fenix Azul · Google Play · 2026年10月1日</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <span class="review-stars" role="img" aria-label="5 顆星（滿分 5 顆星）">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>強烈推薦這款應用程式。它很漂亮、條理清楚，身為讀者我想要的功能它都有。我很喜歡，感謝開發者！</p></blockquote>
+                <p class="review-tr">譯自英文</p>
+                <figcaption>Mags Rey · Google Play · 2026年8月5日</figcaption>
+            </figure>
+            <figure class="review-card reveal-up">
+                <blockquote><p>說真的，兄弟，這款應用程式就像心理治療。我從每天只讀幾頁，變成了每天讀大約 20 頁，而且還在進步</p></blockquote>
+                <figcaption>使用者意見回饋，透過電子郵件寄來</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <blockquote><p>這款應用程式真的很好看，井然有序，閱讀應用程式該有的功能都有。</p></blockquote>
+                <figcaption>來自 Play 商店評論的整體評價</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
-        <div class="testimonial reveal-up" style="margin:0 auto 2.5rem">
-            <q>說真的，兄弟，這款應用程式就像心理治療。我從每天只讀幾頁，變成了每天讀大約 20 頁，而且還在進步</q>
-            <cite>使用者意見回饋，透過電子郵件寄來</cite>
-        </div>
         <div class="section-head">
             <h2>這些就是 Lecturameter 為你記錄的數據</h2>
             <p>應用程式根據你記錄的每次閱讀自動計算出六項數據。絕無捏造：如果還沒有資料，就不會顯示。</p>
@@ -590,6 +571,50 @@
                 <a href="../en/features/book-catalog/">書籍目錄</a>
             </p>
         </div>
+    </div>
+</section>
+
+<!-- 5b. TUS DATOS SON TUYOS -->
+<section class="band band-alt" id="data" aria-labelledby="data-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="data-title">你的資料屬於你</h2>
+            <p>隨時帶走你的一切。Lecturameter 提供三種匯出方式,都在「設定」的「備份」中。</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
+                <h3>CSV:表格形式的藏書</h3>
+                <p>一個包含你所有書籍的 .csv 檔案,格式相容 Goodreads 和 StoryGraph。方便遷移到其他應用程式,或把書單儲存在手機之外。</p>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
+                <h3>完整備份(JSON)</h3>
+                <p>你的書籍、閱讀記錄、挑戰和設定都在一個檔案裡,專為在應用程式內還原你的 Lecturameter 資料而生:換手機或重新安裝應用程式時就用它。可以儲存在手機或雲端:Android 用 Google Drive,iOS 用 iCloud。</p>
+            </div>
+            <div class="data-card data-card-new reveal-up d2">
+                <span class="pricing-badge">3.9 / iOS 1.1.0 新功能</span>
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
+                <h3>SQLite:完整的資料庫</h3>
+                <p>一個包含 23 張資料表的資料庫檔案:書籍、版本、閱讀記錄、筆記、摘錄、書評、標籤、挑戰、賓果和年度總結,另有按天、按書、按年整理好的現成檢視。可用 DB Browser for SQLite、Datasette 或你自己的指令碼開啟。</p>
+                <p class="data-note">不包含封面和照片(只保留封面連結)、你的設定和 Pro 授權,也無法還原到應用程式中:換手機請使用完整備份。</p>
+            </div>
+        </div>
+        <div class="data-grid" style="margin-top:18px;">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+                <h3>無需帳號</h3>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+                <h3>資料留在你的手機上</h3>
+            </div>
+            <div class="data-card reveal-up d2">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>假名遙測和 Google Analytics 是可選的：你可以在設定 &gt; 隱私權中關閉它們</h3>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">隱私權政策</a></p>
     </div>
 </section>
 
@@ -754,50 +779,6 @@
     </div>
 </section>
 
-<!-- 5b. TUS DATOS SON TUYOS -->
-<section class="band band-alt" id="data" aria-labelledby="data-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="data-title">你的資料屬於你</h2>
-            <p>隨時帶走你的一切。Lecturameter 提供三種匯出方式,都在「設定」的「備份」中。</p>
-        </div>
-        <div class="data-grid">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
-                <h3>CSV:表格形式的藏書</h3>
-                <p>一個包含你所有書籍的 .csv 檔案,格式相容 Goodreads 和 StoryGraph。方便遷移到其他應用程式,或把書單儲存在手機之外。</p>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
-                <h3>完整備份(JSON)</h3>
-                <p>你的書籍、閱讀記錄、挑戰和設定都在一個檔案裡,專為在應用程式內還原你的 Lecturameter 資料而生:換手機或重新安裝應用程式時就用它。可以儲存在手機或雲端:Android 用 Google Drive,iOS 用 iCloud。</p>
-            </div>
-            <div class="data-card data-card-new reveal-up d2">
-                <span class="pricing-badge">3.9 / iOS 1.1.0 新功能</span>
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
-                <h3>SQLite:完整的資料庫</h3>
-                <p>一個包含 23 張資料表的資料庫檔案:書籍、版本、閱讀記錄、筆記、摘錄、書評、標籤、挑戰、賓果和年度總結,另有按天、按書、按年整理好的現成檢視。可用 DB Browser for SQLite、Datasette 或你自己的指令碼開啟。</p>
-                <p class="data-note">不包含封面和照片(只保留封面連結)、你的設定和 Pro 授權,也無法還原到應用程式中:換手機請使用完整備份。</p>
-            </div>
-        </div>
-        <div class="data-grid" style="margin-top:18px;">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
-                <h3>無需帳號</h3>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-                <h3>資料留在你的手機上</h3>
-            </div>
-            <div class="data-card reveal-up d2">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <h3>假名遙測和 Google Analytics 是可選的：你可以在設定 &gt; 隱私權中關閉它們</h3>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">隱私權政策</a></p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band" id="themes">
     <div class="container">
@@ -936,62 +917,6 @@
     </div>
 </section>
 
-<!-- 5. FREE vs PRO -->
-<section class="band band-alt" id="pricing">
-    <div class="container">
-        <div class="section-head">
-            <h2>永久免費。想要更多，就選 Pro。</h2>
-            <p>無需綁定信用卡，免費試用 Pro 功能 7 天。試用結束後，即使你不購買 Pro，也可以免費獲得一個你選擇的 Pro 主題。</p>
-        </div>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">免費</div>
-                <div class="price-row"><span class="price-free">$0</span></div>
-                <p class="price-note">整個應用程式，永久免費。</p>
-                <ul class="pricing-list">
-                    <li>完整書庫</li>
-                    <li>閱讀會話和計時器</li>
-                    <li>主畫面書籍小工具</li>
-                    <li>進階統計和熱度圖</li>
-                    <li>年度 Wrapped 和歷史記錄（始終免費）</li>
-                    <li>閱讀賓果</li>
-                    <li>閱讀挑戰（最多 15 個），含歷史記錄</li>
-                    <li>本機備份和 Google Drive 備份</li>
-                    <li>標籤系統（每本書最多 3 個）</li>
-                    <li>可自訂的閱讀提醒（最多 3 個）</li>
-                    <li>為你的書加入書背和書口照片</li>
-                </ul>
-                <div class="pricing-foot">這些功能永遠不會變成 Pro。</div>
-            </div>
-            <div class="pricing-card pro">
-                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Lecturameter Pro</div>
-                <div class="price-row">
-                    <span class="price-new">&#8364;4.99<span class="price-asterisk">*</span></span>
-                </div>
-                <p class="price-note">一次性購買，不是訂閱。</p>
-                <p class="price-ios-offer">iOS 上線優惠：首月僅需 <strong>&#8364;2.99</strong>。之後為 &#8364;4.99（與 Android 同價）。依然是一次性購買。</p>
-                <p class="price-note">上線首月之後，Android 和 iOS 價格相同。</p>
-                <p class="price-trial">在應用程式內免費試用 Pro 7 天</p>
-                <p class="price-trial">試用無需綁定信用卡</p>
-                <ul class="pricing-list">
-                    <li>皮革、極光、OLED 純黑、黃昏、筆記本和森林主題</li>
-                    <li>沉浸式計時器</li>
-                    <li>替代圖示</li>
-                    <li>月度比較小工具</li>
-                    <li>同時進行超過 15 個挑戰</li>
-                    <li>不限數量的版本</li>
-                    <li>不限數量的閱讀提醒</li>
-                    <li>每月額外的 3x3 賓果（難度更高）</li>
-                </ul>
-                <div class="pricing-foot">其餘一切依然免費。Pro 只是額外增加一些內容。</div>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./pro/" class="btn">Pro 詳情與地區價格</a></p>
-    </div>
-</section>
-
 <!-- 6. PATCH NOTES -->
 <section class="band" id="whatsnew">
     <div class="container">
@@ -1020,6 +945,105 @@
         <h2 id="differences-title">iPhone 和 Android 上的 Lecturameter</h2>
         <p>iPhone 版擁有與 Android 相同的主要功能：書庫、閱讀計時器、統計、挑戰、賓果、Pagi 和各種視覺主題。以下是兩者的差異。</p>
         <p><a href="./platforms/" class="btn">查看所有差異</a></p>
+    </div>
+</section>
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter 與其他閱讀應用程式比較</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>— = 截至 2026年12月13日，官方來源中未確認。</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">帳號</th>
+                        <td class="us">不需要；資料保留在你的手機裡</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">社群網路</th>
+                        <td class="us">否</td>
+                        <td>是</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">廣告</th>
+                        <td class="us">無廣告</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td>是（Premium 可移除）</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">價格</th>
+                        <td class="us">免費；Pro 一次性購買（&#8364;4.99）</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td class="unk" aria-label="未確認">&mdash;</td>
+                        <td>免費，含應用程式內購買</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- 5. FREE vs PRO -->
+<section class="band band-alt" id="pricing">
+    <div class="container">
+        <div class="section-head">
+            <h2>永久免費。想要更多，就選 Pro。</h2>
+            <p>無需綁定信用卡，免費試用 Pro 功能 7 天。試用結束後，即使你不購買 Pro，也可以免費獲得一個你選擇的 Pro 主題。</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">免費</div>
+                <div class="price-row"><span class="price-free">$0</span></div>
+                <p class="price-note">整個應用程式，永久免費。</p>
+                <ul class="pricing-list">
+                    <li>完整書庫</li>
+                    <li>閱讀會話和計時器</li>
+                    <li>進階統計和熱度圖</li>
+                    <li>年度 Wrapped 和歷史記錄</li>
+                    <li>挑戰和閱讀賓果</li>
+                    <li class="pricing-more">…以及更多</li>
+                </ul>
+                <div class="pricing-foot">這些功能永遠不會變成 Pro。</div>
+            </div>
+            <div class="pricing-card pro">
+                <span class="pricing-badge">一次性付費，無訂閱</span>
+                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Lecturameter Pro</div>
+                <div class="price-row">
+                    <span class="price-new">&#8364;4.99</span>
+                </div>
+                <p class="price-trial">在應用程式內免費試用 Pro 7 天</p>
+                <p class="price-trial">試用無需綁定信用卡</p>
+                <ul class="pricing-list">
+                    <li>6 款 Pro 主題</li>
+                    <li>沉浸式計時器</li>
+                    <li>替代圖示</li>
+                    <li>同時進行超過 15 個挑戰</li>
+                    <li>不限數量的版本和提醒</li>
+                </ul>
+                <div class="pricing-foot">其餘一切依然免費。Pro 只是額外增加一些內容。</div>
+                <a href="./pro/" class="btn btn-outline pricing-cta">查看 Pro 包含的全部內容</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1060,6 +1084,63 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">查看所有問題</a></p>
     </div>
 </section>
+
+<!-- ENCUESTA (en la portada va al final, antes del pie) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">請幫我們決定接下來要做什麼</span><span class="survey-sub">幾個簡短的匿名問題，想回答再回答。</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>謝謝!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">你希望 Lecturameter 根據你的口味和過往閱讀為你推薦書籍嗎？</span><span class="reco-sub">你可以根據讀過的書、你的評分和喜愛的類型發現新的讀物。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">是的，我很期待。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">視其運作方式，我可能會感興趣。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">我不會使用。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">我不確定。</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">你希望它考慮哪些因素？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">我評分最高的書。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">我喜愛的類型和作者。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">我追的系列。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">我最近讀的書。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">綜合以上所有。</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">想要更多儲存備份的位置嗎？</span><span class="reco-sub">目前支援：Google Drive、iCloud 和手機上的資料夾。勾選你會使用的。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">其他雲端</button></span>
+    </div>
+    <span class="reco-thanks" hidden>謝謝!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">你會對 Mac 版 Lecturameter 感興趣嗎?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我有興趣</span><span class="mac-ok">謝謝!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">您是家長、監護人或老師嗎？您希望有兒童版的 Lecturameter，讓孩子們讀得更多、讀得更好嗎？</span><span class="reco-sub">這只是一個早期的想法。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
+    </div>
+    <span class="reco-sub kids-contact">如果您想和我聊聊，請寄信至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>謝謝!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="對這些問題有什麼想說的嗎？" aria-label="對這些問題有什麼想說的嗎？"></textarea>
+        <span class="reco-sub survey-hint">請不要填寫個人資訊。</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">傳送</button>
+    </form>
+    <span class="reco-thanks" hidden>謝謝!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

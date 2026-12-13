@@ -344,61 +344,6 @@
         </button>
     </div>
 </nav>
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Hjelp oss å bestemme hva som kommer videre</span><span class="survey-sub">Korte, anonyme spørsmål. Svar bare hvis du vil.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Takk!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ønsker du at Lecturameter skal anbefale bøker ut fra smaken din og tidligere lesing?</span><span class="reco-sub">Du kan oppdage nye bøker basert på bøkene du har lest, vurderingene dine og favorittsjangrene dine.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, det ville jeg elske.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Jeg kan være interessert, avhengig av hvordan det fungerer.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Jeg ville ikke brukt det.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Jeg er ikke sikker.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Hva ønsker du at det skal ta hensyn til?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mine best vurderte bøker.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mine favorittsjangre og -forfattere.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seriene jeg følger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mine siste lesninger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">En kombinasjon av alt.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Vil du ha flere steder å lagre sikkerhetskopiene dine?</span><span class="reco-sub">I dag: Google Drive, iCloud og en mappe på telefonen. Merk de du ville brukt.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Annen skytjeneste</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Takk!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Er du interessert i en versjon av Lecturameter for Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interessert</span><span class="mac-ok">Takk!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Er du forelder, verge eller lærer? Ønsker du en barneversjon av Lecturameter, slik at barn leser mer og bedre?</span><span class="reco-sub">Dette er en tidlig idé.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nei</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Hvis du vil snakke om det, skriv til meg på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Takk!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Er det noe du vil si om noen av disse spørsmålene?" aria-label="Er det noe du vil si om noen av disse spørsmålene?"></textarea>
-        <span class="reco-sub survey-hint">Ikke oppgi personopplysninger.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Send</button>
-    </form>
-    <span class="reco-thanks" hidden>Takk!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -407,10 +352,10 @@
             <div class="hero-copy">
                 <p class="hero-eyebrow reveal-up in-view">Lesesporeren din for Android og iOS.</p>
                 <h1 class="reveal-up in-view d1">Lesingen din,<br><span class="grad">bokstav for bokstav.</span></h1>
-                <p class="hero-tagline reveal-up in-view d2">Du tar tiden på øktene dine og ser hvordan du faktisk leser.</p>
+                <p class="hero-tagline reveal-up in-view d2">Lesedagbok uten sosialt nettverk, med stoppeklokke og statistikk. Gratis, uten konto, for Android og iOS.</p>
                 <p class="hero-privacy reveal-up in-view d3">
                     <svg viewBox="0 0 16 16"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm-2 4a2 2 0 1 1 4 0v2H6V5z"/></svg>
-                    Ingen konto. Dataene dine blir på telefonen.
+                    Ingen konto, data på telefonen din, gratis, importerer fra Goodreads
                 </p>
                 <ul class="hero-checks">
                     <li>Ingen reklame</li>
@@ -422,10 +367,6 @@
                     <a data-track="hero-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">Last ned i App Store</a>
                 </div>
                 <p class="price-note">Lecturameter lastes offisielt bare ned fra Google Play og App Store. Verken Lecturameter eller noen av mine andre apper har noe med tredjepartsnettsteder å gjøre som laster opp apper eller APK-filer.</p>
-                <div class="testimonial reveal-up in-view d5">
-                    <q>Denne appen er skikkelig fin, godt organisert og har alt en leseapp trenger.</q>
-                    <cite>Helhetsinntrykk fra anmeldelser på Play Store</cite>
-                </div>
             </div>
             <div class="hero-visual reveal-up in-view d2">
                 <div class="pagi-hero" aria-hidden="true">
@@ -478,13 +419,53 @@
     </div>
 </section>
 
+<!-- 1b. RESPUESTAS DIRECTAS (ficha rapida, sin boton de descarga) -->
+<section class="band band-answers" id="answers" aria-label="Lecturameter kort fortalt">
+    <div class="container">
+        <dl class="answers-grid">
+            <div class="answer-card"><dt>Hva det er</dt><dd><strong>Lesesporer og lesedagbok</strong><span>Stoppeklokke, statistikk, utfordringer og et privat bibliotek.</span></dd></div>
+            <div class="answer-card"><dt>Pris</dt><dd><strong>Gratis</strong><span>Valgfri Pro: &#8364;4.99 som engangsbetaling, uten abonnement.</span></dd></div>
+            <div class="answer-card"><dt>Plattformer</dt><dd><strong>Android og iOS</strong><span>Google Play og App Store.</span></dd></div>
+            <div class="answer-card"><dt>Personvern</dt><dd><strong>Ingen konto</strong><span>Dataene dine blir på telefonen. Ingen reklame.</span></dd></div>
+            <div class="answer-card"><dt>Import</dt><dd><strong>Fra Goodreads, StoryGraph og Bookmory</strong><span>Med CSV-en din eller den eksporterte filen.</span></dd></div>
+        </dl>
+    </div>
+</section>
+
+<!-- 1c. RESENAS REALES -->
+<section class="band band-alt band-reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="reviews-title"><a href="https://play.google.com/store/apps/details?id=com.lecturameter.public" target="_blank" rel="noopener">5,0 · 23 anmeldelser på Google Play</a></h2>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card reveal-up">
+                <span class="review-stars" role="img" aria-label="5 av 5 stjerner">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>En enkel og praktisk app for å holde oversikt over bøkene dine. Det beste er at den ikke ber deg om å lage en konto, og at den ikke har reklame. Alle filene ligger lokalt, og du har full kontroll over dem.</p></blockquote>
+                <p class="review-tr">Oversatt fra spansk</p>
+                <figcaption>Fenix Azul · Google Play · 1. okt. 2026</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <span class="review-stars" role="img" aria-label="5 av 5 stjerner">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>Jeg anbefaler denne appen på det varmeste. Den er vakker, godt organisert og har alt jeg var ute etter som leser. Jeg elsker den – takk til skaperne!</p></blockquote>
+                <p class="review-tr">Oversatt fra engelsk</p>
+                <figcaption>Mags Rey · Google Play · 5. aug. 2026</figcaption>
+            </figure>
+            <figure class="review-card reveal-up">
+                <blockquote><p>Seriøst, appen føles som terapi. Jeg har gått fra å lese et par sider om dagen til rundt 20 sider om dagen, og det går stadig bedre</p></blockquote>
+                <figcaption>Tilbakemelding fra en bruker, sendt på e-post</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <blockquote><p>Denne appen er skikkelig fin, godt organisert og har alt en leseapp trenger.</p></blockquote>
+                <figcaption>Helhetsinntrykk fra anmeldelser på Play Store</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
-        <div class="testimonial reveal-up" style="margin:0 auto 2.5rem">
-            <q>Seriøst, appen føles som terapi. Jeg har gått fra å lese et par sider om dagen til rundt 20 sider om dagen, og det går stadig bedre</q>
-            <cite>Tilbakemelding fra en bruker, sendt på e-post</cite>
-        </div>
         <div class="section-head">
             <h2>Dette holder Lecturameter oversikt over for deg</h2>
             <p>Seks mål appen regner ut fra hver økt du logger. Ingenting er oppdiktet: finnes det ikke data ennå, vises det ikke.</p>
@@ -590,6 +571,50 @@
                 <a href="../en/features/book-catalog/">Bokkatalog</a>
             </p>
         </div>
+    </div>
+</section>
+
+<!-- 5b. TUS DATOS SON TUYOS -->
+<section class="band band-alt" id="data" aria-labelledby="data-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="data-title">Dataene dine er dine</h2>
+            <p>Ta med deg alt når du vil. Lecturameter eksporterer biblioteket ditt på tre måter, alle fra Innstillinger, under Sikkerhetskopier.</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
+                <h3>CSV: bøkene dine i en tabell</h3>
+                <p>En .csv-fil med alle bøkene dine, i et format som er kompatibelt med Goodreads og StoryGraph. Praktisk for å bytte til en annen app eller ha listen din utenfor telefonen.</p>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
+                <h3>Full sikkerhetskopi (JSON)</h3>
+                <p>Bøkene, leseøktene, utfordringene og innstillingene dine i én enkelt fil, laget for å gjenopprette Lecturameter-dataene dine i appen: bruk den når du bytter telefon eller installerer appen på nytt. Ta vare på den på telefonen eller i skyen: Google Drive på Android, iCloud på iOS.</p>
+            </div>
+            <div class="data-card data-card-new reveal-up d2">
+                <span class="pricing-badge">Nytt i 3.9 / iOS 1.1.0</span>
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
+                <h3>SQLite: hele databasen</h3>
+                <p>Én enkelt databasefil med 23 tabeller: bøker, utgaver, økter, notater, sitater, anmeldelser, merkelapper, utfordringer, bingo og årsoppsummeringer, pluss ferdige visninger per dag, bok og år. Åpne den med DB Browser for SQLite, Datasette eller dine egne skript.</p>
+                <p class="data-note">Den inkluderer ikke omslag og bilder (bare lenken til omslaget), innstillingene dine eller Pro-lisensen din, og den kan ikke gjenopprettes i appen: for å bytte telefon, bruk den fulle sikkerhetskopien.</p>
+            </div>
+        </div>
+        <div class="data-grid" style="margin-top:18px;">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+                <h3>Ingen konto nødvendig</h3>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+                <h3>Dataene dine blir på telefonen din</h3>
+            </div>
+            <div class="data-card reveal-up d2">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>Pseudonym telemetri og Google Analytics er valgfritt: du slår dem av i Innstillinger &gt; Personvern</h3>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Personvernerklæring</a></p>
     </div>
 </section>
 
@@ -754,50 +779,6 @@
     </div>
 </section>
 
-<!-- 5b. TUS DATOS SON TUYOS -->
-<section class="band band-alt" id="data" aria-labelledby="data-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="data-title">Dataene dine er dine</h2>
-            <p>Ta med deg alt når du vil. Lecturameter eksporterer biblioteket ditt på tre måter, alle fra Innstillinger, under Sikkerhetskopier.</p>
-        </div>
-        <div class="data-grid">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
-                <h3>CSV: bøkene dine i en tabell</h3>
-                <p>En .csv-fil med alle bøkene dine, i et format som er kompatibelt med Goodreads og StoryGraph. Praktisk for å bytte til en annen app eller ha listen din utenfor telefonen.</p>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
-                <h3>Full sikkerhetskopi (JSON)</h3>
-                <p>Bøkene, leseøktene, utfordringene og innstillingene dine i én enkelt fil, laget for å gjenopprette Lecturameter-dataene dine i appen: bruk den når du bytter telefon eller installerer appen på nytt. Ta vare på den på telefonen eller i skyen: Google Drive på Android, iCloud på iOS.</p>
-            </div>
-            <div class="data-card data-card-new reveal-up d2">
-                <span class="pricing-badge">Nytt i 3.9 / iOS 1.1.0</span>
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
-                <h3>SQLite: hele databasen</h3>
-                <p>Én enkelt databasefil med 23 tabeller: bøker, utgaver, økter, notater, sitater, anmeldelser, merkelapper, utfordringer, bingo og årsoppsummeringer, pluss ferdige visninger per dag, bok og år. Åpne den med DB Browser for SQLite, Datasette eller dine egne skript.</p>
-                <p class="data-note">Den inkluderer ikke omslag og bilder (bare lenken til omslaget), innstillingene dine eller Pro-lisensen din, og den kan ikke gjenopprettes i appen: for å bytte telefon, bruk den fulle sikkerhetskopien.</p>
-            </div>
-        </div>
-        <div class="data-grid" style="margin-top:18px;">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
-                <h3>Ingen konto nødvendig</h3>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-                <h3>Dataene dine blir på telefonen din</h3>
-            </div>
-            <div class="data-card reveal-up d2">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <h3>Pseudonym telemetri og Google Analytics er valgfritt: du slår dem av i Innstillinger &gt; Personvern</h3>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">Personvernerklæring</a></p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band" id="themes">
     <div class="container">
@@ -936,62 +917,6 @@
     </div>
 </section>
 
-<!-- 5. FREE vs PRO -->
-<section class="band band-alt" id="pricing">
-    <div class="container">
-        <div class="section-head">
-            <h2>Gratis for alltid. Pro hvis du vil ha mer.</h2>
-            <p>Prøv Pro-funksjonene i 7 dager uten kort. Når prøveperioden er over, får du et gratis Pro-tema etter eget valg, selv om du ikke kjøper Pro.</p>
-        </div>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Gratis</div>
-                <div class="price-row"><span class="price-free">$0</span></div>
-                <p class="price-note">Hele appen, gratis for alltid.</p>
-                <ul class="pricing-list">
-                    <li>Fullt bibliotek</li>
-                    <li>Økter og tidtaker</li>
-                    <li>Bok-widget på startskjermen</li>
-                    <li>Avansert statistikk og heatmaps</li>
-                    <li>Årlig Wrapped og historikk (alltid gratis)</li>
-                    <li>Lesebingo</li>
-                    <li>Leseutfordringer (opptil 15) med historikk</li>
-                    <li>Lokale sikkerhetskopier og Google Drive</li>
-                    <li>Taggsystem (opptil 3 per bok)</li>
-                    <li>Tilpassbare lesepåminnelser (opptil 3)</li>
-                    <li>Bilder av rygg og snitt på bøkene dine</li>
-                </ul>
-                <div class="pricing-foot">Disse blir aldri Pro.</div>
-            </div>
-            <div class="pricing-card pro">
-                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Lecturameter Pro</div>
-                <div class="price-row">
-                    <span class="price-new">&#8364;4.99<span class="price-asterisk">*</span></span>
-                </div>
-                <p class="price-note">Engangskjøp, ikke abonnement.</p>
-                <p class="price-ios-offer">Lanseringstilbud på iOS: <strong>&#8364;2.99</strong> den første måneden. Deretter &#8364;4.99 (samme pris som på Android). Fortsatt et engangskjøp.</p>
-                <p class="price-note">Samme pris på Android og iOS etter lanseringsmåneden.</p>
-                <p class="price-trial">Prøv Pro gratis i 7 dager, inne i appen</p>
-                <p class="price-trial">Du trenger ikke kort for prøveperioden</p>
-                <ul class="pricing-list">
-                    <li>Temaene Lær, Aurora, OLED, Skumring, Skrivebok og Skog</li>
-                    <li>Fordypningstidtaker</li>
-                    <li>Alternative ikoner</li>
-                    <li>Widget for månedssammenligning</li>
-                    <li>Mer enn 15 aktive utfordringer samtidig</li>
-                    <li>Ubegrenset antall utgaver</li>
-                    <li>Ubegrenset antall lesepåminnelser</li>
-                    <li>Ekstra månedlig 3x3-bingo (vanskeligere)</li>
-                </ul>
-                <div class="pricing-foot">Alt annet forblir gratis. Pro legger bare til ekstra.</div>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./pro/" class="btn">Pro i detalj og regionale priser</a></p>
-    </div>
-</section>
-
 <!-- 6. PATCH NOTES -->
 <section class="band" id="whatsnew">
     <div class="container">
@@ -1020,6 +945,105 @@
         <h2 id="differences-title">Lecturameter på iPhone og Android</h2>
         <p>iPhone-versjonen har de samme hovedfunksjonene som Android: bibliotek, tidtaker, statistikk, utfordringer, bingo, Pagi og de visuelle temaene. Dette er forskjellene.</p>
         <p><a href="./platforms/" class="btn">Se alle forskjeller</a></p>
+    </div>
+</section>
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter sammenlignet med andre leseapper</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>— = ikke bekreftet i offisielle kilder per 13.12.2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Konto</th>
+                        <td class="us">Ikke nødvendig; dataene blir på telefonen din</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sosialt nettverk</th>
+                        <td class="us">Nei</td>
+                        <td>Ja</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklame</th>
+                        <td class="us">Ingen reklame</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td>Ja (Premium fjerner den)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Pris</th>
+                        <td class="us">Gratis; Pro som engangskjøp (&#8364;4.99)</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td class="unk" aria-label="Ikke bekreftet">&mdash;</td>
+                        <td>Gratis med kjøp i appen</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- 5. FREE vs PRO -->
+<section class="band band-alt" id="pricing">
+    <div class="container">
+        <div class="section-head">
+            <h2>Gratis for alltid. Pro hvis du vil ha mer.</h2>
+            <p>Prøv Pro-funksjonene i 7 dager uten kort. Når prøveperioden er over, får du et gratis Pro-tema etter eget valg, selv om du ikke kjøper Pro.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Gratis</div>
+                <div class="price-row"><span class="price-free">$0</span></div>
+                <p class="price-note">Hele appen, gratis for alltid.</p>
+                <ul class="pricing-list">
+                    <li>Fullt bibliotek</li>
+                    <li>Økter og tidtaker</li>
+                    <li>Avansert statistikk og heatmaps</li>
+                    <li>Årlig Wrapped og historikk</li>
+                    <li>Utfordringer og lesebingo</li>
+                    <li class="pricing-more">…og mye mer</li>
+                </ul>
+                <div class="pricing-foot">Disse blir aldri Pro.</div>
+            </div>
+            <div class="pricing-card pro">
+                <span class="pricing-badge">Engangsbetaling, uten abonnement</span>
+                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Lecturameter Pro</div>
+                <div class="price-row">
+                    <span class="price-new">&#8364;4.99</span>
+                </div>
+                <p class="price-trial">Prøv Pro gratis i 7 dager, inne i appen</p>
+                <p class="price-trial">Du trenger ikke kort for prøveperioden</p>
+                <ul class="pricing-list">
+                    <li>6 Pro-temaer</li>
+                    <li>Fordypningstidtaker</li>
+                    <li>Alternative ikoner</li>
+                    <li>Mer enn 15 aktive utfordringer samtidig</li>
+                    <li>Ubegrenset antall utgaver og påminnelser</li>
+                </ul>
+                <div class="pricing-foot">Alt annet forblir gratis. Pro legger bare til ekstra.</div>
+                <a href="./pro/" class="btn btn-outline pricing-cta">Se alt Pro inneholder</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1060,6 +1084,63 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Se alle spørsmål</a></p>
     </div>
 </section>
+
+<!-- ENCUESTA (en la portada va al final, antes del pie) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Hjelp oss å bestemme hva som kommer videre</span><span class="survey-sub">Korte, anonyme spørsmål. Svar bare hvis du vil.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Takk!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ønsker du at Lecturameter skal anbefale bøker ut fra smaken din og tidligere lesing?</span><span class="reco-sub">Du kan oppdage nye bøker basert på bøkene du har lest, vurderingene dine og favorittsjangrene dine.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, det ville jeg elske.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Jeg kan være interessert, avhengig av hvordan det fungerer.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Jeg ville ikke brukt det.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Jeg er ikke sikker.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Hva ønsker du at det skal ta hensyn til?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mine best vurderte bøker.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mine favorittsjangre og -forfattere.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seriene jeg følger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mine siste lesninger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">En kombinasjon av alt.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Vil du ha flere steder å lagre sikkerhetskopiene dine?</span><span class="reco-sub">I dag: Google Drive, iCloud og en mappe på telefonen. Merk de du ville brukt.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Annen skytjeneste</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Er du interessert i en versjon av Lecturameter for Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interessert</span><span class="mac-ok">Takk!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Er du forelder, verge eller lærer? Ønsker du en barneversjon av Lecturameter, slik at barn leser mer og bedre?</span><span class="reco-sub">Dette er en tidlig idé.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nei</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Hvis du vil snakke om det, skriv til meg på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Er det noe du vil si om noen av disse spørsmålene?" aria-label="Er det noe du vil si om noen av disse spørsmålene?"></textarea>
+        <span class="reco-sub survey-hint">Ikke oppgi personopplysninger.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Send</button>
+    </form>
+    <span class="reco-thanks" hidden>Takk!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

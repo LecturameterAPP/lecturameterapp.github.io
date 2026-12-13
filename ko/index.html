@@ -344,61 +344,6 @@
         </button>
     </div>
 </nav>
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">다음에 무엇을 만들지 함께 정해 주세요</span><span class="survey-sub">짧은 익명 질문입니다. 원하실 때만 답해 주세요.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>감사합니다!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Lecturameter가 취향과 이전에 읽은 책을 바탕으로 책을 추천해 주면 좋겠나요?</span><span class="reco-sub">읽은 책, 내가 준 평점, 좋아하는 장르를 바탕으로 새로운 책을 발견할 수 있어요.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">네, 정말 좋을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">작동 방식에 따라 관심이 생길 수도 있어요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">사용하지 않을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">잘 모르겠어요.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">무엇을 고려했으면 좋겠나요?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">내가 높게 평가한 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">내가 좋아하는 장르와 작가.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">내가 따라 읽는 시리즈.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">최근에 읽은 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">모든 것을 종합해서.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">백업을 저장할 곳이 더 있으면 좋겠나요?</span><span class="reco-sub">현재: Google Drive, iCloud, 휴대폰 폴더. 사용하고 싶은 곳을 선택하세요.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">기타 클라우드</button></span>
-    </div>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
-    </div>
-    <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="이 질문들에 대해 하고 싶은 말이 있나요?" aria-label="이 질문들에 대해 하고 싶은 말이 있나요?"></textarea>
-        <span class="reco-sub survey-hint">개인정보는 적지 말아 주세요.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">보내기</button>
-    </form>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -407,10 +352,10 @@
             <div class="hero-copy">
                 <p class="hero-eyebrow reveal-up in-view">Android와 iOS용 독서 기록 앱.</p>
                 <h1 class="reveal-up in-view d1">당신의 독서,<br><span class="grad">한 글자 한 글자.</span></h1>
-                <p class="hero-tagline reveal-up in-view d2">세션 시간을 재고 실제로 어떻게 읽는지 확인해 보세요.</p>
+                <p class="hero-tagline reveal-up in-view d2">SNS 없는 독서 일기, 타이머와 통계까지. 무료, 계정 없이, Android와 iOS용.</p>
                 <p class="hero-privacy reveal-up in-view d3">
                     <svg viewBox="0 0 16 16"><path d="M8 1a4 4 0 0 0-4 4v2H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-1V5a4 4 0 0 0-4-4zm-2 4a2 2 0 1 1 4 0v2H6V5z"/></svg>
-                    계정이 필요 없어요. 데이터는 휴대폰에만 저장돼요.
+                    계정 없음, 데이터는 휴대폰에, 무료, Goodreads에서 가져오기
                 </p>
                 <ul class="hero-checks">
                     <li>광고 없음</li>
@@ -422,10 +367,6 @@
                     <a data-track="hero-appstore" href="https://apps.apple.com/app/lecturameter-diario-lector/id6814164711" target="_blank" rel="noopener" class="btn">App Store에서 다운로드</a>
                 </div>
                 <p class="price-note">Lecturameter는 Google Play와 App Store에서만 공식적으로 내려받을 수 있습니다. Lecturameter와 제 다른 어떤 앱도 앱이나 APK를 올려 두는 외부 사이트와는 아무 관련이 없습니다.</p>
-                <div class="testimonial reveal-up in-view d5">
-                    <q>정말 멋진 앱이에요. 잘 정리되어 있고 독서 앱에 필요한 건 다 있어요.</q>
-                    <cite>Play Store 리뷰의 전반적인 반응</cite>
-                </div>
             </div>
             <div class="hero-visual reveal-up in-view d2">
                 <div class="pagi-hero" aria-hidden="true">
@@ -478,13 +419,53 @@
     </div>
 </section>
 
+<!-- 1b. RESPUESTAS DIRECTAS (ficha rapida, sin boton de descarga) -->
+<section class="band band-answers" id="answers" aria-label="Lecturameter 한눈에 보기">
+    <div class="container">
+        <dl class="answers-grid">
+            <div class="answer-card"><dt>어떤 앱인가요</dt><dd><strong>독서 기록·독서 일기 앱</strong><span>타이머, 통계, 챌린지, 나만의 서재.</span></dd></div>
+            <div class="answer-card"><dt>가격</dt><dd><strong>무료</strong><span>Pro는 선택: &#8364;4.99 한 번 결제, 구독 없음.</span></dd></div>
+            <div class="answer-card"><dt>플랫폼</dt><dd><strong>Android와 iOS</strong><span>Google Play와 App Store.</span></dd></div>
+            <div class="answer-card"><dt>개인정보</dt><dd><strong>계정 없음</strong><span>데이터는 휴대폰에만 저장돼요. 광고 없음.</span></dd></div>
+            <div class="answer-card"><dt>가져오기</dt><dd><strong>Goodreads, StoryGraph, Bookmory에서</strong><span>CSV나 내보낸 파일로.</span></dd></div>
+        </dl>
+    </div>
+</section>
+
+<!-- 1c. RESENAS REALES -->
+<section class="band band-alt band-reviews" id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="reviews-title"><a href="https://play.google.com/store/apps/details?id=com.lecturameter.public" target="_blank" rel="noopener">5.0 · Google Play 리뷰 23개</a></h2>
+        </div>
+        <div class="reviews-grid">
+            <figure class="review-card reveal-up">
+                <span class="review-stars" role="img" aria-label="별 5개 중 5개">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>책을 관리하기에 간단하고 실용적인 앱이에요. 가장 좋은 점은 계정을 만들라고 하지 않고 광고도 없다는 거예요. 모든 파일이 기기에 저장되고 내가 완전히 관리할 수 있어요.</p></blockquote>
+                <p class="review-tr">스페인어에서 번역됨</p>
+                <figcaption>Fenix Azul · Google Play · 2026년 10월 1일</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <span class="review-stars" role="img" aria-label="별 5개 중 5개">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <blockquote><p>이 앱을 강력히 추천해요. 예쁘고, 잘 정리되어 있고, 독자로서 찾던 모든 게 다 있어요. 정말 좋아요. 만든 분들께 감사해요!</p></blockquote>
+                <p class="review-tr">영어에서 번역됨</p>
+                <figcaption>Mags Rey · Google Play · 2026년 8월 5일</figcaption>
+            </figure>
+            <figure class="review-card reveal-up">
+                <blockquote><p>진짜 이 앱은 치료 같아요. 하루에 두어 페이지 읽던 제가 이제 하루 20페이지쯤 읽고, 계속 늘고 있어요</p></blockquote>
+                <figcaption>이메일로 받은 사용자 의견</figcaption>
+            </figure>
+            <figure class="review-card reveal-up d1">
+                <blockquote><p>정말 멋진 앱이에요. 잘 정리되어 있고 독서 앱에 필요한 건 다 있어요.</p></blockquote>
+                <figcaption>Play Store 리뷰의 전반적인 반응</figcaption>
+            </figure>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
-        <div class="testimonial reveal-up" style="margin:0 auto 2.5rem">
-            <q>진짜 이 앱은 치료 같아요. 하루에 두어 페이지 읽던 제가 이제 하루 20페이지쯤 읽고, 계속 늘고 있어요</q>
-            <cite>이메일로 받은 사용자 의견</cite>
-        </div>
         <div class="section-head">
             <h2>Lecturameter가 기록해 주는 것들</h2>
             <p>기록한 모든 세션으로 앱이 계산하는 여섯 가지 지표예요. 지어낸 숫자는 없어요. 아직 데이터가 없으면 표시되지 않아요.</p>
@@ -590,6 +571,50 @@
                 <a href="../en/features/book-catalog/">도서 카탈로그</a>
             </p>
         </div>
+    </div>
+</section>
+
+<!-- 5b. TUS DATOS SON TUYOS -->
+<section class="band band-alt" id="data" aria-labelledby="data-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="data-title">데이터는 당신의 것입니다</h2>
+            <p>원할 때 언제든 모든 것을 가져가세요. Lecturameter는 세 가지 방법으로 서재를 내보냅니다. 모두 설정의 백업에서 할 수 있습니다.</p>
+        </div>
+        <div class="data-grid">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
+                <h3>CSV: 표로 정리한 내 책</h3>
+                <p>모든 책이 담긴 .csv 파일로, Goodreads 및 StoryGraph와 호환되는 형식입니다. 다른 앱으로 옮기거나 목록을 휴대폰 밖에 보관할 때 유용합니다.</p>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
+                <h3>전체 백업 (JSON)</h3>
+                <p>책, 독서 세션, 챌린지, 설정을 하나의 파일에 담았습니다. 앱 안에서 Lecturameter 데이터를 복원하기 위한 파일로, 휴대폰을 바꾸거나 앱을 다시 설치할 때 사용하세요. 휴대폰이나 클라우드에 보관하세요. Android에서는 Google Drive, iOS에서는 iCloud를 사용합니다.</p>
+            </div>
+            <div class="data-card data-card-new reveal-up d2">
+                <span class="pricing-badge">3.9 / iOS 1.1.0 신규</span>
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
+                <h3>SQLite: 데이터베이스 전체</h3>
+                <p>23개의 테이블이 들어 있는 단일 데이터베이스 파일입니다. 책, 판본, 세션, 메모, 인용구, 리뷰, 태그, 챌린지, 빙고, 연간 요약은 물론 일별, 책별, 연도별로 바로 쓸 수 있는 뷰도 포함됩니다. DB Browser for SQLite, Datasette 또는 직접 만든 스크립트로 열어 보세요.</p>
+                <p class="data-note">표지와 사진(표지 링크만 포함), 설정, Pro 라이선스는 포함되지 않으며 앱으로 복원할 수 없습니다. 휴대폰을 바꿀 때는 전체 백업을 사용하세요.</p>
+            </div>
+        </div>
+        <div class="data-grid" style="margin-top:18px;">
+            <div class="data-card reveal-up">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+                <h3>계정이 필요 없습니다</h3>
+            </div>
+            <div class="data-card reveal-up d1">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+                <h3>데이터는 내 휴대폰에 남습니다</h3>
+            </div>
+            <div class="data-card reveal-up d2">
+                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>가명 처리된 원격 측정과 Google Analytics는 선택 사항이며, 설정 &gt; 개인정보에서 끌 수 있습니다</h3>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">개인정보 처리방침</a></p>
     </div>
 </section>
 
@@ -754,50 +779,6 @@
     </div>
 </section>
 
-<!-- 5b. TUS DATOS SON TUYOS -->
-<section class="band band-alt" id="data" aria-labelledby="data-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="data-title">데이터는 당신의 것입니다</h2>
-            <p>원할 때 언제든 모든 것을 가져가세요. Lecturameter는 세 가지 방법으로 서재를 내보냅니다. 모두 설정의 백업에서 할 수 있습니다.</p>
-        </div>
-        <div class="data-grid">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg></div>
-                <h3>CSV: 표로 정리한 내 책</h3>
-                <p>모든 책이 담긴 .csv 파일로, Goodreads 및 StoryGraph와 호환되는 형식입니다. 다른 앱으로 옮기거나 목록을 휴대폰 밖에 보관할 때 유용합니다.</p>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.2 4.2 0 0 1-.5 8.5H7z"/><path d="M12 11v5M9.8 13.8L12 16l2.2-2.2"/></svg></div>
-                <h3>전체 백업 (JSON)</h3>
-                <p>책, 독서 세션, 챌린지, 설정을 하나의 파일에 담았습니다. 앱 안에서 Lecturameter 데이터를 복원하기 위한 파일로, 휴대폰을 바꾸거나 앱을 다시 설치할 때 사용하세요. 휴대폰이나 클라우드에 보관하세요. Android에서는 Google Drive, iOS에서는 iCloud를 사용합니다.</p>
-            </div>
-            <div class="data-card data-card-new reveal-up d2">
-                <span class="pricing-badge">3.9 / iOS 1.1.0 신규</span>
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
-                <h3>SQLite: 데이터베이스 전체</h3>
-                <p>23개의 테이블이 들어 있는 단일 데이터베이스 파일입니다. 책, 판본, 세션, 메모, 인용구, 리뷰, 태그, 챌린지, 빙고, 연간 요약은 물론 일별, 책별, 연도별로 바로 쓸 수 있는 뷰도 포함됩니다. DB Browser for SQLite, Datasette 또는 직접 만든 스크립트로 열어 보세요.</p>
-                <p class="data-note">표지와 사진(표지 링크만 포함), 설정, Pro 라이선스는 포함되지 않으며 앱으로 복원할 수 없습니다. 휴대폰을 바꿀 때는 전체 백업을 사용하세요.</p>
-            </div>
-        </div>
-        <div class="data-grid" style="margin-top:18px;">
-            <div class="data-card reveal-up">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
-                <h3>계정이 필요 없습니다</h3>
-            </div>
-            <div class="data-card reveal-up d1">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-                <h3>데이터는 내 휴대폰에 남습니다</h3>
-            </div>
-            <div class="data-card reveal-up d2">
-                <div class="data-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <h3>가명 처리된 원격 측정과 Google Analytics는 선택 사항이며, 설정 &gt; 개인정보에서 끌 수 있습니다</h3>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./privacy/" class="btn">개인정보 처리방침</a></p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band" id="themes">
     <div class="container">
@@ -936,62 +917,6 @@
     </div>
 </section>
 
-<!-- 5. FREE vs PRO -->
-<section class="band band-alt" id="pricing">
-    <div class="container">
-        <div class="section-head">
-            <h2>영원히 무료. 더 원하면 Pro.</h2>
-            <p>카드 등록 없이 Pro 기능을 7일 동안 사용해 보세요. 체험이 끝나면 Pro를 사지 않아도 원하는 Pro 테마 하나를 무료로 드려요.</p>
-        </div>
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">무료</div>
-                <div class="price-row"><span class="price-free">$0</span></div>
-                <p class="price-note">앱 전체가 영원히 무료.</p>
-                <ul class="pricing-list">
-                    <li>전체 서재</li>
-                    <li>세션과 타이머</li>
-                    <li>홈 화면 책 위젯</li>
-                    <li>고급 통계와 히트맵</li>
-                    <li>연간 Wrapped와 기록(항상 무료)</li>
-                    <li>독서 Bingo</li>
-                    <li>독서 챌린지(최대 15개)와 기록</li>
-                    <li>로컬 백업과 Google Drive 백업</li>
-                    <li>태그 기능(책당 최대 3개)</li>
-                    <li>맞춤 독서 알림(최대 3개)</li>
-                    <li>책등과 책배 사진</li>
-                </ul>
-                <div class="pricing-foot">이 기능들은 절대 Pro 전용이 되지 않아요.</div>
-            </div>
-            <div class="pricing-card pro">
-                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
-                <div class="pricing-name">Lecturameter Pro</div>
-                <div class="price-row">
-                    <span class="price-new">&#8364;4.99<span class="price-asterisk">*</span></span>
-                </div>
-                <p class="price-note">구독이 아닌 한 번만 구매.</p>
-                <p class="price-ios-offer">iOS 출시 기념 할인: 첫 한 달 동안 <strong>&#8364;2.99</strong>. 그 후에는 &#8364;4.99(Android와 같은 가격). 여전히 한 번만 구매하면 돼요.</p>
-                <p class="price-note">출시 첫 달 이후에는 Android와 iOS 가격이 같아요.</p>
-                <p class="price-trial">앱 안에서 Pro를 7일간 무료로 체험</p>
-                <p class="price-trial">체험에 카드 등록 필요 없음</p>
-                <ul class="pricing-list">
-                    <li>가죽, 오로라, OLED, 황혼, 공책, 숲 테마</li>
-                    <li>몰입 타이머</li>
-                    <li>대체 아이콘</li>
-                    <li>월별 비교 위젯</li>
-                    <li>동시에 15개 넘는 활성 챌린지</li>
-                    <li>판본 무제한</li>
-                    <li>독서 알림 무제한</li>
-                    <li>추가 월간 3x3 Bingo(더 어려움)</li>
-                </ul>
-                <div class="pricing-foot">나머지는 모두 무료예요. Pro는 추가 기능만 더해요.</div>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./pro/" class="btn">Pro 자세히 보기 및 지역별 가격</a></p>
-    </div>
-</section>
-
 <!-- 6. PATCH NOTES -->
 <section class="band" id="whatsnew">
     <div class="container">
@@ -1020,6 +945,105 @@
         <h2 id="differences-title">iPhone과 Android의 Lecturameter</h2>
         <p>iPhone 버전에는 Android와 같은 주요 기능이 있어요: 서재, 독서 타이머, 통계, 챌린지, Bingo, Pagi, 그리고 테마. 차이점은 다음과 같아요.</p>
         <p><a href="./platforms/" class="btn">모든 차이점 보기</a></p>
+    </div>
+</section>
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter와 다른 독서 앱 비교</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>— = 2026년 12월 13일 기준 공식 출처에서 확인되지 않음.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">계정</th>
+                        <td class="us">필요 없음. 데이터는 휴대폰에 저장</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">소셜 네트워크</th>
+                        <td class="us">아니요</td>
+                        <td>예</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">광고</th>
+                        <td class="us">광고 없음</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td>예(Premium으로 제거)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">가격</th>
+                        <td class="us">무료. Pro는 한 번 구매(&#8364;4.99)</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td class="unk" aria-label="확인되지 않음">&mdash;</td>
+                        <td>무료, 앱 내 구매 있음</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- 5. FREE vs PRO -->
+<section class="band band-alt" id="pricing">
+    <div class="container">
+        <div class="section-head">
+            <h2>영원히 무료. 더 원하면 Pro.</h2>
+            <p>카드 등록 없이 Pro 기능을 7일 동안 사용해 보세요. 체험이 끝나면 Pro를 사지 않아도 원하는 Pro 테마 하나를 무료로 드려요.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <img src="../ic_launcher_round.png" alt="Lecturameter" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">무료</div>
+                <div class="price-row"><span class="price-free">$0</span></div>
+                <p class="price-note">앱 전체가 영원히 무료.</p>
+                <ul class="pricing-list">
+                    <li>전체 서재</li>
+                    <li>세션과 타이머</li>
+                    <li>고급 통계와 히트맵</li>
+                    <li>연간 Wrapped와 기록</li>
+                    <li>챌린지와 독서 Bingo</li>
+                    <li class="pricing-more">…그 밖에도 많아요</li>
+                </ul>
+                <div class="pricing-foot">이 기능들은 절대 Pro 전용이 되지 않아요.</div>
+            </div>
+            <div class="pricing-card pro">
+                <span class="pricing-badge">한 번 결제, 구독 없음</span>
+                <img src="../ic_launcher_pro.png" alt="Lecturameter Pro" class="pricing-icon" width="56" height="56" loading="lazy" decoding="async">
+                <div class="pricing-name">Lecturameter Pro</div>
+                <div class="price-row">
+                    <span class="price-new">&#8364;4.99</span>
+                </div>
+                <p class="price-trial">앱 안에서 Pro를 7일간 무료로 체험</p>
+                <p class="price-trial">체험에 카드 등록 필요 없음</p>
+                <ul class="pricing-list">
+                    <li>Pro 테마 6종</li>
+                    <li>몰입 타이머</li>
+                    <li>대체 아이콘</li>
+                    <li>동시에 15개 넘는 활성 챌린지</li>
+                    <li>판본·알림 무제한</li>
+                </ul>
+                <div class="pricing-foot">나머지는 모두 무료예요. Pro는 추가 기능만 더해요.</div>
+                <a href="./pro/" class="btn btn-outline pricing-cta">Pro에 포함된 모든 것 보기</a>
+            </div>
+        </div>
     </div>
 </section>
 
@@ -1060,6 +1084,63 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">모든 질문 보기</a></p>
     </div>
 </section>
+
+<!-- ENCUESTA (en la portada va al final, antes del pie) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">다음에 무엇을 만들지 함께 정해 주세요</span><span class="survey-sub">짧은 익명 질문입니다. 원하실 때만 답해 주세요.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>감사합니다!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Lecturameter가 취향과 이전에 읽은 책을 바탕으로 책을 추천해 주면 좋겠나요?</span><span class="reco-sub">읽은 책, 내가 준 평점, 좋아하는 장르를 바탕으로 새로운 책을 발견할 수 있어요.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">네, 정말 좋을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">작동 방식에 따라 관심이 생길 수도 있어요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">사용하지 않을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">잘 모르겠어요.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">무엇을 고려했으면 좋겠나요?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">내가 높게 평가한 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">내가 좋아하는 장르와 작가.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">내가 따라 읽는 시리즈.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">최근에 읽은 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">모든 것을 종합해서.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">백업을 저장할 곳이 더 있으면 좋겠나요?</span><span class="reco-sub">현재: Google Drive, iCloud, 휴대폰 폴더. 사용하고 싶은 곳을 선택하세요.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">기타 클라우드</button></span>
+    </div>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
+    </div>
+    <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="이 질문들에 대해 하고 싶은 말이 있나요?" aria-label="이 질문들에 대해 하고 싶은 말이 있나요?"></textarea>
+        <span class="reco-sub survey-hint">개인정보는 적지 말아 주세요.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">보내기</button>
+    </form>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">
