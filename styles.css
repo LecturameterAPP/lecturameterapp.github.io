@@ -92,8 +92,8 @@ a:hover { text-decoration: underline; }
     justify-content: center;
     gap: 10px;
     font-size: 13px;
-    background: var(--accent);
-    color: #fff;
+    background: var(--promo-bg, var(--accent));
+    color: var(--promo-fg, #fff);
     transition: transform 0.25s ease, top 0.2s;
 }
 html.promo-dismissed .promo-bar { transform: translateY(-100%); pointer-events: none; }
@@ -102,14 +102,14 @@ html.promo-dismissed .promo-bar { transform: translateY(-100%); pointer-events: 
     font-weight: 600;
     padding: 2px 9px;
     border-radius: 20px;
-    background: rgba(255,255,255,0.22);
+    background: color-mix(in srgb, currentColor 18%, transparent);
 }
 .promo-close {
     position: absolute;
     inset-inline-end: 14px;
     background: none;
     border: none;
-    color: #fff;
+    color: inherit;
     font-size: 18px;
     line-height: 1;
     cursor: pointer;
@@ -177,8 +177,8 @@ html.promo-dismissed .nav-bar { top: var(--sb-h, 0px); }
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    background: var(--accent);
-    color: var(--on-accent);
+    background: var(--cta-bg, var(--accent));
+    color: var(--cta-fg, var(--on-accent));
     font-size: 13px;
     font-weight: 600;
     padding: 7px 16px;
@@ -2290,7 +2290,7 @@ html:root[data-theme="cuero"] {
 html:root[data-theme="ocaso"] {
     --bg:#07102C; --bg-mid:#180C20; --bg-deep:#2A1008; --card:#16122E; --line:#4B2F3A;
     --text:#FAF0E2; --text-strong:#FFF6EA; --text-muted:#C49068;
-    --accent:#E87830; --accent-text:#F08E3A; --on-accent:#FFFFFF; --accent-soft:rgba(232,120,48,.16); --accent-glow:rgba(232,120,48,.38);
+    --accent:#E87830; --accent-text:#F08E3A; --on-accent:#1A0A02; --accent-soft:rgba(232,120,48,.16); --accent-glow:rgba(232,120,48,.38);
     --nav-bg:#07102C; --pagi-color:#985FA3; color-scheme: dark;
 }
 html:root[data-theme="cuaderno"] {
@@ -2306,6 +2306,9 @@ html:root[data-theme="floresta"] {
     --nav-bg:#F5F7E6; --pagi-color:#549264; color-scheme: light;
 }
 
+html:root[data-theme]{--cta-bg:var(--accent);--cta-fg:var(--on-accent);}
+html:root[data-theme="oscuro"]{--cta-bg:#5558EE;}
+html:root[data-theme="oled"]{--cta-bg:#FFFFFF;--cta-fg:#000000;}
 html:root[data-theme]{--bg-soft:var(--bg-mid);--bg-alt:var(--bg-deep);--card-2:color-mix(in srgb,var(--card) 88%,var(--bg));--accent-strong:var(--accent);}
 
 .theme-dock { margin-top: 30px; padding: 16px 14px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
@@ -2520,8 +2523,8 @@ html:root[data-theme] .nav-bar{background:var(--nav-bg)}
 .nervio::before, .nervio::after, .ar-nerve::before, .ar-nerve::after { content: none; position: absolute; }
 html[data-theme="aurora"] :is(.nervio,.ar-nerve) {
     height: calc(15*var(--nv-u)); background: linear-gradient(90deg,#5EEAD4,#B794F6);
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 15'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='7' stroke-opacity='.12'/%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='4' stroke-opacity='.22'/%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E") 0 0/calc(60*var(--nv-u)) 100% repeat-x;
-            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 15'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='7' stroke-opacity='.12'/%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='4' stroke-opacity='.22'/%3E%3Cpath d='M0 7.5Q15 2 30 7.5T60 7.5' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E") 0 0/calc(60*var(--nv-u)) 100% repeat-x;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 15' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='7' stroke-opacity='.12'/%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='4' stroke-opacity='.22'/%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 15' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='7' stroke-opacity='.12'/%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='4' stroke-opacity='.22'/%3E%3Cpath d='M0 7.5Q25 3.5 50 7.5Q75 11.5 100 7.5' stroke-width='1.4'/%3E%3C/g%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
 }
 html[data-theme="oled"] :is(.nervio,.ar-nerve) {
     height: calc(5*var(--nv-u)); background: linear-gradient(90deg,transparent,rgba(255,255,255,.55) 30%,rgba(255,255,255,.55) 70%,transparent) center/100% calc(1.2*var(--nv-u)) no-repeat;
@@ -2610,3 +2613,38 @@ html[dir="rtl"] .nervio { transform: none; }
 #priceRegionDetect { color: var(--text-strong); font-weight: 600; }
 /* Mientras el aviso de consentimiento esta abierto (fijo abajo) el flotante se oculta para no taparlo ni tapar sus botones */
 body:has(.lm-cb) .theme-fab { display: none !important; }
+
+/* Barra GRATIS: AA en los 8 temas (texto = on-accent; Oscuro usa un indigo algo mas hondo) */
+html:root[data-theme] { --promo-bg: var(--cta-bg); --promo-fg: var(--cta-fg); }
+html:root[data-theme="oled"] { --promo-bg: var(--accent); --promo-fg: var(--on-accent); }
+/* Etiqueta GRATIS en los temas oscuros (azul claro; antes solo existia con oscuro por defecto) */
+html:root[data-theme="oscuro"] .tag-free, html:root[data-theme="aurora"] .tag-free, html:root[data-theme="oled"] .tag-free, html:root[data-theme="cuero"] .tag-free, html:root[data-theme="ocaso"] .tag-free { color: #7CC4FF; background: rgba(124,196,255,0.14); }
+html:not([data-theme]) { --cta-bg: #5558EE; --promo-bg: #5558EE; }
+html:not([data-theme]) .tag-free { color: #7CC4FF; background: rgba(124,196,255,0.14); }
+
+/* Ronda 2: Pagi por tema (WebP) con la captura del tema al lado, y demo del cronometro en iframe */
+.themes-stage { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; margin-bottom: 32px; }
+.pagi-big-btn { background: none; border: 0; padding: 0; cursor: pointer; border-radius: 16px; line-height: 0; -webkit-tap-highlight-color: transparent; }
+.pagi-big-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.pagi-big { width: 216px; max-width: 100%; height: auto; display: block; }
+.theme-shot { width: min(220px, 60vw); height: auto; border-radius: 22px; border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0,0,0,.28); display: block; }
+.timer-demo { display: flex; justify-content: center; }
+.timer-demo-frame { width: 316px; max-width: 100%; height: 670px; border: 0; background: transparent; color-scheme: light; }
+
+/* 4.0: tarjetas de eventos sociales (Lectura conjunta, Lista tematica, Readathon, Bingo global). Sin borde superior de color. */
+.ev-card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; box-shadow: 0 12px 40px rgba(0,0,0,.18); display: flex; flex-direction: column; gap: 10px; }
+.ev-kicker { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-text); margin: 0; }
+.ev-card h3 { font-size: 22px; margin: 0; color: var(--text-strong); }
+.ev-card > p:not(.ev-kicker) { margin: 0; font-size: 15px; color: var(--text-muted); }
+.ev-demo { background: var(--bg-soft); border: 1px dashed var(--line); border-radius: 14px; padding: 12px 14px; font-size: 14px; display: grid; gap: 8px; }
+.ev-demo .demo-label { margin: 0; }
+.ev-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ev-bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.ev-bar i { display: block; height: 100%; background: var(--accent); }
+.ev-chip { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-text); }
+.ev-cta { margin-top: auto; align-self: flex-start; padding: 9px 18px; border-radius: 12px; background: var(--cta-bg, var(--accent)); color: var(--cta-fg, var(--on-accent)); font-weight: 600; font-size: 14px; }
+.ev-bingo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.ev-bingo b { aspect-ratio: 1; border-radius: 6px; background: var(--card); border: 1px solid var(--line); }
+.ev-bingo b.on { background: var(--accent); border-color: var(--accent); }
+.ev-bingo { max-width: 148px; }
+.ev-bingo b { border-radius: 4px; }

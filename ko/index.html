@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: 독서 기록 · 통계와 타이머</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">함께 읽기</p>
+                <h3>한 권의 책, 하나의 그룹</h3>
+                <p>카탈로그에서 책을 추천하거나 그룹에 참여하세요. 세션을 저장하면 단계가 올라가며, 다른 사람에게는 단계만 보이고 페이지나 시간은 절대 보이지 않아요.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="ev-row"><span>내 진행률</span><span class="ev-chip">50% 달성</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>독자 12명</span><span>다음: 75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">그룹 보기</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">테마 리스트</p>
+                <h3>하나의 리스트, 다 함께</h3>
+                <p>하나의 테마로 모은 책 리스트예요. 독자마다 원하는 만큼 완독하고 공동 목표에 보탭니다.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="ev-row"><span>공동 목표</span><span>500권 중 312권 완독</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>8권 중 3권 완독</span><span class="ev-chip">완독</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">리스트 보기</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">리드어톤</p>
+                <h3>모두가 분을 더해요</h3>
+                <p>순위 없는 공동 합계예요. 1분 1분이 모두 반영돼요. 일부 리드어톤은 카탈로그의 특정 장르만 인정해요.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="ev-row"><span>내 기여</span><span>240분</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>인정되는 장르</span><span class="ev-chip">2개 장르만 인정</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">참여하기</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">글로벌 빙고</p>
+                <h3>내 카드, 모두의 카드</h3>
+                <p>독자마다 자신의 독서로 카드를 채워요. 라인과 빙고가 선언되고, 먼저 완성한 50명의 순서를 볼 수 있어요.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>16칸 중 5칸</span><span class="ev-chip">라인 완성!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">내 카드 보기</span>
+            </article>
         </div>
         <p class="events-note">참여하려면 만 16세 이상이어야 해요. 지금 진행 중인 이벤트가 없으면 앱이 알려 줘요.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="소리 켜기"></button>
-                    <video autoplay muted loop playsinline data-lang="ko"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="타이머 모드">
-                    <button type="button" data-mode="normal" class="active">일반</button>
-                    <button type="button" data-mode="immersive">몰입</button>
-                </div>
-                <p class="timer-note">소리 없는 영상입니다. 앱에서는 배경 소리(숲, 비, 카페…)가 재생됩니다.</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=ko" title="독서 타이머 데모" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>읽을 책과 모드를 고르세요: 일반 또는 몰입(PRO).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/ko/retos_claro.jpg" alt="독서 챌린지" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/ko/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="독서 챌린지" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>독서 챌린지</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/ko/bingo_claro.jpg" alt="독서 Bingo" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/ko/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="독서 Bingo" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>독서 Bingo</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/ko/widget_bingo_claro.png" alt="Bingo 위젯" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/ko/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Bingo 위젯" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bingo 위젯 <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ko/widget_libro_claro.png" alt="책 위젯" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/ko/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="책 위젯" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>책 위젯 <span class="tag-free">무료</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ko/widget_pro_claro.png" alt="월별 비교 위젯" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/ko/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="월별 비교 위젯" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>월별 비교 <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ko/widget_retos_claro.png" alt="챌린지 위젯" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/ko/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="챌린지 위젯" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>챌린지 위젯 <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi는 Lecturameter의 마스코트예요. 책 읽는 동안 곁을 지켜 주는 움직이는 책갈피죠. Pagi는 앱의 모든 테마에 맞춰 색이 바뀌어요.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Lecturameter의 마스코트 Pagi">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: 눌러서 다른 말 들어 보기"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Lecturameter의 마스코트 Pagi" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="다크 모드 테마" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Pagi 색상 바꾸기">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">라이트 모드</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">다크 모드</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">오로라</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">가죽</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">노을</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">공책</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">숲</button>
+            <button type="button" data-theme-id="claro" data-alt="라이트 모드 테마" class="theme-pill active" data-color="#41755A" aria-pressed="true">라이트 모드</button>
+            <button type="button" data-theme-id="oscuro" data-alt="다크 모드 테마" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">다크 모드</button>
+            <button type="button" data-theme-id="aurora" data-alt="오로라 테마" class="theme-pill" data-color="#C08CE8" aria-pressed="false">오로라</button>
+            <button type="button" data-theme-id="oled" data-alt="OLED 테마" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="가죽 테마" class="theme-pill" data-color="#E0A93F" aria-pressed="false">가죽</button>
+            <button type="button" data-theme-id="ocaso" data-alt="노을 테마" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">노을</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="공책 테마" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">공책</button>
+            <button type="button" data-theme-id="floresta" data-alt="숲 테마" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">숲</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi가 박수 쳐 줄게요!", "반짝반짝, 작은 별!", "쉿, 책 읽는 중이에요.", "Pagi가 지켜보고 있어요…"], "pagi_angry": ["아야! 아프잖아요!", "그만 좀 눌러요!", "으르릉, 날 좀 내버려 둬요.", "이제 하나도 안 웃겨요."], "consent_title": "쿠키와 저장소", "consent_body": "브라우저에 데이터를 저장하고 노출 수를 집계하는 서드파티 위젯(StartupBar)을 사용해요. 이 위젯은 동의한 경우에만 불러오며, 그때는 IP 주소, 브라우저의 user agent, 페이지 주소, 리퍼러를 받을 수 있어요. 언어, 닫은 알림, 페이지 설문에 대한 답변은 직접 선택한 것이므로 따로 묻지 않고 저장해요.", "consent_accept": "동의", "consent_reject": "거부", "consent_policy": "쿠키 정책", "consent_prefs": "쿠키 환경설정", "v2_pagi_phrases": ["Lecturameter는 평생 무료예요.", "계정이 없어요. 책은 내 휴대폰에만 있어요.", "광고는 0개. 하나도 없어요.", "Pro는 €4.99로 한 번만 결제해요. 구독은 없어요.", "Goodreads에서 왔나요? CSV를 가져오면 끝이에요.", "StoryGraph와 Bookmory에서도 가져올 수 있어요.", "화면이 꺼져 있어도 타이머는 계속 흘러가요.", "테마는 여덟 가지, 저는 어떤 테마에도 어울려요.", "독서 Bingo를 채우고 챌린지를 달성해 보세요.", "연말에는 Wrapped가 도착해요. 장르, 연속 기록, 저자까지!", "가끔 기간 한정 이벤트가 열려요. 계정 없이 닉네임만 있으면 돼요.", "데이터는 언제든 내보내세요. CSV, 전체 백업, SQLite 모두 가능해요.", "오프라인에서도 작동해요. 편안히 읽으세요."], "v2_theme_names": ["라이트 모드", "다크 모드", "오로라", "OLED", "가죽", "노을", "공책", "숲"], "v2_theme_label": "테마: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "무료", "v2_theme_pro_aria": "{name} (프로)", "v2_price_detect": "네 지역({country}): {price}. 참고용이야. 최종 가격은 네 스토어에서 정해."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi가 박수 쳐 줄게요!", "반짝반짝, 작은 별!", "쉿, 책 읽는 중이에요.", "Pagi가 지켜보고 있어요…"], "pagi_angry": ["아야! 아프잖아요!", "그만 좀 눌러요!", "으르릉, 날 좀 내버려 둬요.", "이제 하나도 안 웃겨요."], "consent_title": "쿠키와 저장소", "consent_body": "브라우저에 데이터를 저장하고 노출 수를 집계하는 서드파티 위젯(StartupBar)을 사용해요. 이 위젯은 동의한 경우에만 불러오며, 그때는 IP 주소, 브라우저의 user agent, 페이지 주소, 리퍼러를 받을 수 있어요. 언어, 닫은 알림, 페이지 설문에 대한 답변은 직접 선택한 것이므로 따로 묻지 않고 저장해요.", "consent_accept": "동의", "consent_reject": "거부", "consent_policy": "쿠키 정책", "consent_prefs": "쿠키 환경설정", "v2_pagi_phrases": ["Lecturameter는 평생 무료예요.", "계정이 없어요. 책은 내 휴대폰에만 있어요.", "광고는 0개. 하나도 없어요.", "Pro는 €4.99로 한 번만 결제해요. 구독은 없어요.", "Goodreads에서 왔나요? CSV를 가져오면 끝이에요.", "StoryGraph와 Bookmory에서도 가져올 수 있어요.", "화면이 꺼져 있어도 타이머는 계속 흘러가요.", "테마는 여덟 가지, 저는 어떤 테마에도 어울려요.", "독서 Bingo를 채우고 챌린지를 달성해 보세요.", "연말에는 Wrapped가 도착해요. 장르, 연속 기록, 저자까지!", "가끔 기간 한정 이벤트가 열려요. 계정 없이 닉네임만 있으면 돼요.", "데이터는 언제든 내보내세요. CSV, 전체 백업, SQLite 모두 가능해요.", "오프라인에서도 작동해요. 편안히 읽으세요."], "v2_theme_names": ["라이트 모드", "다크 모드", "오로라", "OLED", "가죽", "노을", "공책", "숲"], "v2_theme_label": "테마: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "무료", "v2_theme_pro_aria": "{name} (프로)", "v2_price_detect": "네 지역({country}): {price}. 참고용이야. 최종 가격은 네 스토어에서 정해.", "v2_timer_demo": ["독서 세션 시작", "일반 세션", "늘 쓰던 타이머를 책 페이지에서.", "몰입 세션", "음악과 함께하는 전체 화면", "독서 세션", "독서 중", "독서 세션", "531쪽 중 402쪽", "지금 속도라면 완독까지 ≈ 2시간 14분", "마지막 선택", "가랑비", "모닥불", "도서관", "즐거운 독서 시간 되세요", "나의 진행 상황", "예: 152", "취소", "저장", "소리 끔", "소리 켬", "{n}분", "일시정지 또는 재개", "중지"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

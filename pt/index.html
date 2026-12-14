@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: Diário Leitor · Estatísticas e cronómetro</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Leitura conjunta</p>
+                <h3>Um livro, um grupo</h3>
+                <p>Sugere um livro do catálogo ou junta-te a um grupo. Sobes de etapa ao guardar uma sessão; os outros só veem a etapa, nunca páginas nem horas.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplo ilustrativo</p>
+                    <div class="ev-row"><span>O teu progresso</span><span class="ev-chip">chegaste aos 50%</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 leitores</span><span>Seguinte: 75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Ver grupos</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Lista temática</p>
+                <h3>Uma lista, todos juntos</h3>
+                <p>Uma lista de livros em torno de um tema; cada leitor termina os que quiser e contribui para o objetivo comum.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplo ilustrativo</p>
+                    <div class="ev-row"><span>Objetivo comum</span><span>312 de 500 livros terminados</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>3 de 8 terminados</span><span class="ev-chip">Terminado</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Ver a lista</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Readathon</p>
+                <h3>Todos somam minutos</h3>
+                <p>Um total coletivo, sem classificação: cada minuto conta. Alguns readathons só contam certos géneros do catálogo.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplo ilustrativo</p>
+                    <div class="ev-row"><span>A tua contribuição</span><span>240 min</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>Géneros que contam</span><span class="ev-chip">Só contam 2 géneros</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Participar</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Bingo global</p>
+                <h3>O teu cartão, o de todos</h3>
+                <p>Cada leitor preenche o seu cartão com as suas leituras; cantam-se linha e bingo e vê-se a ordem de chegada dos 50 primeiros.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplo ilustrativo</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>5 de 16 casas</span><span class="ev-chip">Linha cantada!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Ver o meu cartão</span>
+            </article>
         </div>
         <p class="events-note">Tens de ter 16 anos ou mais para participar. Se não houver nenhum evento ativo neste momento, a app diz-to.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="Ativar o som"></button>
-                    <video autoplay muted loop playsinline data-lang="pt"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="Modo do cronómetro">
-                    <button type="button" data-mode="normal" class="active">Normal</button>
-                    <button type="button" data-mode="immersive">Imersivo</button>
-                </div>
-                <p class="timer-note">Vídeo sem áudio: na app tocam os sons ambiente (floresta, chuva, café…).</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=pt" title="Demo do cronómetro de leitura" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>Escolhe o livro que queres ler e em que modo: normal ou imersivo (PRO).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/pt/retos_claro.jpg" alt="Desafios de leitura" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/pt/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="Desafios de leitura" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Desafios de leitura</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/pt/bingo_claro.jpg" alt="Bingo de leitura" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/pt/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="Bingo de leitura" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bingo de leitura</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/pt/widget_bingo_claro.png" alt="Widget de bingo" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/pt/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Widget de bingo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Widget de bingo <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/pt/widget_libro_claro.png" alt="Widget de livro" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/pt/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="Widget de livro" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget de livro <span class="tag-free">Grátis</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/pt/widget_pro_claro.png" alt="Widget de comparação mensal" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/pt/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="Widget de comparação mensal" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>Comparação mensal <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/pt/widget_retos_claro.png" alt="Widget de desafios" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/pt/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="Widget de desafios" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget de desafios <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>O Pagi é a mascote do Lecturameter: um marcador de livros animado que te faz companhia enquanto lês. O Pagi adapta-se a todos os temas da aplicação, mudando de cor para combinar.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi, a mascote do Lecturameter">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: toca para ouvir outra frase"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi, a mascote do Lecturameter" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="Tema Escuro" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Mudar a cor do Pagi">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">Claro</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Escuro</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Couro</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Crepúsculo</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Caderno</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Floresta</button>
+            <button type="button" data-theme-id="claro" data-alt="Tema Claro" class="theme-pill active" data-color="#41755A" aria-pressed="true">Claro</button>
+            <button type="button" data-theme-id="oscuro" data-alt="Tema Escuro" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Escuro</button>
+            <button type="button" data-theme-id="aurora" data-alt="Tema Aurora" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
+            <button type="button" data-theme-id="oled" data-alt="Tema OLED" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="Tema Couro" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Couro</button>
+            <button type="button" data-theme-id="ocaso" data-alt="Tema Crepúsculo" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Crepúsculo</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="Tema Caderno" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Caderno</button>
+            <button type="button" data-theme-id="floresta" data-alt="Tema Floresta" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Floresta</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["O Pagi aplaude-te!", "Brilha, estrelinha!", "Chiu, estou a ler.", "O Pagi está a ver…"], "pagi_angry": ["Ai! Doeu!", "Chega de cliques!", "Grr, deixa-me em paz.", "Já não tem graça."], "consent_title": "Cookies e armazenamento", "consent_body": "Usamos um widget de terceiros (StartupBar) que guarda dados no teu navegador e conta impressões. Só carrega se aceitares e, nesse caso, pode receber o teu endereço IP, o user agent do teu navegador, o endereço da página e o referrer. O teu idioma, aviso dispensado e respostas ao inquérito da página são guardados sem perguntar, porque foste tu que os escolheste.", "consent_accept": "Aceitar", "consent_reject": "Rejeitar", "consent_policy": "Política de cookies", "consent_prefs": "Preferências de cookies", "v2_pagi_phrases": ["O Lecturameter é grátis para sempre.", "Sem conta: os teus livros ficam no teu telemóvel.", "Zero anúncios. Nem um.", "O Pro custa 4,99 € uma só vez. Sem subscrição.", "Vens do Goodreads? Importa o teu CSV e pronto.", "Também importo do StoryGraph e do Bookmory.", "O cronómetro continua a contar com o ecrã desligado.", "Há oito temas, e eu combino com cada um deles.", "Preenche o teu Bingo de leitura e cumpre desafios.", "No fim do ano chega o teu Wrapped: géneros, sequências e autores.", "Às vezes há eventos temporários. Sem conta: só com um alias.", "Exporta os teus dados quando quiseres: CSV, cópia completa ou SQLite.", "Funciona sem ligação: lê à vontade."], "v2_theme_names": ["Claro", "Escuro", "Aurora", "OLED", "Couro", "Crepúsculo", "Caderno", "Floresta"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "grátis", "v2_theme_pro_aria": "{name} (Pro)", "v2_price_detect": "Na tua região ({country}): {price}. Indicativo: o preço final é definido pela tua loja."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["O Pagi aplaude-te!", "Brilha, estrelinha!", "Chiu, estou a ler.", "O Pagi está a ver…"], "pagi_angry": ["Ai! Doeu!", "Chega de cliques!", "Grr, deixa-me em paz.", "Já não tem graça."], "consent_title": "Cookies e armazenamento", "consent_body": "Usamos um widget de terceiros (StartupBar) que guarda dados no teu navegador e conta impressões. Só carrega se aceitares e, nesse caso, pode receber o teu endereço IP, o user agent do teu navegador, o endereço da página e o referrer. O teu idioma, aviso dispensado e respostas ao inquérito da página são guardados sem perguntar, porque foste tu que os escolheste.", "consent_accept": "Aceitar", "consent_reject": "Rejeitar", "consent_policy": "Política de cookies", "consent_prefs": "Preferências de cookies", "v2_pagi_phrases": ["O Lecturameter é grátis para sempre.", "Sem conta: os teus livros ficam no teu telemóvel.", "Zero anúncios. Nem um.", "O Pro custa 4,99 € uma só vez. Sem subscrição.", "Vens do Goodreads? Importa o teu CSV e pronto.", "Também importo do StoryGraph e do Bookmory.", "O cronómetro continua a contar com o ecrã desligado.", "Há oito temas, e eu combino com cada um deles.", "Preenche o teu Bingo de leitura e cumpre desafios.", "No fim do ano chega o teu Wrapped: géneros, sequências e autores.", "Às vezes há eventos temporários. Sem conta: só com um alias.", "Exporta os teus dados quando quiseres: CSV, cópia completa ou SQLite.", "Funciona sem ligação: lê à vontade."], "v2_theme_names": ["Claro", "Escuro", "Aurora", "OLED", "Couro", "Crepúsculo", "Caderno", "Floresta"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "grátis", "v2_theme_pro_aria": "{name} (Pro)", "v2_price_detect": "Na tua região ({country}): {price}. Indicativo: o preço final é definido pela tua loja.", "v2_timer_demo": ["Iniciar sessão de leitura", "Sessão normal", "O cronómetro de sempre, na página do livro.", "Sessão imersiva", "Ecrã inteiro com música", "Sessão de leitura", "A LER", "SESSÃO DE LEITURA", "Página 402 de 531", "Ao seu ritmo, ≈ 2 h 14 min para terminar", "Última seleção", "Chuva leve", "Fogueira", "Biblioteca", "Boa sessão de leitura", "O seu progresso", "ex.: 152", "Descartar", "Guardar", "Som desligado", "Som ligado", "{n} min", "Pausar ou retomar", "Parar"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

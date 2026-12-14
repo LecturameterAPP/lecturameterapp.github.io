@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: Jurnal Baca · Statistik buku & timer</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Baca bersama</p>
+                <h3>Satu buku, satu grup</h3>
+                <p>Usulkan buku dari katalog atau gabung ke grup. Kamu naik satu tahap saat menyimpan sesi; yang lain hanya melihat tahapnya, tidak pernah halaman atau jam.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Contoh ilustrasi</p>
+                    <div class="ev-row"><span>Progresmu</span><span class="ev-chip">kamu mencapai 50%</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 pembaca</span><span>Berikutnya: 75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Lihat grup</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Daftar bertema</p>
+                <h3>Satu daftar, bersama-sama</h3>
+                <p>Daftar buku dengan satu tema; setiap pembaca menamatkan sebanyak yang ia mau dan menyumbang ke target bersama.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Contoh ilustrasi</p>
+                    <div class="ev-row"><span>Target bersama</span><span>312 dari 500 buku tamat</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>3 dari 8 tamat</span><span class="ev-chip">Tamat</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Lihat daftar</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Readathon</p>
+                <h3>Semua menambah menit</h3>
+                <p>Total kolektif, tanpa peringkat: setiap menit berarti. Beberapa readathon hanya menghitung genre tertentu dari katalog.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Contoh ilustrasi</p>
+                    <div class="ev-row"><span>Kontribusimu</span><span>240 mnt</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>Genre yang dihitung</span><span class="ev-chip">Hanya 2 genre yang dihitung</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Ikut serta</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Bingo global</p>
+                <h3>Kartumu, kartu semua orang</h3>
+                <p>Setiap pembaca mengisi kartunya dengan bacaannya sendiri; baris dan bingo diumumkan, dan urutan 50 penyelesai pertama ditampilkan.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Contoh ilustrasi</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>5 dari 16 kotak</span><span class="ev-chip">Baris selesai!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Lihat kartuku</span>
+            </article>
         </div>
         <p class="events-note">Kamu harus berusia 16 tahun atau lebih untuk ikut. Jika sedang tidak ada acara aktif, aplikasi akan memberi tahu.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="Nyalakan suara"></button>
-                    <video autoplay muted loop playsinline data-lang="id"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="Mode pengatur waktu">
-                    <button type="button" data-mode="normal" class="active">Normal</button>
-                    <button type="button" data-mode="immersive">Imersif</button>
-                </div>
-                <p class="timer-note">Video tanpa suara: di aplikasi terdengar suara latar (hutan, hujan, kafe…).</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=id" title="Demo timer membaca" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>Pilih buku yang ingin kamu baca dan modenya: normal atau imersif (PRO).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/id/retos_claro.jpg" alt="Tantangan membaca" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/id/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="Tantangan membaca" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Tantangan membaca</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/id/bingo_claro.jpg" alt="Bingo membaca" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/id/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="Bingo membaca" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bingo membaca</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/id/widget_bingo_claro.png" alt="Widget bingo" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/id/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Widget bingo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Widget bingo <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/id/widget_libro_claro.png" alt="Widget buku" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/id/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="Widget buku" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget buku <span class="tag-free">Gratis</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/id/widget_pro_claro.png" alt="Widget perbandingan bulanan" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/id/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="Widget perbandingan bulanan" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>Perbandingan bulanan <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/id/widget_retos_claro.png" alt="Widget tantangan" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/id/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="Widget tantangan" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget tantangan <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi adalah maskot Lecturameter: pembatas buku animasi yang menemanimu saat membaca. Pagi menyesuaikan diri dengan setiap tema di aplikasi dan berganti warna mengikutinya.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi, maskot Lecturameter">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: ketuk untuk mendengar kalimat lain"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi, maskot Lecturameter" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="Tema Gelap" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Ganti warna Pagi">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">Terang</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Gelap</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Kulit</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Senja</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Buku Tulis</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Hutan</button>
+            <button type="button" data-theme-id="claro" data-alt="Tema Terang" class="theme-pill active" data-color="#41755A" aria-pressed="true">Terang</button>
+            <button type="button" data-theme-id="oscuro" data-alt="Tema Gelap" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Gelap</button>
+            <button type="button" data-theme-id="aurora" data-alt="Tema Aurora" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
+            <button type="button" data-theme-id="oled" data-alt="Tema OLED" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="Tema Kulit" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Kulit</button>
+            <button type="button" data-theme-id="ocaso" data-alt="Tema Senja" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Senja</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="Tema Buku Tulis" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Buku Tulis</button>
+            <button type="button" data-theme-id="floresta" data-alt="Tema Hutan" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Hutan</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi bertepuk tangan untukmu!", "Bersinarlah, bintang kecil!", "Ssst, aku lagi membaca.", "Pagi sedang mengawasimu…"], "pagi_angry": ["Aduh! Sakit tahu!", "Cukup kliknya!", "Grr, jangan ganggu aku.", "Udah nggak lucu lagi."], "consent_title": "Cookie dan penyimpanan", "consent_body": "Kami memakai widget pihak ketiga (StartupBar) yang menyimpan data di browsermu dan menghitung tayangan. Widget ini hanya dimuat jika kamu menerima, dan saat itu ia dapat menerima alamat IP-mu, user agent browsermu, alamat halaman, dan referrer. Bahasa, pemberitahuan yang kamu tutup, dan jawabanmu pada survei di halaman disimpan tanpa bertanya, karena kamu sendiri yang memilihnya.", "consent_accept": "Terima", "consent_reject": "Tolak", "consent_policy": "Kebijakan cookie", "consent_prefs": "Preferensi cookie", "v2_pagi_phrases": ["Lecturameter gratis selamanya.", "Tanpa akun: bukumu tetap ada di ponselmu.", "Nol iklan. Satu pun tidak ada.", "Pro cuma €4.99, sekali bayar. Tanpa langganan.", "Dari Goodreads? Impor CSV-mu dan beres.", "Aku juga bisa impor dari StoryGraph dan Bookmory.", "Timernya terus menghitung walau layar mati.", "Ada delapan tema, dan aku cocok dengan semuanya.", "Isi Bingo bacaanmu dan selesaikan tantangan.", "Di akhir tahun Wrapped-mu datang: genre, rentetan, dan penulis.", "Kadang ada acara sementara. Tanpa akun: cukup nama panggilan.", "Ekspor datamu kapan saja: CSV, cadangan lengkap, atau SQLite.", "Bisa dipakai offline: membaca dengan tenang."], "v2_theme_names": ["Terang", "Gelap", "Aurora", "OLED", "Kulit", "Senja", "Buku Tulis", "Hutan"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (versi Pro)", "v2_price_detect": "Di wilayahmu ({country}): {price}. Hanya perkiraan: harga akhir ditentukan oleh tokomu."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi bertepuk tangan untukmu!", "Bersinarlah, bintang kecil!", "Ssst, aku lagi membaca.", "Pagi sedang mengawasimu…"], "pagi_angry": ["Aduh! Sakit tahu!", "Cukup kliknya!", "Grr, jangan ganggu aku.", "Udah nggak lucu lagi."], "consent_title": "Cookie dan penyimpanan", "consent_body": "Kami memakai widget pihak ketiga (StartupBar) yang menyimpan data di browsermu dan menghitung tayangan. Widget ini hanya dimuat jika kamu menerima, dan saat itu ia dapat menerima alamat IP-mu, user agent browsermu, alamat halaman, dan referrer. Bahasa, pemberitahuan yang kamu tutup, dan jawabanmu pada survei di halaman disimpan tanpa bertanya, karena kamu sendiri yang memilihnya.", "consent_accept": "Terima", "consent_reject": "Tolak", "consent_policy": "Kebijakan cookie", "consent_prefs": "Preferensi cookie", "v2_pagi_phrases": ["Lecturameter gratis selamanya.", "Tanpa akun: bukumu tetap ada di ponselmu.", "Nol iklan. Satu pun tidak ada.", "Pro cuma €4.99, sekali bayar. Tanpa langganan.", "Dari Goodreads? Impor CSV-mu dan beres.", "Aku juga bisa impor dari StoryGraph dan Bookmory.", "Timernya terus menghitung walau layar mati.", "Ada delapan tema, dan aku cocok dengan semuanya.", "Isi Bingo bacaanmu dan selesaikan tantangan.", "Di akhir tahun Wrapped-mu datang: genre, rentetan, dan penulis.", "Kadang ada acara sementara. Tanpa akun: cukup nama panggilan.", "Ekspor datamu kapan saja: CSV, cadangan lengkap, atau SQLite.", "Bisa dipakai offline: membaca dengan tenang."], "v2_theme_names": ["Terang", "Gelap", "Aurora", "OLED", "Kulit", "Senja", "Buku Tulis", "Hutan"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (versi Pro)", "v2_price_detect": "Di wilayahmu ({country}): {price}. Hanya perkiraan: harga akhir ditentukan oleh tokomu.", "v2_timer_demo": ["Mulai sesi membaca", "Sesi normal", "Timer seperti biasa, di halaman buku.", "Sesi imersif", "Layar penuh dengan musik", "Sesi membaca", "MEMBACA", "SESI MEMBACA", "Halaman 402 dari 531", "Dengan kecepatanmu, ≈ 2 j 14 mnt lagi selesai", "Pilihan terakhir", "Hujan ringan", "Api unggun", "Perpustakaan", "Selamat membaca", "Kemajuanmu", "mis. 152", "Buang", "Simpan", "Suara mati", "Suara hidup", "{n} mnt", "Jeda atau lanjutkan", "Berhenti"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

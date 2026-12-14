@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: Тракер за четене · Статистика и таймер</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Съвместно четене</p>
+                <h3>Една книга, една група</h3>
+                <p>Предложи книга от каталога или се присъедини към група. Преминаваш на следващ етап, когато запазиш сесия; останалите виждат само етапа, никога страници или часове.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Примерна илюстрация</p>
+                    <div class="ev-row"><span>Твоят напредък</span><span class="ev-chip">стигна до 50%</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 читатели</span><span>Следва: 75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Виж групите</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Тематичен списък</p>
+                <h3>Един списък, заедно</h3>
+                <p>Списък с книги по дадена тема; всеки читател завършва колкото иска и допринася за общата цел.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Примерна илюстрация</p>
+                    <div class="ev-row"><span>Обща цел</span><span>312 от 500 завършени книги</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>3 от 8 завършени</span><span class="ev-chip">Завършена</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Виж списъка</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Readathon</p>
+                <h3>Всеки добавя минути</h3>
+                <p>Общ резултат, без класиране: всяка минута се брои. Някои readathon-и отчитат само определени жанрове от каталога.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Примерна илюстрация</p>
+                    <div class="ev-row"><span>Твоят принос</span><span>240 мин</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>Жанрове, които се броят</span><span class="ev-chip">Броят се само 2 жанра</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Включи се</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Глобално бинго</p>
+                <h3>Твоята карта, картата на всички</h3>
+                <p>Всеки читател попълва картата си със своите четива; обявяват се линия и бинго и се вижда класирането на първите 50.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Примерна илюстрация</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>5 от 16 полета</span><span class="ev-chip">Линия!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Виж картата ми</span>
+            </article>
         </div>
         <p class="events-note">За да участваш, трябва да си на 16 или повече години. Ако в момента няма активно събитие, приложението ти го казва.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="Включи звука"></button>
-                    <video autoplay muted loop playsinline data-lang="bg"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="Режим на таймера">
-                    <button type="button" data-mode="normal" class="active">Нормален</button>
-                    <button type="button" data-mode="immersive">Потапящ</button>
-                </div>
-                <p class="timer-note">Видео без звук: в приложението чувате фоновите звуци (гора, дъжд, кафене…).</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=bg" title="Демо на таймера за четене" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>Избери коя книга искаш да четеш и в какъв режим: нормален или потапящ (Pro).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/bg/retos_claro.jpg" alt="Предизвикателства за четене" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/bg/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="Предизвикателства за четене" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Предизвикателства за четене</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/bg/bingo_claro.jpg" alt="Четене с Bingo" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/bg/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="Четене с Bingo" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Четене с Bingo</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/bg/widget_bingo_claro.png" alt="Уиджет за Bingo" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/bg/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Уиджет за Bingo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Уиджет за Bingo <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/bg/widget_libro_claro.png" alt="Уиджет за книга" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/bg/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="Уиджет за книга" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Уиджет за книга <span class="tag-free">Безплатно</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/bg/widget_pro_claro.png" alt="Уиджет за месечно сравнение" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/bg/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="Уиджет за месечно сравнение" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>Месечно сравнение <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/bg/widget_retos_claro.png" alt="Уиджет за предизвикателства" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/bg/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="Уиджет за предизвикателства" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Уиджет за предизвикателства <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi е талисманът на Lecturameter: анимирана разделителна лента, която ти прави компания, докато четеш. Pagi се приспособява към всяка тема в приложението и сменя цвета си според нея.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi, талисманът на Lecturameter">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: докосни, за да чуеш друга фраза"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi, талисманът на Lecturameter" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="Тема Тъмна" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Смени цвета на Pagi">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">Светла</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Тъмна</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Аврора</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Кожа</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Здрач</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Тетрадка</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Горичка</button>
+            <button type="button" data-theme-id="claro" data-alt="Тема Светла" class="theme-pill active" data-color="#41755A" aria-pressed="true">Светла</button>
+            <button type="button" data-theme-id="oscuro" data-alt="Тема Тъмна" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Тъмна</button>
+            <button type="button" data-theme-id="aurora" data-alt="Тема Аврора" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Аврора</button>
+            <button type="button" data-theme-id="oled" data-alt="Тема OLED" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="Тема Кожа" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Кожа</button>
+            <button type="button" data-theme-id="ocaso" data-alt="Тема Здрач" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Здрач</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="Тема Тетрадка" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Тетрадка</button>
+            <button type="button" data-theme-id="floresta" data-alt="Тема Горичка" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Горичка</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ти ръкопляска!", "Блести, звездичке!", "Шшт, чета.", "Pagi те гледа…"], "pagi_angry": ["Ох! Това заболя!", "Стига с тези кликове!", "Грр, остави ме на мира.", "Вече не е смешно."], "consent_title": "Бисквитки и съхранение", "consent_body": "Използваме външен уиджет (StartupBar), който съхранява данни в браузъра ти и отчита показванията. Зарежда се само ако приемеш, и тогава може да получи твоя IP адрес, user agent на браузъра ти, адреса на страницата и реферера. Езикът ти, скритото известие и отговорите ти в анкетата на страницата се запазват без да те питаме, защото ти си ги избрал.", "consent_accept": "Приемам", "consent_reject": "Отказвам", "consent_policy": "Политика за бисквитки", "consent_prefs": "Предпочитания за бисквитки", "v2_pagi_phrases": ["Lecturameter е безплатен завинаги.", "Без акаунт: книгите ти остават в телефона ти.", "Нула реклами. Нито една.", "Pro струва €4.99 еднократно. Без абонамент.", "Идваш от Goodreads? Импортирай своя CSV и готово.", "Импортирам и от StoryGraph, и от Bookmory.", "Таймерът продължава да отброява и при изключен екран.", "Има осем теми и аз ставам в тон с всяка от тях.", "Попълни своето читателско Bingo и изпълнявай предизвикателства.", "В края на годината идва твоето Wrapped: жанрове, серии и автори.", "Понякога има временни събития. Без акаунт: само с прякор.", "Експортирай данните си, когато поискаш: CSV, пълно архивно копие или SQLite.", "Работя офлайн: чети си спокойно."], "v2_theme_names": ["Светла", "Тъмна", "Аврора", "OLED", "Кожа", "Здрач", "Тетрадка", "Горичка"], "v2_theme_label": "Тема: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "безплатна", "v2_theme_pro_aria": "{name} (Pro версия)", "v2_price_detect": "В твоя регион ({country}): {price}. Ориентировъчно: крайната цена се определя от твоя магазин."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ти ръкопляска!", "Блести, звездичке!", "Шшт, чета.", "Pagi те гледа…"], "pagi_angry": ["Ох! Това заболя!", "Стига с тези кликове!", "Грр, остави ме на мира.", "Вече не е смешно."], "consent_title": "Бисквитки и съхранение", "consent_body": "Използваме външен уиджет (StartupBar), който съхранява данни в браузъра ти и отчита показванията. Зарежда се само ако приемеш, и тогава може да получи твоя IP адрес, user agent на браузъра ти, адреса на страницата и реферера. Езикът ти, скритото известие и отговорите ти в анкетата на страницата се запазват без да те питаме, защото ти си ги избрал.", "consent_accept": "Приемам", "consent_reject": "Отказвам", "consent_policy": "Политика за бисквитки", "consent_prefs": "Предпочитания за бисквитки", "v2_pagi_phrases": ["Lecturameter е безплатен завинаги.", "Без акаунт: книгите ти остават в телефона ти.", "Нула реклами. Нито една.", "Pro струва €4.99 еднократно. Без абонамент.", "Идваш от Goodreads? Импортирай своя CSV и готово.", "Импортирам и от StoryGraph, и от Bookmory.", "Таймерът продължава да отброява и при изключен екран.", "Има осем теми и аз ставам в тон с всяка от тях.", "Попълни своето читателско Bingo и изпълнявай предизвикателства.", "В края на годината идва твоето Wrapped: жанрове, серии и автори.", "Понякога има временни събития. Без акаунт: само с прякор.", "Експортирай данните си, когато поискаш: CSV, пълно архивно копие или SQLite.", "Работя офлайн: чети си спокойно."], "v2_theme_names": ["Светла", "Тъмна", "Аврора", "OLED", "Кожа", "Здрач", "Тетрадка", "Горичка"], "v2_theme_label": "Тема: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "безплатна", "v2_theme_pro_aria": "{name} (Pro версия)", "v2_price_detect": "В твоя регион ({country}): {price}. Ориентировъчно: крайната цена се определя от твоя магазин.", "v2_timer_demo": ["Започни четене", "Обикновена сесия", "Познатият таймер, на страницата на книгата.", "Потапяща сесия", "На цял екран с музика", "Сесия за четене", "ЧЕТЕНЕ", "СЕСИЯ ЗА ЧЕТЕНЕ", "Страница 402 от 531", "В твоето темпо, ≈ 2 ч 14 мин до края", "Последен избор", "Лек дъжд", "Лагерен огън", "Библиотека", "Приятно четене", "Твоят напредък", "напр. 152", "Отхвърли", "Запази", "Звукът е изключен", "Звукът е включен", "{n} мин", "Пауза или продължаване", "Стоп"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

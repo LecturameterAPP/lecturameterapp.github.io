@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: Jurnal de citit · Statistici și cronometru</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Lectură în comun</p>
+                <h3>O carte, un grup</h3>
+                <p>Propune o carte din catalog sau alătură-te unui grup. Avansezi la următoarea etapă când salvezi o sesiune; ceilalți văd doar etapa, niciodată paginile sau orele.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="ev-row"><span>Progresul tău</span><span class="ev-chip">ai ajuns la 50%</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 cititori</span><span>Următoarea: 75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Vezi grupurile</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Listă tematică</p>
+                <h3>O listă, toți împreună</h3>
+                <p>O listă de cărți pe o temă; fiecare cititor termină câte vrea și contribuie la obiectivul comun.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="ev-row"><span>Obiectiv comun</span><span>312 din 500 de cărți terminate</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>3 din 8 terminate</span><span class="ev-chip">Terminată</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Vezi lista</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Readathon</p>
+                <h3>Toți adună minute</h3>
+                <p>Un total colectiv, fără clasament: fiecare minut contează. Unele readathonuri iau în calcul doar anumite genuri din catalog.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="ev-row"><span>Contribuția ta</span><span>240 min</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>Genuri care contează</span><span class="ev-chip">Contează doar 2 genuri</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Participă</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Bingo global</p>
+                <h3>Cartonul tău, al tuturor</h3>
+                <p>Fiecare cititor își completează cartonul cu propriile lecturi; se strigă linie și bingo și se vede ordinea de sosire a primilor 50.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>5 din 16 căsuțe</span><span class="ev-chip">Linie!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Vezi cartonul meu</span>
+            </article>
         </div>
         <p class="events-note">Trebuie să ai 16 ani sau mai mult ca să participi. Dacă acum nu e niciun eveniment activ, aplicația îți spune.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="Pornește sunetul"></button>
-                    <video autoplay muted loop playsinline data-lang="ro"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="Modul cronometru">
-                    <button type="button" data-mode="normal" class="active">Normal</button>
-                    <button type="button" data-mode="immersive">Imersiv</button>
-                </div>
-                <p class="timer-note">Video fără sunet: în aplicație se aud sunetele ambientale (pădure, ploaie, cafenea…).</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=ro" title="Demo cronometru de lectură" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>Alege ce carte vrei să citești și în ce mod: normal sau imersiv (Pro).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/ro/retos_claro.jpg" alt="Provocări de lectură" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/ro/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="Provocări de lectură" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Provocări de lectură</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/ro/bingo_claro.jpg" alt="Bingo de lectură" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/ro/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="Bingo de lectură" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bingo de lectură</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/ro/widget_bingo_claro.png" alt="Widget Bingo" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/ro/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Widget Bingo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Widget Bingo <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ro/widget_libro_claro.png" alt="Widget Carte" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/ro/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="Widget Carte" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget Carte <span class="tag-free">Gratuit</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ro/widget_pro_claro.png" alt="Widget comparație lunară" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/ro/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="Widget comparație lunară" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>Comparație lunară <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/ro/widget_retos_claro.png" alt="Widget Provocări" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/ro/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="Widget Provocări" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Widget Provocări <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi este mascota Lecturameter: un semn de carte animat care îți ține companie cât citești. Pagi se adaptează fiecărei teme din aplicație și își schimbă culoarea să se potrivească.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi, mascota Lecturameter">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: atinge ca să auzi altă replică"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi, mascota Lecturameter" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="Tema Întunecat" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Schimbă culoarea lui Pagi">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">Lumină</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Întunecat</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Piele</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Amurg</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Caiet</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Pădure</button>
+            <button type="button" data-theme-id="claro" data-alt="Tema Lumină" class="theme-pill active" data-color="#41755A" aria-pressed="true">Lumină</button>
+            <button type="button" data-theme-id="oscuro" data-alt="Tema Întunecat" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Întunecat</button>
+            <button type="button" data-theme-id="aurora" data-alt="Tema Aurora" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
+            <button type="button" data-theme-id="oled" data-alt="Tema OLED" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="Tema Piele" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Piele</button>
+            <button type="button" data-theme-id="ocaso" data-alt="Tema Amurg" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Amurg</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="Tema Caiet" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Caiet</button>
+            <button type="button" data-theme-id="floresta" data-alt="Tema Pădure" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Pădure</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi te aplaudă!", "Strălucește, steluță!", "Șșșt, citesc.", "Pagi te privește…"], "pagi_angry": ["Au! M-a durut!", "Destule click-uri!", "Grr, lasă-mă în pace.", "Nu mai e amuzant."], "consent_title": "Cookie-uri și stocare", "consent_body": "Folosim un widget terț (StartupBar) care stochează date în browserul tău și numără afișările. Se încarcă doar dacă accepți și, atunci, poate primi adresa ta IP, user agent-ul browserului tău, adresa paginii și referrer-ul. Limba, anunțul închis și răspunsurile la sondajul din pagină sunt salvate fără să te întrebăm, pentru că tu le-ai ales.", "consent_accept": "Accept", "consent_reject": "Refuz", "consent_policy": "Politica de cookie-uri", "consent_prefs": "Preferințe cookie-uri", "v2_pagi_phrases": ["Lecturameter e gratuit pentru totdeauna.", "Fără cont: cărțile tale rămân pe telefonul tău.", "Zero reclame. Nici măcar una.", "Pro costă €4.99, o singură dată. Fără abonament.", "Vii de la Goodreads? Importă-ți CSV-ul și gata.", "Import și din StoryGraph și Bookmory.", "Cronometrul continuă să numere și cu ecranul stins.", "Sunt opt teme, iar eu mă asortez cu fiecare dintre ele.", "Completează-ți bingo-ul de lectură și îndeplinește provocări.", "La sfârșitul anului îți sosește Wrapped-ul: genuri, serii și autori.", "Uneori există evenimente temporare. Fără cont: doar cu un alias.", "Exportă-ți datele oricând: CSV, copie completă sau SQLite.", "Funcționează offline: citește în liniște."], "v2_theme_names": ["Lumină", "Întunecat", "Aurora", "OLED", "Piele", "Amurg", "Caiet", "Pădure"], "v2_theme_label": "Temă: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratuită", "v2_theme_pro_aria": "{name} (Pro)", "v2_price_detect": "În regiunea ta ({country}): {price}. Orientativ: prețul final îl stabilește magazinul tău."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi te aplaudă!", "Strălucește, steluță!", "Șșșt, citesc.", "Pagi te privește…"], "pagi_angry": ["Au! M-a durut!", "Destule click-uri!", "Grr, lasă-mă în pace.", "Nu mai e amuzant."], "consent_title": "Cookie-uri și stocare", "consent_body": "Folosim un widget terț (StartupBar) care stochează date în browserul tău și numără afișările. Se încarcă doar dacă accepți și, atunci, poate primi adresa ta IP, user agent-ul browserului tău, adresa paginii și referrer-ul. Limba, anunțul închis și răspunsurile la sondajul din pagină sunt salvate fără să te întrebăm, pentru că tu le-ai ales.", "consent_accept": "Accept", "consent_reject": "Refuz", "consent_policy": "Politica de cookie-uri", "consent_prefs": "Preferințe cookie-uri", "v2_pagi_phrases": ["Lecturameter e gratuit pentru totdeauna.", "Fără cont: cărțile tale rămân pe telefonul tău.", "Zero reclame. Nici măcar una.", "Pro costă €4.99, o singură dată. Fără abonament.", "Vii de la Goodreads? Importă-ți CSV-ul și gata.", "Import și din StoryGraph și Bookmory.", "Cronometrul continuă să numere și cu ecranul stins.", "Sunt opt teme, iar eu mă asortez cu fiecare dintre ele.", "Completează-ți bingo-ul de lectură și îndeplinește provocări.", "La sfârșitul anului îți sosește Wrapped-ul: genuri, serii și autori.", "Uneori există evenimente temporare. Fără cont: doar cu un alias.", "Exportă-ți datele oricând: CSV, copie completă sau SQLite.", "Funcționează offline: citește în liniște."], "v2_theme_names": ["Lumină", "Întunecat", "Aurora", "OLED", "Piele", "Amurg", "Caiet", "Pădure"], "v2_theme_label": "Temă: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratuită", "v2_theme_pro_aria": "{name} (Pro)", "v2_price_detect": "În regiunea ta ({country}): {price}. Orientativ: prețul final îl stabilește magazinul tău.", "v2_timer_demo": ["Începe o sesiune de lectură", "Sesiune normală", "Cronometrul obișnuit, pe pagina cărții.", "Sesiune imersivă", "Ecran complet cu muzică", "Sesiune de lectură", "CITEȘTI", "SESIUNE DE LECTURĂ", "Pagina 402 din 531", "În ritmul tău, ≈ 2 h 14 min până la final", "Ultima selecție", "Ploaie ușoară", "Foc de tabără", "Bibliotecă", "O sesiune de lectură plăcută", "Progresul tău", "ex. 152", "Renunță", "Salvează", "Sunet oprit", "Sunet pornit", "{n} min", "Pauză sau reluare", "Oprește"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

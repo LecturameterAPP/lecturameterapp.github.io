@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: 讀書記錄 · 統計與計時器</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">共讀</p>
+                <h3>一本書,一個小組</h3>
+                <p>從書庫推薦一本書,或加入一個小組。儲存閱讀紀錄後,你會升到下一階段;其他人只看得到階段,看不到頁數和時數。</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">範例</p>
+                    <div class="ev-row"><span>你的進度</span><span class="ev-chip">你已讀到 50%</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 位讀者</span><span>下一階段:75%</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">查看小組</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">主題書單</p>
+                <h3>一份書單,大家共讀</h3>
+                <p>圍繞某個主題的書單;每位讀者想讀幾本就讀幾本,一起為共同目標加分。</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">範例</p>
+                    <div class="ev-row"><span>共同目標</span><span>500 本中已讀完 312 本</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>8 本中已讀完 3 本</span><span class="ev-chip">已讀完</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">查看書單</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">閱讀馬拉松</p>
+                <h3>人人貢獻分鐘數</h3>
+                <p>只看集體總數,沒有排名:每一分鐘都算數。部分閱讀馬拉松只計算書庫中的特定類型。</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">範例</p>
+                    <div class="ev-row"><span>你的貢獻</span><span>240 分鐘</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>計入的類型</span><span class="ev-chip">僅計入 2 種類型</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">參加</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">全球賓果</p>
+                <h3>你的卡片,大家的卡片</h3>
+                <p>每位讀者用自己的閱讀來填寫卡片;會宣布連線和賓果,並顯示前 50 名的完成順序。</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">範例</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>16 格中已填 5 格</span><span class="ev-chip">連成一線囉!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">查看我的卡片</span>
+            </article>
         </div>
         <p class="events-note">須年滿 16 歲才能參加。如果目前沒有進行中的活動，應用程式會告訴你。</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="開啟聲音"></button>
-                    <video autoplay muted loop playsinline data-lang="zh-tw"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="計時器模式">
-                    <button type="button" data-mode="normal" class="active">一般</button>
-                    <button type="button" data-mode="immersive">沉浸</button>
-                </div>
-                <p class="timer-note">影片沒有聲音：在應用程式中可以聽到環境音（森林、雨聲、咖啡館……）。</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=zh-tw" title="閱讀計時器示範" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>選擇你想讀的書和模式：一般或沉浸（Pro）。</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/zh-tw/retos_claro.jpg" alt="閱讀挑戰" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/zh-tw/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="閱讀挑戰" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>閱讀挑戰</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/zh-tw/bingo_claro.jpg" alt="閱讀賓果" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/zh-tw/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="閱讀賓果" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>閱讀賓果</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/zh-tw/widget_bingo_claro.png" alt="賓果小工具" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/zh-tw/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="賓果小工具" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>賓果小工具 <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/zh-tw/widget_libro_claro.png" alt="書籍小工具" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/zh-tw/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="書籍小工具" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>書籍小工具 <span class="tag-free">免費</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/zh-tw/widget_pro_claro.png" alt="月度比較小工具" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/zh-tw/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="月度比較小工具" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>月度比較 <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/zh-tw/widget_retos_claro.png" alt="挑戰小工具" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/zh-tw/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="挑戰小工具" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>挑戰小工具 <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi 是 Lecturameter 的吉祥物：一枚會動的書籤，在你閱讀時陪伴著你。Pagi 會適應應用程式中的每個主題，並隨之改變顏色。</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi，Lecturameter 的吉祥物">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi：點一下聽另一句話"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi，Lecturameter 的吉祥物" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="深色主題" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="更改 Pagi 的顏色">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">淺色</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">深色</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">極光</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED 純黑</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">皮革</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">黃昏</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">筆記本</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">森林</button>
+            <button type="button" data-theme-id="claro" data-alt="淺色主題" class="theme-pill active" data-color="#41755A" aria-pressed="true">淺色</button>
+            <button type="button" data-theme-id="oscuro" data-alt="深色主題" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">深色</button>
+            <button type="button" data-theme-id="aurora" data-alt="極光主題" class="theme-pill" data-color="#C08CE8" aria-pressed="false">極光</button>
+            <button type="button" data-theme-id="oled" data-alt="OLED 純黑主題" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED 純黑</button>
+            <button type="button" data-theme-id="cuero" data-alt="皮革主題" class="theme-pill" data-color="#E0A93F" aria-pressed="false">皮革</button>
+            <button type="button" data-theme-id="ocaso" data-alt="黃昏主題" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">黃昏</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="筆記本主題" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">筆記本</button>
+            <button type="button" data-theme-id="floresta" data-alt="森林主題" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">森林</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的語言、已關閉的通知以及對頁面問卷的回答會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定", "v2_pagi_phrases": ["Lecturameter 永遠免費。", "不用註冊帳號：你的書都留在手機裡。", "零廣告，一則都沒有。", "Pro 只要 €4.99，一次買斷，不用訂閱。", "從 Goodreads 來的嗎？匯入你的 CSV 就搞定。", "我也能從 StoryGraph 和 Bookmory 匯入喔。", "螢幕關掉了，計時器還是會繼續計時。", "一共有八個主題，我每一個都能搭配。", "填滿你的閱讀賓果，完成各種挑戰吧。", "年底你的 Wrapped 就來了：類型、連續紀錄和作者。", "有時會有限時活動。不用帳號，只要一個暱稱。", "想匯出資料隨時都行：CSV、完整備份或 SQLite。", "離線也能用，安心閱讀吧。"], "v2_theme_names": ["淺色", "深色", "極光", "OLED 純黑", "皮革", "黃昏", "筆記本", "森林"], "v2_theme_label": "主題：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "免費", "v2_theme_pro_aria": "{name}（Pro）", "v2_price_detect": "在你所在的地區({country}):{price}。僅供參考:最終價格由你的商店決定。"}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的語言、已關閉的通知以及對頁面問卷的回答會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定", "v2_pagi_phrases": ["Lecturameter 永遠免費。", "不用註冊帳號：你的書都留在手機裡。", "零廣告，一則都沒有。", "Pro 只要 €4.99，一次買斷，不用訂閱。", "從 Goodreads 來的嗎？匯入你的 CSV 就搞定。", "我也能從 StoryGraph 和 Bookmory 匯入喔。", "螢幕關掉了，計時器還是會繼續計時。", "一共有八個主題，我每一個都能搭配。", "填滿你的閱讀賓果，完成各種挑戰吧。", "年底你的 Wrapped 就來了：類型、連續紀錄和作者。", "有時會有限時活動。不用帳號，只要一個暱稱。", "想匯出資料隨時都行：CSV、完整備份或 SQLite。", "離線也能用，安心閱讀吧。"], "v2_theme_names": ["淺色", "深色", "極光", "OLED 純黑", "皮革", "黃昏", "筆記本", "森林"], "v2_theme_label": "主題：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "免費", "v2_theme_pro_aria": "{name}（Pro）", "v2_price_detect": "在你所在的地區({country}):{price}。僅供參考:最終價格由你的商店決定。", "v2_timer_demo": ["開始閱讀", "一般模式", "慣用的計時器,就在書籍頁面上。", "沉浸模式", "全螢幕並搭配音樂", "閱讀時段", "閱讀中", "閱讀時段", "第 402 頁,共 531 頁", "依你的步調,約 2 小時 14 分鐘讀完", "上次選擇", "小雨", "營火", "圖書館", "祝你閱讀愉快", "你的進度", "例如 152", "捨棄", "儲存", "聲音已關", "聲音已開", "{n} 分鐘", "暫停或繼續", "停止"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

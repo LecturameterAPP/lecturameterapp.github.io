@@ -5,7 +5,7 @@
     <script>if(location.hash==='#catalog'||location.hash==='#catalogo')location.replace('../en/features/book-catalog/');</script>
     <script>(function(){var h=location.hash;if(h==='#history'||h==='#history'||h==='#historial')location.replace('./news/#history');else if(h==='#roadmap')location.replace('./roadmap/');else if(h==='#ios-differences'||h==='#ios-differences')location.replace('./platforms/')})();</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://startupbar.co; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://startupbar.co; font-src 'self'; media-src 'self'; frame-src 'self' https://startupbar.co; connect-src 'self' https://lecturameter-intelligence.appaugur.workers.dev https://startupbar.co; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="apple-itunes-app" content="app-id=6814164711">
     <title>Lecturameter: Bralni dnevnik · Statistika in časovnik</title>
@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.2">
+    <link rel="stylesheet" href="../styles.css?v=9.3">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -751,6 +751,53 @@
                     </div>
                 </div>
             </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Skupno branje</p>
+                <h3>Ena knjiga, ena skupina</h3>
+                <p>Predlagaj knjigo iz kataloga ali se pridruži skupini. Ko shraniš sejo, napreduješ v naslednjo stopnjo; drugi vidijo samo stopnjo, nikoli strani ali ur.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Ponazoritveni primer</p>
+                    <div class="ev-row"><span>Tvoj napredek</span><span class="ev-chip">dosegel/-la si 50 %</span></div>
+                    <div class="ev-bar"><i style="width:50%"></i></div>
+                    <div class="ev-row"><span>12 bralcev</span><span>Naslednja: 75 %</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Poglej skupine</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Tematski seznam</p>
+                <h3>En seznam, skupaj</h3>
+                <p>Seznam knjig na izbrano temo; vsak bralec prebere, kolikor želi, in prispeva k skupnemu cilju.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Ponazoritveni primer</p>
+                    <div class="ev-row"><span>Skupni cilj</span><span>312 od 500 prebranih knjig</span></div>
+                    <div class="ev-bar"><i style="width:62%"></i></div>
+                    <div class="ev-row"><span>3 od 8 prebranih</span><span class="ev-chip">Prebrano</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Poglej seznam</span>
+            </article>
+            <article class="ev-card reveal-up d1">
+                <p class="ev-kicker">Readathon</p>
+                <h3>Vsi prispevajo minute</h3>
+                <p>Skupni seštevek brez lestvice: šteje vsaka minuta. Nekateri readathoni štejejo samo določene žanre iz kataloga.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Ponazoritveni primer</p>
+                    <div class="ev-row"><span>Tvoj prispevek</span><span>240 min</span></div>
+                    <div class="ev-bar"><i style="width:38%"></i></div>
+                    <div class="ev-row"><span>Žanri, ki štejejo</span><span class="ev-chip">Štejeta samo 2 žanra</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Pridruži se</span>
+            </article>
+            <article class="ev-card reveal-up">
+                <p class="ev-kicker">Globalni bingo</p>
+                <h3>Tvoja karta, karta vseh</h3>
+                <p>Vsak bralec izpolnjuje svojo karto s svojim branjem; razglasita se vrstica in bingo, prikazan pa je vrstni red prvih 50.</p>
+                <div class="ev-demo" aria-hidden="true">
+                    <p class="demo-label">Ponazoritveni primer</p>
+                    <div class="ev-bingo"><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b class="on"></b><b></b><b></b><b></b><b></b><b class="on"></b><b class="on"></b><b></b><b></b><b></b><b></b></div>
+                    <div class="ev-row"><span>5 od 16 polj</span><span class="ev-chip">Vrstica!</span></div>
+                </div>
+                <span class="ev-cta" aria-hidden="true">Poglej mojo karto</span>
+            </article>
         </div>
         <p class="events-note">Za sodelovanje morate imeti 16 let ali več. Če trenutno ni aktivnega dogodka, vam aplikacija to pove.</p>
         <div class="nervio" aria-hidden="true"></div>
@@ -788,16 +835,8 @@
 
         <!-- Pillar 2: Timer -->
         <div class="showcase flip reveal-up">
-            <div class="shot timer-shot" data-mode="normal">
-                <div class="phone timer-phone">
-                    <button class="sound-btn muted" type="button" aria-label="Vklopi zvok"></button>
-                    <video autoplay muted loop playsinline data-lang="sl"></video>
-                </div>
-                <div class="mode-toggle" role="tablist" aria-label="Način časovnika">
-                    <button type="button" data-mode="normal" class="active">Običajni</button>
-                    <button type="button" data-mode="immersive">Poglobljeni</button>
-                </div>
-                <p class="timer-note">Videoposnetek brez zvoka: v aplikaciji slišite zvoke okolja (gozd, dež, kavarna…).</p>
+            <div class="shot timer-demo">
+                <iframe class="timer-demo-frame" src="../img/r2/timer/timer_demo.html?lang=sl" title="Predstavitev bralne štoparice" width="316" height="670" loading="lazy"></iframe>
             </div>
             <div class="info">
                 <h3>Izberi knjigo, ki jo želiš brati, in način: običajni ali poglobljeni (PRO).</h3>
@@ -910,7 +949,7 @@
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/sl/retos_claro.jpg" alt="Bralni izzivi" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/sl/retos_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/retos_claro.webp" alt="Bralni izzivi" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/retos_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bralni izzivi</h3>
@@ -928,7 +967,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img class="shot-cap" src="../capturas/3.9/sl/bingo_claro.jpg" alt="Bralni bingo" loading="lazy" decoding="async" width="720" height="1510" data-lbx="../capturas/3.9/sl/bingo_claro.jpg">
+                    <img class="shot-cap" src="../img/r2/capturas/en/bingo_claro.webp" alt="Bralni bingo" loading="lazy" decoding="async" width="720" height="1409" data-lbx="../img/r2/capturas/en/bingo_claro.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Bralni bingo</h3>
@@ -955,7 +994,7 @@
             </div>
             <div class="grid-card">
                 <div class="grid-card-media">
-                    <img src="../capturas/3.9/sl/widget_bingo_claro.png" alt="Pripomoček za bingo" loading="lazy" decoding="async" width="1036" height="1432" data-lbx="../capturas/3.9/sl/widget_bingo_claro.png">
+                    <img src="../img/r2/widgets/widget_bingo_claro_en.webp" alt="Pripomoček za bingo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_bingo_claro_en.webp">
                 </div>
                 <div class="grid-card-body">
                     <h3>Pripomoček za bingo <span class="pro-tag">Pro</span></h3>
@@ -965,7 +1004,7 @@
             <div class="widget-stack" style="grid-column: 1/-1">
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/sl/widget_libro_claro.png" alt="Pripomoček za knjigo" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/sl/widget_libro_claro.png">
+                        <img src="../img/r2/widgets/widget_libro_claro_en.webp" alt="Pripomoček za knjigo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_libro_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Pripomoček za knjigo <span class="tag-free">Brezplačno</span></h3>
@@ -974,7 +1013,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/sl/widget_pro_claro.png" alt="Pripomoček za mesečno primerjavo" loading="lazy" decoding="async" width="1036" height="694" data-lbx="../capturas/3.9/sl/widget_pro_claro.png" class="widget-pro-img">
+                        <img src="../img/r2/widgets/widget_pro_claro_en.webp" alt="Pripomoček za mesečno primerjavo" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_pro_claro_en.webp" class="widget-pro-img">
                     </div>
                     <div class="grid-card-body">
                         <h3>Mesečna primerjava <span class="pro-tag">Pro</span></h3>
@@ -983,7 +1022,7 @@
                 </div>
                 <div class="grid-card grid-card-hz">
                     <div class="grid-card-media">
-                        <img src="../capturas/3.9/sl/widget_retos_claro.png" alt="Pripomoček za izzive" loading="lazy" decoding="async" width="1036" height="324" data-lbx="../capturas/3.9/sl/widget_retos_claro.png">
+                        <img src="../img/r2/widgets/widget_retos_claro_en.webp" alt="Pripomoček za izzive" loading="lazy" decoding="async" width="1000" height="750" data-lbx="../img/r2/widgets/widget_retos_claro_en.webp">
                     </div>
                     <div class="grid-card-body">
                         <h3>Pripomoček za izzive <span class="pro-tag">Pro</span></h3>
@@ -1013,71 +1052,20 @@
             <p>Pagi je maskota aplikacije Lecturameter: animirano bralno kazalo, ki ti dela družbo med branjem. Pagi se prilagodi vsaki temi v aplikaciji in spremeni barvo, da se ujema.</p>
         </div>
 
-        <div style="display:flex;justify-content:center;margin-bottom:32px;">
-            <svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" width="100" overflow="visible" role="img" aria-label="Pagi, maskota aplikacije Lecturameter">
-                <defs>
-                    <linearGradient id="pagi-grad-ocaso" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%"   stop-color="#4A6FC8"/>
-                        <stop offset="30%"  stop-color="#6B4FC1"/>
-                        <stop offset="52%"  stop-color="#985FA3"/>
-                        <stop offset="75%"  stop-color="#D88B38"/>
-                        <stop offset="100%" stop-color="#F08E3A"/>
-                    </linearGradient>
-                    <linearGradient id="pagi-grad-cuaderno" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#F6ECD0"/><stop offset="1" stop-color="#EAD9AC"/></linearGradient>
-                    <linearGradient id="pagi-grad-floresta" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440"><stop offset="0" stop-color="#86CD74"/><stop offset=".55" stop-color="#C9E39A"/><stop offset="1" stop-color="#F4C5D6"/></linearGradient>
-                </defs>
-                <g class="body-g">
-                    <g class="pv pv-fl"><g transform="translate(80 6) rotate(-48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#4FB05B" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(120 6) rotate(48)"><path d="M0,0 C18.6,-17.4 18.6,-43.5 0,-58 C-18.6,-43.5 -18.6,-17.4 0,0 Z" fill="#6CC06A" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-46.4" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(100 4) rotate(0)"><path d="M0,0 C21.1,-19.8 21.1,-49.5 0,-66 C-21.1,-49.5 -21.1,-19.8 0,0 Z" fill="#3A9C4C" stroke="#33251A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M0,-8 V-52.8" stroke="rgba(51,37,26,.6)" stroke-width="3" stroke-linecap="round"/></g></g>
-                    <path class="pagi-body" d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/>
-                    <g class="pv pv-cu">
-                        <path d="M150,0 L150,50 L200,50 Z" fill="#D6BF86" stroke="#2A2019" stroke-width="6" stroke-linejoin="round"/>
-                        <line x1="18" y1="92" x2="18" y2="428" stroke="rgba(140,47,58,.55)" stroke-width="3"/>
-                        <circle cx="100" cy="27" r="19" fill="none" stroke="#8C2F3A" stroke-width="4" stroke-dasharray="6 5"/>
-                        <g transform="rotate(-12 152 250)" fill="none" stroke="rgba(140,47,58,.85)"><circle cx="152" cy="250" r="21" stroke-width="4"/><circle cx="152" cy="250" r="14" stroke-width="2"/><line x1="144" y1="250" x2="160" y2="250" stroke-width="3"/><line x1="152" y1="242" x2="152" y2="258" stroke-width="3"/></g>
-                        <circle cx="100" cy="27" r="13" fill="#7A6246" stroke="#2A2019" stroke-width="5"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#E6D5A8"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#8C2F3A"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#2A2019" stroke-width="4"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/><rect x="44" y="384" width="72" height="7" rx="3.5" fill="rgba(47,93,120,.85)"/>
-                    </g>
-                    <g class="pv pv-fl">
-                        <circle cx="100" cy="27" r="11" fill="#E4EDC8" stroke="#33251A" stroke-width="6"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="#F4EBCB"/><rect x="32" y="296" width="68" height="19" rx="9.5" fill="#C0397B"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="none" stroke="#33251A" stroke-width="6"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(27,110,49,.75)"/>
-                        <g class="pv-crown-flower"><circle cx="109.0" cy="-8.0" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="0.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-2.7" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="92.7" cy="-13.3" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="102.8" cy="-16.6" r="7" fill="#E96BA6" stroke="#33251A" stroke-width="3"/><circle cx="100" cy="-8" r="6" fill="#E8B83A" stroke="#33251A" stroke-width="3"/></g>
-                    </g>
-                    <g class="pv-def">
-                        <circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/>
-                        <rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/>
-                        <rect class="pagi-bar" x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/>
-                        <rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                        <rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/>
-                    </g>
-                    <ellipse class="arm-l" cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <ellipse class="arm-r" cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/>
-                    <g class="eye-g">
-                        <ellipse class="pagi-sclera" cx="88" cy="152" rx="56" ry="62" fill="white"/>
-                        <g class="pupil-g">
-                            <circle class="pagi-pupil" cx="86" cy="152" r="31" fill="#1D1822"/>
-                            <circle class="pv-iris" cx="86" cy="152" r="31"/>
-                            <circle class="pv-pupil" cx="88" cy="154" r="15"/>
-                            <circle class="pagi-hl1" cx="98" cy="139" r="10.5" fill="white"/>
-                            <circle class="pagi-hl2" cx="73" cy="167" r="5" fill="white" opacity="0.75"/>
-                        </g>
-                    </g>
-                    <path class="pagi-brow" d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/>
-                </g>
-            </svg>
+        <div class="themes-stage">
+            <button type="button" class="pagi-big-btn" id="pagiBigBtn" aria-label="Pagi: tapni, da slišiš še en stavek"><img class="pagi-big" id="pagiBig" src="../img/r2/pagi/temas/oscuro.webp" data-still="../img/r2/pagi/temas/oscuro.webp" data-anim="../img/r2/pagi/temas/oscuro_anim.webp" width="216" height="306" alt="Pagi, maskota aplikacije Lecturameter" decoding="async"></button>
+            <img class="theme-shot" id="themeShot" src="../img/r2/capturas/en/tema_oscuro.webp" width="720" height="1449" alt="Temna tema" loading="lazy" decoding="async">
         </div>
 
         <div class="theme-pills" role="group" aria-label="Spremeni barvo Pagi">
-            <button type="button" class="theme-pill active" data-color="#41755A" aria-pressed="true">Svetla</button>
-            <button type="button" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Temno</button>
-            <button type="button" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
-            <button type="button" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
-            <button type="button" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Usnje</button>
-            <button type="button" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Somrak</button>
-            <button type="button" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Zvezek</button>
-            <button type="button" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Gozd</button>
+            <button type="button" data-theme-id="claro" data-alt="Svetla tema" class="theme-pill active" data-color="#41755A" aria-pressed="true">Svetla</button>
+            <button type="button" data-theme-id="oscuro" data-alt="Temna tema" class="theme-pill" data-color="#4B3DE8" aria-pressed="false">Temno</button>
+            <button type="button" data-theme-id="aurora" data-alt="Tema Aurora" class="theme-pill" data-color="#C08CE8" aria-pressed="false">Aurora</button>
+            <button type="button" data-theme-id="oled" data-alt="Tema OLED" class="theme-pill" data-color="#C9CDD2" aria-pressed="false">OLED</button>
+            <button type="button" data-theme-id="cuero" data-alt="Tema Usnje" class="theme-pill" data-color="#E0A93F" aria-pressed="false">Usnje</button>
+            <button type="button" data-theme-id="ocaso" data-alt="Tema Somrak" class="theme-pill" data-color="#6B4FC1" data-gradient="url(#pagi-grad-ocaso)" aria-pressed="false">Somrak</button>
+            <button type="button" data-theme-id="cuaderno" data-alt="Tema Zvezek" class="theme-pill" data-color="#8C2F3A" data-variant="cuaderno" aria-pressed="false">Zvezek</button>
+            <button type="button" data-theme-id="floresta" data-alt="Tema Gozd" class="theme-pill" data-color="#549264" data-variant="floresta" aria-pressed="false">Gozd</button>
         </div>
 
         <div class="skins-box" id="pagi-skins">
@@ -1403,8 +1391,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti ploska!", "Sij, zvezdica!", "Ššš, berem.", "Pagi te opazuje…"], "pagi_angry": ["Au! To je bolelo!", "Dovolj klikov!", "Grr, pusti me pri miru.", "Ni več smešno."], "consent_title": "Piškotki in shranjevanje", "consent_body": "Uporabljamo pripomoček tretje osebe (StartupBar), ki shranjuje podatke v tvojem brskalniku in šteje prikaze. Naloži se samo, če sprejmeš, in nato lahko prejme tvoj naslov IP, user agent tvojega brskalnika, naslov strani in referrer. Tvoj jezik, zaprto obvestilo in odgovori na anketo na strani se shranijo brez vprašanja, ker si jih izbral sam.", "consent_accept": "Sprejmi", "consent_reject": "Zavrni", "consent_policy": "Pravilnik o piškotkih", "consent_prefs": "Nastavitve piškotkov", "v2_pagi_phrases": ["Lecturameter je brezplačen za vedno.", "Brez računa: tvoje knjige ostanejo v telefonu.", "Nič oglasov. Niti enega.", "Pro stane 4,99 € enkrat. Brez naročnine.", "Prihajaš z Goodreads? Uvozi svoj CSV in končano.", "Uvažam tudi iz StoryGraph in Bookmory.", "Štoparica šteje naprej tudi z ugasnjenim zaslonom.", "Tem je osem, jaz pa se ujemam z vsako.", "Izpolni svoj bralni bingo in opravi izzive.", "Ob koncu leta pride tvoj Wrapped: žanri, nizi in avtorji.", "Včasih so na voljo začasni dogodki. Brez računa: samo z vzdevkom.", "Izvozi svoje podatke, kadar želiš: CSV, popolna varnostna kopija ali SQLite.", "Deluje brez povezave: beri v miru."], "v2_theme_names": ["Svetla", "Temno", "Aurora", "OLED", "Usnje", "Somrak", "Zvezek", "Gozd"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "brezplačna", "v2_theme_pro_aria": "{name} (različica Pro)", "v2_price_detect": "V tvoji regiji ({country}): {price}. Okvirno: končno ceno določi tvoja trgovina."}</script>
-<script src="../main.js?v=8.5"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti ploska!", "Sij, zvezdica!", "Ššš, berem.", "Pagi te opazuje…"], "pagi_angry": ["Au! To je bolelo!", "Dovolj klikov!", "Grr, pusti me pri miru.", "Ni več smešno."], "consent_title": "Piškotki in shranjevanje", "consent_body": "Uporabljamo pripomoček tretje osebe (StartupBar), ki shranjuje podatke v tvojem brskalniku in šteje prikaze. Naloži se samo, če sprejmeš, in nato lahko prejme tvoj naslov IP, user agent tvojega brskalnika, naslov strani in referrer. Tvoj jezik, zaprto obvestilo in odgovori na anketo na strani se shranijo brez vprašanja, ker si jih izbral sam.", "consent_accept": "Sprejmi", "consent_reject": "Zavrni", "consent_policy": "Pravilnik o piškotkih", "consent_prefs": "Nastavitve piškotkov", "v2_pagi_phrases": ["Lecturameter je brezplačen za vedno.", "Brez računa: tvoje knjige ostanejo v telefonu.", "Nič oglasov. Niti enega.", "Pro stane 4,99 € enkrat. Brez naročnine.", "Prihajaš z Goodreads? Uvozi svoj CSV in končano.", "Uvažam tudi iz StoryGraph in Bookmory.", "Štoparica šteje naprej tudi z ugasnjenim zaslonom.", "Tem je osem, jaz pa se ujemam z vsako.", "Izpolni svoj bralni bingo in opravi izzive.", "Ob koncu leta pride tvoj Wrapped: žanri, nizi in avtorji.", "Včasih so na voljo začasni dogodki. Brez računa: samo z vzdevkom.", "Izvozi svoje podatke, kadar želiš: CSV, popolna varnostna kopija ali SQLite.", "Deluje brez povezave: beri v miru."], "v2_theme_names": ["Svetla", "Temno", "Aurora", "OLED", "Usnje", "Somrak", "Zvezek", "Gozd"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "brezplačna", "v2_theme_pro_aria": "{name} (različica Pro)", "v2_price_detect": "V tvoji regiji ({country}): {price}. Okvirno: končno ceno določi tvoja trgovina.", "v2_timer_demo": ["Začni bralno sejo", "Navadna seja", "Običajna štoparica na strani knjige.", "Poglobljena seja", "Celozaslonsko z glasbo", "Bralna seja", "BEREM", "BRALNA SEJA", "Stran 402 od 531", "V vašem tempu, ≈ 2 h 14 min do konca", "Zadnja izbira", "Rahel dež", "Tabornik", "Knjižnica", "Prijetno branje", "Vaš napredek", "npr. 152", "Zavrzi", "Shrani", "Zvok izklopljen", "Zvok vklopljen", "{n} min", "Premor ali nadaljevanje", "Ustavi"]}</script>
+<script src="../main.js?v=8.6"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

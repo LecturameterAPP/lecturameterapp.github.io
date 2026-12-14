@@ -79,6 +79,7 @@ def build_vars(cfg, loc, pname, page, others):
         'code': loc['code'],
         'dir': loc['dir'],
         'img': loc['img'],
+        'r2lang': 'es' if loc['code'] == 'es' else 'en',  # capturas/widgets de la ronda 2: es para la pagina en espanol, en para el resto
         'shots99': loc['shots99'],
         'og_locale': loc['og_locale'],
         'hreflang': loc['hreflang'],
