@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Aiutaci a decidere cosa verrà dopo</span><span class="survey-sub">Domande brevi e anonime. Rispondi solo se vuoi.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Grazie!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ti piacerebbe che Lecturameter ti consigliasse libri in base ai tuoi gusti e alle tue letture precedenti?</span><span class="reco-sub">Potresti scoprire nuove letture basate sui libri che hai letto, sulle tue valutazioni e sui tuoi generi preferiti.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Sì, mi piacerebbe molto.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Potrebbe interessarmi, dipende da come funziona.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Non lo userei.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Non sono sicuro/a.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Cosa ti piacerebbe che tenesse in considerazione?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">I miei libri più apprezzati.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">I miei generi e autori preferiti.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Le saghe che seguo.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Le mie letture recenti.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Una combinazione di tutto.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Vuoi più posti dove salvare i tuoi backup?</span><span class="reco-sub">Oggi: Google Drive, iCloud e una cartella del telefono. Seleziona quelli che useresti.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Altro cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Grazie!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Ti interesserebbe una versione di Lecturameter per Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mi interessa</span><span class="mac-ok">Grazie!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Grazie!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">E dal tuo browser?</span><span class="reco-sub">Ti piacerebbe usare Lecturameter anche dal browser?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Sì</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Quale browser usi?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Altro</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Sei genitore, tutore o insegnante? Ti piacerebbe una versione per bambini di Lecturameter, perché i più piccoli leggano di più e meglio?</span><span class="reco-sub">È solo un'idea iniziale.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Sì</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Se vuoi parlarne, scrivimi a <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Grazie!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Qualcosa da dire su una di queste domande?" aria-label="Qualcosa da dire su una di queste domande?"></textarea>
+        <span class="reco-sub survey-hint">Non inserire dati personali.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Invia</button>
+    </form>
+    <span class="reco-thanks" hidden>Grazie!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter a confronto con altre app di lettura</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Verificato nelle app Android e su Google Play (Spagna) il 14/12/2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Account</th>
+                        <td class="us">Non serve; i dati restano sul tuo telefono</td>
+                        <td>Obbligatorio</td>
+                        <td>Obbligatorio</td>
+                        <td>Facoltativo</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Social network</th>
+                        <td class="us">No; a volte ci sono eventi temporanei che non richiedono un account</td>
+                        <td>Sì</td>
+                        <td>Sì</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Pubblicità</th>
+                        <td class="us">Niente pubblicità</td>
+                        <td>Sì</td>
+                        <td>No</td>
+                        <td>Sì (Premium la rimuove)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Prezzo</th>
+                        <td class="us">Gratis; Pro con acquisto unico (&#8364;4.99)</td>
+                        <td>Gratis</td>
+                        <td>Gratis con acquisti in-app</td>
+                        <td>Gratis con acquisti in-app</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Eventi</span>
+            <h2 id="events-title">Leggi con la community. Gioca con la tua libreria.</h2>
+            <p>Gli eventi compaiono nell'app quando ce n'è uno attivo. Oggi ce ne sono di due tipi: una sfida di lettura globale e un gioco di carte con i tuoi libri.</p>
+        </div>
+        <div class="events-what">
+            <h3>Cosa sono gli eventi?</h3>
+            <ul>
+                <li><strong>Temporanei.</strong> Ogni tanto c'è un evento in Lecturameter, con una data di inizio e una di fine.</li>
+                <li><strong>Senza account.</strong> Partecipi con un alias temporaneo, non con un profilo.</li>
+                <li><strong>Social o no, competitivi o no.</strong> Alcuni si giocano con la community e altri per conto tuo, con o senza classifica.</li>
+                <li><strong>Annunciati in anticipo.</strong> Le date vengono annunciate prima sui social e ti unisci dall'app quando l'evento è attivo.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Sfida globale · 14 giorni</p>
+                <h3>La Grande Lettura</h3>
+                <ul class="event-list">
+                <li>Contano i minuti del timer, per libri, fumetti, manga e audiolibri.</li>
+                <li>Un obiettivo condiviso da tutta la community. Se viene superato, si continua a contare.</li>
+                <li>Classifica in tempo reale con un alias pseudonimo e il tuo Pagi come avatar.</li>
+                <li>Alla fine, la card dell'evento con la tua posizione, per ogni partecipante.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Esempio illustrativo</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Obiettivo della community</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Classifica</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>La biblioteca dimenticata</h3>
+                <ul class="event-list">
+                <li>Scegli 3 libri dalla tua libreria: ognuno diventa una carta con l'archetipo del suo genere.</li>
+                <li>Partite da 5 a 10 minuti per attraversare gli scaffali e battere il boss finale.</li>
+                <li>Classifica a punti: contano le tue 3 migliori partite di ogni giorno.</li>
+                <li>Pochi libri? La biblioteca ti presta dei volumi, uno per archetipo.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Esempio illustrativo</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Per partecipare devi avere almeno 16 anni. Se al momento non c'è nessun evento attivo, l'app te lo dice.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Conosciti meglio come lettore</h2>
-            <p>Sfide, bingo, widget e altre funzioni per sfruttare al massimo le tue letture. Novità della 3.7: widget delle sfide e del bingo.</p>
+            <p>Sfide, bingo, widget e altre funzioni per sfruttare al massimo le tue letture.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Metti da parte un libro per un po' senza rovinare le tue statistiche</h3><p>In pausa è uno stato a sé, diverso da Abbandonato. Il libro aspetta dove l'hai lasciato e i giorni in pausa non contano.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter non è un social network. Le tue card vanno su quello che usi.</h3><p>Crea card verticali 1080×1920, pronte per le storie, e condividile dove sei già. Senza account, senza profilo e senza follower. Nella 3.9 / iOS 1.1.0 i riepiloghi settimanali e mensili hanno un nuovo design e più statistiche.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Eventi</span>
-            <h2 id="events-title">Leggi con la community. Gioca con la tua libreria.</h2>
-            <p>Gli eventi compaiono nell'app quando ce n'è uno attivo. Oggi ce ne sono di due tipi: una sfida di lettura globale e un gioco di carte con i tuoi libri.</p>
-        </div>
-        <div class="events-what">
-            <h3>Cosa sono gli eventi?</h3>
-            <ul>
-                <li><strong>Temporanei.</strong> Ogni tanto c'è un evento in Lecturameter, con una data di inizio e una di fine.</li>
-                <li><strong>Senza account.</strong> Partecipi con un alias temporaneo, non con un profilo.</li>
-                <li><strong>Social o no, competitivi o no.</strong> Alcuni si giocano con la community e altri per conto tuo, con o senza classifica.</li>
-                <li><strong>Annunciati in anticipo.</strong> Le date vengono annunciate prima sui social e ti unisci dall'app quando l'evento è attivo.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Sfida globale · 14 giorni</p>
-                <h3>La Grande Lettura</h3>
-                <ul class="event-list">
-                <li>Contano i minuti del timer, per libri, fumetti, manga e audiolibri.</li>
-                <li>Un obiettivo condiviso da tutta la community. Se viene superato, si continua a contare.</li>
-                <li>Classifica in tempo reale con un alias pseudonimo e il tuo Pagi come avatar.</li>
-                <li>Alla fine, la card dell'evento con la tua posizione, per ogni partecipante.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Esempio illustrativo</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Obiettivo della community</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Classifica</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>La biblioteca dimenticata</h3>
-                <ul class="event-list">
-                <li>Scegli 3 libri dalla tua libreria: ognuno diventa una carta con l'archetipo del suo genere.</li>
-                <li>Partite da 5 a 10 minuti per attraversare gli scaffali e battere il boss finale.</li>
-                <li>Classifica a punti: contano le tue 3 migliori partite di ogni giorno.</li>
-                <li>Pochi libri? La biblioteca ti presta dei volumi, uno per archetipo.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Esempio illustrativo</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Per partecipare devi avere almeno 16 anni. Se al momento non c'è nessun evento attivo, l'app te lo dice.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Note di aggiornamento v3.9 / iOS 1.1.0</h2>
-            <p>Le ultime novità di Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Novità</h3>
-                <ul>
-                    <li><strong>Eventi:</strong> sfide di lettura globali e Lecturameter Quest</li>
-                    <li><strong>Due nuovi temi Pro:</strong> Quaderno e Boschetto</li>
-                    <li>Compra i temi singolarmente o in pacchetti</li>
-                    <li>Nuovo stato In pausa e lettura non lineare</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tutte le note di rilascio e la cronologia delle versioni</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter su iPhone e Android</h2>
         <p>La versione per iPhone ha le stesse funzioni principali di quella Android: libreria, cronometro di lettura, statistiche, sfide, bingo, Pagi e i temi grafici. Ecco le differenze.</p>
         <p><a href="./platforms/" class="btn">Vedi tutte le differenze</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter a confronto con altre app di lettura</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Verificato nelle app Android e su Google Play (Spagna) il 14/12/2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Account</th>
-                        <td class="us">Non serve; i dati restano sul tuo telefono</td>
-                        <td>Obbligatorio</td>
-                        <td>Obbligatorio</td>
-                        <td>Facoltativo</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Social network</th>
-                        <td class="us">No; a volte ci sono eventi temporanei che non richiedono un account</td>
-                        <td>Sì</td>
-                        <td>Sì</td>
-                        <td>No</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Pubblicità</th>
-                        <td class="us">Niente pubblicità</td>
-                        <td>Sì</td>
-                        <td>No</td>
-                        <td>Sì (Premium la rimuove)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Prezzo</th>
-                        <td class="us">Gratis; Pro con acquisto unico (&#8364;4.99)</td>
-                        <td>Gratis</td>
-                        <td>Gratis con acquisti in-app</td>
-                        <td>Gratis con acquisti in-app</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Note di aggiornamento v3.9 / iOS 1.1.0</h2>
+            <p>Le ultime novità di Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Novità</h3>
+                <ul>
+                    <li><strong>Eventi:</strong> sfide di lettura globali e Lecturameter Quest</li>
+                    <li><strong>Due nuovi temi Pro:</strong> Quaderno e Boschetto</li>
+                    <li>Compra i temi singolarmente o in pacchetti</li>
+                    <li>Nuovo stato In pausa e lettura non lineare</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tutte le note di rilascio e la cronologia delle versioni</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Vedi tutte le domande</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Aiutaci a decidere cosa verrà dopo</span><span class="survey-sub">Domande brevi e anonime. Rispondi solo se vuoi.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Grazie!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ti piacerebbe che Lecturameter ti consigliasse libri in base ai tuoi gusti e alle tue letture precedenti?</span><span class="reco-sub">Potresti scoprire nuove letture basate sui libri che hai letto, sulle tue valutazioni e sui tuoi generi preferiti.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Sì, mi piacerebbe molto.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Potrebbe interessarmi, dipende da come funziona.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Non lo userei.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Non sono sicuro/a.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Cosa ti piacerebbe che tenesse in considerazione?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">I miei libri più apprezzati.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">I miei generi e autori preferiti.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Le saghe che seguo.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Le mie letture recenti.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Una combinazione di tutto.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Vuoi più posti dove salvare i tuoi backup?</span><span class="reco-sub">Oggi: Google Drive, iCloud e una cartella del telefono. Seleziona quelli che useresti.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Altro cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Grazie!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Ti interesserebbe una versione di Lecturameter per Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mi interessa</span><span class="mac-ok">Grazie!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Grazie!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">E dal tuo browser?</span><span class="reco-sub">Ti piacerebbe usare Lecturameter anche dal browser?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Sì</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">No</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Quale browser usi?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Altro</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Sei genitore, tutore o insegnante? Ti piacerebbe una versione per bambini di Lecturameter, perché i più piccoli leggano di più e meglio?</span><span class="reco-sub">È solo un'idea iniziale.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Sì</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">No</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Se vuoi parlarne, scrivimi a <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Grazie!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Qualcosa da dire su una di queste domande?" aria-label="Qualcosa da dire su una di queste domande?"></textarea>
-        <span class="reco-sub survey-hint">Non inserire dati personali.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Invia</button>
-    </form>
-    <span class="reco-thanks" hidden>Grazie!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

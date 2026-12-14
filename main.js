@@ -810,15 +810,16 @@
         var root = document.documentElement;
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var NAMES = I18N.v2_theme_names || [];
-        // Orden de la fila: los 7 temas del selector (el OLED de la app no esta). pill = posicion en la galeria de temas.
+        // Orden de la fila (el de la app, pedido 14-12): Oscuro > Claro > Aurora > OLED > Cuero > Ocaso > Cuaderno > Floresta. n = indice en I18N.v2_theme_names; pill = posicion en la galeria de temas.
         var THEMES = [
-            { id: 'claro',    n: 0, pro: false, bg: '#FAF8F2', pill: 0, pagi: { color: '#41755A' } },
             { id: 'oscuro',   n: 1, pro: false, bg: '#0F172A', pill: 1, pagi: { color: '#6366F1' } },
-            { id: 'cuaderno', n: 6, pro: true,  bg: 'linear-gradient(160deg,#F0E7D0,#E5D2A8 60%,#D9B07C)', pill: 6, pagi: { color: '#8C2F3A', variant: 'cuaderno' } },
+            { id: 'claro',    n: 0, pro: false, bg: '#FAF8F2', pill: 0, pagi: { color: '#41755A' } },
             { id: 'aurora',   n: 2, pro: true,  bg: 'linear-gradient(160deg,#03343A,#0E2E4E 55%,#221452)', pill: 2, pagi: { color: '#B794F6' } },
+            { id: 'oled',     n: 3, pro: true,  bg: '#000000', pill: 3, pagi: { color: '#A1A1AA' } },
             { id: 'cuero',    n: 4, pro: true,  bg: '#281B10', pill: 4, pagi: { color: '#D9AC5C' } },
-            { id: 'floresta', n: 7, pro: true,  bg: 'linear-gradient(160deg,#F5F7E6,#E4EDC8 60%,#CFE0A6)', pill: 7, pagi: { color: '#549264', variant: 'floresta' } },
-            { id: 'ocaso',    n: 5, pro: true,  bg: 'linear-gradient(160deg,#07102C,#180C20 55%,#2A1008)', pill: 5, pagi: { color: '#6B4FC1', gradient: 'url(#pagi-grad-ocaso)' } }
+            { id: 'ocaso',    n: 5, pro: true,  bg: 'linear-gradient(160deg,#07102C,#180C20 55%,#2A1008)', pill: 5, pagi: { color: '#6B4FC1', gradient: 'url(#pagi-grad-ocaso)' } },
+            { id: 'cuaderno', n: 6, pro: true,  bg: 'linear-gradient(160deg,#F0E7D0,#E5D2A8 60%,#D9B07C)', pill: 6, pagi: { color: '#8C2F3A', variant: 'cuaderno' } },
+            { id: 'floresta', n: 7, pro: true,  bg: 'linear-gradient(160deg,#F5F7E6,#E4EDC8 60%,#CFE0A6)', pill: 7, pagi: { color: '#549264', variant: 'floresta' } }
         ];
         var label = document.getElementById('themeLabel');
         var mascot = document.querySelector('.pagi-stage .pagi-mascot');
@@ -826,6 +827,7 @@
         var bodyD = body && body.getAttribute('d');
         function nameOf(t) { return NAMES[t.n] || t.id; }
         function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+        var fabWrap = document.getElementById('swatchesFab');
         THEMES.forEach(function (t) {
             var b = document.createElement('button');
             b.type = 'button'; b.className = 'sw'; b.dataset.t = t.id; b.setAttribute('aria-pressed', 'false');
@@ -834,6 +836,7 @@
             b.innerHTML = '<span class="dot"><i style="background:' + t.bg + '"></i>' + (t.pro ? '<span class="pro-badge">' + esc(proTxt) + '</span>' : '') + '</span><span class="nm">' + esc(nameOf(t)) + '</span>';
             b.addEventListener('click', function () { setTheme(t.id, true); });
             wrap.appendChild(b);
+            if (fabWrap) { var b2 = b.cloneNode(true); b2.addEventListener('click', function () { setTheme(t.id, true); }); fabWrap.appendChild(b2); }
         });
         function react(strong) {
             if (reduce || !mascot || !mascot.animate) return;
@@ -845,7 +848,7 @@
         function setTheme(id, bounce) {
             var t = THEMES.filter(function (x) { return x.id === id; })[0] || THEMES[0];
             root.setAttribute('data-theme', t.id);
-            Array.prototype.forEach.call(wrap.querySelectorAll('button[data-t]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === t.id)); });
+            Array.prototype.forEach.call(document.querySelectorAll('.theme-swatches button[data-t]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === t.id)); });
             if (label) label.innerHTML = (I18N.v2_theme_label || '{name} · {kind}').replace('{name}', esc(nameOf(t))).replace('{kind}', esc(t.pro ? (I18N.v2_theme_pro || 'Pro') : (I18N.v2_theme_free || '')));
             if (mascot && body) {
                 var p = t.pagi;
@@ -883,6 +886,23 @@
             document.getElementById('bubble').addEventListener('click', next);
             shuffle(); show(true);
         }
+        // Selector flotante (14-12): boton compacto que abre los mismos temas desde cualquier punto de la pagina. Aparece al salir del dock de la portada.
+        (function () {
+            var fab = document.getElementById('themeFab'), btn = document.getElementById('themeFabBtn'), panel = document.getElementById('themeFabPanel');
+            if (!fab || !btn || !panel) return;
+            function open(v, focusBack) {
+                panel.hidden = !v; btn.setAttribute('aria-expanded', String(v));
+                if (v) { var cur = panel.querySelector('.sw[aria-pressed="true"]') || panel.querySelector('.sw'); if (cur) cur.focus(); }
+                else if (focusBack) btn.focus();
+            }
+            btn.addEventListener('click', function () { open(panel.hidden, false); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) open(false, true); });
+            document.addEventListener('click', function (e) { if (!panel.hidden && !fab.contains(e.target)) open(false, false); });
+            var dock = document.querySelector('.theme-dock');
+            function vis(show) { fab.classList.toggle('on', show); if (!show && !panel.hidden) open(false, false); }
+            if (dock && 'IntersectionObserver' in window) new IntersectionObserver(function (en) { vis(!en[0].isIntersecting); }, { threshold: 0.05 }).observe(dock);
+            else vis(true);
+        })();
         // Tema inicial: oscuro (no se lee el del sistema ni se recuerda nada entre visitas)
         setTheme('oscuro', false);
     })();

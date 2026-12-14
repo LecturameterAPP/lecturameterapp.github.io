@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Pomôžte nám rozhodnúť, čo príde ďalej</span><span class="survey-sub">Krátke anonymné otázky. Odpovedajte, len ak chcete.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Chcel(a) by si, aby ti Lecturameter odporúčal knihy podľa tvojho vkusu a predchádzajúceho čítania?</span><span class="reco-sub">Mohol(a) by si objavovať nové knihy na základe prečítaných titulov, tvojich hodnotení a obľúbených žánrov.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Áno, veľmi rád(a).</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mohlo by ma to zaujímať, podľa toho, ako to bude fungovať.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nepoužíval(a) by som to.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nie som si istý/á.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Čo by mal brať do úvahy?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najlepšie hodnotené knihy.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moje obľúbené žánre a autori.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Série, ktoré sledujem.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moje nedávne čítanie.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinácia všetkého.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Chcete viac miest na ukladanie záloh?</span><span class="reco-sub">Dnes: Google Drive, iCloud a priečinok v telefóne. Označte tie, ktoré by ste použili.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Iný cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Zaujímala by vás verzia Lecturameter pre Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mám záujem</span><span class="mac-ok">Ďakujeme!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">A vo vašom prehliadači?</span><span class="reco-sub">Chceš používať Lecturameter aj v prehliadači?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Áno</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nie</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Aký prehliadač používaš?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Iný</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ste rodič, poručník alebo učiteľ? Chceli by ste detskú verziu Lecturameteru, aby deti čítali viac a lepšie?</span><span class="reco-sub">Ide o prvý nápad.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Áno</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nie</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Ak to chcete prebrať, napíšte mi na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Chcete k niektorej z týchto otázok niečo dodať?" aria-label="Chcete k niektorej z týchto otázok niečo dodať?"></textarea>
+        <span class="reco-sub survey-hint">Neuvádzajte osobné údaje.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Odoslať</button>
+    </form>
+    <span class="reco-thanks" hidden>Ďakujeme!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter v porovnaní s inými čitateľskými aplikáciami</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Overené v aplikáciách pre Android a v Google Play (Španielsko) 14. 12. 2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Účet</th>
+                        <td class="us">Netreba; údaje zostávajú v tvojom telefóne</td>
+                        <td>Povinný</td>
+                        <td>Povinný</td>
+                        <td>Voliteľný</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sociálna sieť</th>
+                        <td class="us">Nie; občas sa objavia dočasné udalosti, ktoré účet nevyžadujú</td>
+                        <td>Áno</td>
+                        <td>Áno</td>
+                        <td>Nie</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklamy</th>
+                        <td class="us">Bez reklám</td>
+                        <td>Áno</td>
+                        <td>Nie</td>
+                        <td>Áno (Premium ich odstráni)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Cena</th>
+                        <td class="us">Zadarmo; Pro jednorazovým nákupom (&#8364;4.99)</td>
+                        <td>Zadarmo</td>
+                        <td>Zadarmo s nákupmi v aplikácii</td>
+                        <td>Zadarmo s nákupmi v aplikácii</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Udalosti</span>
+            <h2 id="events-title">Čítaj s komunitou. Hraj sa so svojou knižnicou.</h2>
+            <p>Udalosti sa v aplikácii objavia, keď nejaká beží. Dnes sú dva druhy: globálna čitateľská výzva a kartová hra s tvojimi vlastnými knihami.</p>
+        </div>
+        <div class="events-what">
+            <h3>Čo sú udalosti?</h3>
+            <ul>
+                <li><strong>Dočasné.</strong> Raz za čas sa v Lecturameter objaví udalosť s dátumom začiatku a konca.</li>
+                <li><strong>Bez účtu.</strong> Zúčastňuješ sa pod dočasnou prezývkou, nie s profilom.</li>
+                <li><strong>Spoločenské alebo nie, súťažné alebo nie.</strong> Niektoré sa hrajú s komunitou a iné samostatne, s rebríčkom alebo bez neho.</li>
+                <li><strong>S vopred oznámeným dátumom.</strong> Dátumy sa oznamujú vopred na sociálnych sieťach a pripojíš sa z aplikácie, keď je udalosť aktívna.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Globálna výzva · 14 dní</p>
+                <h3>Veľké čítanie</h3>
+                <ul class="event-list">
+                <li>Počítajú sa minúty z časovača pri knihách, komiksoch, mange aj audioknihách.</li>
+                <li>Spoločný cieľ pre celú komunitu. Ak sa prekoná, počíta sa ďalej.</li>
+                <li>Živý rebríček s pseudonymom a tvojím Pagi ako avatarom.</li>
+                <li>Po skončení karta udalosti s tvojou pozíciou pre každého účastníka.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Ilustračný príklad</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Cieľ komunity</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Rebríček</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>ty</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Zabudnutá knižnica</h3>
+                <ul class="event-list">
+                <li>Vyber si 3 knihy zo svojej knižnice: každá sa zmení na kartu s archetypom svojho žánru.</li>
+                <li>Hry na 5 až 10 minút, v ktorých prejdeš regálmi a poraziš záverečného bossa.</li>
+                <li>Rebríček bodov: počítajú sa tvoje 3 najlepšie hry každého dňa.</li>
+                <li>Málo kníh? Knižnica ti požičia zväzky, po jednom na archetyp.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Ilustračný príklad</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Účasť je od 16 rokov. Ak práve nebeží žiadna udalosť, aplikácia ti to oznámi.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Spoznaj sa ako čitateľ</h2>
-            <p>Výzvy, bingá, widgety a ďalšie funkcie, vďaka ktorým z čítania vyťažíš viac. Novinka vo verzii 3.7: výzvy a widgety bingo.</p>
+            <p>Výzvy, bingá, widgety a ďalšie funkcie, vďaka ktorým z čítania vyťažíš viac.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Odlož knihu na čas bez toho, aby ti pokazila štatistiky</h3><p>Pozastavené je samostatný stav, odlišný od Opustené. Kniha čaká tam, kde si skončil, a dni na pauze sa nepočítajú.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter nie je sociálna sieť. Tvoje karty idú na tú, ktorú používaš.</h3><p>Vytváraj zvislé karty 1080×1920, pripravené na stories, a zdieľaj ich tam, kde už si. Bez účtu, bez profilu a bez sledovateľov. Vo verzii 3.9 / iOS 1.1.0 dostanú týždenné a mesačné prehľady nový dizajn a viac štatistík.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Udalosti</span>
-            <h2 id="events-title">Čítaj s komunitou. Hraj sa so svojou knižnicou.</h2>
-            <p>Udalosti sa v aplikácii objavia, keď nejaká beží. Dnes sú dva druhy: globálna čitateľská výzva a kartová hra s tvojimi vlastnými knihami.</p>
-        </div>
-        <div class="events-what">
-            <h3>Čo sú udalosti?</h3>
-            <ul>
-                <li><strong>Dočasné.</strong> Raz za čas sa v Lecturameter objaví udalosť s dátumom začiatku a konca.</li>
-                <li><strong>Bez účtu.</strong> Zúčastňuješ sa pod dočasnou prezývkou, nie s profilom.</li>
-                <li><strong>Spoločenské alebo nie, súťažné alebo nie.</strong> Niektoré sa hrajú s komunitou a iné samostatne, s rebríčkom alebo bez neho.</li>
-                <li><strong>S vopred oznámeným dátumom.</strong> Dátumy sa oznamujú vopred na sociálnych sieťach a pripojíš sa z aplikácie, keď je udalosť aktívna.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Globálna výzva · 14 dní</p>
-                <h3>Veľké čítanie</h3>
-                <ul class="event-list">
-                <li>Počítajú sa minúty z časovača pri knihách, komiksoch, mange aj audioknihách.</li>
-                <li>Spoločný cieľ pre celú komunitu. Ak sa prekoná, počíta sa ďalej.</li>
-                <li>Živý rebríček s pseudonymom a tvojím Pagi ako avatarom.</li>
-                <li>Po skončení karta udalosti s tvojou pozíciou pre každého účastníka.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Ilustračný príklad</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Cieľ komunity</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Rebríček</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>ty</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Zabudnutá knižnica</h3>
-                <ul class="event-list">
-                <li>Vyber si 3 knihy zo svojej knižnice: každá sa zmení na kartu s archetypom svojho žánru.</li>
-                <li>Hry na 5 až 10 minút, v ktorých prejdeš regálmi a poraziš záverečného bossa.</li>
-                <li>Rebríček bodov: počítajú sa tvoje 3 najlepšie hry každého dňa.</li>
-                <li>Málo kníh? Knižnica ti požičia zväzky, po jednom na archetyp.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Ilustračný príklad</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Účasť je od 16 rokov. Ak práve nebeží žiadna udalosť, aplikácia ti to oznámi.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Poznámky k oprave v3.9 / iOS 1.1.0</h2>
-            <p>Najnovšie novinky v Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Novinky</h3>
-                <ul>
-                    <li><strong>Udalosti:</strong> celosvetové čitateľské výzvy a Lecturameter Quest</li>
-                    <li><strong>Dva nové motívy Pro:</strong> Zošit a Lesík</li>
-                    <li>Kupuj motívy jednotlivo alebo v balíkoch</li>
-                    <li>Nový stav Pozastavené a nelineárne čítanie</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Všetky poznámky k aktualizáciám a história verzií</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter na iPhone a Androide</h2>
         <p>Verzia pre iPhone má rovnaké hlavné funkcie ako Android: knižnicu, časovač čítania, štatistiky, výzvy, bingo, Pagi a vizuálne témy. Tu sú rozdiely.</p>
         <p><a href="./platforms/" class="btn">Zobraziť všetky rozdiely</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter v porovnaní s inými čitateľskými aplikáciami</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Overené v aplikáciách pre Android a v Google Play (Španielsko) 14. 12. 2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Účet</th>
-                        <td class="us">Netreba; údaje zostávajú v tvojom telefóne</td>
-                        <td>Povinný</td>
-                        <td>Povinný</td>
-                        <td>Voliteľný</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Sociálna sieť</th>
-                        <td class="us">Nie; občas sa objavia dočasné udalosti, ktoré účet nevyžadujú</td>
-                        <td>Áno</td>
-                        <td>Áno</td>
-                        <td>Nie</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reklamy</th>
-                        <td class="us">Bez reklám</td>
-                        <td>Áno</td>
-                        <td>Nie</td>
-                        <td>Áno (Premium ich odstráni)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Cena</th>
-                        <td class="us">Zadarmo; Pro jednorazovým nákupom (&#8364;4.99)</td>
-                        <td>Zadarmo</td>
-                        <td>Zadarmo s nákupmi v aplikácii</td>
-                        <td>Zadarmo s nákupmi v aplikácii</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Poznámky k oprave v3.9 / iOS 1.1.0</h2>
+            <p>Najnovšie novinky v Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Novinky</h3>
+                <ul>
+                    <li><strong>Udalosti:</strong> celosvetové čitateľské výzvy a Lecturameter Quest</li>
+                    <li><strong>Dva nové motívy Pro:</strong> Zošit a Lesík</li>
+                    <li>Kupuj motívy jednotlivo alebo v balíkoch</li>
+                    <li>Nový stav Pozastavené a nelineárne čítanie</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Všetky poznámky k aktualizáciám a história verzií</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Zobraziť všetky otázky</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Pomôžte nám rozhodnúť, čo príde ďalej</span><span class="survey-sub">Krátke anonymné otázky. Odpovedajte, len ak chcete.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Ďakujeme!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Chcel(a) by si, aby ti Lecturameter odporúčal knihy podľa tvojho vkusu a predchádzajúceho čítania?</span><span class="reco-sub">Mohol(a) by si objavovať nové knihy na základe prečítaných titulov, tvojich hodnotení a obľúbených žánrov.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Áno, veľmi rád(a).</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mohlo by ma to zaujímať, podľa toho, ako to bude fungovať.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nepoužíval(a) by som to.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nie som si istý/á.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Čo by mal brať do úvahy?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najlepšie hodnotené knihy.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moje obľúbené žánre a autori.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Série, ktoré sledujem.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moje nedávne čítanie.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinácia všetkého.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Chcete viac miest na ukladanie záloh?</span><span class="reco-sub">Dnes: Google Drive, iCloud a priečinok v telefóne. Označte tie, ktoré by ste použili.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Iný cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Ďakujeme!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Zaujímala by vás verzia Lecturameter pre Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mám záujem</span><span class="mac-ok">Ďakujeme!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Ďakujeme!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">A vo vašom prehliadači?</span><span class="reco-sub">Chceš používať Lecturameter aj v prehliadači?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Áno</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nie</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Aký prehliadač používaš?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Iný</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ste rodič, poručník alebo učiteľ? Chceli by ste detskú verziu Lecturameteru, aby deti čítali viac a lepšie?</span><span class="reco-sub">Ide o prvý nápad.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Áno</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nie</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Ak to chcete prebrať, napíšte mi na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Ďakujeme!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Chcete k niektorej z týchto otázok niečo dodať?" aria-label="Chcete k niektorej z týchto otázok niečo dodať?"></textarea>
-        <span class="reco-sub survey-hint">Neuvádzajte osobné údaje.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Odoslať</button>
-    </form>
-    <span class="reco-thanks" hidden>Ďakujeme!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

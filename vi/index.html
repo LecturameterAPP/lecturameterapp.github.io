@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Hãy giúp chúng tôi quyết định điều gì sẽ đến tiếp theo</span><span class="survey-sub">Vài câu hỏi ngắn, ẩn danh. Chỉ trả lời nếu bạn muốn.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Bạn có muốn Lecturameter gợi ý sách theo sở thích và những cuốn bạn đã đọc không?</span><span class="reco-sub">Bạn có thể khám phá những cuốn sách mới dựa trên sách đã đọc, điểm đánh giá và thể loại yêu thích của bạn.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Có, mình rất muốn.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mình có thể quan tâm, tùy cách nó hoạt động.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Mình sẽ không dùng.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Mình chưa chắc.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Bạn muốn nó cân nhắc điều gì?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Những cuốn sách tôi đánh giá cao nhất.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Thể loại và tác giả yêu thích của tôi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Những bộ truyện tôi đang theo dõi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Những cuốn tôi đọc gần đây.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kết hợp tất cả.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Bạn có muốn thêm nơi để lưu bản sao lưu không?</span><span class="reco-sub">Hiện tại: Google Drive, iCloud và một thư mục trên điện thoại. Hãy chọn những nơi bạn sẽ dùng.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Đám mây khác</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Bạn có quan tâm đến phiên bản Lecturameter cho Mac không?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Tôi quan tâm</span><span class="mac-ok">Cảm ơn bạn!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Còn trên trình duyệt của bạn thì sao?</span><span class="reco-sub">Bạn có muốn dùng Lecturameter trên trình duyệt nữa không?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Có</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Không</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Bạn dùng trình duyệt nào?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Khác</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Bạn là cha mẹ, người giám hộ hay giáo viên? Bạn có muốn một phiên bản Lecturameter dành cho trẻ em để các em đọc nhiều hơn và tốt hơn không?</span><span class="reco-sub">Đây mới chỉ là một ý tưởng ban đầu.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Có</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Không</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Nếu bạn muốn trao đổi, hãy viết cho tôi tại <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Bạn có điều gì muốn nói về những câu hỏi này không?" aria-label="Bạn có điều gì muốn nói về những câu hỏi này không?"></textarea>
+        <span class="reco-sub survey-hint">Vui lòng không ghi thông tin cá nhân.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Gửi</button>
+    </form>
+    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">So sánh Lecturameter với các ứng dụng đọc sách khác</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Đã kiểm tra trong các ứng dụng Android và trên Google Play (Tây Ban Nha) ngày 14-12-2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Tài khoản</th>
+                        <td class="us">Không cần; dữ liệu ở lại trên điện thoại của bạn</td>
+                        <td>Bắt buộc</td>
+                        <td>Bắt buộc</td>
+                        <td>Tùy chọn</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Mạng xã hội</th>
+                        <td class="us">Không; đôi khi có các sự kiện tạm thời không cần tài khoản</td>
+                        <td>Có</td>
+                        <td>Có</td>
+                        <td>Không</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Quảng cáo</th>
+                        <td class="us">Không quảng cáo</td>
+                        <td>Có</td>
+                        <td>Không</td>
+                        <td>Có (Premium sẽ gỡ bỏ)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Giá</th>
+                        <td class="us">Miễn phí; Pro mua một lần (&#8364;4.99)</td>
+                        <td>Miễn phí</td>
+                        <td>Miễn phí, có mua trong ứng dụng</td>
+                        <td>Miễn phí, có mua trong ứng dụng</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Sự kiện</span>
+            <h2 id="events-title">Đọc cùng cộng đồng. Chơi cùng thư viện của bạn.</h2>
+            <p>Sự kiện xuất hiện trong ứng dụng khi có một sự kiện đang diễn ra. Hiện có hai loại: một thử thách đọc toàn cầu và một trò chơi thẻ bài với chính những cuốn sách của bạn.</p>
+        </div>
+        <div class="events-what">
+            <h3>Sự kiện là gì?</h3>
+            <ul>
+                <li><strong>Tạm thời.</strong> Thỉnh thoảng Lecturameter có một sự kiện, với ngày bắt đầu và ngày kết thúc.</li>
+                <li><strong>Không cần tài khoản.</strong> Bạn tham gia bằng một biệt danh tạm thời, không cần hồ sơ.</li>
+                <li><strong>Có thể mang tính cộng đồng hoặc không, có thể thi đua hoặc không.</strong> Có sự kiện chơi cùng cộng đồng, có sự kiện chơi một mình, có hoặc không có bảng xếp hạng.</li>
+                <li><strong>Báo trước ngày diễn ra.</strong> Ngày tháng được thông báo trước trên mạng xã hội, và bạn tham gia từ ứng dụng khi sự kiện đang diễn ra.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Thử thách toàn cầu · 14 ngày</p>
+                <h3>Đại Đọc</h3>
+                <ul class="event-list">
+                <li>Số phút bấm giờ được tính, với sách, truyện tranh, manga và sách nói.</li>
+                <li>Một mục tiêu chung cho cả cộng đồng. Nếu vượt qua, vẫn tiếp tục tính.</li>
+                <li>Bảng xếp hạng trực tiếp với bí danh và Pagi của bạn làm ảnh đại diện.</li>
+                <li>Khi kết thúc, mỗi người tham gia nhận thẻ sự kiện ghi vị trí của bạn.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Ví dụ minh họa</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Mục tiêu cộng đồng</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Bảng xếp hạng</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>bạn</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Thư viện bị lãng quên</h3>
+                <ul class="event-list">
+                <li>Chọn 3 cuốn từ thư viện của bạn: mỗi cuốn trở thành một thẻ mang nguyên mẫu của thể loại đó.</li>
+                <li>Các lượt chơi 5 đến 10 phút để băng qua các kệ sách và đánh bại trùm cuối.</li>
+                <li>Bảng xếp hạng điểm: 3 lượt chơi tốt nhất mỗi ngày của bạn được tính.</li>
+                <li>Ít sách? Thư viện cho bạn mượn các tập, mỗi nguyên mẫu một tập.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Ví dụ minh họa</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Bạn cần từ 16 tuổi trở lên để tham gia. Nếu hiện không có sự kiện nào, ứng dụng sẽ cho bạn biết.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Hiểu rõ bản thân là một độc giả</h2>
-            <p>Thử thách, bingo, widget và nhiều tính năng khác để bạn tận dụng tối đa việc đọc. Mới trong 3.7: widget thử thách và bingo.</p>
+            <p>Thử thách, bingo, widget và nhiều tính năng khác để bạn tận dụng tối đa việc đọc.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Cất một cuốn sách sang bên một thời gian mà không làm hỏng thống kê của bạn</h3><p>Tạm dừng là một trạng thái riêng, khác với Đã bỏ dở. Cuốn sách chờ ở chỗ bạn để lại, và những ngày tạm dừng không được tính.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter không phải mạng xã hội. Thẻ của bạn đi đến mạng bạn đang dùng.</h3><p>Tạo thẻ dọc 1080×1920, sẵn sàng cho story, và chia sẻ ngay nơi bạn đang ở. Không tài khoản, không hồ sơ, không người theo dõi. Ở bản 3.9 / iOS 1.1.0, bản tóm tắt theo tuần và theo tháng có thiết kế mới và nhiều số liệu hơn.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Sự kiện</span>
-            <h2 id="events-title">Đọc cùng cộng đồng. Chơi cùng thư viện của bạn.</h2>
-            <p>Sự kiện xuất hiện trong ứng dụng khi có một sự kiện đang diễn ra. Hiện có hai loại: một thử thách đọc toàn cầu và một trò chơi thẻ bài với chính những cuốn sách của bạn.</p>
-        </div>
-        <div class="events-what">
-            <h3>Sự kiện là gì?</h3>
-            <ul>
-                <li><strong>Tạm thời.</strong> Thỉnh thoảng Lecturameter có một sự kiện, với ngày bắt đầu và ngày kết thúc.</li>
-                <li><strong>Không cần tài khoản.</strong> Bạn tham gia bằng một biệt danh tạm thời, không cần hồ sơ.</li>
-                <li><strong>Có thể mang tính cộng đồng hoặc không, có thể thi đua hoặc không.</strong> Có sự kiện chơi cùng cộng đồng, có sự kiện chơi một mình, có hoặc không có bảng xếp hạng.</li>
-                <li><strong>Báo trước ngày diễn ra.</strong> Ngày tháng được thông báo trước trên mạng xã hội, và bạn tham gia từ ứng dụng khi sự kiện đang diễn ra.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Thử thách toàn cầu · 14 ngày</p>
-                <h3>Đại Đọc</h3>
-                <ul class="event-list">
-                <li>Số phút bấm giờ được tính, với sách, truyện tranh, manga và sách nói.</li>
-                <li>Một mục tiêu chung cho cả cộng đồng. Nếu vượt qua, vẫn tiếp tục tính.</li>
-                <li>Bảng xếp hạng trực tiếp với bí danh và Pagi của bạn làm ảnh đại diện.</li>
-                <li>Khi kết thúc, mỗi người tham gia nhận thẻ sự kiện ghi vị trí của bạn.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Ví dụ minh họa</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Mục tiêu cộng đồng</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Bảng xếp hạng</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>bạn</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Thư viện bị lãng quên</h3>
-                <ul class="event-list">
-                <li>Chọn 3 cuốn từ thư viện của bạn: mỗi cuốn trở thành một thẻ mang nguyên mẫu của thể loại đó.</li>
-                <li>Các lượt chơi 5 đến 10 phút để băng qua các kệ sách và đánh bại trùm cuối.</li>
-                <li>Bảng xếp hạng điểm: 3 lượt chơi tốt nhất mỗi ngày của bạn được tính.</li>
-                <li>Ít sách? Thư viện cho bạn mượn các tập, mỗi nguyên mẫu một tập.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Ví dụ minh họa</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Bạn cần từ 16 tuổi trở lên để tham gia. Nếu hiện không có sự kiện nào, ứng dụng sẽ cho bạn biết.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Ghi chú cập nhật v3.9 / iOS 1.1.0</h2>
-            <p>Những điều mới nhất của Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Mới</h3>
-                <ul>
-                    <li><strong>Sự kiện:</strong> thử thách đọc toàn cầu và Lecturameter Quest</li>
-                    <li><strong>Hai giao diện Pro mới:</strong> Vở và Rừng</li>
-                    <li>Mua giao diện lẻ hoặc theo gói</li>
-                    <li>Trạng thái mới Tạm dừng và đọc phi tuyến tính</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tất cả ghi chú cập nhật và lịch sử phiên bản</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter trên iPhone và Android</h2>
         <p>Phiên bản iPhone có các tính năng chính giống Android: thư viện, đồng hồ bấm giờ đọc sách, thống kê, thử thách, bingo, Pagi và các chủ đề giao diện. Dưới đây là những điểm khác biệt.</p>
         <p><a href="./platforms/" class="btn">Xem tất cả khác biệt</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">So sánh Lecturameter với các ứng dụng đọc sách khác</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Đã kiểm tra trong các ứng dụng Android và trên Google Play (Tây Ban Nha) ngày 14-12-2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Tài khoản</th>
-                        <td class="us">Không cần; dữ liệu ở lại trên điện thoại của bạn</td>
-                        <td>Bắt buộc</td>
-                        <td>Bắt buộc</td>
-                        <td>Tùy chọn</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Mạng xã hội</th>
-                        <td class="us">Không; đôi khi có các sự kiện tạm thời không cần tài khoản</td>
-                        <td>Có</td>
-                        <td>Có</td>
-                        <td>Không</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Quảng cáo</th>
-                        <td class="us">Không quảng cáo</td>
-                        <td>Có</td>
-                        <td>Không</td>
-                        <td>Có (Premium sẽ gỡ bỏ)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Giá</th>
-                        <td class="us">Miễn phí; Pro mua một lần (&#8364;4.99)</td>
-                        <td>Miễn phí</td>
-                        <td>Miễn phí, có mua trong ứng dụng</td>
-                        <td>Miễn phí, có mua trong ứng dụng</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Ghi chú cập nhật v3.9 / iOS 1.1.0</h2>
+            <p>Những điều mới nhất của Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Mới</h3>
+                <ul>
+                    <li><strong>Sự kiện:</strong> thử thách đọc toàn cầu và Lecturameter Quest</li>
+                    <li><strong>Hai giao diện Pro mới:</strong> Vở và Rừng</li>
+                    <li>Mua giao diện lẻ hoặc theo gói</li>
+                    <li>Trạng thái mới Tạm dừng và đọc phi tuyến tính</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tất cả ghi chú cập nhật và lịch sử phiên bản</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Xem tất cả câu hỏi</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Hãy giúp chúng tôi quyết định điều gì sẽ đến tiếp theo</span><span class="survey-sub">Vài câu hỏi ngắn, ẩn danh. Chỉ trả lời nếu bạn muốn.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Bạn có muốn Lecturameter gợi ý sách theo sở thích và những cuốn bạn đã đọc không?</span><span class="reco-sub">Bạn có thể khám phá những cuốn sách mới dựa trên sách đã đọc, điểm đánh giá và thể loại yêu thích của bạn.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Có, mình rất muốn.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mình có thể quan tâm, tùy cách nó hoạt động.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Mình sẽ không dùng.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Mình chưa chắc.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Bạn muốn nó cân nhắc điều gì?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Những cuốn sách tôi đánh giá cao nhất.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Thể loại và tác giả yêu thích của tôi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Những bộ truyện tôi đang theo dõi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Những cuốn tôi đọc gần đây.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kết hợp tất cả.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Bạn có muốn thêm nơi để lưu bản sao lưu không?</span><span class="reco-sub">Hiện tại: Google Drive, iCloud và một thư mục trên điện thoại. Hãy chọn những nơi bạn sẽ dùng.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Đám mây khác</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Bạn có quan tâm đến phiên bản Lecturameter cho Mac không?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Tôi quan tâm</span><span class="mac-ok">Cảm ơn bạn!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Còn trên trình duyệt của bạn thì sao?</span><span class="reco-sub">Bạn có muốn dùng Lecturameter trên trình duyệt nữa không?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Có</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Không</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Bạn dùng trình duyệt nào?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Khác</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Bạn là cha mẹ, người giám hộ hay giáo viên? Bạn có muốn một phiên bản Lecturameter dành cho trẻ em để các em đọc nhiều hơn và tốt hơn không?</span><span class="reco-sub">Đây mới chỉ là một ý tưởng ban đầu.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Có</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Không</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Nếu bạn muốn trao đổi, hãy viết cho tôi tại <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Bạn có điều gì muốn nói về những câu hỏi này không?" aria-label="Bạn có điều gì muốn nói về những câu hỏi này không?"></textarea>
-        <span class="reco-sub survey-hint">Vui lòng không ghi thông tin cá nhân.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Gửi</button>
-    </form>
-    <span class="reco-thanks" hidden>Cảm ơn bạn!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

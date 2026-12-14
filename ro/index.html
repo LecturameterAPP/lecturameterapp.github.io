@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Ajută-ne să decidem ce urmează</span><span class="survey-sub">Întrebări scurte și anonime. Răspunde doar dacă vrei.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Mulțumim!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ți-ar plăcea ca Lecturameter să-ți recomande cărți în funcție de gusturile tale și de lecturile anterioare?</span><span class="reco-sub">Ai putea descoperi lecturi noi pe baza cărților citite, a notelor tale și a genurilor tale preferate.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, mi-ar plăcea foarte mult.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">M-ar putea interesa, depinde cum funcționează.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nu l-aș folosi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nu sunt sigur/ă.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Ce ți-ar plăcea să țină cont?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Cărțile mele cu cele mai bune note.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Genurile și autorii mei preferați.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seriile pe care le urmăresc.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Lecturile mele recente.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">O combinație din toate.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Vrei mai multe locuri unde să-ți salvezi copiile de rezervă?</span><span class="reco-sub">Astăzi: Google Drive, iCloud și un dosar din telefon. Bifează-le pe cele pe care le-ai folosi.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Alt cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Mulțumim!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Te-ar interesa o versiune Lecturameter pentru Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mă interesează</span><span class="mac-ok">Mulțumim!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Mulțumim!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Și în browser?</span><span class="reco-sub">Ți-ar plăcea să folosești Lecturameter și din browser?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nu</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Ce browser folosești?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Altul</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ești părinte, tutore sau profesor? Ți-ar plăcea o versiune pentru copii a Lecturameter, ca cei mici să citească mai mult și mai bine?</span><span class="reco-sub">Este doar o idee în faza de început.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nu</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Dacă vrei să discutăm, scrie-mi la <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Mulțumim!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Ai ceva de spus despre vreuna dintre aceste întrebări?" aria-label="Ai ceva de spus despre vreuna dintre aceste întrebări?"></textarea>
+        <span class="reco-sub survey-hint">Te rugăm să nu incluzi date personale.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Trimite</button>
+    </form>
+    <span class="reco-thanks" hidden>Mulțumim!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter comparat cu alte aplicații de lectură</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Verificat în aplicațiile Android și pe Google Play (Spania) la 14.12.2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Cont</th>
+                        <td class="us">Nu e nevoie; datele rămân pe telefonul tău</td>
+                        <td>Obligatoriu</td>
+                        <td>Obligatoriu</td>
+                        <td>Opțional</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Rețea socială</th>
+                        <td class="us">Nu; uneori există evenimente temporare care nu necesită cont</td>
+                        <td>Da</td>
+                        <td>Da</td>
+                        <td>Nu</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reclame</th>
+                        <td class="us">Fără reclame</td>
+                        <td>Da</td>
+                        <td>Nu</td>
+                        <td>Da (Premium le elimină)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Preț</th>
+                        <td class="us">Gratuit; Pro cu plată unică (&#8364;4.99)</td>
+                        <td>Gratuit</td>
+                        <td>Gratuit, cu achiziții în aplicație</td>
+                        <td>Gratuit, cu achiziții în aplicație</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Evenimente</span>
+            <h2 id="events-title">Citește împreună cu comunitatea. Joacă-te cu biblioteca ta.</h2>
+            <p>Evenimentele apar în aplicație când este unul activ. Azi sunt două feluri: o provocare globală de citit și un joc de cărți cu propriile tale cărți.</p>
+        </div>
+        <div class="events-what">
+            <h3>Ce sunt evenimentele?</h3>
+            <ul>
+                <li><strong>Temporare.</strong> din când în când apare un eveniment în Lecturameter, cu o dată de început și una de sfârșit.</li>
+                <li><strong>Fără cont.</strong> Participi cu un alias temporar, nu cu un profil.</li>
+                <li><strong>Sociale sau nu, competitive sau nu.</strong> Unele se joacă împreună cu comunitatea, altele pe cont propriu, cu sau fără clasament.</li>
+                <li><strong>Cu dată anunțată.</strong> Datele se anunță înainte pe rețelele sociale, iar tu te alături din aplicație cât timp evenimentul este activ.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Provocare globală · 14 zile</p>
+                <h3>Marea Citire</h3>
+                <ul class="event-list">
+                <li>Se numără minutele de la cronometru, la cărți, benzi desenate, manga și cărți audio.</li>
+                <li>Un obiectiv comun pentru toată comunitatea. Dacă e depășit, numărătoarea continuă.</li>
+                <li>Clasament live cu un alias pseudonim și Pagi al tău ca avatar.</li>
+                <li>La final, cardul evenimentului cu poziția ta, pentru fiecare participant.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Obiectivul comunității</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Clasament</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Biblioteca uitată</h3>
+                <ul class="event-list">
+                <li>Alege 3 cărți din biblioteca ta: fiecare devine o carte de joc cu arhetipul genului ei.</li>
+                <li>Runde de 5 până la 10 minute ca să traversezi rafturile și să învingi bossul final.</li>
+                <li>Clasament pe puncte: contează cele mai bune 3 runde ale tale din fiecare zi.</li>
+                <li>Ai puține cărți? Biblioteca îți împrumută volume, câte unul pe arhetip.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Exemplu ilustrativ</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Trebuie să ai 16 ani sau mai mult ca să participi. Dacă acum nu e niciun eveniment activ, aplicația îți spune.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Cunoaște-te ca cititor</h2>
-            <p>Provocări, bingo, widgeturi și multe altele ca să profiți la maximum de lectură. Nou în 3.7: widgeturi pentru provocări și bingo.</p>
+            <p>Provocări, bingo, widgeturi și multe altele ca să profiți la maximum de lectură.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Pune o carte deoparte pentru o vreme fără să-ți strici statisticile</h3><p>„În pauză” este o stare aparte, diferită de „Abandonată”. Cartea așteaptă unde ai lăsat-o, iar zilele în pauză nu se numără.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter nu este o rețea socială. Cardurile tale merg pe cea pe care o folosești.</h3><p>Creează carduri verticale de 1080×1920, gata pentru story-uri, și distribuie-le unde ești deja. Fără cont, fără profil și fără urmăritori. În 3.9 / iOS 1.1.0, rezumatele săptămânale și lunare primesc un design nou și mai multe statistici.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Evenimente</span>
-            <h2 id="events-title">Citește împreună cu comunitatea. Joacă-te cu biblioteca ta.</h2>
-            <p>Evenimentele apar în aplicație când este unul activ. Azi sunt două feluri: o provocare globală de citit și un joc de cărți cu propriile tale cărți.</p>
-        </div>
-        <div class="events-what">
-            <h3>Ce sunt evenimentele?</h3>
-            <ul>
-                <li><strong>Temporare.</strong> din când în când apare un eveniment în Lecturameter, cu o dată de început și una de sfârșit.</li>
-                <li><strong>Fără cont.</strong> Participi cu un alias temporar, nu cu un profil.</li>
-                <li><strong>Sociale sau nu, competitive sau nu.</strong> Unele se joacă împreună cu comunitatea, altele pe cont propriu, cu sau fără clasament.</li>
-                <li><strong>Cu dată anunțată.</strong> Datele se anunță înainte pe rețelele sociale, iar tu te alături din aplicație cât timp evenimentul este activ.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Provocare globală · 14 zile</p>
-                <h3>Marea Citire</h3>
-                <ul class="event-list">
-                <li>Se numără minutele de la cronometru, la cărți, benzi desenate, manga și cărți audio.</li>
-                <li>Un obiectiv comun pentru toată comunitatea. Dacă e depășit, numărătoarea continuă.</li>
-                <li>Clasament live cu un alias pseudonim și Pagi al tău ca avatar.</li>
-                <li>La final, cardul evenimentului cu poziția ta, pentru fiecare participant.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Exemplu ilustrativ</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Obiectivul comunității</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Clasament</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Biblioteca uitată</h3>
-                <ul class="event-list">
-                <li>Alege 3 cărți din biblioteca ta: fiecare devine o carte de joc cu arhetipul genului ei.</li>
-                <li>Runde de 5 până la 10 minute ca să traversezi rafturile și să învingi bossul final.</li>
-                <li>Clasament pe puncte: contează cele mai bune 3 runde ale tale din fiecare zi.</li>
-                <li>Ai puține cărți? Biblioteca îți împrumută volume, câte unul pe arhetip.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Exemplu ilustrativ</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Trebuie să ai 16 ani sau mai mult ca să participi. Dacă acum nu e niciun eveniment activ, aplicația îți spune.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Note de actualizare v3.9 / iOS 1.1.0</h2>
-            <p>Cele mai recente adăugiri în Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Nou</h3>
-                <ul>
-                    <li><strong>Evenimente:</strong> provocări de citit globale și Lecturameter Quest</li>
-                    <li><strong>Două teme Pro noi:</strong> Caiet și Pădure</li>
-                    <li>Cumpără teme separat sau în pachete</li>
-                    <li>Stare nouă În pauză și citire neliniară</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Toate notele de actualizare și istoricul versiunilor</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter pe iPhone și Android</h2>
         <p>Versiunea pentru iPhone are aceleași funcții principale ca cea pentru Android: bibliotecă, cronometru de lectură, statistici, provocări, bingo, Pagi și temele vizuale. Iată diferențele.</p>
         <p><a href="./platforms/" class="btn">Vezi toate diferențele</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter comparat cu alte aplicații de lectură</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Verificat în aplicațiile Android și pe Google Play (Spania) la 14.12.2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Cont</th>
-                        <td class="us">Nu e nevoie; datele rămân pe telefonul tău</td>
-                        <td>Obligatoriu</td>
-                        <td>Obligatoriu</td>
-                        <td>Opțional</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Rețea socială</th>
-                        <td class="us">Nu; uneori există evenimente temporare care nu necesită cont</td>
-                        <td>Da</td>
-                        <td>Da</td>
-                        <td>Nu</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reclame</th>
-                        <td class="us">Fără reclame</td>
-                        <td>Da</td>
-                        <td>Nu</td>
-                        <td>Da (Premium le elimină)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Preț</th>
-                        <td class="us">Gratuit; Pro cu plată unică (&#8364;4.99)</td>
-                        <td>Gratuit</td>
-                        <td>Gratuit, cu achiziții în aplicație</td>
-                        <td>Gratuit, cu achiziții în aplicație</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Note de actualizare v3.9 / iOS 1.1.0</h2>
+            <p>Cele mai recente adăugiri în Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Nou</h3>
+                <ul>
+                    <li><strong>Evenimente:</strong> provocări de citit globale și Lecturameter Quest</li>
+                    <li><strong>Două teme Pro noi:</strong> Caiet și Pădure</li>
+                    <li>Cumpără teme separat sau în pachete</li>
+                    <li>Stare nouă În pauză și citire neliniară</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Toate notele de actualizare și istoricul versiunilor</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Vezi toate întrebările</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Ajută-ne să decidem ce urmează</span><span class="survey-sub">Întrebări scurte și anonime. Răspunde doar dacă vrei.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Mulțumim!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ți-ar plăcea ca Lecturameter să-ți recomande cărți în funcție de gusturile tale și de lecturile anterioare?</span><span class="reco-sub">Ai putea descoperi lecturi noi pe baza cărților citite, a notelor tale și a genurilor tale preferate.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, mi-ar plăcea foarte mult.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">M-ar putea interesa, depinde cum funcționează.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nu l-aș folosi.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nu sunt sigur/ă.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Ce ți-ar plăcea să țină cont?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Cărțile mele cu cele mai bune note.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Genurile și autorii mei preferați.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seriile pe care le urmăresc.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Lecturile mele recente.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">O combinație din toate.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Vrei mai multe locuri unde să-ți salvezi copiile de rezervă?</span><span class="reco-sub">Astăzi: Google Drive, iCloud și un dosar din telefon. Bifează-le pe cele pe care le-ai folosi.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Alt cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Mulțumim!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Te-ar interesa o versiune Lecturameter pentru Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mă interesează</span><span class="mac-ok">Mulțumim!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Mulțumim!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Și în browser?</span><span class="reco-sub">Ți-ar plăcea să folosești Lecturameter și din browser?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nu</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Ce browser folosești?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Altul</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ești părinte, tutore sau profesor? Ți-ar plăcea o versiune pentru copii a Lecturameter, ca cei mici să citească mai mult și mai bine?</span><span class="reco-sub">Este doar o idee în faza de început.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nu</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Dacă vrei să discutăm, scrie-mi la <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Mulțumim!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Ai ceva de spus despre vreuna dintre aceste întrebări?" aria-label="Ai ceva de spus despre vreuna dintre aceste întrebări?"></textarea>
-        <span class="reco-sub survey-hint">Te rugăm să nu incluzi date personale.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Trimite</button>
-    </form>
-    <span class="reco-thanks" hidden>Mulțumim!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

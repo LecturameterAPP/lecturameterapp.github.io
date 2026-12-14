@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Hjælp os med at beslutte, hvad der kommer næste gang</span><span class="survey-sub">Korte, anonyme spørgsmål. Svar kun, hvis du har lyst.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Tak!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Vil du gerne have, at Lecturameter anbefaler bøger ud fra din smag og dine tidligere læsninger?</span><span class="reco-sub">Du kunne opdage nye bøger baseret på de bøger, du har læst, dine bedømmelser og dine yndlingsgenrer.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, det ville jeg elske.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Jeg kunne være interesseret, afhængigt af hvordan det fungerer.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Jeg ville ikke bruge det.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Jeg er ikke sikker.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Hvad skal det tage hensyn til?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mine bedst bedømte bøger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mine yndlingsgenrer og -forfattere.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">De serier, jeg følger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mine seneste læsninger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">En kombination af det hele.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Vil du have flere steder at gemme dine sikkerhedskopier?</span><span class="reco-sub">I dag: Google Drive, iCloud og en mappe på telefonen. Markér dem, du ville bruge.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Anden cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Tak!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Er du interesseret i en version af Lecturameter til Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interesseret</span><span class="mac-ok">Tak!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Tak!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Og i din browser?</span><span class="reco-sub">Vil du også gerne bruge Lecturameter i din browser?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nej</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Hvilken browser bruger du?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Anden</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Er du forælder, værge eller lærer? Kunne du tænke dig en børneversion af Lecturameter, så børn læser mere og bedre?</span><span class="reco-sub">Det er en tidlig idé.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nej</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Hvis du vil tale om det, så skriv til mig på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Tak!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Er der noget, du vil sige om et af disse spørgsmål?" aria-label="Er der noget, du vil sige om et af disse spørgsmål?"></textarea>
+        <span class="reco-sub survey-hint">Skriv ikke personlige oplysninger.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Send</button>
+    </form>
+    <span class="reco-thanks" hidden>Tak!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter sammenlignet med andre læseapps</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Kontrolleret i Android-apps og på Google Play (Spanien) den 14.12.2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Konto</th>
+                        <td class="us">Ikke nødvendig; dine data bliver på din telefon</td>
+                        <td>Påkrævet</td>
+                        <td>Påkrævet</td>
+                        <td>Valgfrit</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Socialt netværk</th>
+                        <td class="us">Nej; nogle gange er der midlertidige begivenheder, der ikke kræver en konto</td>
+                        <td>Ja</td>
+                        <td>Ja</td>
+                        <td>Nej</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklamer</th>
+                        <td class="us">Ingen reklamer</td>
+                        <td>Ja</td>
+                        <td>Nej</td>
+                        <td>Ja (Premium fjerner dem)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Pris</th>
+                        <td class="us">Gratis; Pro som engangskøb (&#8364;4.99)</td>
+                        <td>Gratis</td>
+                        <td>Gratis med køb i appen</td>
+                        <td>Gratis med køb i appen</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Begivenheder</span>
+            <h2 id="events-title">Læs sammen med fællesskabet. Spil med dit bibliotek.</h2>
+            <p>Begivenheder dukker op i appen, når en er aktiv. I dag findes der to slags: en global læseudfordring og et kortspil med dine egne bøger.</p>
+        </div>
+        <div class="events-what">
+            <h3>Hvad er begivenheder?</h3>
+            <ul>
+                <li><strong>Midlertidige.</strong> En gang imellem er der en begivenhed i Lecturameter med en startdato og en slutdato.</li>
+                <li><strong>Ingen konto.</strong> Du deltager med et midlertidigt alias, ikke med en profil.</li>
+                <li><strong>Sociale eller ej, konkurrenceprægede eller ej.</strong> Nogle spilles sammen med fællesskabet og andre på egen hånd, med eller uden rangliste.</li>
+                <li><strong>Annonceret i forvejen.</strong> Datoerne annonceres på forhånd på sociale medier, og du deltager fra appen, mens begivenheden er aktiv.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Global udfordring · 14 dage</p>
+                <h3>Den store læsning</h3>
+                <ul class="event-list">
+                <li>Minutterne fra timeren tæller, i bøger, tegneserier, manga og lydbøger.</li>
+                <li>Et fælles mål for hele fællesskabet. Hvis det slås, tæller det videre.</li>
+                <li>Live-rangliste med et pseudonymt alias og din Pagi som avatar.</li>
+                <li>Når den slutter, begivenhedskortet med din placering, til alle deltagere.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Eksempel til illustration</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Fællesskabets mål</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Rangliste</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>dig</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Det glemte bibliotek</h3>
+                <ul class="event-list">
+                <li>Vælg 3 bøger fra dit bibliotek: hver bliver til et kort med sin genres arketype.</li>
+                <li>Runder på 5 til 10 minutter, hvor du krydser hylderne og slår den sidste boss.</li>
+                <li>Pointrangliste: dine 3 bedste runder hver dag tæller.</li>
+                <li>Mangler du bøger? Biblioteket låner dig bind, ét pr. arketype.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Eksempel til illustration</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Du skal være 16 år eller ældre for at deltage. Hvis ingen begivenhed er aktiv lige nu, fortæller appen dig det.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Lær dig selv at kende som læser</h2>
-            <p>Udfordringer, bingoer, widgets og flere funktioner, så du får mest muligt ud af din læsning. Nyt i 3.7: widgets til udfordringer og bingo.</p>
+            <p>Udfordringer, bingoer, widgets og flere funktioner, så du får mest muligt ud af din læsning.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Læg en bog væk et stykke tid uden at ødelægge din statistik</h3><p>Pauset er en status for sig, forskellig fra Opgivet. Bogen venter, hvor du slap den, og dagene på pause tæller ikke med.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter er ikke et socialt netværk. Dine kort går til det, du bruger.</h3><p>Lav lodrette kort på 1080×1920, klar til stories, og del dem, hvor du allerede er. Ingen konto, ingen profil og ingen følgere. I 3.9 / iOS 1.1.0 får de ugentlige og månedlige oversigter nyt design med flere statistikker.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Begivenheder</span>
-            <h2 id="events-title">Læs sammen med fællesskabet. Spil med dit bibliotek.</h2>
-            <p>Begivenheder dukker op i appen, når en er aktiv. I dag findes der to slags: en global læseudfordring og et kortspil med dine egne bøger.</p>
-        </div>
-        <div class="events-what">
-            <h3>Hvad er begivenheder?</h3>
-            <ul>
-                <li><strong>Midlertidige.</strong> En gang imellem er der en begivenhed i Lecturameter med en startdato og en slutdato.</li>
-                <li><strong>Ingen konto.</strong> Du deltager med et midlertidigt alias, ikke med en profil.</li>
-                <li><strong>Sociale eller ej, konkurrenceprægede eller ej.</strong> Nogle spilles sammen med fællesskabet og andre på egen hånd, med eller uden rangliste.</li>
-                <li><strong>Annonceret i forvejen.</strong> Datoerne annonceres på forhånd på sociale medier, og du deltager fra appen, mens begivenheden er aktiv.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Global udfordring · 14 dage</p>
-                <h3>Den store læsning</h3>
-                <ul class="event-list">
-                <li>Minutterne fra timeren tæller, i bøger, tegneserier, manga og lydbøger.</li>
-                <li>Et fælles mål for hele fællesskabet. Hvis det slås, tæller det videre.</li>
-                <li>Live-rangliste med et pseudonymt alias og din Pagi som avatar.</li>
-                <li>Når den slutter, begivenhedskortet med din placering, til alle deltagere.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Eksempel til illustration</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Fællesskabets mål</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Rangliste</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>dig</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Det glemte bibliotek</h3>
-                <ul class="event-list">
-                <li>Vælg 3 bøger fra dit bibliotek: hver bliver til et kort med sin genres arketype.</li>
-                <li>Runder på 5 til 10 minutter, hvor du krydser hylderne og slår den sidste boss.</li>
-                <li>Pointrangliste: dine 3 bedste runder hver dag tæller.</li>
-                <li>Mangler du bøger? Biblioteket låner dig bind, ét pr. arketype.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Eksempel til illustration</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Du skal være 16 år eller ældre for at deltage. Hvis ingen begivenhed er aktiv lige nu, fortæller appen dig det.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Patch-noter v3.9 / iOS 1.1.0</h2>
-            <p>Det nyeste, vi har tilføjet til Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Nyt</h3>
-                <ul>
-                    <li><strong>Begivenheder:</strong> globale læseudfordringer og Lecturameter Quest</li>
-                    <li><strong>To nye Pro-temaer:</strong> Notesbog og Skov</li>
-                    <li>Køb temaer enkeltvis eller i pakker</li>
-                    <li>Ny status På pause og ikke-lineær læsning</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Alle opdateringsnoter og versionshistorik</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter på iPhone og Android</h2>
         <p>iPhone-versionen har de samme hovedfunktioner som Android: bibliotek, læsetimer, statistik, udfordringer, bingo, Pagi og de visuelle temaer. Her er forskellene.</p>
         <p><a href="./platforms/" class="btn">Se alle forskelle</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter sammenlignet med andre læseapps</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Kontrolleret i Android-apps og på Google Play (Spanien) den 14.12.2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Konto</th>
-                        <td class="us">Ikke nødvendig; dine data bliver på din telefon</td>
-                        <td>Påkrævet</td>
-                        <td>Påkrævet</td>
-                        <td>Valgfrit</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Socialt netværk</th>
-                        <td class="us">Nej; nogle gange er der midlertidige begivenheder, der ikke kræver en konto</td>
-                        <td>Ja</td>
-                        <td>Ja</td>
-                        <td>Nej</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reklamer</th>
-                        <td class="us">Ingen reklamer</td>
-                        <td>Ja</td>
-                        <td>Nej</td>
-                        <td>Ja (Premium fjerner dem)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Pris</th>
-                        <td class="us">Gratis; Pro som engangskøb (&#8364;4.99)</td>
-                        <td>Gratis</td>
-                        <td>Gratis med køb i appen</td>
-                        <td>Gratis med køb i appen</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Patch-noter v3.9 / iOS 1.1.0</h2>
+            <p>Det nyeste, vi har tilføjet til Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Nyt</h3>
+                <ul>
+                    <li><strong>Begivenheder:</strong> globale læseudfordringer og Lecturameter Quest</li>
+                    <li><strong>To nye Pro-temaer:</strong> Notesbog og Skov</li>
+                    <li>Køb temaer enkeltvis eller i pakker</li>
+                    <li>Ny status På pause og ikke-lineær læsning</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Alle opdateringsnoter og versionshistorik</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Se alle spørgsmål</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Hjælp os med at beslutte, hvad der kommer næste gang</span><span class="survey-sub">Korte, anonyme spørgsmål. Svar kun, hvis du har lyst.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Tak!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Vil du gerne have, at Lecturameter anbefaler bøger ud fra din smag og dine tidligere læsninger?</span><span class="reco-sub">Du kunne opdage nye bøger baseret på de bøger, du har læst, dine bedømmelser og dine yndlingsgenrer.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, det ville jeg elske.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Jeg kunne være interesseret, afhængigt af hvordan det fungerer.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Jeg ville ikke bruge det.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Jeg er ikke sikker.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Hvad skal det tage hensyn til?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mine bedst bedømte bøger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mine yndlingsgenrer og -forfattere.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">De serier, jeg følger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mine seneste læsninger.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">En kombination af det hele.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Vil du have flere steder at gemme dine sikkerhedskopier?</span><span class="reco-sub">I dag: Google Drive, iCloud og en mappe på telefonen. Markér dem, du ville bruge.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Anden cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Tak!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Er du interesseret i en version af Lecturameter til Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jeg er interesseret</span><span class="mac-ok">Tak!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Tak!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Og i din browser?</span><span class="reco-sub">Vil du også gerne bruge Lecturameter i din browser?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nej</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Hvilken browser bruger du?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Anden</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Er du forælder, værge eller lærer? Kunne du tænke dig en børneversion af Lecturameter, så børn læser mere og bedre?</span><span class="reco-sub">Det er en tidlig idé.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nej</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Hvis du vil tale om det, så skriv til mig på <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Tak!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Er der noget, du vil sige om et af disse spørgsmål?" aria-label="Er der noget, du vil sige om et af disse spørgsmål?"></textarea>
-        <span class="reco-sub survey-hint">Skriv ikke personlige oplysninger.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Send</button>
-    </form>
-    <span class="reco-thanks" hidden>Tak!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

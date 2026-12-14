@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">다음에 무엇을 만들지 함께 정해 주세요</span><span class="survey-sub">짧은 익명 질문입니다. 원하실 때만 답해 주세요.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>감사합니다!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Lecturameter가 취향과 이전에 읽은 책을 바탕으로 책을 추천해 주면 좋겠나요?</span><span class="reco-sub">읽은 책, 내가 준 평점, 좋아하는 장르를 바탕으로 새로운 책을 발견할 수 있어요.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">네, 정말 좋을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">작동 방식에 따라 관심이 생길 수도 있어요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">사용하지 않을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">잘 모르겠어요.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">무엇을 고려했으면 좋겠나요?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">내가 높게 평가한 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">내가 좋아하는 장르와 작가.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">내가 따라 읽는 시리즈.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">최근에 읽은 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">모든 것을 종합해서.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">백업을 저장할 곳이 더 있으면 좋겠나요?</span><span class="reco-sub">현재: Google Drive, iCloud, 휴대폰 폴더. 사용하고 싶은 곳을 선택하세요.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">기타 클라우드</button></span>
+    </div>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>감사합니다!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">브라우저에서는요?</span><span class="reco-sub">브라우저에서도 Lecturameter를 사용하고 싶으신가요?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">아니요</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">어떤 브라우저를 사용하세요?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">기타</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
+    </div>
+    <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="이 질문들에 대해 하고 싶은 말이 있나요?" aria-label="이 질문들에 대해 하고 싶은 말이 있나요?"></textarea>
+        <span class="reco-sub survey-hint">개인정보는 적지 말아 주세요.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">보내기</button>
+    </form>
+    <span class="reco-thanks" hidden>감사합니다!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter와 다른 독서 앱 비교</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>2026년 12월 14일 Android 앱과 Google Play(스페인)에서 확인했습니다.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">계정</th>
+                        <td class="us">필요 없음. 데이터는 휴대폰에 저장</td>
+                        <td>필수</td>
+                        <td>필수</td>
+                        <td>선택</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">소셜 네트워크</th>
+                        <td class="us">없음. 계정이 필요 없는 기간 한정 이벤트가 있을 때도 있음</td>
+                        <td>예</td>
+                        <td>예</td>
+                        <td>아니요</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">광고</th>
+                        <td class="us">광고 없음</td>
+                        <td>예</td>
+                        <td>아니요</td>
+                        <td>예(Premium으로 제거)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">가격</th>
+                        <td class="us">무료. Pro는 한 번 구매(&#8364;4.99)</td>
+                        <td>무료</td>
+                        <td>무료, 앱 내 구매 있음</td>
+                        <td>무료, 앱 내 구매 있음</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">이벤트</span>
+            <h2 id="events-title">커뮤니티와 함께 읽고, 내 서재로 즐기세요.</h2>
+            <p>이벤트는 진행 중일 때 앱에 나타나요. 지금은 두 종류가 있어요. 전 세계 독서 챌린지와, 내 책으로 하는 카드 게임이에요.</p>
+        </div>
+        <div class="events-what">
+            <h3>이벤트가 뭔가요?</h3>
+            <ul>
+                <li><strong>기간 한정.</strong> Lecturameter에서는 가끔 시작일과 종료일이 있는 이벤트가 열려요.</li>
+                <li><strong>계정 없이.</strong> 프로필이 아니라 임시 닉네임으로 참여해요.</li>
+                <li><strong>소셜이거나 아니거나, 경쟁이거나 아니거나.</strong> 커뮤니티와 함께 즐기는 이벤트도, 혼자 즐기는 이벤트도 있고, 순위가 있을 수도 없을 수도 있어요.</li>
+                <li><strong>일정은 미리 공지해요.</strong> 날짜는 SNS에 미리 알리고, 이벤트가 진행되는 동안 앱에서 참여하면 돼요.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">글로벌 챌린지 · 14일</p>
+                <h3>대독서</h3>
+                <ul class="event-list">
+                <li>타이머로 잰 시간(분)이 집계돼요. 책, 코믹스, 만화, 오디오북 모두 포함이에요.</li>
+                <li>커뮤니티 전체의 공동 목표예요. 넘어서도 계속 집계돼요.</li>
+                <li>별칭으로 보는 실시간 순위표, 아바타는 내 Pagi.</li>
+                <li>끝나면 모든 참가자에게 내 순위가 담긴 이벤트 카드가 주어져요.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>커뮤니티 목표</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">순위표</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>나</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>잊힌 도서관</h3>
+                <ul class="event-list">
+                <li>서재에서 책 3권을 고르세요. 각각 장르의 원형이 담긴 카드가 돼요.</li>
+                <li>5~10분짜리 한 판으로 책장을 건너 마지막 보스를 물리치세요.</li>
+                <li>점수 순위표: 매일 가장 좋은 3판이 반영돼요.</li>
+                <li>책이 부족한가요? 도서관이 원형마다 한 권씩 빌려줘요.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">예시</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">참여하려면 만 16세 이상이어야 해요. 지금 진행 중인 이벤트가 없으면 앱이 알려 줘요.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>독자로서의 나를 알아가요</h2>
-            <p>챌린지, Bingo, 위젯 등 독서를 제대로 즐기기 위한 다양한 기능. 3.7 새 기능: 챌린지 위젯과 Bingo 위젯.</p>
+            <p>챌린지, Bingo, 위젯 등 독서를 제대로 즐기기 위한 다양한 기능.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>통계를 망치지 않고 책을 잠시 옆에 두세요</h3><p>일시중지는 중단과는 다른 별도의 상태예요. 책은 둔 자리에서 기다리고, 일시중지한 날은 계산되지 않아요.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter는 소셜 네트워크가 아니에요. 카드는 쓰고 있는 앱으로 가요.</h3><p>스토리에 바로 쓸 수 있는 세로 1080×1920 카드를 만들어, 이미 쓰는 곳에 공유하세요. 계정도 프로필도 팔로워도 필요 없어요. 3.9 / iOS 1.1.0에서는 주간·월간 요약이 새 디자인과 더 많은 통계로 바뀝니다.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">이벤트</span>
-            <h2 id="events-title">커뮤니티와 함께 읽고, 내 서재로 즐기세요.</h2>
-            <p>이벤트는 진행 중일 때 앱에 나타나요. 지금은 두 종류가 있어요. 전 세계 독서 챌린지와, 내 책으로 하는 카드 게임이에요.</p>
-        </div>
-        <div class="events-what">
-            <h3>이벤트가 뭔가요?</h3>
-            <ul>
-                <li><strong>기간 한정.</strong> Lecturameter에서는 가끔 시작일과 종료일이 있는 이벤트가 열려요.</li>
-                <li><strong>계정 없이.</strong> 프로필이 아니라 임시 닉네임으로 참여해요.</li>
-                <li><strong>소셜이거나 아니거나, 경쟁이거나 아니거나.</strong> 커뮤니티와 함께 즐기는 이벤트도, 혼자 즐기는 이벤트도 있고, 순위가 있을 수도 없을 수도 있어요.</li>
-                <li><strong>일정은 미리 공지해요.</strong> 날짜는 SNS에 미리 알리고, 이벤트가 진행되는 동안 앱에서 참여하면 돼요.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">글로벌 챌린지 · 14일</p>
-                <h3>대독서</h3>
-                <ul class="event-list">
-                <li>타이머로 잰 시간(분)이 집계돼요. 책, 코믹스, 만화, 오디오북 모두 포함이에요.</li>
-                <li>커뮤니티 전체의 공동 목표예요. 넘어서도 계속 집계돼요.</li>
-                <li>별칭으로 보는 실시간 순위표, 아바타는 내 Pagi.</li>
-                <li>끝나면 모든 참가자에게 내 순위가 담긴 이벤트 카드가 주어져요.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">예시</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>커뮤니티 목표</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">순위표</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>나</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>잊힌 도서관</h3>
-                <ul class="event-list">
-                <li>서재에서 책 3권을 고르세요. 각각 장르의 원형이 담긴 카드가 돼요.</li>
-                <li>5~10분짜리 한 판으로 책장을 건너 마지막 보스를 물리치세요.</li>
-                <li>점수 순위표: 매일 가장 좋은 3판이 반영돼요.</li>
-                <li>책이 부족한가요? 도서관이 원형마다 한 권씩 빌려줘요.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">예시</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">참여하려면 만 16세 이상이어야 해요. 지금 진행 중인 이벤트가 없으면 앱이 알려 줘요.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>패치 노트 v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameter에 새로 추가된 것들.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>새 기능</h3>
-                <ul>
-                    <li><strong>이벤트:</strong> 전 세계 독서 챌린지와 Lecturameter Quest</li>
-                    <li><strong>새로운 Pro 테마 2개:</strong> 공책과 숲</li>
-                    <li>테마를 하나씩 또는 묶음으로 구매</li>
-                    <li>새 상태 일시중지와 비선형 독서</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">모든 패치 노트와 버전 기록</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhone과 Android의 Lecturameter</h2>
         <p>iPhone 버전에는 Android와 같은 주요 기능이 있어요: 서재, 독서 타이머, 통계, 챌린지, Bingo, Pagi, 그리고 테마. 차이점은 다음과 같아요.</p>
         <p><a href="./platforms/" class="btn">모든 차이점 보기</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter와 다른 독서 앱 비교</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>2026년 12월 14일 Android 앱과 Google Play(스페인)에서 확인했습니다.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">계정</th>
-                        <td class="us">필요 없음. 데이터는 휴대폰에 저장</td>
-                        <td>필수</td>
-                        <td>필수</td>
-                        <td>선택</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">소셜 네트워크</th>
-                        <td class="us">없음. 계정이 필요 없는 기간 한정 이벤트가 있을 때도 있음</td>
-                        <td>예</td>
-                        <td>예</td>
-                        <td>아니요</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">광고</th>
-                        <td class="us">광고 없음</td>
-                        <td>예</td>
-                        <td>아니요</td>
-                        <td>예(Premium으로 제거)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">가격</th>
-                        <td class="us">무료. Pro는 한 번 구매(&#8364;4.99)</td>
-                        <td>무료</td>
-                        <td>무료, 앱 내 구매 있음</td>
-                        <td>무료, 앱 내 구매 있음</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>패치 노트 v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameter에 새로 추가된 것들.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>새 기능</h3>
+                <ul>
+                    <li><strong>이벤트:</strong> 전 세계 독서 챌린지와 Lecturameter Quest</li>
+                    <li><strong>새로운 Pro 테마 2개:</strong> 공책과 숲</li>
+                    <li>테마를 하나씩 또는 묶음으로 구매</li>
+                    <li>새 상태 일시중지와 비선형 독서</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">모든 패치 노트와 버전 기록</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">모든 질문 보기</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">다음에 무엇을 만들지 함께 정해 주세요</span><span class="survey-sub">짧은 익명 질문입니다. 원하실 때만 답해 주세요.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>감사합니다!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Lecturameter가 취향과 이전에 읽은 책을 바탕으로 책을 추천해 주면 좋겠나요?</span><span class="reco-sub">읽은 책, 내가 준 평점, 좋아하는 장르를 바탕으로 새로운 책을 발견할 수 있어요.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">네, 정말 좋을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">작동 방식에 따라 관심이 생길 수도 있어요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">사용하지 않을 것 같아요.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">잘 모르겠어요.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">무엇을 고려했으면 좋겠나요?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">내가 높게 평가한 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">내가 좋아하는 장르와 작가.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">내가 따라 읽는 시리즈.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">최근에 읽은 책.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">모든 것을 종합해서.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">백업을 저장할 곳이 더 있으면 좋겠나요?</span><span class="reco-sub">현재: Google Drive, iCloud, 휴대폰 폴더. 사용하고 싶은 곳을 선택하세요.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">기타 클라우드</button></span>
-    </div>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac용 Lecturameter가 나오면 관심이 있으신가요?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">관심 있어요</span><span class="mac-ok">감사합니다!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>감사합니다!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">브라우저에서는요?</span><span class="reco-sub">브라우저에서도 Lecturameter를 사용하고 싶으신가요?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">아니요</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">어떤 브라우저를 사용하세요?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">기타</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">학부모, 보호자 또는 교사이신가요? 아이들이 더 많이, 더 잘 읽도록 Lecturameter 어린이 버전이 있으면 좋겠다고 생각하시나요?</span><span class="reco-sub">아직 초기 단계의 아이디어입니다.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">예</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">아니요</button></span>
-    </div>
-    <span class="reco-sub kids-contact">이야기를 나누고 싶으시면 아래 주소로 메일을 보내 주세요: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="이 질문들에 대해 하고 싶은 말이 있나요?" aria-label="이 질문들에 대해 하고 싶은 말이 있나요?"></textarea>
-        <span class="reco-sub survey-hint">개인정보는 적지 말아 주세요.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">보내기</button>
-    </form>
-    <span class="reco-thanks" hidden>감사합니다!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

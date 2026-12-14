@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Sıradaki adıma karar vermemize yardım edin</span><span class="survey-sub">Kısa ve anonim sorular. Yalnızca isterseniz yanıtlayın.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Lecturameter'ın zevklerine ve önceki okumalarına göre sana kitap önermesini ister misin?</span><span class="reco-sub">Okuduğun kitaplara, puanlarına ve favori türlerine dayanarak yeni okumalar keşfedebilirsin.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Evet, çok isterim.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Nasıl çalıştığına bağlı olarak ilgimi çekebilir.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Kullanmazdım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Emin değilim.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Neleri dikkate almasını istersin?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">En yüksek puan verdiğim kitaplar.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Favori türlerim ve yazarlarım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Takip ettiğim seriler.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Son okumalarım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Hepsinin bir birleşimi.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Yedeklerini kaydetmek için daha fazla yer ister misin?</span><span class="reco-sub">Bugün: Google Drive, iCloud ve telefondaki bir klasör. Kullanacaklarını işaretle.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Başka bulut</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac için bir Lecturameter sürümüyle ilgilenir miydiniz?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">İlgileniyorum</span><span class="mac-ok">Teşekkürler!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Peki tarayıcında?</span><span class="reco-sub">Lecturameter'ı tarayıcından da kullanmak ister misin?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Evet</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Hayır</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Hangi tarayıcıyı kullanıyorsun?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Diğer</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ebeveyn, vasi ya da öğretmen misiniz? Çocukların daha çok ve daha iyi okuması için Lecturameter'ın çocuklara yönelik bir sürümünü ister misiniz?</span><span class="reco-sub">Bu henüz erken bir fikir.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Evet</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Hayır</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Bunu konuşmak isterseniz bana şu adresten yazın: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Bu sorulardan herhangi biri hakkında söylemek istediğiniz bir şey var mı?" aria-label="Bu sorulardan herhangi biri hakkında söylemek istediğiniz bir şey var mı?"></textarea>
+        <span class="reco-sub survey-hint">Lütfen kişisel bilgi yazmayın.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Gönder</button>
+    </form>
+    <span class="reco-thanks" hidden>Teşekkürler!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter ve diğer okuma uygulamaları</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Android uygulamalarında ve Google Play'de (İspanya) 14.12.2026 tarihinde kontrol edildi.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Hesap</th>
+                        <td class="us">Gerekmez; veriler telefonunda kalır</td>
+                        <td>Zorunlu</td>
+                        <td>Zorunlu</td>
+                        <td>İsteğe bağlı</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sosyal ağ</th>
+                        <td class="us">Hayır; bazen hesap gerektirmeyen geçici etkinlikler olur</td>
+                        <td>Evet</td>
+                        <td>Evet</td>
+                        <td>Hayır</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklamlar</th>
+                        <td class="us">Reklam yok</td>
+                        <td>Evet</td>
+                        <td>Hayır</td>
+                        <td>Evet (Premium kaldırır)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Fiyat</th>
+                        <td class="us">Ücretsiz; Pro tek seferlik satın alma (&#8364;4.99)</td>
+                        <td>Ücretsiz</td>
+                        <td>Uygulama içi satın alımlarla ücretsiz</td>
+                        <td>Uygulama içi satın alımlarla ücretsiz</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Etkinlikler</span>
+            <h2 id="events-title">Toplulukla oku. Kitaplığınla oyna.</h2>
+            <p>Etkinlikler, biri aktifken uygulamada görünür. Bugün iki tür var: küresel bir okuma meydan okuması ve kendi kitaplarınla oynanan bir kart oyunu.</p>
+        </div>
+        <div class="events-what">
+            <h3>Etkinlikler nedir?</h3>
+            <ul>
+                <li><strong>Geçici.</strong> Lecturameter'da arada bir, başlangıç ve bitiş tarihli bir etkinlik olur.</li>
+                <li><strong>Hesap yok.</strong> Profille değil, geçici bir takma adla katılırsın.</li>
+                <li><strong>Sosyal olabilir ya da olmayabilir, rekabetçi olabilir ya da olmayabilir.</strong> Bazıları toplulukla, bazıları kendi başına oynanır; sıralamalı ya da sıralamasız.</li>
+                <li><strong>Tarihi önceden duyurulur.</strong> Tarihler önceden sosyal medyada duyurulur ve etkinlik aktifken uygulamadan katılırsın.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Küresel meydan okuma · 14 gün</p>
+                <h3>Büyük Okuma</h3>
+                <ul class="event-list">
+                <li>Zamanlayıcının dakikaları sayılır; kitaplarda, çizgi romanlarda, mangalarda ve sesli kitaplarda.</li>
+                <li>Tüm topluluk için ortak bir hedef. Aşılırsa saymaya devam eder.</li>
+                <li>Takma adla canlı sıralama ve avatar olarak senin Pagi'n.</li>
+                <li>Bittiğinde, her katılımcı için senin sıranın yazılı olduğu etkinlik kartı.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Örnek gösterim</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Topluluk hedefi</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Sıralama</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>sen</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Unutulmuş Kütüphane</h3>
+                <ul class="event-list">
+                <li>Kitaplığından 3 kitap seç: her biri türünün arketipini taşıyan bir karta dönüşür.</li>
+                <li>Rafları geçip son patronu yenmek için 5 ila 10 dakikalık turlar.</li>
+                <li>Puan sıralaması: her günün en iyi 3 turun sayılır.</li>
+                <li>Kitabın mı az? Kütüphane sana ciltler ödünç verir, her arketip için bir tane.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Örnek gösterim</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Katılmak için 16 yaşında veya daha büyük olmalısın. Şu anda aktif bir etkinlik yoksa uygulama bunu söyler.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Bir okur olarak kendini tanı</h2>
-            <p>Okumandan en iyi şekilde yararlanman için meydan okumalar, bingolar, widget'lar ve daha fazlası. 3.7'de yeni: meydan okuma ve bingo widget'ları.</p>
+            <p>Okumandan en iyi şekilde yararlanman için meydan okumalar, bingolar, widget'lar ve daha fazlası.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Bir kitabı istatistiklerini bozmadan bir süre kenara koy</h3><p>Duraklatıldı, Bırakıldı'dan farklı, ayrı bir durumdur. Kitap kaldığın yerde bekler ve duraklatılan günler sayılmaz.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter bir sosyal ağ değil. Kartların kullandığın ağa gider.</h3><p>Hikâyelere hazır 1080×1920 dikey kartlar yap ve zaten bulunduğun yerde paylaş. Hesap yok, profil yok, takipçi yok. 3.9 / iOS 1.1.0'da haftalık ve aylık özetler yeni bir tasarım ve daha fazla istatistikle geliyor.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Etkinlikler</span>
-            <h2 id="events-title">Toplulukla oku. Kitaplığınla oyna.</h2>
-            <p>Etkinlikler, biri aktifken uygulamada görünür. Bugün iki tür var: küresel bir okuma meydan okuması ve kendi kitaplarınla oynanan bir kart oyunu.</p>
-        </div>
-        <div class="events-what">
-            <h3>Etkinlikler nedir?</h3>
-            <ul>
-                <li><strong>Geçici.</strong> Lecturameter'da arada bir, başlangıç ve bitiş tarihli bir etkinlik olur.</li>
-                <li><strong>Hesap yok.</strong> Profille değil, geçici bir takma adla katılırsın.</li>
-                <li><strong>Sosyal olabilir ya da olmayabilir, rekabetçi olabilir ya da olmayabilir.</strong> Bazıları toplulukla, bazıları kendi başına oynanır; sıralamalı ya da sıralamasız.</li>
-                <li><strong>Tarihi önceden duyurulur.</strong> Tarihler önceden sosyal medyada duyurulur ve etkinlik aktifken uygulamadan katılırsın.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Küresel meydan okuma · 14 gün</p>
-                <h3>Büyük Okuma</h3>
-                <ul class="event-list">
-                <li>Zamanlayıcının dakikaları sayılır; kitaplarda, çizgi romanlarda, mangalarda ve sesli kitaplarda.</li>
-                <li>Tüm topluluk için ortak bir hedef. Aşılırsa saymaya devam eder.</li>
-                <li>Takma adla canlı sıralama ve avatar olarak senin Pagi'n.</li>
-                <li>Bittiğinde, her katılımcı için senin sıranın yazılı olduğu etkinlik kartı.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Örnek gösterim</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Topluluk hedefi</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Sıralama</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>sen</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Unutulmuş Kütüphane</h3>
-                <ul class="event-list">
-                <li>Kitaplığından 3 kitap seç: her biri türünün arketipini taşıyan bir karta dönüşür.</li>
-                <li>Rafları geçip son patronu yenmek için 5 ila 10 dakikalık turlar.</li>
-                <li>Puan sıralaması: her günün en iyi 3 turun sayılır.</li>
-                <li>Kitabın mı az? Kütüphane sana ciltler ödünç verir, her arketip için bir tane.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Örnek gösterim</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Katılmak için 16 yaşında veya daha büyük olmalısın. Şu anda aktif bir etkinlik yoksa uygulama bunu söyler.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Güncelleme notları v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameter'a eklenen son yenilikler.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Yeni</h3>
-                <ul>
-                    <li><strong>Etkinlikler:</strong> küresel okuma görevleri ve Lecturameter Quest</li>
-                    <li><strong>İki yeni Pro tema:</strong> Defter ve Orman</li>
-                    <li>Temaları tek tek veya paket halinde satın al</li>
-                    <li>Yeni Duraklatıldı durumu ve doğrusal olmayan okuma</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tüm yama notları ve sürüm geçmişi</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhone ve Android'de Lecturameter</h2>
         <p>iPhone sürümünde Android ile aynı ana özellikler var: kitaplık, okuma zamanlayıcısı, istatistikler, meydan okumalar, bingo, Pagi ve görsel temalar. Farklar şunlar.</p>
         <p><a href="./platforms/" class="btn">Tüm farkları gör</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter ve diğer okuma uygulamaları</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Android uygulamalarında ve Google Play'de (İspanya) 14.12.2026 tarihinde kontrol edildi.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Hesap</th>
-                        <td class="us">Gerekmez; veriler telefonunda kalır</td>
-                        <td>Zorunlu</td>
-                        <td>Zorunlu</td>
-                        <td>İsteğe bağlı</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Sosyal ağ</th>
-                        <td class="us">Hayır; bazen hesap gerektirmeyen geçici etkinlikler olur</td>
-                        <td>Evet</td>
-                        <td>Evet</td>
-                        <td>Hayır</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reklamlar</th>
-                        <td class="us">Reklam yok</td>
-                        <td>Evet</td>
-                        <td>Hayır</td>
-                        <td>Evet (Premium kaldırır)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Fiyat</th>
-                        <td class="us">Ücretsiz; Pro tek seferlik satın alma (&#8364;4.99)</td>
-                        <td>Ücretsiz</td>
-                        <td>Uygulama içi satın alımlarla ücretsiz</td>
-                        <td>Uygulama içi satın alımlarla ücretsiz</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Güncelleme notları v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameter'a eklenen son yenilikler.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Yeni</h3>
+                <ul>
+                    <li><strong>Etkinlikler:</strong> küresel okuma görevleri ve Lecturameter Quest</li>
+                    <li><strong>İki yeni Pro tema:</strong> Defter ve Orman</li>
+                    <li>Temaları tek tek veya paket halinde satın al</li>
+                    <li>Yeni Duraklatıldı durumu ve doğrusal olmayan okuma</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Tüm yama notları ve sürüm geçmişi</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Tüm soruları gör</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Sıradaki adıma karar vermemize yardım edin</span><span class="survey-sub">Kısa ve anonim sorular. Yalnızca isterseniz yanıtlayın.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Teşekkürler!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Lecturameter'ın zevklerine ve önceki okumalarına göre sana kitap önermesini ister misin?</span><span class="reco-sub">Okuduğun kitaplara, puanlarına ve favori türlerine dayanarak yeni okumalar keşfedebilirsin.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Evet, çok isterim.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Nasıl çalıştığına bağlı olarak ilgimi çekebilir.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Kullanmazdım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Emin değilim.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Neleri dikkate almasını istersin?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">En yüksek puan verdiğim kitaplar.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Favori türlerim ve yazarlarım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Takip ettiğim seriler.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Son okumalarım.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Hepsinin bir birleşimi.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Yedeklerini kaydetmek için daha fazla yer ister misin?</span><span class="reco-sub">Bugün: Google Drive, iCloud ve telefondaki bir klasör. Kullanacaklarını işaretle.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Başka bulut</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Teşekkürler!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac için bir Lecturameter sürümüyle ilgilenir miydiniz?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">İlgileniyorum</span><span class="mac-ok">Teşekkürler!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Teşekkürler!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Peki tarayıcında?</span><span class="reco-sub">Lecturameter'ı tarayıcından da kullanmak ister misin?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Evet</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Hayır</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Hangi tarayıcıyı kullanıyorsun?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Diğer</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ebeveyn, vasi ya da öğretmen misiniz? Çocukların daha çok ve daha iyi okuması için Lecturameter'ın çocuklara yönelik bir sürümünü ister misiniz?</span><span class="reco-sub">Bu henüz erken bir fikir.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Evet</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Hayır</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Bunu konuşmak isterseniz bana şu adresten yazın: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Teşekkürler!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Bu sorulardan herhangi biri hakkında söylemek istediğiniz bir şey var mı?" aria-label="Bu sorulardan herhangi biri hakkında söylemek istediğiniz bir şey var mı?"></textarea>
-        <span class="reco-sub survey-hint">Lütfen kişisel bilgi yazmayın.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Gönder</button>
-    </form>
-    <span class="reco-thanks" hidden>Teşekkürler!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

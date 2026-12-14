@@ -289,6 +289,62 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+{{> survey}}
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">{{home.geo.compare.title}}</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>{{home.geo.compare.footnote}}</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">{{home.geo.compare.row.account}}</th>
+                        <td class="us">{{home.geo.compare.lm.account}}</td>
+                        <td>{{home.geo.compare.account.required}}</td>
+                        <td>{{home.geo.compare.account.required}}</td>
+                        <td>{{home.geo.compare.account.optional}}</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">{{home.geo.compare.row.social}}</th>
+                        <td class="us">{{home.geo.compare.lm.social}}</td>
+                        <td>{{common.kids.yes}}</td>
+                        <td>{{common.kids.yes}}</td>
+                        <td>{{common.kids.no}}</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">{{home.geo.compare.row.ads}}</th>
+                        <td class="us">{{home.home.no_ads}}</td>
+                        <td>{{common.kids.yes}}</td>
+                        <td>{{common.kids.no}}</td>
+                        <td>{{home.geo.compare.bookmory.ads}}</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">{{home.geo.compare.row.price}}</th>
+                        <td class="us">{{home.geo.compare.lm.price}}</td>
+                        <td>{{home.geo.compare.price.free}}</td>
+                        <td>{{home.geo.compare.bookmory.price}}</td>
+                        <td>{{home.geo.compare.bookmory.price}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="{{anchor.metrics}}">
     <div class="container">
@@ -314,6 +370,65 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="{{anchor.events}}" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">{{home.events.tag}}</span>
+            <h2 id="events-title">{{home.events.title}}</h2>
+            <p>{{home.events.sub}}</p>
+        </div>
+        <div class="events-what">
+            <h3>{{home.v2.events.what.title}}</h3>
+            <ul>
+                <li>{{home.v2.events.what.t1}}</li>
+                <li>{{home.v2.events.what.t2}}</li>
+                <li>{{home.v2.events.what.t3}}</li>
+                <li>{{home.v2.events.what.t4}}</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">{{home.events.read.kicker}}</p>
+                <h3>{{home.events.read.title}}</h3>
+                <ul class="event-list">
+{{events_read_items_html}}
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">{{home.events.demo_label}}</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>{{home.events.read.goal}}</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">{{home.events.read.board}}</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>{{home.events.read.you}}</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">{{home.events.quest.kicker}}</p>
+                <h3>{{home.events.quest.title}}</h3>
+                <ul class="event-list">
+{{events_quest_items_html}}
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">{{home.events.demo_label}}</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">{{home.events.note}}</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="{{anchor.features}}">
     <div class="container">
@@ -562,65 +677,6 @@
     </div>
 </section>
 
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="{{anchor.events}}" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">{{home.events.tag}}</span>
-            <h2 id="events-title">{{home.events.title}}</h2>
-            <p>{{home.events.sub}}</p>
-        </div>
-        <div class="events-what">
-            <h3>{{home.v2.events.what.title}}</h3>
-            <ul>
-                <li>{{home.v2.events.what.t1}}</li>
-                <li>{{home.v2.events.what.t2}}</li>
-                <li>{{home.v2.events.what.t3}}</li>
-                <li>{{home.v2.events.what.t4}}</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">{{home.events.read.kicker}}</p>
-                <h3>{{home.events.read.title}}</h3>
-                <ul class="event-list">
-{{events_read_items_html}}
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">{{home.events.demo_label}}</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>{{home.events.read.goal}}</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">{{home.events.read.board}}</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>{{home.events.read.you}}</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">{{home.events.quest.kicker}}</p>
-                <h3>{{home.events.quest.title}}</h3>
-                <ul class="event-list">
-{{events_quest_items_html}}
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">{{home.events.demo_label}}</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">{{home.events.note}}</p>
-    </div>
-</section>
-
 <!-- 4. PAGI + THEMES -->
 <section class="band band-themes" id="{{anchor.themes}}">
     <div class="container">
@@ -771,89 +827,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="{{anchor.whatsnew}}">
-    <div class="container">
-        <div class="section-head">
-            <h2>{{home.whatsnew.title}}</h2>
-            <p>{{home.whatsnew.the_latest_additions_to_lecturamet}}</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>{{home.whatsnew.new}}</h3>
-                <ul>
-{{notes_new_short}}
-                </ul>
-            </div>
-        </div>
-{{#if has_roadmap}}
-        <p style="text-align:center; margin-top:2rem;">
-            <a href="{{link_page_roadmap}}" class="btn">{{home.whatsnew.and_for_the_next_version}}</a>
-        </p>
-{{/if}}
-        <p style="text-align:center; margin-top:2rem;"><a href="{{link_page_news}}" class="btn">{{home.link.news}}</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="{{anchor.ios_differences}}" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">{{home.ios_differences.lecturameter_on_iphone_and_android}}</h2>
         <p>{{home.ios_differences.the_iphone_version_has_the}}</p>
         <p><a href="{{link_page_platforms}}" class="btn">{{home.link.platforms}}</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">{{home.geo.compare.title}}</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>{{home.geo.compare.footnote}}</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">{{home.geo.compare.row.account}}</th>
-                        <td class="us">{{home.geo.compare.lm.account}}</td>
-                        <td>{{home.geo.compare.account.required}}</td>
-                        <td>{{home.geo.compare.account.required}}</td>
-                        <td>{{home.geo.compare.account.optional}}</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">{{home.geo.compare.row.social}}</th>
-                        <td class="us">{{home.geo.compare.lm.social}}</td>
-                        <td>{{common.kids.yes}}</td>
-                        <td>{{common.kids.yes}}</td>
-                        <td>{{common.kids.no}}</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">{{home.geo.compare.row.ads}}</th>
-                        <td class="us">{{home.home.no_ads}}</td>
-                        <td>{{common.kids.yes}}</td>
-                        <td>{{common.kids.no}}</td>
-                        <td>{{home.geo.compare.bookmory.ads}}</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">{{home.geo.compare.row.price}}</th>
-                        <td class="us">{{home.geo.compare.lm.price}}</td>
-                        <td>{{home.geo.compare.price.free}}</td>
-                        <td>{{home.geo.compare.bookmory.price}}</td>
-                        <td>{{home.geo.compare.bookmory.price}}</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -907,6 +886,30 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="{{anchor.whatsnew}}">
+    <div class="container">
+        <div class="section-head">
+            <h2>{{home.whatsnew.title}}</h2>
+            <p>{{home.whatsnew.the_latest_additions_to_lecturamet}}</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>{{home.whatsnew.new}}</h3>
+                <ul>
+{{notes_new_short}}
+                </ul>
+            </div>
+        </div>
+{{#if has_roadmap}}
+        <p style="text-align:center; margin-top:2rem;">
+            <a href="{{link_page_roadmap}}" class="btn">{{home.whatsnew.and_for_the_next_version}}</a>
+        </p>
+{{/if}}
+        <p style="text-align:center; margin-top:2rem;"><a href="{{link_page_news}}" class="btn">{{home.link.news}}</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -956,9 +959,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="{{link_page_faq}}" class="btn">{{home.link.faq}}</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-{{> survey}}
 
 <!-- 9. FOOTER -->
 {{> footer}}

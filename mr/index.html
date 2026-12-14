@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">पुढे काय आणायचे हे ठरवण्यात आम्हाला मदत करा</span><span class="survey-sub">लहान आणि निनावी प्रश्न. इच्छा असेल तरच उत्तर द्या.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">तुमच्या आवडीनिवडी आणि पूर्वीच्या वाचनानुसार Lecturameter ने तुम्हाला पुस्तके सुचवावीत असे तुम्हाला वाटते का?</span><span class="reco-sub">तुम्ही वाचलेली पुस्तके, तुमचे रेटिंग आणि आवडते प्रकार यांच्या आधारे तुम्हाला नवीन वाचन शोधता येईल.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">होय, मला खूप आवडेल.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ते कसे काम करते यावर अवलंबून मला रस असू शकतो.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">मी ते वापरणार नाही.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">मला खात्री नाही.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">त्याने कशाचा विचार करावा असे तुम्हाला वाटते?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">माझी सर्वाधिक रेटिंग असलेली पुस्तके.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">माझे आवडते प्रकार आणि लेखक.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">मी फॉलो करत असलेल्या मालिका.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">माझे अलीकडचे वाचन.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">या सगळ्याचे मिश्रण.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">तुमचे बॅकअप साठवण्यासाठी आणखी जागा हव्यात का?</span><span class="reco-sub">सध्या: Google Drive, iCloud आणि फोनमधील एक फोल्डर. तुम्ही वापराल ते निवडा.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">इतर क्लाउड</button></span>
+    </div>
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">तुम्हाला Mac साठी Lecturameter आवृत्तीमध्ये रस असेल का?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">मला रस आहे</span><span class="mac-ok">धन्यवाद!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">आणि तुमच्या ब्राउझरमध्ये?</span><span class="reco-sub">तुम्हाला Lecturameter ब्राउझरमध्येही वापरायला आवडेल का?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">होय</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">नाही</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">तुम्ही कोणता ब्राउझर वापरता?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">इतर</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">तुम्ही पालक, संरक्षक किंवा शिक्षक आहात का? मुलांनी अधिक आणि चांगले वाचावे म्हणून Lecturameter ची मुलांसाठीची आवृत्ती तुम्हाला आवडेल का?</span><span class="reco-sub">ही अगदी सुरुवातीची कल्पना आहे.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">होय</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">नाही</button></span>
+    </div>
+    <span class="reco-sub kids-contact">याबद्दल बोलायचे असल्यास मला येथे लिहा: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="या प्रश्नांबद्दल तुम्हाला काही सांगायचे आहे का?" aria-label="या प्रश्नांबद्दल तुम्हाला काही सांगायचे आहे का?"></textarea>
+        <span class="reco-sub survey-hint">कृपया वैयक्तिक माहिती लिहू नका.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">पाठवा</button>
+    </form>
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">इतर वाचन ॲप्सशी Lecturameter ची तुलना</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>१४-१२-२०२६ रोजी Android ॲप्स आणि Google Play (स्पेन) मध्ये तपासले.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">खाते</th>
+                        <td class="us">गरज नाही; डेटा तुमच्या फोनवरच राहतो</td>
+                        <td>आवश्यक</td>
+                        <td>आवश्यक</td>
+                        <td>ऐच्छिक</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">सोशल नेटवर्क</th>
+                        <td class="us">नाही; कधीकधी तात्पुरते इव्हेंट्स असतात, ज्यांसाठी अकाउंट लागत नाही</td>
+                        <td>होय</td>
+                        <td>होय</td>
+                        <td>नाही</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">जाहिराती</th>
+                        <td class="us">जाहिराती नाहीत</td>
+                        <td>होय</td>
+                        <td>नाही</td>
+                        <td>होय (Premium त्या काढून टाकते)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">किंमत</th>
+                        <td class="us">मोफत; Pro एकदाच खरेदी (&#8364;4.99)</td>
+                        <td>मोफत</td>
+                        <td>ॲपमधील खरेदीसह मोफत</td>
+                        <td>ॲपमधील खरेदीसह मोफत</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">इव्हेंट्स</span>
+            <h2 id="events-title">समुदायासोबत वाचा. तुमच्या लायब्ररीसोबत खेळा.</h2>
+            <p>एखादा इव्हेंट सुरू असताना तो अॅपमध्ये दिसतो. आज दोन प्रकार आहेत: जागतिक वाचन आव्हान आणि तुमच्याच पुस्तकांसह पत्त्यांचा खेळ.</p>
+        </div>
+        <div class="events-what">
+            <h3>इव्हेंट्स म्हणजे काय?</h3>
+            <ul>
+                <li><strong>तात्पुरते.</strong> Lecturameter मध्ये अधूनमधून एखादा इव्हेंट असतो, सुरुवातीची आणि शेवटची तारीख असलेला.</li>
+                <li><strong>अकाउंट नाही.</strong> तुम्ही प्रोफाइलने नव्हे, तर तात्पुरत्या टोपणनावाने सहभागी होता.</li>
+                <li><strong>सामाजिक किंवा नाही, स्पर्धात्मक किंवा नाही.</strong> काही समुदायासोबत खेळले जातात, तर काही एकट्याने, क्रमवारीसह किंवा त्याशिवाय.</li>
+                <li><strong>आधी जाहीर केलेल्या तारखा.</strong> तारखा आधी सोशल मीडियावर जाहीर केल्या जातात, आणि इव्हेंट सुरू असताना तुम्ही ॲपमधून सहभागी होता.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">जागतिक आव्हान · 14 दिवस</p>
+                <h3>महावाचन</h3>
+                <ul class="event-list">
+                <li>टायमरचे मिनिटे मोजले जातात, पुस्तके, कॉमिक, मंगा आणि ऑडिओबुकमध्ये.</li>
+                <li>संपूर्ण समुदायासाठी एक समान उद्दिष्ट. ते ओलांडले तरी मोजणी सुरू राहते.</li>
+                <li>टोपणनावासह लाइव्ह लीडरबोर्ड आणि अवतार म्हणून तुमचा Pagi.</li>
+                <li>संपल्यावर, प्रत्येक सहभागीसाठी तुमचे स्थान असलेले इव्हेंट कार्ड.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">उदाहरण</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>समुदायाचे उद्दिष्ट</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">लीडरबोर्ड</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>तुम्ही</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>विसरलेली लायब्ररी</h3>
+                <ul class="event-list">
+                <li>तुमच्या लायब्ररीतून 3 पुस्तके निवडा: प्रत्येक पुस्तक त्याच्या प्रकाराच्या आद्यरूपासह कार्ड बनते.</li>
+                <li>कपाटे ओलांडून शेवटच्या बॉसला हरवण्यासाठी 5 ते 10 मिनिटांच्या फेऱ्या.</li>
+                <li>गुणांचे लीडरबोर्ड: दररोजच्या तुमच्या सर्वोत्तम 3 फेऱ्या मोजल्या जातात.</li>
+                <li>पुस्तके कमी आहेत? लायब्ररी तुम्हाला खंड उसने देते, प्रत्येक आद्यरूपासाठी एक.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">उदाहरण</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">सहभागी होण्यासाठी तुमचे वय 16 किंवा त्याहून अधिक असले पाहिजे. सध्या कोणताही इव्हेंट सुरू नसल्यास अॅप तुम्हाला तसे सांगते.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>वाचक म्हणून स्वतःला ओळखा</h2>
-            <p>तुमच्या वाचनाचा पुरेपूर फायदा घेण्यासाठी आव्हाने, Bingo, विजेट्स आणि बरेच काही. 3.7 मध्ये नवीन: आव्हाने आणि Bingo विजेट्स.</p>
+            <p>तुमच्या वाचनाचा पुरेपूर फायदा घेण्यासाठी आव्हाने, Bingo, विजेट्स आणि बरेच काही.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>तुमची आकडेवारी बिघडू न देता पुस्तक काही काळ बाजूला ठेवा</h3><p>“थांबवलेले” ही स्वतःची वेगळी स्थिती आहे, “सोडून दिलेले” पेक्षा वेगळी. पुस्तक तुम्ही जिथे ठेवले तिथेच वाट पाहते आणि थांबवलेले दिवस मोजले जात नाहीत.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter हे सोशल नेटवर्क नाही. तुमची कार्डे तुम्ही वापरता त्या नेटवर्कवर जातात.</h3><p>स्टोरीसाठी तयार 1080×1920 उभी कार्डे बनवा आणि तुम्ही आधीपासून जिथे आहात तिथेच शेअर करा. खाते नाही, प्रोफाइल नाही, फॉलोअर नाहीत. 3.9 / iOS 1.1.0 मध्ये साप्ताहिक आणि मासिक सारांशांना नवी रचना आणि अधिक आकडेवारी मिळते.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">इव्हेंट्स</span>
-            <h2 id="events-title">समुदायासोबत वाचा. तुमच्या लायब्ररीसोबत खेळा.</h2>
-            <p>एखादा इव्हेंट सुरू असताना तो अॅपमध्ये दिसतो. आज दोन प्रकार आहेत: जागतिक वाचन आव्हान आणि तुमच्याच पुस्तकांसह पत्त्यांचा खेळ.</p>
-        </div>
-        <div class="events-what">
-            <h3>इव्हेंट्स म्हणजे काय?</h3>
-            <ul>
-                <li><strong>तात्पुरते.</strong> Lecturameter मध्ये अधूनमधून एखादा इव्हेंट असतो, सुरुवातीची आणि शेवटची तारीख असलेला.</li>
-                <li><strong>अकाउंट नाही.</strong> तुम्ही प्रोफाइलने नव्हे, तर तात्पुरत्या टोपणनावाने सहभागी होता.</li>
-                <li><strong>सामाजिक किंवा नाही, स्पर्धात्मक किंवा नाही.</strong> काही समुदायासोबत खेळले जातात, तर काही एकट्याने, क्रमवारीसह किंवा त्याशिवाय.</li>
-                <li><strong>आधी जाहीर केलेल्या तारखा.</strong> तारखा आधी सोशल मीडियावर जाहीर केल्या जातात, आणि इव्हेंट सुरू असताना तुम्ही ॲपमधून सहभागी होता.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">जागतिक आव्हान · 14 दिवस</p>
-                <h3>महावाचन</h3>
-                <ul class="event-list">
-                <li>टायमरचे मिनिटे मोजले जातात, पुस्तके, कॉमिक, मंगा आणि ऑडिओबुकमध्ये.</li>
-                <li>संपूर्ण समुदायासाठी एक समान उद्दिष्ट. ते ओलांडले तरी मोजणी सुरू राहते.</li>
-                <li>टोपणनावासह लाइव्ह लीडरबोर्ड आणि अवतार म्हणून तुमचा Pagi.</li>
-                <li>संपल्यावर, प्रत्येक सहभागीसाठी तुमचे स्थान असलेले इव्हेंट कार्ड.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">उदाहरण</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>समुदायाचे उद्दिष्ट</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">लीडरबोर्ड</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>तुम्ही</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>विसरलेली लायब्ररी</h3>
-                <ul class="event-list">
-                <li>तुमच्या लायब्ररीतून 3 पुस्तके निवडा: प्रत्येक पुस्तक त्याच्या प्रकाराच्या आद्यरूपासह कार्ड बनते.</li>
-                <li>कपाटे ओलांडून शेवटच्या बॉसला हरवण्यासाठी 5 ते 10 मिनिटांच्या फेऱ्या.</li>
-                <li>गुणांचे लीडरबोर्ड: दररोजच्या तुमच्या सर्वोत्तम 3 फेऱ्या मोजल्या जातात.</li>
-                <li>पुस्तके कमी आहेत? लायब्ररी तुम्हाला खंड उसने देते, प्रत्येक आद्यरूपासाठी एक.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">उदाहरण</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">सहभागी होण्यासाठी तुमचे वय 16 किंवा त्याहून अधिक असले पाहिजे. सध्या कोणताही इव्हेंट सुरू नसल्यास अॅप तुम्हाला तसे सांगते.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>पॅच नोट्स v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameter मध्ये नुकत्याच जोडलेल्या गोष्टी.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>नवीन</h3>
-                <ul>
-                    <li><strong>इव्हेंट्स:</strong> जागतिक वाचन आव्हाने आणि Lecturameter Quest</li>
-                    <li><strong>दोन नवीन Pro थीम:</strong> वही आणि वन</li>
-                    <li>थीम स्वतंत्रपणे किंवा बंडलमध्ये खरेदी करा</li>
-                    <li>नवीन स्थिती थांबवलेले आणि अरेषीय वाचन</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">सर्व पॅच नोट्स आणि आवृत्तीचा इतिहास</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhone आणि Android वर Lecturameter</h2>
         <p>iPhone आवृत्तीमध्ये Android सारखीच मुख्य वैशिष्ट्ये आहेत: लायब्ररी, वाचन स्टॉपवॉच, आकडेवारी, आव्हाने, Bingo, Pagi आणि दृश्य थीम. फरक असे आहेत.</p>
         <p><a href="./platforms/" class="btn">सर्व फरक पहा</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">इतर वाचन ॲप्सशी Lecturameter ची तुलना</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>१४-१२-२०२६ रोजी Android ॲप्स आणि Google Play (स्पेन) मध्ये तपासले.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">खाते</th>
-                        <td class="us">गरज नाही; डेटा तुमच्या फोनवरच राहतो</td>
-                        <td>आवश्यक</td>
-                        <td>आवश्यक</td>
-                        <td>ऐच्छिक</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">सोशल नेटवर्क</th>
-                        <td class="us">नाही; कधीकधी तात्पुरते इव्हेंट्स असतात, ज्यांसाठी अकाउंट लागत नाही</td>
-                        <td>होय</td>
-                        <td>होय</td>
-                        <td>नाही</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">जाहिराती</th>
-                        <td class="us">जाहिराती नाहीत</td>
-                        <td>होय</td>
-                        <td>नाही</td>
-                        <td>होय (Premium त्या काढून टाकते)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">किंमत</th>
-                        <td class="us">मोफत; Pro एकदाच खरेदी (&#8364;4.99)</td>
-                        <td>मोफत</td>
-                        <td>ॲपमधील खरेदीसह मोफत</td>
-                        <td>ॲपमधील खरेदीसह मोफत</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>पॅच नोट्स v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameter मध्ये नुकत्याच जोडलेल्या गोष्टी.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>नवीन</h3>
+                <ul>
+                    <li><strong>इव्हेंट्स:</strong> जागतिक वाचन आव्हाने आणि Lecturameter Quest</li>
+                    <li><strong>दोन नवीन Pro थीम:</strong> वही आणि वन</li>
+                    <li>थीम स्वतंत्रपणे किंवा बंडलमध्ये खरेदी करा</li>
+                    <li>नवीन स्थिती थांबवलेले आणि अरेषीय वाचन</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">सर्व पॅच नोट्स आणि आवृत्तीचा इतिहास</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">सर्व प्रश्न पहा</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">पुढे काय आणायचे हे ठरवण्यात आम्हाला मदत करा</span><span class="survey-sub">लहान आणि निनावी प्रश्न. इच्छा असेल तरच उत्तर द्या.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>धन्यवाद!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">तुमच्या आवडीनिवडी आणि पूर्वीच्या वाचनानुसार Lecturameter ने तुम्हाला पुस्तके सुचवावीत असे तुम्हाला वाटते का?</span><span class="reco-sub">तुम्ही वाचलेली पुस्तके, तुमचे रेटिंग आणि आवडते प्रकार यांच्या आधारे तुम्हाला नवीन वाचन शोधता येईल.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">होय, मला खूप आवडेल.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ते कसे काम करते यावर अवलंबून मला रस असू शकतो.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">मी ते वापरणार नाही.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">मला खात्री नाही.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">त्याने कशाचा विचार करावा असे तुम्हाला वाटते?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">माझी सर्वाधिक रेटिंग असलेली पुस्तके.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">माझे आवडते प्रकार आणि लेखक.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">मी फॉलो करत असलेल्या मालिका.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">माझे अलीकडचे वाचन.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">या सगळ्याचे मिश्रण.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">तुमचे बॅकअप साठवण्यासाठी आणखी जागा हव्यात का?</span><span class="reco-sub">सध्या: Google Drive, iCloud आणि फोनमधील एक फोल्डर. तुम्ही वापराल ते निवडा.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">इतर क्लाउड</button></span>
-    </div>
-    <span class="reco-thanks" hidden>धन्यवाद!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">तुम्हाला Mac साठी Lecturameter आवृत्तीमध्ये रस असेल का?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">मला रस आहे</span><span class="mac-ok">धन्यवाद!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>धन्यवाद!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">आणि तुमच्या ब्राउझरमध्ये?</span><span class="reco-sub">तुम्हाला Lecturameter ब्राउझरमध्येही वापरायला आवडेल का?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">होय</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">नाही</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">तुम्ही कोणता ब्राउझर वापरता?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">इतर</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">तुम्ही पालक, संरक्षक किंवा शिक्षक आहात का? मुलांनी अधिक आणि चांगले वाचावे म्हणून Lecturameter ची मुलांसाठीची आवृत्ती तुम्हाला आवडेल का?</span><span class="reco-sub">ही अगदी सुरुवातीची कल्पना आहे.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">होय</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">नाही</button></span>
-    </div>
-    <span class="reco-sub kids-contact">याबद्दल बोलायचे असल्यास मला येथे लिहा: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>धन्यवाद!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="या प्रश्नांबद्दल तुम्हाला काही सांगायचे आहे का?" aria-label="या प्रश्नांबद्दल तुम्हाला काही सांगायचे आहे का?"></textarea>
-        <span class="reco-sub survey-hint">कृपया वैयक्तिक माहिती लिहू नका.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">पाठवा</button>
-    </form>
-    <span class="reco-thanks" hidden>धन्यवाद!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

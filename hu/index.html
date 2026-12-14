@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Segíts eldönteni, mi legyen a következő</span><span class="survey-sub">Rövid, névtelen kérdések. Csak akkor válaszolj, ha van kedved.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Szeretnéd, ha a Lecturameter az ízlésed és a korábbi olvasmányaid alapján ajánlana könyveket?</span><span class="reco-sub">Új olvasmányokat fedezhetnél fel az általad olvasott könyvek, az értékeléseid és a kedvenc műfajaid alapján.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Igen, nagyon örülnék neki.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Érdekelhet, attól függően, hogyan működik.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nem használnám.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nem vagyok biztos benne.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Mit vegyen figyelembe?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">A legjobbra értékelt könyveimet.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">A kedvenc műfajaimat és szerzőimet.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">A sorozatokat, amelyeket követek.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">A legutóbbi olvasmányaimat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Mindezek kombinációját.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Szeretnél több helyet a biztonsági mentéseid tárolására?</span><span class="reco-sub">Ma: Google Drive, iCloud és egy mappa a telefonon. Jelöld meg, amelyeket használnál.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Másik felhő</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Érdekelne egy Mac-es Lecturameter-verzió?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Érdekel</span><span class="mac-ok">Köszönjük!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">És a böngésződben?</span><span class="reco-sub">Szeretnéd a Lecturametert a böngészőből is használni?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nem</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Melyik böngészőt használod?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Másik</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Szülő, gyám vagy tanár vagy? Szeretnél a Lecturameterből gyerekverziót, hogy a gyerekek többet és jobban olvassanak?</span><span class="reco-sub">Ez még csak egy korai ötlet.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nem</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Ha beszélnél róla, írj nekem ide: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Van valami mondanivalód ezekről a kérdésekről?" aria-label="Van valami mondanivalód ezekről a kérdésekről?"></textarea>
+        <span class="reco-sub survey-hint">Kérjük, ne írj személyes adatokat.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Küldés</button>
+    </form>
+    <span class="reco-thanks" hidden>Köszönjük!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">A Lecturameter más olvasóalkalmazásokkal összevetve</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Ellenőrizve az Android-alkalmazásokban és a Google Playen (Spanyolország), 2026. 12. 14-én.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Fiók</th>
+                        <td class="us">Nem kell; az adatok a telefonodon maradnak</td>
+                        <td>Kötelező</td>
+                        <td>Kötelező</td>
+                        <td>Nem kötelező</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Közösségi háló</th>
+                        <td class="us">Nem; néha vannak ideiglenes események, amelyekhez nem kell fiók</td>
+                        <td>Igen</td>
+                        <td>Igen</td>
+                        <td>Nem</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklámok</th>
+                        <td class="us">Nincs reklám</td>
+                        <td>Igen</td>
+                        <td>Nem</td>
+                        <td>Igen (a Premium eltávolítja)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Ár</th>
+                        <td class="us">Ingyenes; Pro egyszeri vásárlással (&#8364;4.99)</td>
+                        <td>Ingyenes</td>
+                        <td>Ingyenes, alkalmazáson belüli vásárlásokkal</td>
+                        <td>Ingyenes, alkalmazáson belüli vásárlásokkal</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Események</span>
+            <h2 id="events-title">Olvass a közösséggel. Játssz a könyvtáraddal.</h2>
+            <p>Az események akkor jelennek meg az alkalmazásban, ha éppen van aktív. Ma kétféle van: egy globális olvasási kihívás és egy kártyajáték a saját könyveiddel.</p>
+        </div>
+        <div class="events-what">
+            <h3>Mik azok az események?</h3>
+            <ul>
+                <li><strong>Időszakosak.</strong> Időnként van egy esemény a Lecturameterben, kezdő és záró dátummal.</li>
+                <li><strong>Fiók nélkül.</strong> Ideiglenes beceneveddel veszel részt, nem profillal.</li>
+                <li><strong>Közösségiek vagy sem, versengőek vagy sem.</strong> Egyeket a közösséggel játszol, másokat egyedül, ranglistával vagy anélkül.</li>
+                <li><strong>Előre meghirdetett időponttal.</strong> A dátumokat előre közzétesszük a közösségi médiában, és az appból csatlakozol, amikor az esemény aktív.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Globális kihívás · 14 nap</p>
+                <h3>A Nagy Olvasás</h3>
+                <ul class="event-list">
+                <li>Az időzítő percei számítanak, könyvekben, képregényekben, mangában és hangoskönyvekben.</li>
+                <li>Közös cél az egész közösségnek. Ha túlteljesítik, tovább számít.</li>
+                <li>Élő ranglista álnévvel és a Pagi-del avatarként.</li>
+                <li>A végén az esemény kártyája a helyezéseddel, minden résztvevőnek.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Szemléltető példa</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Közösségi cél</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Ranglista</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>te</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Az elfeledett könyvtár</h3>
+                <ul class="event-list">
+                <li>Válassz 3 könyvet a könyvtáradból: mindegyikből egy kártya lesz a műfaja archetípusával.</li>
+                <li>5–10 perces körök, hogy átkelj a polcokon és legyőzd a végső főnököt.</li>
+                <li>Pontranglista: minden nap a 3 legjobb köröd számít.</li>
+                <li>Kevés a könyved? A könyvtár köteteket kölcsönöz neked, archetípusonként egyet.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Szemléltető példa</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">A részvételhez legalább 16 évesnek kell lenned. Ha éppen nincs aktív esemény, az alkalmazás szól.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Ismerd meg magad olvasóként</h2>
-            <p>Kihívások, bingók, widgetek és még több funkció, hogy a legtöbbet hozd ki az olvasásból. Újdonság a 3.7-ben: kihívás- és bingówidgetek.</p>
+            <p>Kihívások, bingók, widgetek és még több funkció, hogy a legtöbbet hozd ki az olvasásból.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Tegyél félre egy könyvet egy időre anélkül, hogy tönkremenne a statisztikád</h3><p>A Szüneteltetve külön állapot, más, mint az Elhagyott. A könyv ott vár, ahol abbahagytad, a szüneteltetett napok pedig nem számítanak.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>A Lecturameter nem közösségi hálózat. A kártyáid arra mennek, amelyiket használod.</h3><p>Készíts álló, 1080×1920-as kártyákat, sztorikhoz készen, és oszd meg ott, ahol már vagy. Fiók, profil és követők nélkül. A 3.9 / iOS 1.1.0-es verzióban a heti és havi összesítők új dizájnt és több statisztikát kapnak.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Események</span>
-            <h2 id="events-title">Olvass a közösséggel. Játssz a könyvtáraddal.</h2>
-            <p>Az események akkor jelennek meg az alkalmazásban, ha éppen van aktív. Ma kétféle van: egy globális olvasási kihívás és egy kártyajáték a saját könyveiddel.</p>
-        </div>
-        <div class="events-what">
-            <h3>Mik azok az események?</h3>
-            <ul>
-                <li><strong>Időszakosak.</strong> Időnként van egy esemény a Lecturameterben, kezdő és záró dátummal.</li>
-                <li><strong>Fiók nélkül.</strong> Ideiglenes beceneveddel veszel részt, nem profillal.</li>
-                <li><strong>Közösségiek vagy sem, versengőek vagy sem.</strong> Egyeket a közösséggel játszol, másokat egyedül, ranglistával vagy anélkül.</li>
-                <li><strong>Előre meghirdetett időponttal.</strong> A dátumokat előre közzétesszük a közösségi médiában, és az appból csatlakozol, amikor az esemény aktív.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Globális kihívás · 14 nap</p>
-                <h3>A Nagy Olvasás</h3>
-                <ul class="event-list">
-                <li>Az időzítő percei számítanak, könyvekben, képregényekben, mangában és hangoskönyvekben.</li>
-                <li>Közös cél az egész közösségnek. Ha túlteljesítik, tovább számít.</li>
-                <li>Élő ranglista álnévvel és a Pagi-del avatarként.</li>
-                <li>A végén az esemény kártyája a helyezéseddel, minden résztvevőnek.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Szemléltető példa</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Közösségi cél</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Ranglista</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>te</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Az elfeledett könyvtár</h3>
-                <ul class="event-list">
-                <li>Válassz 3 könyvet a könyvtáradból: mindegyikből egy kártya lesz a műfaja archetípusával.</li>
-                <li>5–10 perces körök, hogy átkelj a polcokon és legyőzd a végső főnököt.</li>
-                <li>Pontranglista: minden nap a 3 legjobb köröd számít.</li>
-                <li>Kevés a könyved? A könyvtár köteteket kölcsönöz neked, archetípusonként egyet.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Szemléltető példa</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">A részvételhez legalább 16 évesnek kell lenned. Ha éppen nincs aktív esemény, az alkalmazás szól.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Patch megjegyzések v3.9 / iOS 1.1.0</h2>
-            <p>A Lecturameter legújabb fejlesztései.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Újdonságok</h3>
-                <ul>
-                    <li><strong>Események:</strong> globális olvasási kihívások és Lecturameter Quest</li>
-                    <li><strong>Két új Pro téma:</strong> Füzet és Erdő</li>
-                    <li>Vásárolj témákat egyenként vagy csomagban</li>
-                    <li><strong>Új állapot:</strong> Szüneteltetve, és nem lineáris olvasás</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Az összes frissítési jegyzet és a verziótörténet</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter iPhone-on és Androidon</h2>
         <p>Az iPhone-os verzió fő funkciói ugyanazok, mint Androidon: könyvtár, olvasási időzítő, statisztika, kihívások, bingó, Pagi és a vizuális témák. Ezek a különbségek.</p>
         <p><a href="./platforms/" class="btn">Összes különbség megtekintése</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">A Lecturameter más olvasóalkalmazásokkal összevetve</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Ellenőrizve az Android-alkalmazásokban és a Google Playen (Spanyolország), 2026. 12. 14-én.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Fiók</th>
-                        <td class="us">Nem kell; az adatok a telefonodon maradnak</td>
-                        <td>Kötelező</td>
-                        <td>Kötelező</td>
-                        <td>Nem kötelező</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Közösségi háló</th>
-                        <td class="us">Nem; néha vannak ideiglenes események, amelyekhez nem kell fiók</td>
-                        <td>Igen</td>
-                        <td>Igen</td>
-                        <td>Nem</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reklámok</th>
-                        <td class="us">Nincs reklám</td>
-                        <td>Igen</td>
-                        <td>Nem</td>
-                        <td>Igen (a Premium eltávolítja)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Ár</th>
-                        <td class="us">Ingyenes; Pro egyszeri vásárlással (&#8364;4.99)</td>
-                        <td>Ingyenes</td>
-                        <td>Ingyenes, alkalmazáson belüli vásárlásokkal</td>
-                        <td>Ingyenes, alkalmazáson belüli vásárlásokkal</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Patch megjegyzések v3.9 / iOS 1.1.0</h2>
+            <p>A Lecturameter legújabb fejlesztései.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Újdonságok</h3>
+                <ul>
+                    <li><strong>Események:</strong> globális olvasási kihívások és Lecturameter Quest</li>
+                    <li><strong>Két új Pro téma:</strong> Füzet és Erdő</li>
+                    <li>Vásárolj témákat egyenként vagy csomagban</li>
+                    <li><strong>Új állapot:</strong> Szüneteltetve, és nem lineáris olvasás</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Az összes frissítési jegyzet és a verziótörténet</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Összes kérdés megtekintése</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Segíts eldönteni, mi legyen a következő</span><span class="survey-sub">Rövid, névtelen kérdések. Csak akkor válaszolj, ha van kedved.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Köszönjük!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Szeretnéd, ha a Lecturameter az ízlésed és a korábbi olvasmányaid alapján ajánlana könyveket?</span><span class="reco-sub">Új olvasmányokat fedezhetnél fel az általad olvasott könyvek, az értékeléseid és a kedvenc műfajaid alapján.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Igen, nagyon örülnék neki.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Érdekelhet, attól függően, hogyan működik.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nem használnám.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nem vagyok biztos benne.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Mit vegyen figyelembe?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">A legjobbra értékelt könyveimet.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">A kedvenc műfajaimat és szerzőimet.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">A sorozatokat, amelyeket követek.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">A legutóbbi olvasmányaimat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Mindezek kombinációját.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Szeretnél több helyet a biztonsági mentéseid tárolására?</span><span class="reco-sub">Ma: Google Drive, iCloud és egy mappa a telefonon. Jelöld meg, amelyeket használnál.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Másik felhő</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Köszönjük!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Érdekelne egy Mac-es Lecturameter-verzió?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Érdekel</span><span class="mac-ok">Köszönjük!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Köszönjük!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">És a böngésződben?</span><span class="reco-sub">Szeretnéd a Lecturametert a böngészőből is használni?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nem</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Melyik böngészőt használod?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Másik</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Szülő, gyám vagy tanár vagy? Szeretnél a Lecturameterből gyerekverziót, hogy a gyerekek többet és jobban olvassanak?</span><span class="reco-sub">Ez még csak egy korai ötlet.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nem</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Ha beszélnél róla, írj nekem ide: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Köszönjük!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Van valami mondanivalód ezekről a kérdésekről?" aria-label="Van valami mondanivalód ezekről a kérdésekről?"></textarea>
-        <span class="reco-sub survey-hint">Kérjük, ne írj személyes adatokat.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Küldés</button>
-    </form>
-    <span class="reco-thanks" hidden>Köszönjük!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

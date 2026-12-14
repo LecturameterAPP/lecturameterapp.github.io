@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">请帮我们决定接下来做什么</span><span class="survey-sub">几个简短的匿名问题，想回答再回答。</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>谢谢!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">你希望 Lecturameter 根据你的口味和过往阅读为你推荐书籍吗？</span><span class="reco-sub">你可以根据读过的书、你的评分和喜爱的类型发现新的读物。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">是的，我很期待。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">视其运作方式，我可能会感兴趣。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">我不会使用。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">我不确定。</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">你希望它考虑哪些因素？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">我评分最高的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">我喜爱的类型和作者。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">我追的系列。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">我最近读的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">综合以上所有。</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">想要更多保存备份的位置吗？</span><span class="reco-sub">目前支持：Google Drive、iCloud 和手机上的文件夹。勾选你会使用的。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">其他云盘</button></span>
+    </div>
+    <span class="reco-thanks" hidden>谢谢!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">你会对 Mac 版 Lecturameter 感兴趣吗?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我感兴趣</span><span class="mac-ok">谢谢!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>谢谢!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">那在浏览器里呢？</span><span class="reco-sub">你也想在浏览器里使用 Lecturameter 吗？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">否</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">你用的是哪款浏览器？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">其他</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">您是家长、监护人或老师吗？您希望有儿童版的 Lecturameter，让孩子们读得更多、读得更好吗？</span><span class="reco-sub">这只是一个早期的想法。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
+    </div>
+    <span class="reco-sub kids-contact">如果您想和我聊聊，请发邮件至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>谢谢!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="对这些问题有什么想说的吗？" aria-label="对这些问题有什么想说的吗？"></textarea>
+        <span class="reco-sub survey-hint">请不要填写个人信息。</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">发送</button>
+    </form>
+    <span class="reco-thanks" hidden>谢谢!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter 与其他阅读应用对比</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>2026年12月14日已在 Android 应用和 Google Play（西班牙）核实。</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">账号</th>
+                        <td class="us">不需要；数据保留在你的手机里</td>
+                        <td>必须</td>
+                        <td>必须</td>
+                        <td>可选</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">社交网络</th>
+                        <td class="us">没有；有时会有无需账号的限时活动</td>
+                        <td>是</td>
+                        <td>是</td>
+                        <td>否</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">广告</th>
+                        <td class="us">无广告</td>
+                        <td>是</td>
+                        <td>否</td>
+                        <td>是（Premium 可去除）</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">价格</th>
+                        <td class="us">免费；Pro 一次性购买（&#8364;4.99）</td>
+                        <td>免费</td>
+                        <td>免费，含应用内购买</td>
+                        <td>免费，含应用内购买</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">活动</span>
+            <h2 id="events-title">和社区一起读。用你的书库来玩。</h2>
+            <p>有活动进行时，它会出现在应用里。目前有两种：全球阅读挑战，以及用你自己的书玩的卡牌游戏。</p>
+        </div>
+        <div class="events-what">
+            <h3>什么是活动？</h3>
+            <ul>
+                <li><strong>限时。</strong>Lecturameter 时不时会举办活动，有开始日期和结束日期。</li>
+                <li><strong>无需账号。</strong>你用一个临时昵称参与，而不是用个人资料。</li>
+                <li><strong>可社交也可独享，可竞技也可佛系。</strong>有些活动和社区一起玩，有些则自己玩，有的带排行榜，有的没有。</li>
+                <li><strong>日期提前公布。</strong>日期会提前在社交媒体上公布，活动开始后你可以在应用内加入。</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">全球挑战 · 14 天</p>
+                <h3>大阅读</h3>
+                <ul class="event-list">
+                <li>计时器的分钟数会计入，图书、漫画、漫画书和有声书都算。</li>
+                <li>全社区共同的目标。即使超额，也会继续累计。</li>
+                <li>使用化名的实时排行榜，头像是你的 Pagi。</li>
+                <li>结束后，每位参与者都会收到带有你名次的活动卡片。</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">示例</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>社区目标</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">排行榜</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>你</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>被遗忘的图书馆</h3>
+                <ul class="event-list">
+                <li>从你的书库挑选 3 本书：每本都会变成一张带有所属类型原型的卡牌。</li>
+                <li>每局 5 到 10 分钟，穿过书架，击败最终首领。</li>
+                <li>积分排行榜：每天计入你最好的 3 局。</li>
+                <li>书不够？图书馆会借给你几卷，每种原型一卷。</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">示例</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">需年满 16 岁才能参加。如果当前没有进行中的活动，应用会告诉你。</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>更了解作为读者的自己</h2>
-            <p>挑战、Bingo、小部件等更多功能，帮你把阅读玩出花样。3.7 新增：挑战和 Bingo 小部件。</p>
+            <p>挑战、Bingo、小部件等更多功能，帮你把阅读玩出花样。</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>把一本书先放一放，又不会弄乱你的统计</h3><p>“已暂停”是独立的状态，和“已放弃”不同。书会停在你放下的地方，暂停的天数不计入。</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter 不是社交网络。你的卡片会发到你正在用的那个平台。</h3><p>制作适合 Story 的 1080×1920 竖版卡片，直接分享到你已经在用的地方。无需账号，没有主页，没有粉丝。 在 3.9 / iOS 1.1.0 版本中，每周和每月总结采用了全新设计，并提供更多统计数据。</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">活动</span>
-            <h2 id="events-title">和社区一起读。用你的书库来玩。</h2>
-            <p>有活动进行时，它会出现在应用里。目前有两种：全球阅读挑战，以及用你自己的书玩的卡牌游戏。</p>
-        </div>
-        <div class="events-what">
-            <h3>什么是活动？</h3>
-            <ul>
-                <li><strong>限时。</strong>Lecturameter 时不时会举办活动，有开始日期和结束日期。</li>
-                <li><strong>无需账号。</strong>你用一个临时昵称参与，而不是用个人资料。</li>
-                <li><strong>可社交也可独享，可竞技也可佛系。</strong>有些活动和社区一起玩，有些则自己玩，有的带排行榜，有的没有。</li>
-                <li><strong>日期提前公布。</strong>日期会提前在社交媒体上公布，活动开始后你可以在应用内加入。</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">全球挑战 · 14 天</p>
-                <h3>大阅读</h3>
-                <ul class="event-list">
-                <li>计时器的分钟数会计入，图书、漫画、漫画书和有声书都算。</li>
-                <li>全社区共同的目标。即使超额，也会继续累计。</li>
-                <li>使用化名的实时排行榜，头像是你的 Pagi。</li>
-                <li>结束后，每位参与者都会收到带有你名次的活动卡片。</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">示例</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>社区目标</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">排行榜</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>你</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>被遗忘的图书馆</h3>
-                <ul class="event-list">
-                <li>从你的书库挑选 3 本书：每本都会变成一张带有所属类型原型的卡牌。</li>
-                <li>每局 5 到 10 分钟，穿过书架，击败最终首领。</li>
-                <li>积分排行榜：每天计入你最好的 3 局。</li>
-                <li>书不够？图书馆会借给你几卷，每种原型一卷。</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">示例</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">需年满 16 岁才能参加。如果当前没有进行中的活动，应用会告诉你。</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>更新说明 v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameter 的最新更新。</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>新增</h3>
-                <ul>
-                    <li><strong>活动：</strong>全球阅读挑战和 Lecturameter Quest</li>
-                    <li><strong>两个新的 Pro 主题：</strong>笔记本和森林</li>
-                    <li>主题可单独购买或打包购买</li>
-                    <li>新增“已暂停”状态和非线性阅读</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">全部更新说明与版本历史</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhone 和 Android 上的 Lecturameter</h2>
         <p>iPhone 版拥有与 Android 相同的主要功能：书库、阅读计时器、统计、挑战、Bingo、Pagi 和各种视觉主题。以下是两者的差异。</p>
         <p><a href="./platforms/" class="btn">查看所有差异</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter 与其他阅读应用对比</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>2026年12月14日已在 Android 应用和 Google Play（西班牙）核实。</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">账号</th>
-                        <td class="us">不需要；数据保留在你的手机里</td>
-                        <td>必须</td>
-                        <td>必须</td>
-                        <td>可选</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">社交网络</th>
-                        <td class="us">没有；有时会有无需账号的限时活动</td>
-                        <td>是</td>
-                        <td>是</td>
-                        <td>否</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">广告</th>
-                        <td class="us">无广告</td>
-                        <td>是</td>
-                        <td>否</td>
-                        <td>是（Premium 可去除）</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">价格</th>
-                        <td class="us">免费；Pro 一次性购买（&#8364;4.99）</td>
-                        <td>免费</td>
-                        <td>免费，含应用内购买</td>
-                        <td>免费，含应用内购买</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>更新说明 v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameter 的最新更新。</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>新增</h3>
+                <ul>
+                    <li><strong>活动：</strong>全球阅读挑战和 Lecturameter Quest</li>
+                    <li><strong>两个新的 Pro 主题：</strong>笔记本和森林</li>
+                    <li>主题可单独购买或打包购买</li>
+                    <li>新增“已暂停”状态和非线性阅读</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">全部更新说明与版本历史</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">查看所有问题</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">请帮我们决定接下来做什么</span><span class="survey-sub">几个简短的匿名问题，想回答再回答。</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>谢谢!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">你希望 Lecturameter 根据你的口味和过往阅读为你推荐书籍吗？</span><span class="reco-sub">你可以根据读过的书、你的评分和喜爱的类型发现新的读物。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">是的，我很期待。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">视其运作方式，我可能会感兴趣。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">我不会使用。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">我不确定。</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">你希望它考虑哪些因素？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">我评分最高的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">我喜爱的类型和作者。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">我追的系列。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">我最近读的书。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">综合以上所有。</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">想要更多保存备份的位置吗？</span><span class="reco-sub">目前支持：Google Drive、iCloud 和手机上的文件夹。勾选你会使用的。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">其他云盘</button></span>
-    </div>
-    <span class="reco-thanks" hidden>谢谢!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">你会对 Mac 版 Lecturameter 感兴趣吗?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我感兴趣</span><span class="mac-ok">谢谢!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>谢谢!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">那在浏览器里呢？</span><span class="reco-sub">你也想在浏览器里使用 Lecturameter 吗？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">否</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">你用的是哪款浏览器？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">其他</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">您是家长、监护人或老师吗？您希望有儿童版的 Lecturameter，让孩子们读得更多、读得更好吗？</span><span class="reco-sub">这只是一个早期的想法。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">否</button></span>
-    </div>
-    <span class="reco-sub kids-contact">如果您想和我聊聊，请发邮件至 <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>谢谢!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="对这些问题有什么想说的吗？" aria-label="对这些问题有什么想说的吗？"></textarea>
-        <span class="reco-sub survey-hint">请不要填写个人信息。</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">发送</button>
-    </form>
-    <span class="reco-thanks" hidden>谢谢!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

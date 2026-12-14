@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">அடுத்து என்ன வர வேண்டும் என்பதை முடிவு செய்ய உதவுங்கள்</span><span class="survey-sub">சிறிய, பெயர் குறிப்பிடாத கேள்விகள். விருப்பம் இருந்தால் மட்டும் பதிலளியுங்கள்.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>நன்றி!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">உங்கள் ரசனை மற்றும் முன்பு படித்தவற்றின் அடிப்படையில் Lecturameter உங்களுக்கு புத்தகங்களைப் பரிந்துரைக்க வேண்டுமா?</span><span class="reco-sub">நீங்கள் படித்த புத்தகங்கள், உங்கள் மதிப்பீடுகள் மற்றும் விருப்பமான வகைகளின் அடிப்படையில் புதிய வாசிப்புகளைக் கண்டறியலாம்.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">ஆம், எனக்கு மிகவும் பிடிக்கும்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">அது எப்படிச் செயல்படுகிறது என்பதைப் பொறுத்து எனக்கு ஆர்வம் இருக்கலாம்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">நான் அதைப் பயன்படுத்த மாட்டேன்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">எனக்கு உறுதியாகத் தெரியவில்லை.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">அது எவற்றைக் கணக்கில் எடுத்துக்கொள்ள வேண்டும் என்று விரும்புகிறீர்கள்?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">நான் அதிகமாக மதிப்பிட்ட புத்தகங்கள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">எனக்குப் பிடித்த வகைகளும் எழுத்தாளர்களும்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">நான் தொடரும் தொடர்கள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">என் சமீபத்திய வாசிப்புகள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">எல்லாவற்றின் கலவை.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">உங்கள் காப்புப் பிரதிகளைச் சேமிக்க மேலும் இடங்கள் வேண்டுமா?</span><span class="reco-sub">இன்று: Google Drive, iCloud மற்றும் தொலைபேசியில் ஒரு கோப்புறை. நீங்கள் பயன்படுத்துவதைத் தேர்ந்தெடுக்கவும்.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">மற்றொரு கிளவுட்</button></span>
+    </div>
+    <span class="reco-thanks" hidden>நன்றி!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac-க்கான Lecturameter பதிப்பில் உங்களுக்கு ஆர்வம் உள்ளதா?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">எனக்கு ஆர்வம் உள்ளது</span><span class="mac-ok">நன்றி!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>நன்றி!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">உங்கள் உலாவியில்?</span><span class="reco-sub">Lecturameter-ஐ உங்கள் உலாவியிலும் பயன்படுத்த விரும்புகிறீர்களா?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">ஆம்</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">இல்லை</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">எந்த உலாவியைப் பயன்படுத்துகிறீர்கள்?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">மற்றவை</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">நீங்கள் பெற்றோர், பாதுகாவலர் அல்லது ஆசிரியரா? குழந்தைகள் அதிகமாகவும் சிறப்பாகவும் படிக்க Lecturameter-இன் குழந்தைகளுக்கான பதிப்பு வேண்டுமா?</span><span class="reco-sub">இது ஆரம்பகட்ட யோசனை மட்டுமே.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">ஆம்</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">இல்லை</button></span>
+    </div>
+    <span class="reco-sub kids-contact">இதைப் பற்றி பேச விரும்பினால், எனக்கு இங்கே எழுதுங்கள்: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>நன்றி!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="இந்தக் கேள்விகளில் ஏதாவது பற்றி சொல்ல விரும்புகிறீர்களா?" aria-label="இந்தக் கேள்விகளில் ஏதாவது பற்றி சொல்ல விரும்புகிறீர்களா?"></textarea>
+        <span class="reco-sub survey-hint">தனிப்பட்ட தகவல்களை எழுத வேண்டாம்.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">அனுப்பு</button>
+    </form>
+    <span class="reco-thanks" hidden>நன்றி!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">மற்ற வாசிப்பு ஆப்களுடன் Lecturameter ஒப்பீடு</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>14-12-2026 அன்று Android பயன்பாடுகளிலும் Google Play (ஸ்பெயின்) இலும் சரிபார்க்கப்பட்டது.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">கணக்கு</th>
+                        <td class="us">தேவையில்லை; தரவு உங்கள் ஃபோனிலேயே இருக்கும்</td>
+                        <td>கட்டாயம்</td>
+                        <td>கட்டாயம்</td>
+                        <td>விருப்பம்</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">சமூக வலைதளம்</th>
+                        <td class="us">இல்லை; சில சமயம் கணக்கு தேவையில்லாத தற்காலிக நிகழ்வுகள் இருக்கும்</td>
+                        <td>ஆம்</td>
+                        <td>ஆம்</td>
+                        <td>இல்லை</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">விளம்பரங்கள்</th>
+                        <td class="us">விளம்பரங்கள் இல்லை</td>
+                        <td>ஆம்</td>
+                        <td>இல்லை</td>
+                        <td>ஆம் (Premium அவற்றை நீக்கும்)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">விலை</th>
+                        <td class="us">இலவசம்; Pro ஒருமுறை வாங்குதல் (&#8364;4.99)</td>
+                        <td>இலவசம்</td>
+                        <td>ஆப்-இல் வாங்குதல்களுடன் இலவசம்</td>
+                        <td>ஆப்-இல் வாங்குதல்களுடன் இலவசம்</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">நிகழ்வுகள்</span>
+            <h2 id="events-title">சமூகத்துடன் வாசியுங்கள். உங்கள் நூலகத்துடன் விளையாடுங்கள்.</h2>
+            <p>ஒரு நிகழ்வு செயலில் இருக்கும்போது அது ஆப்பில் தோன்றும். இன்று இரண்டு வகைகள் உள்ளன: உலகளாவிய வாசிப்புச் சவால் மற்றும் உங்கள் சொந்தப் புத்தகங்களுடன் ஒரு சீட்டு விளையாட்டு.</p>
+        </div>
+        <div class="events-what">
+            <h3>நிகழ்வுகள் என்றால் என்ன?</h3>
+            <ul>
+                <li><strong>தற்காலிகம்.</strong> அவ்வப்போது Lecturameter-இல் தொடக்கத் தேதியும் முடிவுத் தேதியும் கொண்ட ஒரு நிகழ்வு இருக்கும்.</li>
+                <li><strong>கணக்கு இல்லை.</strong> சுயவிவரத்துடன் அல்ல, தற்காலிக புனைப்பெயருடன் பங்கேற்கிறீர்கள்.</li>
+                <li><strong>சமூகமாகவோ இல்லாமலோ, போட்டியாகவோ இல்லாமலோ.</strong> சில சமூகத்துடன், சில தனியாக, தரவரிசையுடன் அல்லது இல்லாமல் விளையாடப்படும்.</li>
+                <li><strong>முன்கூட்டியே அறிவிக்கப்படும்.</strong> தேதிகள் முன்பே சமூக ஊடகங்களில் அறிவிக்கப்படும்; நிகழ்வு செயலில் இருக்கும்போது செயலியிலிருந்து இணைகிறீர்கள்.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">உலகளாவிய சவால் · 14 நாட்கள்</p>
+                <h3>பெரும் வாசிப்பு</h3>
+                <ul class="event-list">
+                <li>டைமரின் நிமிடங்கள் கணக்கில் வரும், புத்தகங்கள், காமிக், மங்கா, ஆடியோ புத்தகங்களில்.</li>
+                <li>முழு சமூகத்துக்கும் ஒரு பொது இலக்கு. அதைத் தாண்டினாலும் எண்ணிக்கை தொடரும்.</li>
+                <li>புனைபெயருடன் நேரடி தரவரிசை, அவதாராக உங்கள் Pagi.</li>
+                <li>முடிந்ததும், ஒவ்வொரு பங்கேற்பாளருக்கும் உங்கள் இடத்துடன் நிகழ்வு கார்டு.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">எடுத்துக்காட்டு</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>சமூக இலக்கு</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">தரவரிசை</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>நீங்கள்</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>மறந்துபோன நூலகம்</h3>
+                <ul class="event-list">
+                <li>உங்கள் நூலகத்திலிருந்து 3 புத்தகங்களைத் தேர்ந்தெடுங்கள்: ஒவ்வொன்றும் அதன் வகையின் முன்மாதிரியுடன் கார்டாக மாறும்.</li>
+                <li>அலமாரிகளைக் கடந்து இறுதி பாஸை வெல்ல 5 முதல் 10 நிமிட ரன்கள்.</li>
+                <li>புள்ளிகள் தரவரிசை: ஒவ்வொரு நாளும் உங்கள் சிறந்த 3 ரன்கள் கணக்கில் வரும்.</li>
+                <li>புத்தகங்கள் குறைவா? நூலகம் உங்களுக்குத் தொகுதிகளைக் கடனாகத் தரும், ஒவ்வொரு முன்மாதிரிக்கும் ஒன்று.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">எடுத்துக்காட்டு</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">பங்கேற்க உங்களுக்கு 16 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும். இப்போது செயலில் எந்த நிகழ்வும் இல்லையென்றால் ஆப் உங்களுக்குச் சொல்லும்.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>ஒரு வாசகராக உங்களை அறிந்துகொள்ளுங்கள்</h2>
-            <p>சவால்கள், Bingo, விட்ஜெட்டுகள் மற்றும் உங்கள் வாசிப்பைச் சிறப்பாக்கும் மேலும் பல அம்சங்கள். 3.7-ல் புதியது: சவால்கள் மற்றும் Bingo விட்ஜெட்டுகள்.</p>
+            <p>சவால்கள், Bingo, விட்ஜெட்டுகள் மற்றும் உங்கள் வாசிப்பைச் சிறப்பாக்கும் மேலும் பல அம்சங்கள்.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>உங்கள் புள்ளிவிவரங்கள் கெடாமல் ஒரு புத்தகத்தை சிறிது காலம் ஒதுக்கி வையுங்கள்</h3><p>“இடைநிறுத்தப்பட்டது” என்பது தனி நிலை, “கைவிடப்பட்டது” நிலையிலிருந்து வேறுபட்டது. புத்தகம் நீங்கள் விட்ட இடத்திலேயே காத்திருக்கும், இடைநிறுத்திய நாட்கள் கணக்கில் வராது.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter சமூக வலைத்தளம் அல்ல. உங்கள் கார்டுகள் நீங்கள் பயன்படுத்தும் தளத்துக்குச் செல்லும்.</h3><p>ஸ்டோரிக்குத் தயாரான 1080×1920 செங்குத்து கார்டுகளை உருவாக்கி, நீங்கள் ஏற்கனவே இருக்கும் இடத்திலேயே பகிருங்கள். கணக்கு இல்லை, சுயவிவரம் இல்லை, பின்தொடர்பவர்கள் இல்லை. 3.9 / iOS 1.1.0-இல் வாராந்திர, மாதாந்திர சுருக்கங்கள் புதிய வடிவமைப்புடன் அதிக புள்ளிவிவரங்களைப் பெறுகின்றன.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">நிகழ்வுகள்</span>
-            <h2 id="events-title">சமூகத்துடன் வாசியுங்கள். உங்கள் நூலகத்துடன் விளையாடுங்கள்.</h2>
-            <p>ஒரு நிகழ்வு செயலில் இருக்கும்போது அது ஆப்பில் தோன்றும். இன்று இரண்டு வகைகள் உள்ளன: உலகளாவிய வாசிப்புச் சவால் மற்றும் உங்கள் சொந்தப் புத்தகங்களுடன் ஒரு சீட்டு விளையாட்டு.</p>
-        </div>
-        <div class="events-what">
-            <h3>நிகழ்வுகள் என்றால் என்ன?</h3>
-            <ul>
-                <li><strong>தற்காலிகம்.</strong> அவ்வப்போது Lecturameter-இல் தொடக்கத் தேதியும் முடிவுத் தேதியும் கொண்ட ஒரு நிகழ்வு இருக்கும்.</li>
-                <li><strong>கணக்கு இல்லை.</strong> சுயவிவரத்துடன் அல்ல, தற்காலிக புனைப்பெயருடன் பங்கேற்கிறீர்கள்.</li>
-                <li><strong>சமூகமாகவோ இல்லாமலோ, போட்டியாகவோ இல்லாமலோ.</strong> சில சமூகத்துடன், சில தனியாக, தரவரிசையுடன் அல்லது இல்லாமல் விளையாடப்படும்.</li>
-                <li><strong>முன்கூட்டியே அறிவிக்கப்படும்.</strong> தேதிகள் முன்பே சமூக ஊடகங்களில் அறிவிக்கப்படும்; நிகழ்வு செயலில் இருக்கும்போது செயலியிலிருந்து இணைகிறீர்கள்.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">உலகளாவிய சவால் · 14 நாட்கள்</p>
-                <h3>பெரும் வாசிப்பு</h3>
-                <ul class="event-list">
-                <li>டைமரின் நிமிடங்கள் கணக்கில் வரும், புத்தகங்கள், காமிக், மங்கா, ஆடியோ புத்தகங்களில்.</li>
-                <li>முழு சமூகத்துக்கும் ஒரு பொது இலக்கு. அதைத் தாண்டினாலும் எண்ணிக்கை தொடரும்.</li>
-                <li>புனைபெயருடன் நேரடி தரவரிசை, அவதாராக உங்கள் Pagi.</li>
-                <li>முடிந்ததும், ஒவ்வொரு பங்கேற்பாளருக்கும் உங்கள் இடத்துடன் நிகழ்வு கார்டு.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">எடுத்துக்காட்டு</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>சமூக இலக்கு</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">தரவரிசை</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>நீங்கள்</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>மறந்துபோன நூலகம்</h3>
-                <ul class="event-list">
-                <li>உங்கள் நூலகத்திலிருந்து 3 புத்தகங்களைத் தேர்ந்தெடுங்கள்: ஒவ்வொன்றும் அதன் வகையின் முன்மாதிரியுடன் கார்டாக மாறும்.</li>
-                <li>அலமாரிகளைக் கடந்து இறுதி பாஸை வெல்ல 5 முதல் 10 நிமிட ரன்கள்.</li>
-                <li>புள்ளிகள் தரவரிசை: ஒவ்வொரு நாளும் உங்கள் சிறந்த 3 ரன்கள் கணக்கில் வரும்.</li>
-                <li>புத்தகங்கள் குறைவா? நூலகம் உங்களுக்குத் தொகுதிகளைக் கடனாகத் தரும், ஒவ்வொரு முன்மாதிரிக்கும் ஒன்று.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">எடுத்துக்காட்டு</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">பங்கேற்க உங்களுக்கு 16 வயது அல்லது அதற்கு மேல் இருக்க வேண்டும். இப்போது செயலில் எந்த நிகழ்வும் இல்லையென்றால் ஆப் உங்களுக்குச் சொல்லும்.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>பேட்ச் குறிப்புகள் v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameter-இல் சமீபத்திய சேர்க்கைகள்.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>புதியவை</h3>
-                <ul>
-                    <li><strong>நிகழ்வுகள்:</strong> உலகளாவிய வாசிப்புச் சவால்கள், Lecturameter Quest</li>
-                    <li><strong>புதிய Pro தீம்கள்:</strong> குறிப்பேடு, வனம்</li>
-                    <li>தீம்களைத் தனியாகவோ தொகுப்பாகவோ வாங்கலாம்</li>
-                    <li>புதிய நிலை இடைநிறுத்தப்பட்டது, நேர்கோடற்ற வாசிப்பு</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">அனைத்து பேட்ச் குறிப்புகளும் பதிப்பு வரலாறும்</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhone மற்றும் Android-ல் Lecturameter</h2>
         <p>iPhone பதிப்பில் Android-ல் உள்ள அதே முக்கிய அம்சங்கள் உள்ளன: நூலகம், வாசிப்பு நேரங்காட்டி, புள்ளிவிவரங்கள், சவால்கள், Bingo, பாகி மற்றும் காட்சி தீம்கள். வேறுபாடுகள் இவை.</p>
         <p><a href="./platforms/" class="btn">அனைத்து வேறுபாடுகளையும் காண்க</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">மற்ற வாசிப்பு ஆப்களுடன் Lecturameter ஒப்பீடு</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>14-12-2026 அன்று Android பயன்பாடுகளிலும் Google Play (ஸ்பெயின்) இலும் சரிபார்க்கப்பட்டது.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">கணக்கு</th>
-                        <td class="us">தேவையில்லை; தரவு உங்கள் ஃபோனிலேயே இருக்கும்</td>
-                        <td>கட்டாயம்</td>
-                        <td>கட்டாயம்</td>
-                        <td>விருப்பம்</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">சமூக வலைதளம்</th>
-                        <td class="us">இல்லை; சில சமயம் கணக்கு தேவையில்லாத தற்காலிக நிகழ்வுகள் இருக்கும்</td>
-                        <td>ஆம்</td>
-                        <td>ஆம்</td>
-                        <td>இல்லை</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">விளம்பரங்கள்</th>
-                        <td class="us">விளம்பரங்கள் இல்லை</td>
-                        <td>ஆம்</td>
-                        <td>இல்லை</td>
-                        <td>ஆம் (Premium அவற்றை நீக்கும்)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">விலை</th>
-                        <td class="us">இலவசம்; Pro ஒருமுறை வாங்குதல் (&#8364;4.99)</td>
-                        <td>இலவசம்</td>
-                        <td>ஆப்-இல் வாங்குதல்களுடன் இலவசம்</td>
-                        <td>ஆப்-இல் வாங்குதல்களுடன் இலவசம்</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>பேட்ச் குறிப்புகள் v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameter-இல் சமீபத்திய சேர்க்கைகள்.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>புதியவை</h3>
+                <ul>
+                    <li><strong>நிகழ்வுகள்:</strong> உலகளாவிய வாசிப்புச் சவால்கள், Lecturameter Quest</li>
+                    <li><strong>புதிய Pro தீம்கள்:</strong> குறிப்பேடு, வனம்</li>
+                    <li>தீம்களைத் தனியாகவோ தொகுப்பாகவோ வாங்கலாம்</li>
+                    <li>புதிய நிலை இடைநிறுத்தப்பட்டது, நேர்கோடற்ற வாசிப்பு</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">அனைத்து பேட்ச் குறிப்புகளும் பதிப்பு வரலாறும்</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">அனைத்து கேள்விகளையும் காண்க</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">அடுத்து என்ன வர வேண்டும் என்பதை முடிவு செய்ய உதவுங்கள்</span><span class="survey-sub">சிறிய, பெயர் குறிப்பிடாத கேள்விகள். விருப்பம் இருந்தால் மட்டும் பதிலளியுங்கள்.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>நன்றி!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">உங்கள் ரசனை மற்றும் முன்பு படித்தவற்றின் அடிப்படையில் Lecturameter உங்களுக்கு புத்தகங்களைப் பரிந்துரைக்க வேண்டுமா?</span><span class="reco-sub">நீங்கள் படித்த புத்தகங்கள், உங்கள் மதிப்பீடுகள் மற்றும் விருப்பமான வகைகளின் அடிப்படையில் புதிய வாசிப்புகளைக் கண்டறியலாம்.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">ஆம், எனக்கு மிகவும் பிடிக்கும்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">அது எப்படிச் செயல்படுகிறது என்பதைப் பொறுத்து எனக்கு ஆர்வம் இருக்கலாம்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">நான் அதைப் பயன்படுத்த மாட்டேன்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">எனக்கு உறுதியாகத் தெரியவில்லை.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">அது எவற்றைக் கணக்கில் எடுத்துக்கொள்ள வேண்டும் என்று விரும்புகிறீர்கள்?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">நான் அதிகமாக மதிப்பிட்ட புத்தகங்கள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">எனக்குப் பிடித்த வகைகளும் எழுத்தாளர்களும்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">நான் தொடரும் தொடர்கள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">என் சமீபத்திய வாசிப்புகள்.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">எல்லாவற்றின் கலவை.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">உங்கள் காப்புப் பிரதிகளைச் சேமிக்க மேலும் இடங்கள் வேண்டுமா?</span><span class="reco-sub">இன்று: Google Drive, iCloud மற்றும் தொலைபேசியில் ஒரு கோப்புறை. நீங்கள் பயன்படுத்துவதைத் தேர்ந்தெடுக்கவும்.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">மற்றொரு கிளவுட்</button></span>
-    </div>
-    <span class="reco-thanks" hidden>நன்றி!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac-க்கான Lecturameter பதிப்பில் உங்களுக்கு ஆர்வம் உள்ளதா?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">எனக்கு ஆர்வம் உள்ளது</span><span class="mac-ok">நன்றி!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>நன்றி!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">உங்கள் உலாவியில்?</span><span class="reco-sub">Lecturameter-ஐ உங்கள் உலாவியிலும் பயன்படுத்த விரும்புகிறீர்களா?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">ஆம்</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">இல்லை</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">எந்த உலாவியைப் பயன்படுத்துகிறீர்கள்?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">மற்றவை</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">நீங்கள் பெற்றோர், பாதுகாவலர் அல்லது ஆசிரியரா? குழந்தைகள் அதிகமாகவும் சிறப்பாகவும் படிக்க Lecturameter-இன் குழந்தைகளுக்கான பதிப்பு வேண்டுமா?</span><span class="reco-sub">இது ஆரம்பகட்ட யோசனை மட்டுமே.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">ஆம்</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">இல்லை</button></span>
-    </div>
-    <span class="reco-sub kids-contact">இதைப் பற்றி பேச விரும்பினால், எனக்கு இங்கே எழுதுங்கள்: <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>நன்றி!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="இந்தக் கேள்விகளில் ஏதாவது பற்றி சொல்ல விரும்புகிறீர்களா?" aria-label="இந்தக் கேள்விகளில் ஏதாவது பற்றி சொல்ல விரும்புகிறீர்களா?"></textarea>
-        <span class="reco-sub survey-hint">தனிப்பட்ட தகவல்களை எழுத வேண்டாம்.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">அனுப்பு</button>
-    </form>
-    <span class="reco-thanks" hidden>நன்றி!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

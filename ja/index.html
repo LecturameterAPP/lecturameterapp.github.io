@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">次に何をつくるか、ご意見をお聞かせください</span><span class="survey-sub">短くて匿名の質問です。答えたい場合だけで構いません。</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>ありがとうございます!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Lecturameterがあなたの好みやこれまでの読書に合わせて本をおすすめしたら、うれしいですか？</span><span class="reco-sub">これまでに読んだ本、あなたの評価、好きなジャンルをもとに、新しい本に出会えるかもしれません。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">はい、ぜひ使いたいです。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">仕組み次第では興味があるかもしれません。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">使わないと思います。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">まだわかりません。</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">どんなことを考慮してほしいですか？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">高く評価した本。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">好きなジャンルと作家。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">追いかけているシリーズ。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">最近読んだ本。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">すべてを組み合わせたもの。</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">バックアップの保存先をもっと増やしたいですか？</span><span class="reco-sub">現在：Google Drive、iCloud、スマホ内のフォルダ。使いたいものを選んでください。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">その他のクラウド</button></span>
+    </div>
+    <span class="reco-thanks" hidden>ありがとうございます!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Mac版のLecturameterに興味はありますか?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">興味あり</span><span class="mac-ok">ありがとうございます!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>ありがとうございます!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">ブラウザでは？</span><span class="reco-sub">Lecturameterをブラウザでも使ってみたいですか？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">はい</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">いいえ</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">どのブラウザを使っていますか？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">その他</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">保護者、後見人、または先生ですか？子どもたちがもっと上手に、もっとたくさん読めるように、子ども向けのLecturameterがあったら使いたいですか？</span><span class="reco-sub">まだ初期のアイデアです。</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">はい</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">いいえ</button></span>
+    </div>
+    <span class="reco-sub kids-contact">お話ししたい方は、こちらまでメールをお送りください： <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>ありがとうございます!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="これらの質問について、何かご意見はありますか？" aria-label="これらの質問について、何かご意見はありますか？"></textarea>
+        <span class="reco-sub survey-hint">個人情報は書かないでください。</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">送信</button>
+    </form>
+    <span class="reco-thanks" hidden>ありがとうございます!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameterと他の読書アプリの比較</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>2026年12月14日にAndroidアプリとGoogle Play（スペイン）で確認。</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">アカウント</th>
+                        <td class="us">不要。データはスマホの中だけに</td>
+                        <td>必須</td>
+                        <td>必須</td>
+                        <td>任意</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SNS</th>
+                        <td class="us">なし。アカウント不要の期間限定イベントがあることも</td>
+                        <td>はい</td>
+                        <td>はい</td>
+                        <td>いいえ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">広告</th>
+                        <td class="us">広告なし</td>
+                        <td>はい</td>
+                        <td>いいえ</td>
+                        <td>あり（Premiumで非表示）</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">価格</th>
+                        <td class="us">無料。Proは買い切り（&#8364;4.99）</td>
+                        <td>無料</td>
+                        <td>無料（アプリ内課金あり）</td>
+                        <td>無料（アプリ内課金あり）</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">イベント</span>
+            <h2 id="events-title">みんなで読む。自分のライブラリで遊ぶ。</h2>
+            <p>イベントは開催中のときにアプリに表示されます。いまは二種類あります。世界規模の読書チャレンジと、手持ちの本で遊ぶカードゲームです。</p>
+        </div>
+        <div class="events-what">
+            <h3>イベントって？</h3>
+            <ul>
+                <li><strong>期間限定。</strong>Lecturameterでは、ときどき開始日と終了日のあるイベントが開催されます。</li>
+                <li><strong>アカウント不要。</strong>プロフィールではなく、一時的なニックネームで参加します。</li>
+                <li><strong>ソーシャルかどうか、競うかどうか。</strong>みんなで楽しむものもあれば、ひとりで遊ぶものもあり、ランキングの有無もさまざまです。</li>
+                <li><strong>日程は事前にお知らせ。</strong>日程はSNSで事前に告知し、開催中にアプリから参加できます。</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">グローバルチャレンジ · 14日間</p>
+                <h3>みんなで大読書</h3>
+                <ul class="event-list">
+                <li>タイマーの分数がカウントされます。本、コミック、漫画、オーディオブックが対象です。</li>
+                <li>コミュニティ全体の共通目標。達成してもカウントは続きます。</li>
+                <li>ニックネーム表示のライブランキング。アバターはあなたのPagi。</li>
+                <li>終了すると、参加者全員に順位入りのイベントカードが届きます。</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">イメージ例</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>コミュニティの目標</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">ランキング</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>あなた</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>忘れられた図書館</h3>
+                <ul class="event-list">
+                <li>ライブラリから3冊を選びます。それぞれがジャンルのアーキタイプを持つカードになります。</li>
+                <li>5〜10分のランで本棚を抜け、最後のボスを倒そう。</li>
+                <li>ポイントランキング: 毎日のベスト3ランが対象です。</li>
+                <li>本が足りない？ 図書館がアーキタイプごとに一冊ずつ貸してくれます。</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">イメージ例</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">参加は16歳以上です。開催中のイベントがないときは、アプリでお知らせします。</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>読書家としての自分を知ろう</h2>
-            <p>チャレンジ、Bingo、ウィジェットなど、読書をとことん楽しむための機能。3.7の新機能：チャレンジとBingoのウィジェット。</p>
+            <p>チャレンジ、Bingo、ウィジェットなど、読書をとことん楽しむための機能。</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>統計を崩さずに、本をしばらく脇に置けます</h3><p>「一時停止中」は「中断」とは別のステータスです。本は置いたところで待っていて、一時停止していた日数はカウントされません。</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameterはソーシャルネットワークではありません。カードは、あなたが使っているSNSへ。</h3><p>ストーリーにそのまま使える縦型1080×1920のカードを作って、いつもの場所で共有。アカウントもプロフィールもフォロワーも不要です。 3.9 / iOS 1.1.0では、週間・月間サマリーが新デザインになり、統計も増えます。</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">イベント</span>
-            <h2 id="events-title">みんなで読む。自分のライブラリで遊ぶ。</h2>
-            <p>イベントは開催中のときにアプリに表示されます。いまは二種類あります。世界規模の読書チャレンジと、手持ちの本で遊ぶカードゲームです。</p>
-        </div>
-        <div class="events-what">
-            <h3>イベントって？</h3>
-            <ul>
-                <li><strong>期間限定。</strong>Lecturameterでは、ときどき開始日と終了日のあるイベントが開催されます。</li>
-                <li><strong>アカウント不要。</strong>プロフィールではなく、一時的なニックネームで参加します。</li>
-                <li><strong>ソーシャルかどうか、競うかどうか。</strong>みんなで楽しむものもあれば、ひとりで遊ぶものもあり、ランキングの有無もさまざまです。</li>
-                <li><strong>日程は事前にお知らせ。</strong>日程はSNSで事前に告知し、開催中にアプリから参加できます。</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">グローバルチャレンジ · 14日間</p>
-                <h3>みんなで大読書</h3>
-                <ul class="event-list">
-                <li>タイマーの分数がカウントされます。本、コミック、漫画、オーディオブックが対象です。</li>
-                <li>コミュニティ全体の共通目標。達成してもカウントは続きます。</li>
-                <li>ニックネーム表示のライブランキング。アバターはあなたのPagi。</li>
-                <li>終了すると、参加者全員に順位入りのイベントカードが届きます。</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">イメージ例</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>コミュニティの目標</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">ランキング</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>あなた</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>忘れられた図書館</h3>
-                <ul class="event-list">
-                <li>ライブラリから3冊を選びます。それぞれがジャンルのアーキタイプを持つカードになります。</li>
-                <li>5〜10分のランで本棚を抜け、最後のボスを倒そう。</li>
-                <li>ポイントランキング: 毎日のベスト3ランが対象です。</li>
-                <li>本が足りない？ 図書館がアーキタイプごとに一冊ずつ貸してくれます。</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">イメージ例</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">参加は16歳以上です。開催中のイベントがないときは、アプリでお知らせします。</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>パッチノート v3.9 / iOS 1.1.0</h2>
-            <p>Lecturameterに追加された最新の機能。</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>新機能</h3>
-                <ul>
-                    <li><strong>イベント:</strong> 世界規模の読書チャレンジとLecturameter Quest</li>
-                    <li><strong>新しいProテーマが2つ:</strong> ノートと森</li>
-                    <li>テーマを1つずつ、またはセットで購入</li>
-                    <li>新しいステータス「一時停止中」と非線形読書</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">すべてのパッチノートとバージョン履歴</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">iPhoneとAndroidのLecturameter</h2>
         <p>iPhone版にはAndroid版と同じ主な機能があります：ライブラリ、読書タイマー、統計、チャレンジ、Bingo、Pagi、そしてテーマ。違いは次のとおりです。</p>
         <p><a href="./platforms/" class="btn">すべての違いを見る</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameterと他の読書アプリの比較</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>2026年12月14日にAndroidアプリとGoogle Play（スペイン）で確認。</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">アカウント</th>
-                        <td class="us">不要。データはスマホの中だけに</td>
-                        <td>必須</td>
-                        <td>必須</td>
-                        <td>任意</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">SNS</th>
-                        <td class="us">なし。アカウント不要の期間限定イベントがあることも</td>
-                        <td>はい</td>
-                        <td>はい</td>
-                        <td>いいえ</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">広告</th>
-                        <td class="us">広告なし</td>
-                        <td>はい</td>
-                        <td>いいえ</td>
-                        <td>あり（Premiumで非表示）</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">価格</th>
-                        <td class="us">無料。Proは買い切り（&#8364;4.99）</td>
-                        <td>無料</td>
-                        <td>無料（アプリ内課金あり）</td>
-                        <td>無料（アプリ内課金あり）</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>パッチノート v3.9 / iOS 1.1.0</h2>
+            <p>Lecturameterに追加された最新の機能。</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>新機能</h3>
+                <ul>
+                    <li><strong>イベント:</strong> 世界規模の読書チャレンジとLecturameter Quest</li>
+                    <li><strong>新しいProテーマが2つ:</strong> ノートと森</li>
+                    <li>テーマを1つずつ、またはセットで購入</li>
+                    <li>新しいステータス「一時停止中」と非線形読書</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">すべてのパッチノートとバージョン履歴</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">すべての質問を見る</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">次に何をつくるか、ご意見をお聞かせください</span><span class="survey-sub">短くて匿名の質問です。答えたい場合だけで構いません。</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>ありがとうございます!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Lecturameterがあなたの好みやこれまでの読書に合わせて本をおすすめしたら、うれしいですか？</span><span class="reco-sub">これまでに読んだ本、あなたの評価、好きなジャンルをもとに、新しい本に出会えるかもしれません。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">はい、ぜひ使いたいです。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">仕組み次第では興味があるかもしれません。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">使わないと思います。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">まだわかりません。</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">どんなことを考慮してほしいですか？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">高く評価した本。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">好きなジャンルと作家。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">追いかけているシリーズ。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">最近読んだ本。</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">すべてを組み合わせたもの。</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">バックアップの保存先をもっと増やしたいですか？</span><span class="reco-sub">現在：Google Drive、iCloud、スマホ内のフォルダ。使いたいものを選んでください。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">その他のクラウド</button></span>
-    </div>
-    <span class="reco-thanks" hidden>ありがとうございます!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Mac版のLecturameterに興味はありますか?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">興味あり</span><span class="mac-ok">ありがとうございます!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>ありがとうございます!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">ブラウザでは？</span><span class="reco-sub">Lecturameterをブラウザでも使ってみたいですか？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">はい</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">いいえ</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">どのブラウザを使っていますか？</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">その他</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">保護者、後見人、または先生ですか？子どもたちがもっと上手に、もっとたくさん読めるように、子ども向けのLecturameterがあったら使いたいですか？</span><span class="reco-sub">まだ初期のアイデアです。</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">はい</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">いいえ</button></span>
-    </div>
-    <span class="reco-sub kids-contact">お話ししたい方は、こちらまでメールをお送りください： <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>ありがとうございます!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="これらの質問について、何かご意見はありますか？" aria-label="これらの質問について、何かご意見はありますか？"></textarea>
-        <span class="reco-sub survey-hint">個人情報は書かないでください。</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">送信</button>
-    </form>
-    <span class="reco-thanks" hidden>ありがとうございます!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Padėkite mums nuspręsti, kas bus toliau</span><span class="survey-sub">Trumpi anoniminiai klausimai. Atsakykite tik jei norite.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Ačiū!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ar norėtum, kad Lecturameter rekomenduotų knygas pagal tavo skonį ir ankstesnį skaitymą?</span><span class="reco-sub">Galėtum atrasti naujų knygų pagal perskaitytas knygas, savo įvertinimus ir mėgstamiausius žanrus.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Taip, labai norėčiau.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Galbūt mane domintų, priklauso nuo to, kaip veiktų.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nenaudočiau.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nesu tikras (-a).</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Ką norėtum, kad ji atsižvelgtų?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mano aukščiausiai įvertintos knygos.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mano mėgstamiausi žanrai ir autoriai.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serijos, kurias sekiu.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mano neseniai skaitytos knygos.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Visko derinys.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ar norėtumėte daugiau vietų atsarginėms kopijoms saugoti?</span><span class="reco-sub">Šiandien: Google Drive, iCloud ir aplankas telefone. Pažymėkite tuos, kuriuos naudotumėte.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Kita debesija</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Ačiū!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Ar jus domintų „Lecturameter“ versija, skirta „Mac“?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Domina</span><span class="mac-ok">Ačiū!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Ačiū!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">O naršyklėje?</span><span class="reco-sub">Ar norėtum naudoti Lecturameter ir naršyklėje?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Taip</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Kokią naršyklę naudoji?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Kita</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ar esate tėvas, globėjas ar mokytojas? Ar norėtumėte vaikiškos „Lecturameter“ versijos, kad vaikai skaitytų daugiau ir geriau?</span><span class="reco-sub">Tai tik ankstyva idėja.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Taip</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Jei norite tai aptarti, rašykite man adresu <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Ačiū!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Ar norite ką nors pasakyti apie kurį nors iš šių klausimų?" aria-label="Ar norite ką nors pasakyti apie kurį nors iš šių klausimų?"></textarea>
+        <span class="reco-sub survey-hint">Prašome nenurodyti asmens duomenų.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Siųsti</button>
+    </form>
+    <span class="reco-thanks" hidden>Ačiū!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter palyginimas su kitomis skaitymo programėlėmis</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>Patikrinta „Android“ programėlėse ir „Google Play“ (Ispanija) 2026-12-14.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Paskyra</th>
+                        <td class="us">Nereikia; duomenys lieka tavo telefone</td>
+                        <td>Privaloma</td>
+                        <td>Privaloma</td>
+                        <td>Neprivaloma</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Socialinis tinklas</th>
+                        <td class="us">Ne; kartais būna laikinų renginių, kuriems paskyros nereikia</td>
+                        <td>Taip</td>
+                        <td>Taip</td>
+                        <td>Ne</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reklamos</th>
+                        <td class="us">Be reklamų</td>
+                        <td>Taip</td>
+                        <td>Ne</td>
+                        <td>Taip (Premium jas pašalina)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Kaina</th>
+                        <td class="us">Nemokamai; Pro vienkartiniu pirkiniu (&#8364;4.99)</td>
+                        <td>Nemokama</td>
+                        <td>Nemokamai su pirkiniais programėlėje</td>
+                        <td>Nemokamai su pirkiniais programėlėje</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">Renginiai</span>
+            <h2 id="events-title">Skaityk su bendruomene. Žaisk su savo biblioteka.</h2>
+            <p>Renginiai programėlėje atsiranda, kai kuris nors yra aktyvus. Šiuo metu yra dviejų rūšių: pasaulinis skaitymo iššūkis ir kortų žaidimas su tavo paties knygomis.</p>
+        </div>
+        <div class="events-what">
+            <h3>Kas yra renginiai?</h3>
+            <ul>
+                <li><strong>Laikini.</strong> Kartkartėmis Lecturameter vyksta renginys, turintis pradžios ir pabaigos datą.</li>
+                <li><strong>Be paskyros.</strong> Dalyvauji su laikinu slapyvardžiu, o ne su profiliu.</li>
+                <li><strong>Socialiniai ar ne, varžybiniai ar ne.</strong> Vieni žaidžiami su bendruomene, kiti pats, su lentele arba be jos.</li>
+                <li><strong>Su paskelbta data.</strong> Datos skelbiamos iš anksto socialiniuose tinkluose, o prisijungi programėlėje, kai renginys aktyvus.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">Pasaulinis iššūkis · 14 dienų</p>
+                <h3>Didysis skaitymas</h3>
+                <ul class="event-list">
+                <li>Skaičiuojamos laikmačio minutės, knygose, komiksuose, manga ir audioknygose.</li>
+                <li>Bendras visos bendruomenės tikslas. Jei jis viršijamas, skaičiuojama toliau.</li>
+                <li>Tiesioginė lyderių lentelė su slapyvardžiu ir tavo Pagi kaip avataru.</li>
+                <li>Pasibaigus kiekvienas dalyvis gauna renginio kortelę su savo vieta.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">Iliustracinis pavyzdys</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>Bendruomenės tikslas</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">Lyderių lentelė</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>Pamirštoji biblioteka</h3>
+                <ul class="event-list">
+                <li>Išsirink 3 knygas iš savo bibliotekos: kiekviena tampa kortele su savo žanro archetipu.</li>
+                <li>5–10 minučių ėjimai, kad perkirstum lentynas ir nugalėtum galutinį bosą.</li>
+                <li>Taškų lentelė: skaičiuojami tavo 3 geriausi kiekvienos dienos ėjimai.</li>
+                <li>Trūksta knygų? Biblioteka paskolina tomų, po vieną kiekvienam archetipui.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">Iliustracinis pavyzdys</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">Dalyvauti gali tik sulaukę 16 metų ar vyresni. Jei šiuo metu nėra aktyvaus renginio, programėlė tau apie tai pasako.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>Pažink save kaip skaitytoją</h2>
-            <p>Iššūkiai, bingo, valdikliai ir kitos funkcijos, kad iš skaitymo išspaustum viską. Nauja 3.7 versijoje: iššūkių ir bingo valdikliai.</p>
+            <p>Iššūkiai, bingo, valdikliai ir kitos funkcijos, kad iš skaitymo išspaustum viską.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>Pasidėk knygą šalia kuriam laikui nesugadindamas statistikos</h3><p>Pristabdyta yra atskira būsena, kitokia nei Apleista. Knyga laukia ten, kur ją palikai, o pristabdytos dienos neskaičiuojamos.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter nėra socialinis tinklas. Tavo kortelės keliauja į tą, kurį naudoji.</h3><p>Kurk vertikalias 1080×1920 korteles, paruoštas istorijoms, ir bendrink ten, kur jau esi. Be paskyros, be profilio, be sekėjų. 3.9 / iOS 1.1.0 versijoje savaitės ir mėnesio suvestinės gauna naują dizainą ir daugiau statistikos.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">Renginiai</span>
-            <h2 id="events-title">Skaityk su bendruomene. Žaisk su savo biblioteka.</h2>
-            <p>Renginiai programėlėje atsiranda, kai kuris nors yra aktyvus. Šiuo metu yra dviejų rūšių: pasaulinis skaitymo iššūkis ir kortų žaidimas su tavo paties knygomis.</p>
-        </div>
-        <div class="events-what">
-            <h3>Kas yra renginiai?</h3>
-            <ul>
-                <li><strong>Laikini.</strong> Kartkartėmis Lecturameter vyksta renginys, turintis pradžios ir pabaigos datą.</li>
-                <li><strong>Be paskyros.</strong> Dalyvauji su laikinu slapyvardžiu, o ne su profiliu.</li>
-                <li><strong>Socialiniai ar ne, varžybiniai ar ne.</strong> Vieni žaidžiami su bendruomene, kiti pats, su lentele arba be jos.</li>
-                <li><strong>Su paskelbta data.</strong> Datos skelbiamos iš anksto socialiniuose tinkluose, o prisijungi programėlėje, kai renginys aktyvus.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">Pasaulinis iššūkis · 14 dienų</p>
-                <h3>Didysis skaitymas</h3>
-                <ul class="event-list">
-                <li>Skaičiuojamos laikmačio minutės, knygose, komiksuose, manga ir audioknygose.</li>
-                <li>Bendras visos bendruomenės tikslas. Jei jis viršijamas, skaičiuojama toliau.</li>
-                <li>Tiesioginė lyderių lentelė su slapyvardžiu ir tavo Pagi kaip avataru.</li>
-                <li>Pasibaigus kiekvienas dalyvis gauna renginio kortelę su savo vieta.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">Iliustracinis pavyzdys</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>Bendruomenės tikslas</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">Lyderių lentelė</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>tu</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>Pamirštoji biblioteka</h3>
-                <ul class="event-list">
-                <li>Išsirink 3 knygas iš savo bibliotekos: kiekviena tampa kortele su savo žanro archetipu.</li>
-                <li>5–10 minučių ėjimai, kad perkirstum lentynas ir nugalėtum galutinį bosą.</li>
-                <li>Taškų lentelė: skaičiuojami tavo 3 geriausi kiekvienos dienos ėjimai.</li>
-                <li>Trūksta knygų? Biblioteka paskolina tomų, po vieną kiekvienam archetipui.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">Iliustracinis pavyzdys</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">Dalyvauti gali tik sulaukę 16 metų ar vyresni. Jei šiuo metu nėra aktyvaus renginio, programėlė tau apie tai pasako.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>Pataisymų pastabos v3.9 / iOS 1.1.0</h2>
-            <p>Naujausi Lecturameter papildymai.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>Nauja</h3>
-                <ul>
-                    <li><strong>Renginiai:</strong> pasauliniai skaitymo iššūkiai ir Lecturameter Quest</li>
-                    <li><strong>Dvi naujos Pro temos:</strong> Sąsiuvinis ir Giraitė</li>
-                    <li>Pirk temas atskirai arba rinkiniais</li>
-                    <li>Nauja būsena Pristabdyta ir nelinijinis skaitymas</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Visos naujinimų pastabos ir versijų istorija</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter iPhone ir Android</h2>
         <p>iPhone versija turi tas pačias pagrindines funkcijas kaip ir Android: biblioteką, skaitymo laikmatį, statistiką, iššūkius, bingo, Pagi ir vizualines temas. Štai skirtumai.</p>
         <p><a href="./platforms/" class="btn">Peržiūrėti visus skirtumus</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter palyginimas su kitomis skaitymo programėlėmis</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>Patikrinta „Android“ programėlėse ir „Google Play“ (Ispanija) 2026-12-14.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">Paskyra</th>
-                        <td class="us">Nereikia; duomenys lieka tavo telefone</td>
-                        <td>Privaloma</td>
-                        <td>Privaloma</td>
-                        <td>Neprivaloma</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Socialinis tinklas</th>
-                        <td class="us">Ne; kartais būna laikinų renginių, kuriems paskyros nereikia</td>
-                        <td>Taip</td>
-                        <td>Taip</td>
-                        <td>Ne</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Reklamos</th>
-                        <td class="us">Be reklamų</td>
-                        <td>Taip</td>
-                        <td>Ne</td>
-                        <td>Taip (Premium jas pašalina)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Kaina</th>
-                        <td class="us">Nemokamai; Pro vienkartiniu pirkiniu (&#8364;4.99)</td>
-                        <td>Nemokama</td>
-                        <td>Nemokamai su pirkiniais programėlėje</td>
-                        <td>Nemokamai su pirkiniais programėlėje</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>Pataisymų pastabos v3.9 / iOS 1.1.0</h2>
+            <p>Naujausi Lecturameter papildymai.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>Nauja</h3>
+                <ul>
+                    <li><strong>Renginiai:</strong> pasauliniai skaitymo iššūkiai ir Lecturameter Quest</li>
+                    <li><strong>Dvi naujos Pro temos:</strong> Sąsiuvinis ir Giraitė</li>
+                    <li>Pirk temas atskirai arba rinkiniais</li>
+                    <li>Nauja būsena Pristabdyta ir nelinijinis skaitymas</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">Visos naujinimų pastabos ir versijų istorija</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Peržiūrėti visus klausimus</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Padėkite mums nuspręsti, kas bus toliau</span><span class="survey-sub">Trumpi anoniminiai klausimai. Atsakykite tik jei norite.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Ačiū!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ar norėtum, kad Lecturameter rekomenduotų knygas pagal tavo skonį ir ankstesnį skaitymą?</span><span class="reco-sub">Galėtum atrasti naujų knygų pagal perskaitytas knygas, savo įvertinimus ir mėgstamiausius žanrus.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Taip, labai norėčiau.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Galbūt mane domintų, priklauso nuo to, kaip veiktų.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Nenaudočiau.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nesu tikras (-a).</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Ką norėtum, kad ji atsižvelgtų?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mano aukščiausiai įvertintos knygos.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mano mėgstamiausi žanrai ir autoriai.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serijos, kurias sekiu.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mano neseniai skaitytos knygos.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Visko derinys.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ar norėtumėte daugiau vietų atsarginėms kopijoms saugoti?</span><span class="reco-sub">Šiandien: Google Drive, iCloud ir aplankas telefone. Pažymėkite tuos, kuriuos naudotumėte.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Kita debesija</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Ačiū!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Ar jus domintų „Lecturameter“ versija, skirta „Mac“?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Domina</span><span class="mac-ok">Ačiū!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Ačiū!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">O naršyklėje?</span><span class="reco-sub">Ar norėtum naudoti Lecturameter ir naršyklėje?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Taip</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ne</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Kokią naršyklę naudoji?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Kita</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ar esate tėvas, globėjas ar mokytojas? Ar norėtumėte vaikiškos „Lecturameter“ versijos, kad vaikai skaitytų daugiau ir geriau?</span><span class="reco-sub">Tai tik ankstyva idėja.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Taip</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Jei norite tai aptarti, rašykite man adresu <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Ačiū!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Ar norite ką nors pasakyti apie kurį nors iš šių klausimų?" aria-label="Ar norite ką nors pasakyti apie kurį nors iš šių klausimų?"></textarea>
-        <span class="reco-sub survey-hint">Prašome nenurodyti asmens duomenų.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Siųsti</button>
-    </form>
-    <span class="reco-thanks" hidden>Ačiū!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">

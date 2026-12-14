@@ -507,6 +507,129 @@
     </div>
 </section>
 
+<!-- ENCUESTA (arriba, tras las reseñas) -->
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">עזרו לנו להחליט מה יבוא אחר כך</span><span class="survey-sub">שאלות קצרות ואנונימיות. אפשר לענות רק אם רוצים.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">היית רוצה ש-Lecturameter ימליץ לך על ספרים לפי הטעם שלך והקריאות הקודמות שלך?</span><span class="reco-sub">תוכל/י לגלות קריאות חדשות לפי הספרים שקראת, הדירוגים שלך והז'אנרים האהובים עליך.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">כן, אשמח מאוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ייתכן שזה יעניין אותי, תלוי באופן שבו זה יעבוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">לא הייתי משתמש/ת בזה.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">אני לא בטוח/ה.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">מה היית רוצה שיילקח בחשבון?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">הספרים בעלי הדירוג הגבוה ביותר שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">הז'אנרים והסופרים האהובים עליי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">הסדרות שאני עוקב/ת אחריהן.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">הקריאות האחרונות שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">שילוב של הכול.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">רוצים עוד מקומות לשמירת הגיבויים שלכם?</span><span class="reco-sub">היום: Google Drive, iCloud ותיקייה בטלפון. סמנו את אלה שהייתם משתמשים בהם.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">ענן אחר</button></span>
+    </div>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">האם תהיה לך עניין בגרסה של Lecturameter ל-Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">מעניין אותי</span><span class="mac-ok">תודה!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">ומה לגבי הדפדפן שלך?</span><span class="reco-sub">היית רוצה להשתמש ב-Lecturameter גם בדפדפן?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">לא</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">באיזה דפדפן אתה משתמש?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">אחר</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">האם אתם הורים, אפוטרופוסים או מורים? האם תרצו גרסת ילדים של Lecturameter, כדי שילדים יקראו יותר וטוב יותר?</span><span class="reco-sub">זהו רעיון ראשוני.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">לא</button></span>
+    </div>
+    <span class="reco-sub kids-contact">אם תרצו לדבר על כך, כתבו לי ל־ <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="יש לכם משהו להוסיף על אחת מהשאלות האלה?" aria-label="יש לכם משהו להוסיף על אחת מהשאלות האלה?"></textarea>
+        <span class="reco-sub survey-hint">נא לא לכלול פרטים אישיים.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">שליחה</button>
+    </form>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
+
+<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
+<section class="band band-compare" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+        <div class="section-head">
+            <h2 id="compare-title">Lecturameter בהשוואה לאפליקציות קריאה אחרות</h2>
+        </div>
+        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+            <table class="compare-table">
+                <caption>נבדק באפליקציות האנדרואיד וב-Google Play (ספרד) ב-14.12.2026.</caption>
+                <thead>
+                    <tr>
+                        <td></td>
+                        <th scope="col" class="us">Lecturameter</th>
+                        <th scope="col">Goodreads</th>
+                        <th scope="col">StoryGraph</th>
+                        <th scope="col">Bookmory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">חשבון</th>
+                        <td class="us">לא צריך; הנתונים נשארים בטלפון שלך</td>
+                        <td>חובה</td>
+                        <td>חובה</td>
+                        <td>אופציונלי</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">רשת חברתית</th>
+                        <td class="us">לא; לפעמים יש אירועים זמניים שאינם דורשים חשבון</td>
+                        <td>כן</td>
+                        <td>כן</td>
+                        <td>לא</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">פרסומות</th>
+                        <td class="us">בלי פרסומות</td>
+                        <td>כן</td>
+                        <td>לא</td>
+                        <td>כן (Premium מסיר אותן)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">מחיר</th>
+                        <td class="us">חינם; Pro ברכישה חד-פעמית (&#8364;4.99)</td>
+                        <td>חינם</td>
+                        <td>חינם עם רכישות בתוך האפליקציה</td>
+                        <td>חינם עם רכישות בתוך האפליקציה</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 <!-- 2. METRICS -->
 <section class="band" id="metrics">
     <div class="container">
@@ -532,6 +655,71 @@
     </div>
 </div>
 
+
+<!-- 3.4 EVENTOS -->
+<section class="band band-events" id="events" aria-labelledby="events-title">
+    <div class="container">
+        <div class="section-head">
+            <span class="sec-tag">אירועים</span>
+            <h2 id="events-title">קרא עם הקהילה. שחק עם הספרייה שלך.</h2>
+            <p>אירועים מופיעים באפליקציה כשאחד מהם פעיל. כיום יש שני סוגים: אתגר קריאה עולמי ומשחק קלפים עם הספרים שלך.</p>
+        </div>
+        <div class="events-what">
+            <h3>מה זה אירועים?</h3>
+            <ul>
+                <li><strong>זמניים.</strong> מדי פעם יש ב-Lecturameter אירוע, עם תאריך התחלה ותאריך סיום.</li>
+                <li><strong>בלי חשבון.</strong> משתתפים עם כינוי זמני, לא עם פרופיל.</li>
+                <li><strong>חברתיים או לא, תחרותיים או לא.</strong> חלקם משחקים עם הקהילה וחלקם לבד, עם דירוג או בלעדיו.</li>
+                <li><strong>עם תאריך שמוכרז מראש.</strong> התאריכים מוכרזים מראש ברשתות החברתיות, ומצטרפים מהאפליקציה כשהאירוע פעיל.</li>
+            </ul>
+        </div>
+        <div class="events-grid">
+            <article class="event-card event-read reveal-up">
+                <p class="event-kicker">אתגר עולמי · 14 ימים</p>
+                <h3>הקריאה הגדולה</h3>
+                <ul class="event-list">
+                <li>דקות הטיימר נספרות, בספרים, קומיקס, מנגה וספרי שמע.</li>
+                <li>יעד משותף לכל הקהילה. אם עוברים אותו, הספירה נמשכת.</li>
+                <li>טבלת דירוג חיה עם כינוי בדוי וה-Pagi שלך כאווטאר.</li>
+                <li>בסיום, כרטיס האירוע עם המקום שלך, לכל משתתף.</li>
+                </ul>
+                <div class="event-demo" aria-hidden="true">
+                    <p class="demo-label">דוגמה להמחשה</p>
+                    <div class="goal-meter">
+                        <div class="goal-head"><span>יעד הקהילה</span></div>
+                        <div class="goal-track"><span class="goal-fill"></span></div>
+                    </div>
+                    <p class="board-title">טבלת דירוג</p>
+                    <ol class="board">
+                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
+                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
+                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>אתה</span><span class="sw"><em>371</em><em>405</em></span></li>
+                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
+                    </ol>
+                </div>
+            </article>
+            <article class="event-card event-quest reveal-up d1">
+                <p class="event-kicker">Lecturameter Quest</p>
+                <h3>הספרייה הנשכחת</h3>
+                <ul class="event-list">
+                <li>בחר 3 ספרים מהספרייה שלך: כל אחד הופך לכרטיס עם הארכיטיפ של הז'אנר שלו.</li>
+                <li>ריצות של 5 עד 10 דקות כדי לחצות את המדפים ולנצח את הבוס האחרון.</li>
+                <li>טבלת נקודות: 3 הריצות הטובות שלך בכל יום נספרות.</li>
+                <li>חסרים ספרים? הספרייה משאילה לך כרכים, אחד לכל ארכיטיפ.</li>
+                </ul>
+                <div class="event-demo quest-fan" aria-hidden="true">
+                    <p class="demo-label">דוגמה להמחשה</p>
+                    <div class="fan">
+                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
+                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
+                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <p class="events-note">כדי להשתתף צריך להיות בן 16 ומעלה. אם אין כרגע אירוע פעיל, האפליקציה תגיד לך.</p>
+    </div>
+</section>
 <!-- 3. THREE PILLARS -->
 <section class="band band-alt" id="features">
     <div class="container">
@@ -680,7 +868,7 @@
     <div class="container">
         <div class="section-head">
             <h2>הכר את עצמך כקורא</h2>
-            <p>אתגרים, בינגו, ווידג׳טים ועוד תכונות כדי להפיק את המרב מהקריאה שלך. חדש ב-3.7: ווידג׳טים של אתגרים ושל בינגו.</p>
+            <p>אתגרים, בינגו, ווידג׳טים ועוד תכונות כדי להפיק את המרב מהקריאה שלך.</p>
         </div>
         <div class="grid-cards grid-cards-6">
             <div class="grid-card">
@@ -777,71 +965,6 @@
             <div class="paused-card reveal-up"><h3>הנח ספר בצד לזמן מה בלי לקלקל את הסטטיסטיקות שלך</h3><p>"מושהה" הוא מצב נפרד, שונה מ"ננטש". הספר מחכה איפה שהפסקת, וימי ההשהיה לא נספרים.</p></div>
             <div class="paused-card reveal-up" id="cards"><h3>Lecturameter אינה רשת חברתית. הכרטיסים שלך הולכים לרשת שבה אתה משתמש.</h3><p>צור כרטיסים אנכיים בגודל 1080×1920, מוכנים לסטוריז, ושתף אותם איפה שאתה כבר נמצא. בלי חשבון, בלי פרופיל ובלי עוקבים. בגרסה <span dir="ltr">3.9 / iOS 1.1.0</span> הסיכומים השבועיים והחודשיים מקבלים עיצוב חדש עם יותר נתונים.</p></div>
         </div>
-    </div>
-</section>
-
-<!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
-    <div class="container">
-        <div class="section-head">
-            <span class="sec-tag">אירועים</span>
-            <h2 id="events-title">קרא עם הקהילה. שחק עם הספרייה שלך.</h2>
-            <p>אירועים מופיעים באפליקציה כשאחד מהם פעיל. כיום יש שני סוגים: אתגר קריאה עולמי ומשחק קלפים עם הספרים שלך.</p>
-        </div>
-        <div class="events-what">
-            <h3>מה זה אירועים?</h3>
-            <ul>
-                <li><strong>זמניים.</strong> מדי פעם יש ב-Lecturameter אירוע, עם תאריך התחלה ותאריך סיום.</li>
-                <li><strong>בלי חשבון.</strong> משתתפים עם כינוי זמני, לא עם פרופיל.</li>
-                <li><strong>חברתיים או לא, תחרותיים או לא.</strong> חלקם משחקים עם הקהילה וחלקם לבד, עם דירוג או בלעדיו.</li>
-                <li><strong>עם תאריך שמוכרז מראש.</strong> התאריכים מוכרזים מראש ברשתות החברתיות, ומצטרפים מהאפליקציה כשהאירוע פעיל.</li>
-            </ul>
-        </div>
-        <div class="events-grid">
-            <article class="event-card event-read reveal-up">
-                <p class="event-kicker">אתגר עולמי · 14 ימים</p>
-                <h3>הקריאה הגדולה</h3>
-                <ul class="event-list">
-                <li>דקות הטיימר נספרות, בספרים, קומיקס, מנגה וספרי שמע.</li>
-                <li>יעד משותף לכל הקהילה. אם עוברים אותו, הספירה נמשכת.</li>
-                <li>טבלת דירוג חיה עם כינוי בדוי וה-Pagi שלך כאווטאר.</li>
-                <li>בסיום, כרטיס האירוע עם המקום שלך, לכל משתתף.</li>
-                </ul>
-                <div class="event-demo" aria-hidden="true">
-                    <p class="demo-label">דוגמה להמחשה</p>
-                    <div class="goal-meter">
-                        <div class="goal-head"><span>יעד הקהילה</span></div>
-                        <div class="goal-track"><span class="goal-fill"></span></div>
-                    </div>
-                    <p class="board-title">טבלת דירוג</p>
-                    <ol class="board">
-                        <li class="row r1"><span class="sw"><b>1</b></span><i class="av a1"></i><span>lector_a</span><span class="sw"><em>412</em></span></li>
-                        <li class="row r2"><span class="sw"><b>2</b><b>3</b></span><i class="av a2"></i><span>lectora_b</span><span class="sw"><em>398</em></span></li>
-                        <li class="row r3 me"><span class="sw"><b>3</b><b>2</b></span><i class="av a3"></i><span>אתה</span><span class="sw"><em>371</em><em>405</em></span></li>
-                        <li class="row r4"><span class="sw"><b>4</b></span><i class="av a4"></i><span>lector_c</span><span class="sw"><em>366</em></span></li>
-                    </ol>
-                </div>
-            </article>
-            <article class="event-card event-quest reveal-up d1">
-                <p class="event-kicker">Lecturameter Quest</p>
-                <h3>הספרייה הנשכחת</h3>
-                <ul class="event-list">
-                <li>בחר 3 ספרים מהספרייה שלך: כל אחד הופך לכרטיס עם הארכיטיפ של הז'אנר שלו.</li>
-                <li>ריצות של 5 עד 10 דקות כדי לחצות את המדפים ולנצח את הבוס האחרון.</li>
-                <li>טבלת נקודות: 3 הריצות הטובות שלך בכל יום נספרות.</li>
-                <li>חסרים ספרים? הספרייה משאילה לך כרכים, אחד לכל ארכיטיפ.</li>
-                </ul>
-                <div class="event-demo quest-fan" aria-hidden="true">
-                    <p class="demo-label">דוגמה להמחשה</p>
-                    <div class="fan">
-                        <div class="qcard qk1"><span class="q-num">1</span><span class="q-glyph">&#9670;</span></div>
-                        <div class="qcard qk2"><span class="q-num">2</span><span class="q-glyph">&#10022;</span></div>
-                        <div class="qcard qk3"><span class="q-num">3</span><span class="q-glyph">&#10070;</span></div>
-                    </div>
-                </div>
-            </article>
-        </div>
-        <p class="events-note">כדי להשתתף צריך להיות בן 16 ומעלה. אם אין כרגע אירוע פעיל, האפליקציה תגיד לך.</p>
     </div>
 </section>
 
@@ -991,87 +1114,12 @@
     </div>
 </section>
 
-<!-- 6. PATCH NOTES -->
-<section class="band" id="whatsnew">
-    <div class="container">
-        <div class="section-head">
-            <h2>הערות גרסה v<span dir="ltr">3.9 / iOS 1.1.0</span></h2>
-            <p>התוספות האחרונות ל-Lecturameter.</p>
-        </div>
-        <div class="whatsnew-grid">
-            <div class="whatsnew-col">
-                <h3>חדש</h3>
-                <ul>
-                    <li><strong>אירועים:</strong> אתגרי קריאה עולמיים ו-Lecturameter Quest</li>
-                    <li><strong>שתי ערכות נושא חדשות ל-Pro:</strong> מחברת וחורשה</li>
-                    <li>קנו ערכות נושא בנפרד או בחבילות</li>
-                    <li>סטטוס חדש מושהה וקריאה לא לינארית</li>
-                </ul>
-            </div>
-        </div>
-        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">כל הערות העדכון והיסטוריית הגרסאות</a></p>
-    </div>
-</section>
-
 <!-- 7.6 iOS DIFFERENCES -->
 <section class="band band-alt differences" id="ios-differences" aria-labelledby="differences-title">
     <div class="container">
         <h2 id="differences-title">Lecturameter ב-iPhone וב-Android</h2>
         <p>לגרסת ה-iPhone יש את אותן תכונות עיקריות כמו ל-Android: ספרייה, שעון עצר לקריאה, סטטיסטיקות, אתגרים, בינגו, Pagi וערכות הנושא. אלה ההבדלים.</p>
         <p><a href="./platforms/" class="btn">לכל ההבדלים</a></p>
-    </div>
-</section>
-
-<!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
-<section class="band band-compare" id="compare" aria-labelledby="compare-title">
-    <div class="container">
-        <div class="section-head">
-            <h2 id="compare-title">Lecturameter בהשוואה לאפליקציות קריאה אחרות</h2>
-        </div>
-        <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
-            <table class="compare-table">
-                <caption>נבדק באפליקציות האנדרואיד וב-Google Play (ספרד) ב-14.12.2026.</caption>
-                <thead>
-                    <tr>
-                        <td></td>
-                        <th scope="col" class="us">Lecturameter</th>
-                        <th scope="col">Goodreads</th>
-                        <th scope="col">StoryGraph</th>
-                        <th scope="col">Bookmory</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th scope="row">חשבון</th>
-                        <td class="us">לא צריך; הנתונים נשארים בטלפון שלך</td>
-                        <td>חובה</td>
-                        <td>חובה</td>
-                        <td>אופציונלי</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">רשת חברתית</th>
-                        <td class="us">לא; לפעמים יש אירועים זמניים שאינם דורשים חשבון</td>
-                        <td>כן</td>
-                        <td>כן</td>
-                        <td>לא</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">פרסומות</th>
-                        <td class="us">בלי פרסומות</td>
-                        <td>כן</td>
-                        <td>לא</td>
-                        <td>כן (Premium מסיר אותן)</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">מחיר</th>
-                        <td class="us">חינם; Pro ברכישה חד-פעמית (&#8364;4.99)</td>
-                        <td>חינם</td>
-                        <td>חינם עם רכישות בתוך האפליקציה</td>
-                        <td>חינם עם רכישות בתוך האפליקציה</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
     </div>
 </section>
 
@@ -1125,6 +1173,28 @@
     </div>
 </section>
 
+<!-- 6. PATCH NOTES -->
+<section class="band" id="whatsnew">
+    <div class="container">
+        <div class="section-head">
+            <h2>הערות גרסה v<span dir="ltr">3.9 / iOS 1.1.0</span></h2>
+            <p>התוספות האחרונות ל-Lecturameter.</p>
+        </div>
+        <div class="whatsnew-grid">
+            <div class="whatsnew-col">
+                <h3>חדש</h3>
+                <ul>
+                    <li><strong>אירועים:</strong> אתגרי קריאה עולמיים ו-Lecturameter Quest</li>
+                    <li><strong>שתי ערכות נושא חדשות ל-Pro:</strong> מחברת וחורשה</li>
+                    <li>קנו ערכות נושא בנפרד או בחבילות</li>
+                    <li>סטטוס חדש מושהה וקריאה לא לינארית</li>
+                </ul>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:2rem;"><a href="./news/" class="btn">כל הערות העדכון והיסטוריית הגרסאות</a></p>
+    </div>
+</section>
+
 <!-- 8. FAQ -->
 <section class="band" id="faq">
     <div class="container">
@@ -1174,76 +1244,6 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">לכל השאלות</a></p>
     </div>
 </section>
-
-<!-- ENCUESTA (en la portada va al final, antes del pie) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">עזרו לנו להחליט מה יבוא אחר כך</span><span class="survey-sub">שאלות קצרות ואנונימיות. אפשר לענות רק אם רוצים.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>תודה!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">היית רוצה ש-Lecturameter ימליץ לך על ספרים לפי הטעם שלך והקריאות הקודמות שלך?</span><span class="reco-sub">תוכל/י לגלות קריאות חדשות לפי הספרים שקראת, הדירוגים שלך והז'אנרים האהובים עליך.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">כן, אשמח מאוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ייתכן שזה יעניין אותי, תלוי באופן שבו זה יעבוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">לא הייתי משתמש/ת בזה.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">אני לא בטוח/ה.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">מה היית רוצה שיילקח בחשבון?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">הספרים בעלי הדירוג הגבוה ביותר שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">הז'אנרים והסופרים האהובים עליי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">הסדרות שאני עוקב/ת אחריהן.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">הקריאות האחרונות שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">שילוב של הכול.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">רוצים עוד מקומות לשמירת הגיבויים שלכם?</span><span class="reco-sub">היום: Google Drive, iCloud ותיקייה בטלפון. סמנו את אלה שהייתם משתמשים בהם.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">ענן אחר</button></span>
-    </div>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">האם תהיה לך עניין בגרסה של Lecturameter ל-Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">מעניין אותי</span><span class="mac-ok">תודה!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>תודה!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">ומה לגבי הדפדפן שלך?</span><span class="reco-sub">היית רוצה להשתמש ב-Lecturameter גם בדפדפן?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">לא</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">באיזה דפדפן אתה משתמש?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">אחר</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">האם אתם הורים, אפוטרופוסים או מורים? האם תרצו גרסת ילדים של Lecturameter, כדי שילדים יקראו יותר וטוב יותר?</span><span class="reco-sub">זהו רעיון ראשוני.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">לא</button></span>
-    </div>
-    <span class="reco-sub kids-contact">אם תרצו לדבר על כך, כתבו לי ל־ <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="יש לכם משהו להוסיף על אחת מהשאלות האלה?" aria-label="יש לכם משהו להוסיף על אחת מהשאלות האלה?"></textarea>
-        <span class="reco-sub survey-hint">נא לא לכלול פרטים אישיים.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">שליחה</button>
-    </form>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">
