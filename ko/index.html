@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.1">
+    <link rel="stylesheet" href="../styles.css?v=9.2">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -402,6 +402,7 @@
 <div class="ar-pagi"><svg viewBox="-36 -8 272 468" overflow="visible" aria-hidden="true"><path d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/><circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/><rect x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/><rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><ellipse cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/><ellipse cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/><ellipse cx="88" cy="152" rx="56" ry="62" fill="#fff"/><path d="M 40 150 Q 88 188 136 150" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/><path d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/></svg></div>
 </div></div></div>
                 </div>
+                <p class="mock-caption">(다음 버전인 4.0의 미리보기)</p>
  <div class="pagi-stage">
   <button class="pagi-btn" id="pagiBtn" type="button" aria-label="Pagi: 눌러서 다른 말 들어 보기"><div class="pagi-box"><svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" overflow="visible" role="img" aria-label="Pagi, Lecturameter의 마스코트">
                 <defs>
@@ -627,6 +628,7 @@
                 </tbody>
             </table>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -637,6 +639,7 @@
             <h2>Lecturameter가 기록해 주는 것들</h2>
             <p>기록한 모든 세션으로 앱이 계산하는 여섯 가지 지표예요. 지어낸 숫자는 없어요. 아직 데이터가 없으면 표시되지 않아요.</p>
         </div>
+        <div class="metrics-per-book"><span class="mpb-tag">책별</span> 이 여섯 가지 수치는 책별로 계산돼. 각 책의 상세 페이지에서 확인할 수 있어.</div>
         <div class="metrics-strip">
             <div class="metric-box"><span class="metric-val c-orange">독서한 날</span><span class="metric-label">이 책을 며칠 동안 읽었는지</span></div>
             <div class="metric-box"><span class="metric-val c-blue">총 시간</span><span class="metric-label">누적된 시간과 분</span></div>
@@ -645,6 +648,25 @@
             <div class="metric-box"><span class="metric-val c-green">페이지/일</span><span class="metric-label">실제 독서 속도</span></div>
             <div class="metric-box"><span class="metric-val c-cyan">페이지/분</span><span class="metric-label">타이머로 잰 속도</span></div>
         </div>
+        <!-- ESTADISTICAS GENERALES (14-12): lista de lo que la app calcula de TODA tu lectura. Visuales en CSS puro (sin datos reales). -->
+        <div class="section-head stats-head">
+            <h2 class="stats-title">그리고 네 모든 독서의 통계</h2>
+            <p>히트맵, 차트, 연속 기록, 비교까지. 네 기기에서 네 데이터로 직접 계산돼.</p>
+        </div>
+        <div class="stats-grid">
+            <article class="stat-card"><div class="stat-viz sv-heat" aria-hidden="true"><i style="--l:0.15"></i><i style="--l:0.30"></i><i style="--l:0.08"></i><i style="--l:1.00"></i><i style="--l:0.50"></i><i style="--l:0.50"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:0.08"></i><i style="--l:0.08"></i><i style="--l:0.50"></i><i style="--l:0.75"></i><i style="--l:0.30"></i><i style="--l:0.08"></i><i style="--l:0.15"></i><i style="--l:0.75"></i><i style="--l:0.75"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:1.00"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.15"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:1.00"></i><i style="--l:1.00"></i><i style="--l:0.30"></i><i style="--l:0.08"></i></div><h3>히트맵</h3><p>언제 읽는지: 시간대, 요일, 월별로.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-charts" aria-hidden="true"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:60%"></i><i style="height:88%"></i></div><h3>차트</h3><p>페이지, 시간, 책 수를 상태, 장르, 저자, 유형별로 필터링해서.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-time" aria-hidden="true"><svg viewBox="0 0 120 50" preserveAspectRatio="none"><polyline points="0,42 20,36 40,38 60,24 80,28 100,14 120,8" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg></div><h3>시간에 따른 진행</h3><p>네 독서가 달마다 어떻게 변하는지.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-streak" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><h3>연속 기록</h3><p>현재 독서 연속 기록과 최고 기록.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-peak" aria-hidden="true"><i style="height:12%"></i><i style="height:18%"></i><i style="height:30%"></i><i style="height:22%"></i><i style="height:40%"></i><i style="height:66%"></i><i style="height:92%" class="hi"></i><i style="height:58%"></i><i style="height:34%"></i></div><h3>피크 시간</h3><p>하루 중 언제 가장 많이 읽는지.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-genre" aria-hidden="true"><span class="donut"></span></div><h3>좋아하는 장르</h3><p>장르별 독서 비율.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-month" aria-hidden="true"><i style="height:52%"></i><i style="height:78%"></i></div><h3>월별 비교</h3><p>이번 달과 지난달 비교.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-wrapped" aria-hidden="true"><i style="width:90%"></i><i style="width:64%"></i><i style="width:78%"></i></div><h3>연간 리포트</h3><p>네 독서의 한 해: 장르, 연속 기록 등.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-pace" aria-hidden="true"><i style="width:72%"></i><i style="width:46%"></i></div><h3>실제 속도</h3><p>하루당 페이지 수와 분당 페이지 수.</p></article>
+        </div>
+        <!-- TODO(assets): hueco para capturas reales de estadisticas. Cuando existan, quitar `hidden` y poner <img> dentro (hook CSS: .stats-shot-slot). -->
+        <div class="stats-shot-slot" id="stats-shots" hidden></div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -657,7 +679,7 @@
 
 
 <!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
+<section class="band band-events band-events-hero" id="events" aria-labelledby="events-title">
     <div class="container">
         <div class="section-head">
             <span class="sec-tag">이벤트</span>
@@ -718,6 +740,7 @@
             </article>
         </div>
         <p class="events-note">참여하려면 만 16세 이상이어야 해요. 지금 진행 중인 이벤트가 없으면 앱이 알려 줘요.</p>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 <!-- 3. THREE PILLARS -->
@@ -803,6 +826,7 @@
                 <a href="../en/features/book-catalog/">도서 카탈로그</a>
             </p>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -858,7 +882,7 @@
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M19 5 h-2 V3 H7 v2 H5 C3.9 5 3 5.9 3 7 v1 c0 2.55 1.92 4.63 4.39 4.94 c0.63 1.5 1.98 2.63 3.61 2.96 V19 H7 v2 h10 v-2 h-4 v-3.1 c1.63 -0.33 2.98 -1.46 3.61 -2.96 C19.08 12.63 21 10.55 21 8 V7 C21 5.9 20.1 5 19 5 Z M5 8 V7 h2 v3.82 C5.84 10.4 5 9.3 5 8 Z M19 8 c0 1.3 -0.84 2.4 -2 2.82 V7 h2 V8 Z"/></svg></span><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M3 3 v8 h8 L11 3 L3 3 Z M9 9 L5 9 L5 5 h4 v4 Z M3 13 v8 h8 v-8 L3 13 Z M9 19 L5 19 v-4 h4 v4 Z M13 3 v8 h8 L21 3 h-8 Z M19 9 h-4 L15 5 h4 v4 Z M13 13 v8 h8 v-8 h-8 Z M19 19 h-4 v-4 h4 v4 Z"/></svg></span></div><h3>챌린지와 Bingo</h3><p>독서 챌린지와 월간 Bingo로 독서 루틴에 활력을 더해 보세요.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M20 6 h-2.18 c0.11 -0.31 0.18 -0.65 0.18 -1 c0 -1.66 -1.34 -3 -3 -3 c-1.05 0 -1.96 0.54 -2.5 1.35 l-0.5 0.67 l-0.5 -0.68 C10.96 2.54 10.05 2 9 2 C7.34 2 6 3.34 6 5 c0 0.35 0.07 0.69 0.18 1 L4 6 c-1.11 0 -1.99 0.89 -1.99 2 L2 19 c0 1.11 0.89 2 2 2 h16 c1.11 0 2 -0.89 2 -2 L22 8 c0 -1.11 -0.89 -2 -2 -2 Z M15 4 c0.55 0 1 0.45 1 1 s-0.45 1 -1 1 s-1 -0.45 -1 -1 s0.45 -1 1 -1 Z M9 4 c0.55 0 1 0.45 1 1 s-0.45 1 -1 1 s-1 -0.45 -1 -1 s0.45 -1 1 -1 Z M20 19 L4 19 v-2 h16 v2 Z M20 14 L4 14 L4 8 h5.08 L7 10.83 L8.62 12 L11 8.76 l1 -1.36 l1 1.36 L15.38 12 L17 10.83 L14.92 8 L20 8 v6 Z"/></svg></span></div><h3>연간 Wrapped</h3><p>장르, 연속 기록, 저자로 돌아보는 나의 한 해.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M9 3L5 6.99h3V14h2V6.99h3L9 3zm7 14.01V10h-2v7.01h-3L15 21l4-3.99h-3z"/></svg></span></div><h3>책 가져오기</h3><p>Goodreads, StoryGraph, Bookmory에서 CSV 또는 내보낸 파일로 가져와요.</p></div>
-        <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 C22 6.04 17.51 2 12 2 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 c0 -0.83 0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 C19 12.33 18.33 13 17.5 13 Z M14.5 9 C13.67 9 13 8.33 13 7.5 C13 6.67 13.67 6 14.5 6 S16 6.67 16 7.5 C16 8.33 15.33 9 14.5 9 Z M5 11.5 C5 10.67 5.67 10 6.5 10 S8 10.67 8 11.5 C8 12.33 7.33 13 6.5 13 S5 12.33 5 11.5 Z M11 7.5 C11 8.33 10.33 9 9.5 9 S8 8.33 8 7.5 C8 6.67 8.67 6 9.5 6 S11 6.67 11 7.5 Z"/></svg></span></div><h3>테마</h3><p>앱에는 여덟 가지 테마가 있어요. 위에서 일곱 가지를 체험해 보세요. 페이지 전체가 함께 바뀌어요.</p></div>
+        <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 C22 6.04 17.51 2 12 2 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 c0 -0.83 0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 C19 12.33 18.33 13 17.5 13 Z M14.5 9 C13.67 9 13 8.33 13 7.5 C13 6.67 13.67 6 14.5 6 S16 6.67 16 7.5 C16 8.33 15.33 9 14.5 9 Z M5 11.5 C5 10.67 5.67 10 6.5 10 S8 10.67 8 11.5 C8 12.33 7.33 13 6.5 13 S5 12.33 5 11.5 Z M11 7.5 C11 8.33 10.33 9 9.5 9 S8 8.33 8 7.5 C8 6.67 8.67 6 9.5 6 S11 6.67 11 7.5 Z"/></svg></span></div><h3>테마</h3><p>앱에는 테마가 여덟 개 있고, 위에서 전부 써 볼 수 있어. 페이지 전체가 너와 함께 바뀌어.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 -960 960 960" aria-hidden="true" style=""><path d="M200-640h560v-80H200v80Zm0 0v-80 80Zm0 560q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v227q-19-9-39-15t-41-9v-43H200v400h252q7 22 16.5 42T491-80H200Zm520 40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Zm67-105 28-28-75-75v-112h-40v128l87 87Z"/></svg></span></div><h3>이벤트</h3><p>계정이 필요 없는 기간 한정 이벤트예요.</p></div></div>
     </div>
 </section>
@@ -1085,6 +1109,7 @@
                 <figcaption><span class="theme-swatch" style="background:#549264"></span><strong>숲</strong> <span class="pro-tag">Pro</span></figcaption>
             </figure>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -1157,6 +1182,7 @@
                 </div>
                 <p class="price-trial">앱 안에서 Pro를 7일간 무료로 체험</p>
                 <p class="price-trial">체험에 카드 등록 필요 없음</p>
+                <p class="price-region"><span id="priceRegionDetect" aria-live="polite"></span> 스페인 기준 참고 가격이야. 다른 나라에서는 스토어와 현지 세금에 따라 달라져. <a href="../precios-regionales.html">지역별 가격 보기</a></p>
                 <ul class="pricing-list">
                     <li>Pro 테마 6종</li>
                     <li>몰입 타이머</li>
@@ -1170,6 +1196,7 @@
                 <a href="./pro/" class="btn btn-outline pricing-cta">Pro에 포함된 모든 것 보기</a>
             </div>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -1244,6 +1271,15 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">모든 질문 보기</a></p>
     </div>
 </section>
+
+<!-- Selector de tema flotante (14-12): aparece al salir del dock de la portada; mismos temas, sin guardar nada -->
+<div class="theme-fab" id="themeFab">
+    <button type="button" class="theme-fab-btn" id="themeFabBtn" aria-expanded="false" aria-controls="themeFabPanel" aria-label="테마 고르기"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 c0 -4.96 -4.49 -9 -10 -9 Z M6.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 S5.67 10 6.5 10 S8 10.67 8 11.5 S7.33 13 6.5 13 Z M9.5 9 C8.67 9 8 8.33 8 7.5 S8.67 6 9.5 6 S11 6.67 11 7.5 S10.33 9 9.5 9 Z M14.5 9 c-0.83 0 -1.5 -0.67 -1.5 -1.5 S13.67 6 14.5 6 S16 6.67 16 7.5 S15.33 9 14.5 9 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 s0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 S18.33 13 17.5 13 Z"/></svg></button>
+    <div class="theme-fab-panel" id="themeFabPanel" role="group" aria-label="테마 고르기" hidden>
+        <strong>직접 해 보세요: 테마를 골라 보세요</strong>
+        <div class="theme-swatches" id="swatchesFab"></div>
+    </div>
+</div>
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">
@@ -1353,8 +1389,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi가 박수 쳐 줄게요!", "반짝반짝, 작은 별!", "쉿, 책 읽는 중이에요.", "Pagi가 지켜보고 있어요…"], "pagi_angry": ["아야! 아프잖아요!", "그만 좀 눌러요!", "으르릉, 날 좀 내버려 둬요.", "이제 하나도 안 웃겨요."], "consent_title": "쿠키와 저장소", "consent_body": "브라우저에 데이터를 저장하고 노출 수를 집계하는 서드파티 위젯(StartupBar)을 사용해요. 이 위젯은 동의한 경우에만 불러오며, 그때는 IP 주소, 브라우저의 user agent, 페이지 주소, 리퍼러를 받을 수 있어요. 언어, 닫은 알림, 페이지 설문에 대한 답변은 직접 선택한 것이므로 따로 묻지 않고 저장해요.", "consent_accept": "동의", "consent_reject": "거부", "consent_policy": "쿠키 정책", "consent_prefs": "쿠키 환경설정", "v2_pagi_phrases": ["Lecturameter는 평생 무료예요.", "계정이 없어요. 책은 내 휴대폰에만 있어요.", "광고는 0개. 하나도 없어요.", "Pro는 €4.99로 한 번만 결제해요. 구독은 없어요.", "Goodreads에서 왔나요? CSV를 가져오면 끝이에요.", "StoryGraph와 Bookmory에서도 가져올 수 있어요.", "화면이 꺼져 있어도 타이머는 계속 흘러가요.", "테마는 여덟 가지, 저는 어떤 테마에도 어울려요.", "독서 Bingo를 채우고 챌린지를 달성해 보세요.", "연말에는 Wrapped가 도착해요. 장르, 연속 기록, 저자까지!", "가끔 기간 한정 이벤트가 열려요. 계정 없이 닉네임만 있으면 돼요.", "데이터는 언제든 내보내세요. CSV, 전체 백업, SQLite 모두 가능해요.", "오프라인에서도 작동해요. 편안히 읽으세요."], "v2_theme_names": ["라이트 모드", "다크 모드", "오로라", "OLED", "가죽", "노을", "공책", "숲"], "v2_theme_label": "테마: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "무료", "v2_theme_pro_aria": "{name} (프로)"}</script>
-<script src="../main.js?v=8.4"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi가 박수 쳐 줄게요!", "반짝반짝, 작은 별!", "쉿, 책 읽는 중이에요.", "Pagi가 지켜보고 있어요…"], "pagi_angry": ["아야! 아프잖아요!", "그만 좀 눌러요!", "으르릉, 날 좀 내버려 둬요.", "이제 하나도 안 웃겨요."], "consent_title": "쿠키와 저장소", "consent_body": "브라우저에 데이터를 저장하고 노출 수를 집계하는 서드파티 위젯(StartupBar)을 사용해요. 이 위젯은 동의한 경우에만 불러오며, 그때는 IP 주소, 브라우저의 user agent, 페이지 주소, 리퍼러를 받을 수 있어요. 언어, 닫은 알림, 페이지 설문에 대한 답변은 직접 선택한 것이므로 따로 묻지 않고 저장해요.", "consent_accept": "동의", "consent_reject": "거부", "consent_policy": "쿠키 정책", "consent_prefs": "쿠키 환경설정", "v2_pagi_phrases": ["Lecturameter는 평생 무료예요.", "계정이 없어요. 책은 내 휴대폰에만 있어요.", "광고는 0개. 하나도 없어요.", "Pro는 €4.99로 한 번만 결제해요. 구독은 없어요.", "Goodreads에서 왔나요? CSV를 가져오면 끝이에요.", "StoryGraph와 Bookmory에서도 가져올 수 있어요.", "화면이 꺼져 있어도 타이머는 계속 흘러가요.", "테마는 여덟 가지, 저는 어떤 테마에도 어울려요.", "독서 Bingo를 채우고 챌린지를 달성해 보세요.", "연말에는 Wrapped가 도착해요. 장르, 연속 기록, 저자까지!", "가끔 기간 한정 이벤트가 열려요. 계정 없이 닉네임만 있으면 돼요.", "데이터는 언제든 내보내세요. CSV, 전체 백업, SQLite 모두 가능해요.", "오프라인에서도 작동해요. 편안히 읽으세요."], "v2_theme_names": ["라이트 모드", "다크 모드", "오로라", "OLED", "가죽", "노을", "공책", "숲"], "v2_theme_label": "테마: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "무료", "v2_theme_pro_aria": "{name} (프로)", "v2_price_detect": "네 지역({country}): {price}. 참고용이야. 최종 가격은 네 스토어에서 정해."}</script>
+<script src="../main.js?v=8.5"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>

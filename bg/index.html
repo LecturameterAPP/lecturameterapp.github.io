@@ -139,7 +139,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/">
-    <link rel="stylesheet" href="../styles.css?v=9.1">
+    <link rel="stylesheet" href="../styles.css?v=9.2">
 
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -402,6 +402,7 @@
 <div class="ar-pagi"><svg viewBox="-36 -8 272 468" overflow="visible" aria-hidden="true"><path d="M 0 26 Q 0 0 26 0 L 174 0 Q 200 0 200 26 L 200 440 L 100 396 L 0 440 Z" fill="var(--pagi-color)"/><circle cx="100" cy="27" r="13" fill="#1D1822" opacity="0.28"/><rect x="32" y="296" width="136" height="19" rx="9.5" fill="rgba(0,0,0,0.15)"/><rect x="32" y="296" width="88" height="19" rx="9.5" fill="rgba(255,255,255,0.6)"/><rect x="44" y="340" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><rect x="44" y="362" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><rect x="44" y="384" width="112" height="7" rx="3.5" fill="rgba(0,0,0,0.18)"/><ellipse cx="-24" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/><ellipse cx="224" cy="238" rx="20" ry="14" fill="var(--pagi-color)"/><ellipse cx="88" cy="152" rx="56" ry="62" fill="#fff"/><path d="M 40 150 Q 88 188 136 150" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/><path d="M 42 74 Q 88 46 134 76" fill="none" stroke="#1D1822" stroke-width="9" stroke-linecap="round"/></svg></div>
 </div></div></div>
                 </div>
+                <p class="mock-caption">(приблизителна представа за следващата версия, 4.0)</p>
  <div class="pagi-stage">
   <button class="pagi-btn" id="pagiBtn" type="button" aria-label="Pagi: докосни, за да чуеш друга фраза"><div class="pagi-box"><svg class="pagi-mascot" data-expr="neutral" viewBox="-36 -8 272 468" overflow="visible" role="img" aria-label="Pagi, талисманът на Lecturameter">
                 <defs>
@@ -627,6 +628,7 @@
                 </tbody>
             </table>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -637,6 +639,7 @@
             <h2>Ето какво следи Lecturameter вместо теб</h2>
             <p>Шест показателя, които приложението изчислява от всяка записана сесия. Нищо не е измислено: ако още няма данни, не се показва.</p>
         </div>
+        <div class="metrics-per-book"><span class="mpb-tag">За всяка книга</span> Тези шест показателя се изчисляват за всяка книга: виждаш ги в страницата на всяка от тях.</div>
         <div class="metrics-strip">
             <div class="metric-box"><span class="metric-val c-orange">Дни четене</span><span class="metric-label">Колко дни четеш тази книга</span></div>
             <div class="metric-box"><span class="metric-val c-blue">Общо време</span><span class="metric-label">Натрупани часове и минути</span></div>
@@ -645,6 +648,25 @@
             <div class="metric-box"><span class="metric-val c-green">Стр./ден</span><span class="metric-label">Реалното ти темпо на четене</span></div>
             <div class="metric-box"><span class="metric-val c-cyan">Стр./мин</span><span class="metric-label">Скоростта ти с таймера</span></div>
         </div>
+        <!-- ESTADISTICAS GENERALES (14-12): lista de lo que la app calcula de TODA tu lectura. Visuales en CSS puro (sin datos reales). -->
+        <div class="section-head stats-head">
+            <h2 class="stats-title">И статистиките за цялото ти четене</h2>
+            <p>Топлинна карта, графики, серии и сравнения, изчислени на твоето устройство от твоите собствени данни.</p>
+        </div>
+        <div class="stats-grid">
+            <article class="stat-card"><div class="stat-viz sv-heat" aria-hidden="true"><i style="--l:0.15"></i><i style="--l:0.30"></i><i style="--l:0.08"></i><i style="--l:1.00"></i><i style="--l:0.50"></i><i style="--l:0.50"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:0.08"></i><i style="--l:0.08"></i><i style="--l:0.50"></i><i style="--l:0.75"></i><i style="--l:0.30"></i><i style="--l:0.08"></i><i style="--l:0.15"></i><i style="--l:0.75"></i><i style="--l:0.75"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.08"></i><i style="--l:1.00"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:0.15"></i><i style="--l:0.15"></i><i style="--l:0.30"></i><i style="--l:0.30"></i><i style="--l:1.00"></i><i style="--l:1.00"></i><i style="--l:0.30"></i><i style="--l:0.08"></i></div><h3>Топлинна карта</h3><p>Кога четеш: по час, по ден от седмицата и по месец.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-charts" aria-hidden="true"><i style="height:35%"></i><i style="height:55%"></i><i style="height:42%"></i><i style="height:70%"></i><i style="height:60%"></i><i style="height:88%"></i></div><h3>Графики</h3><p>Страници, време и книги, с филтри по статус, жанр, автор и тип.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-time" aria-hidden="true"><svg viewBox="0 0 120 50" preserveAspectRatio="none"><polyline points="0,42 20,36 40,38 60,24 80,28 100,14 120,8" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg></div><h3>Напредък във времето</h3><p>Как се развива четенето ти месец след месец.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-streak" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><h3>Серии</h3><p>Текущата ти серия и най-добрата ти серия на четене.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-peak" aria-hidden="true"><i style="height:12%"></i><i style="height:18%"></i><i style="height:30%"></i><i style="height:22%"></i><i style="height:40%"></i><i style="height:66%"></i><i style="height:92%" class="hi"></i><i style="height:58%"></i><i style="height:34%"></i></div><h3>Пиков час</h3><p>В кой час от деня четеш най-много.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-genre" aria-hidden="true"><span class="donut"></span></div><h3>Любим жанр</h3><p>Разпределението на четивата ти по жанр.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-month" aria-hidden="true"><i style="height:52%"></i><i style="height:78%"></i></div><h3>Месечно сравнение</h3><p>Този месец спрямо предишния.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-wrapped" aria-hidden="true"><i style="width:90%"></i><i style="width:64%"></i><i style="width:78%"></i></div><h3>Годишен обзор</h3><p>Твоята година в четене: жанрове, серии и още.</p></article>
+            <article class="stat-card"><div class="stat-viz sv-pace" aria-hidden="true"><i style="width:72%"></i><i style="width:46%"></i></div><h3>Реално темпо</h3><p>Страници на ден и страници в минута.</p></article>
+        </div>
+        <!-- TODO(assets): hueco para capturas reales de estadisticas. Cuando existan, quitar `hidden` y poner <img> dentro (hook CSS: .stats-shot-slot). -->
+        <div class="stats-shot-slot" id="stats-shots" hidden></div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -657,7 +679,7 @@
 
 
 <!-- 3.4 EVENTOS -->
-<section class="band band-events" id="events" aria-labelledby="events-title">
+<section class="band band-events band-events-hero" id="events" aria-labelledby="events-title">
     <div class="container">
         <div class="section-head">
             <span class="sec-tag">Събития</span>
@@ -718,6 +740,7 @@
             </article>
         </div>
         <p class="events-note">За да участваш, трябва да си на 16 или повече години. Ако в момента няма активно събитие, приложението ти го казва.</p>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 <!-- 3. THREE PILLARS -->
@@ -803,6 +826,7 @@
                 <a href="../en/features/book-catalog/">Каталог с книги</a>
             </p>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -858,7 +882,7 @@
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M19 5 h-2 V3 H7 v2 H5 C3.9 5 3 5.9 3 7 v1 c0 2.55 1.92 4.63 4.39 4.94 c0.63 1.5 1.98 2.63 3.61 2.96 V19 H7 v2 h10 v-2 h-4 v-3.1 c1.63 -0.33 2.98 -1.46 3.61 -2.96 C19.08 12.63 21 10.55 21 8 V7 C21 5.9 20.1 5 19 5 Z M5 8 V7 h2 v3.82 C5.84 10.4 5 9.3 5 8 Z M19 8 c0 1.3 -0.84 2.4 -2 2.82 V7 h2 V8 Z"/></svg></span><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M3 3 v8 h8 L11 3 L3 3 Z M9 9 L5 9 L5 5 h4 v4 Z M3 13 v8 h8 v-8 L3 13 Z M9 19 L5 19 v-4 h4 v4 Z M13 3 v8 h8 L21 3 h-8 Z M19 9 h-4 L15 5 h4 v4 Z M13 13 v8 h8 v-8 h-8 Z M19 19 h-4 v-4 h4 v4 Z"/></svg></span></div><h3>Предизвикателства и bingo</h3><p>Предизвикателства за четене и месечно bingo, които да раздвижат рутината ти.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M20 6 h-2.18 c0.11 -0.31 0.18 -0.65 0.18 -1 c0 -1.66 -1.34 -3 -3 -3 c-1.05 0 -1.96 0.54 -2.5 1.35 l-0.5 0.67 l-0.5 -0.68 C10.96 2.54 10.05 2 9 2 C7.34 2 6 3.34 6 5 c0 0.35 0.07 0.69 0.18 1 L4 6 c-1.11 0 -1.99 0.89 -1.99 2 L2 19 c0 1.11 0.89 2 2 2 h16 c1.11 0 2 -0.89 2 -2 L22 8 c0 -1.11 -0.89 -2 -2 -2 Z M15 4 c0.55 0 1 0.45 1 1 s-0.45 1 -1 1 s-1 -0.45 -1 -1 s0.45 -1 1 -1 Z M9 4 c0.55 0 1 0.45 1 1 s-0.45 1 -1 1 s-1 -0.45 -1 -1 s0.45 -1 1 -1 Z M20 19 L4 19 v-2 h16 v2 Z M20 14 L4 14 L4 8 h5.08 L7 10.83 L8.62 12 L11 8.76 l1 -1.36 l1 1.36 L15.38 12 L17 10.83 L14.92 8 L20 8 v6 Z"/></svg></span></div><h3>Годишно Wrapped</h3><p>Годината ти в жанрове, серии и автори.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M9 3L5 6.99h3V14h2V6.99h3L9 3zm7 14.01V10h-2v7.01h-3L15 21l4-3.99h-3z"/></svg></span></div><h3>Импортирай книгите си</h3><p>От Goodreads, StoryGraph и Bookmory, с твоя CSV или експортиран файл.</p></div>
-        <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 C22 6.04 17.51 2 12 2 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 c0 -0.83 0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 C19 12.33 18.33 13 17.5 13 Z M14.5 9 C13.67 9 13 8.33 13 7.5 C13 6.67 13.67 6 14.5 6 S16 6.67 16 7.5 C16 8.33 15.33 9 14.5 9 Z M5 11.5 C5 10.67 5.67 10 6.5 10 S8 10.67 8 11.5 C8 12.33 7.33 13 6.5 13 S5 12.33 5 11.5 Z M11 7.5 C11 8.33 10.33 9 9.5 9 S8 8.33 8 7.5 C8 6.67 8.67 6 9.5 6 S11 6.67 11 7.5 Z"/></svg></span></div><h3>Теми</h3><p>Осем теми в приложението. Пробвай седем от тях по-горе: цялата страница се променя заедно с теб.</p></div>
+        <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 0 24 24" aria-hidden="true" style=""><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 C22 6.04 17.51 2 12 2 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 c0 -0.83 0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 C19 12.33 18.33 13 17.5 13 Z M14.5 9 C13.67 9 13 8.33 13 7.5 C13 6.67 13.67 6 14.5 6 S16 6.67 16 7.5 C16 8.33 15.33 9 14.5 9 Z M5 11.5 C5 10.67 5.67 10 6.5 10 S8 10.67 8 11.5 C8 12.33 7.33 13 6.5 13 S5 12.33 5 11.5 Z M11 7.5 C11 8.33 10.33 9 9.5 9 S8 8.33 8 7.5 C8 6.67 8.67 6 9.5 6 S11 6.67 11 7.5 Z"/></svg></span></div><h3>Теми</h3><p>Осем теми в приложението и можеш да ги пробваш всички по-горе: цялата страница се променя заедно с теб.</p></div>
         <div class="feat"><div class="ic"><span><svg class="ico " viewBox="0 -960 960 960" aria-hidden="true" style=""><path d="M200-640h560v-80H200v80Zm0 0v-80 80Zm0 560q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v227q-19-9-39-15t-41-9v-43H200v400h252q7 22 16.5 42T491-80H200Zm520 40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Zm67-105 28-28-75-75v-112h-40v128l87 87Z"/></svg></span></div><h3>Събития</h3><p>Временни събития, които не изискват акаунт.</p></div></div>
     </div>
 </section>
@@ -1085,6 +1109,7 @@
                 <figcaption><span class="theme-swatch" style="background:#549264"></span><strong>Горичка</strong> <span class="pro-tag">Pro</span></figcaption>
             </figure>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -1157,6 +1182,7 @@
                 </div>
                 <p class="price-trial">Пробвай Pro безплатно 7 дни, в приложението</p>
                 <p class="price-trial">Без карта за пробния период</p>
+                <p class="price-region"><span id="priceRegionDetect" aria-live="polite"></span> Референтна цена в Испания. В други държави се променя според магазина и местния данък. <a href="../precios-regionales.html">Виж цените по региони</a></p>
                 <ul class="pricing-list">
                     <li>6 теми Pro</li>
                     <li>Потапящ таймер</li>
@@ -1170,6 +1196,7 @@
                 <a href="./pro/" class="btn btn-outline pricing-cta">Виж всичко, което включва Pro</a>
             </div>
         </div>
+        <div class="nervio" aria-hidden="true"></div>
     </div>
 </section>
 
@@ -1244,6 +1271,15 @@
         <p style="text-align:center; margin-top:2rem;"><a href="./faq/" class="btn">Всички въпроси</a></p>
     </div>
 </section>
+
+<!-- Selector de tema flotante (14-12): aparece al salir del dock de la portada; mismos temas, sin guardar nada -->
+<div class="theme-fab" id="themeFab">
+    <button type="button" class="theme-fab-btn" id="themeFabBtn" aria-expanded="false" aria-controls="themeFabPanel" aria-label="Избери тема"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C6.49 2 2 6.49 2 12 s4.49 10 10 10 c1.38 0 2.5 -1.12 2.5 -2.5 c0 -0.61 -0.23 -1.2 -0.64 -1.67 c-0.08 -0.1 -0.13 -0.21 -0.13 -0.33 c0 -0.28 0.22 -0.5 0.5 -0.5 H16 c3.31 0 6 -2.69 6 -6 c0 -4.96 -4.49 -9 -10 -9 Z M6.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 S5.67 10 6.5 10 S8 10.67 8 11.5 S7.33 13 6.5 13 Z M9.5 9 C8.67 9 8 8.33 8 7.5 S8.67 6 9.5 6 S11 6.67 11 7.5 S10.33 9 9.5 9 Z M14.5 9 c-0.83 0 -1.5 -0.67 -1.5 -1.5 S13.67 6 14.5 6 S16 6.67 16 7.5 S15.33 9 14.5 9 Z M17.5 13 c-0.83 0 -1.5 -0.67 -1.5 -1.5 s0.67 -1.5 1.5 -1.5 s1.5 0.67 1.5 1.5 S18.33 13 17.5 13 Z"/></svg></button>
+    <div class="theme-fab-panel" id="themeFabPanel" role="group" aria-label="Избери тема" hidden>
+        <strong>Пробвай: избери тема</strong>
+        <div class="theme-swatches" id="swatchesFab"></div>
+    </div>
+</div>
 
 <!-- 9. FOOTER -->
 <footer class="site-footer">
@@ -1353,8 +1389,8 @@
     <img class="lbx-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
 </div>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ти ръкопляска!", "Блести, звездичке!", "Шшт, чета.", "Pagi те гледа…"], "pagi_angry": ["Ох! Това заболя!", "Стига с тези кликове!", "Грр, остави ме на мира.", "Вече не е смешно."], "consent_title": "Бисквитки и съхранение", "consent_body": "Използваме външен уиджет (StartupBar), който съхранява данни в браузъра ти и отчита показванията. Зарежда се само ако приемеш, и тогава може да получи твоя IP адрес, user agent на браузъра ти, адреса на страницата и реферера. Езикът ти, скритото известие и отговорите ти в анкетата на страницата се запазват без да те питаме, защото ти си ги избрал.", "consent_accept": "Приемам", "consent_reject": "Отказвам", "consent_policy": "Политика за бисквитки", "consent_prefs": "Предпочитания за бисквитки", "v2_pagi_phrases": ["Lecturameter е безплатен завинаги.", "Без акаунт: книгите ти остават в телефона ти.", "Нула реклами. Нито една.", "Pro струва €4.99 еднократно. Без абонамент.", "Идваш от Goodreads? Импортирай своя CSV и готово.", "Импортирам и от StoryGraph, и от Bookmory.", "Таймерът продължава да отброява и при изключен екран.", "Има осем теми и аз ставам в тон с всяка от тях.", "Попълни своето читателско Bingo и изпълнявай предизвикателства.", "В края на годината идва твоето Wrapped: жанрове, серии и автори.", "Понякога има временни събития. Без акаунт: само с прякор.", "Експортирай данните си, когато поискаш: CSV, пълно архивно копие или SQLite.", "Работя офлайн: чети си спокойно."], "v2_theme_names": ["Светла", "Тъмна", "Аврора", "OLED", "Кожа", "Здрач", "Тетрадка", "Горичка"], "v2_theme_label": "Тема: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "безплатна", "v2_theme_pro_aria": "{name} (Pro версия)"}</script>
-<script src="../main.js?v=8.4"></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ти ръкопляска!", "Блести, звездичке!", "Шшт, чета.", "Pagi те гледа…"], "pagi_angry": ["Ох! Това заболя!", "Стига с тези кликове!", "Грр, остави ме на мира.", "Вече не е смешно."], "consent_title": "Бисквитки и съхранение", "consent_body": "Използваме външен уиджет (StartupBar), който съхранява данни в браузъра ти и отчита показванията. Зарежда се само ако приемеш, и тогава може да получи твоя IP адрес, user agent на браузъра ти, адреса на страницата и реферера. Езикът ти, скритото известие и отговорите ти в анкетата на страницата се запазват без да те питаме, защото ти си ги избрал.", "consent_accept": "Приемам", "consent_reject": "Отказвам", "consent_policy": "Политика за бисквитки", "consent_prefs": "Предпочитания за бисквитки", "v2_pagi_phrases": ["Lecturameter е безплатен завинаги.", "Без акаунт: книгите ти остават в телефона ти.", "Нула реклами. Нито една.", "Pro струва €4.99 еднократно. Без абонамент.", "Идваш от Goodreads? Импортирай своя CSV и готово.", "Импортирам и от StoryGraph, и от Bookmory.", "Таймерът продължава да отброява и при изключен екран.", "Има осем теми и аз ставам в тон с всяка от тях.", "Попълни своето читателско Bingo и изпълнявай предизвикателства.", "В края на годината идва твоето Wrapped: жанрове, серии и автори.", "Понякога има временни събития. Без акаунт: само с прякор.", "Експортирай данните си, когато поискаш: CSV, пълно архивно копие или SQLite.", "Работя офлайн: чети си спокойно."], "v2_theme_names": ["Светла", "Тъмна", "Аврора", "OLED", "Кожа", "Здрач", "Тетрадка", "Горичка"], "v2_theme_label": "Тема: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "безплатна", "v2_theme_pro_aria": "{name} (Pro версия)", "v2_price_detect": "В твоя регион ({country}): {price}. Ориентировъчно: крайната цена се определя от твоя магазин."}</script>
+<script src="../main.js?v=8.5"></script>
 <script src="../hit.js?v=8.2" defer></script>
 </body>
 </html>
