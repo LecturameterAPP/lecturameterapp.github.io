@@ -24,6 +24,9 @@
  *   El boton queda marcado y se recuerda en localStorage "lm_backup_dest" (lista de ids, solo el estado de los botones; no se envia). Desmarcar no envia
  *   nada ni borra el clic: para no reenviar al volver a marcar se guarda tambien "lm_backup_dest_sent" (ids ya enviados; tampoco se envia).
  *   Tras marcar al menos uno sale un «Gracias» discreto sin ocultar los botones. Con No rastrear o marca de propietario funciona igual pero no se envia nada.
+ * - Pregunta del navegador (id browser-strip, tras la de Mac): «¿Y en tu navegador?» Si/No y, si Si, «¿Que navegador usas?» (chrome, safari, firefox, edge, other).
+ *   Cada paso envia UN clic {t:"click", target:"browser-q1-<yes|no>"} / "browser-q2-<chrome|safari|firefox|edge|other>" (solo path e idioma, sin UTM ni datos personales).
+ *   Una respuesta por navegador y paso; se recuerda en localStorage "lm_browser_q1" / "lm_browser_q2" (solo estado; no se envia). Con No rastrear o marca de propietario funciona igual pero no se envia nada.
  * - Pregunta «version infantil» (id kids-strip, ultima de la seccion de preguntas): Si/No (una respuesta por navegador) envia UN clic
  *   {t:"click", target:"kids-version-<yes|no>"}. Al final de la seccion hay UN comentario general siempre visible (id survey-comment) que envia
  *   {t:"feedback", q:"general", a:"", text, path, lang} (el texto solo lo escribe quien quiere; no se pide ningun dato personal). Se recuerda en
@@ -137,6 +140,55 @@
         } catch (e) {}
     }
     surveyInit();
+
+    // Pregunta del navegador (ver cabecera): "¿Y en tu navegador?" Si/No -> si Si, "¿Que navegador?" -> gracias. Una respuesta por navegador y paso.
+    var browserSend = function () {};
+    function browserInit() {
+        try {
+            var root = document.getElementById('browser-strip');
+            if (!root) return;
+            var s1 = root.querySelector('[data-browser-step="1"]'), s2 = root.querySelector('[data-browser-step="2"]'), th = root.querySelector('.reco-thanks');
+            var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+            var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
+            var q1 = get('lm_browser_q1'), q2 = get('lm_browser_q2');
+            if (q1 !== 'yes' && q1 !== 'no') q1 = null;
+            var mark = function (block, attr, val) {
+                var btns = block.querySelectorAll('[' + attr + ']');
+                for (var i = 0; i < btns.length; i++) {
+                    var on = btns[i].getAttribute(attr) === val;
+                    btns[i].classList.toggle('done', on);
+                    btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+                    btns[i].disabled = !!val;
+                }
+            };
+            var render = function () {
+                mark(s1, 'data-browser-a', q1);
+                if (q1 === 'yes') { s2.hidden = !!q2; if (q2) mark(s2, 'data-browser-b', q2); }
+                th.hidden = !(q1 === 'no' || (q1 === 'yes' && q2));
+                if (q1 === 'yes' && q2) s2.hidden = false;
+            };
+            render();
+            root.addEventListener('click', function (ev) {
+                var a = ev.target.closest ? ev.target.closest('[data-browser-a]') : null;
+                if (a && !a.disabled && !q1) {
+                    q1 = a.getAttribute('data-browser-a');
+                    set('lm_browser_q1', q1);
+                    browserSend('browser-q1-' + q1);
+                    render();
+                    if (q1 === 'yes') s2.hidden = false;
+                    return;
+                }
+                var b = ev.target.closest ? ev.target.closest('[data-browser-b]') : null;
+                if (b && !b.disabled && q1 === 'yes' && !q2) {
+                    q2 = b.getAttribute('data-browser-b');
+                    set('lm_browser_q2', q2);
+                    browserSend('browser-q2-' + q2);
+                    render();
+                }
+            });
+        } catch (e) {}
+    }
+    browserInit();
 
     // Pregunta de version infantil (ver cabecera). Si/No una vez -> gracias. El envio real lo enchufa kidsSend mas abajo.
     var kidsSend = function () {}, surveyComment = function () {};
@@ -256,6 +308,7 @@
     macSend = function () { send({ t: 'click', path: location.pathname, target: 'mac-interest', lang: lang() }); };
     recoSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     backupSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
+    browserSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     kidsSend = function (a) { send({ t: 'click', path: location.pathname, target: 'kids-version-' + a, lang: lang() }); };
     surveyComment = function (text) { send({ t: 'feedback', q: 'general', a: '', text: text, path: location.pathname, lang: lang() }); };
 
