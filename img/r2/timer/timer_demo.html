@@ -42,10 +42,10 @@ button{font:inherit}.btn,.opt,.pl,.acts span{cursor:pointer}:focus-visible{outli
   <div class="sheet"><h4 id="s1t" data-t="0">Iniciar sesión de lectura</h4>
    <div id="pick"><div class="opt sel" data-m="n" role="button" tabindex="0"><span data-t="1">Sesión normal</span><small data-t="2">El crono de siempre, en la ficha del libro.</small></div>
    <div class="opt" data-m="i" role="button" tabindex="0"><span data-t="3">Sesión inmersiva</span><span class="pro">PRO</span><small data-t="4">Pantalla completa con música</small></div></div>
-   <div class="row" id="rw" style="display:none"><div class="cov"></div><div style="flex:1"><b>Proyecto Hail Mary</b><span class="t" id="t1">00:00</span></div><div class="btn pause" id="p1" role="button" tabindex="0" data-a="22">❚❚</div><div class="btn stop" id="e1" role="button" tabindex="0" data-a="23">■</div></div>
+   <div class="row" id="rw" style="display:none"><div class="cov"></div><div style="flex:1"><b class="bt">Proyecto Hail Mary</b><span class="t" id="t1">00:00</span></div><div class="btn pause" id="p1" role="button" tabindex="0" data-a="22">❚❚</div><div class="btn stop" id="e1" role="button" tabindex="0" data-a="23">■</div></div>
   </div></section>
  <section class="scr s2" id="s2"><div class="top"><span id="bk" aria-hidden="true">←</span><span id="lbl" data-t="6">LEYENDO</span><img src="../pagi/temas/oscuro.webp" alt=""></div>
-  <div class="cover"></div><h3>Proyecto Hail Mary</h3><div class="a">Andy Weir</div>
+  <div class="cover"></div><h3 class="bt">Proyecto Hail Mary</h3><div class="a">Andy Weir</div>
   <div class="prog" style="width:78%"><span data-t="8">Página 402 de 531</span><span>76%</span></div><div class="bar"><i></i></div>
   <div class="pace" data-t="9">A tu ritmo, ≈ 2 h 14 min para terminarlo</div>
   <div class="clock" id="ck"></div><div class="big" id="t2">00:00</div>
@@ -64,6 +64,8 @@ var T=ES;
 try{var pd=parent!==window&&parent.document;if(pd){var j=JSON.parse(pd.getElementById('lm-i18n').textContent);if(j&&j.v2_timer_demo&&j.v2_timer_demo.length>=ES.length)T=j.v2_timer_demo;
  document.documentElement.lang=pd.documentElement.lang||'es';document.documentElement.dir=pd.documentElement.dir||'ltr'}}catch(e){}
 var $=function(i){return document.getElementById(i)},mode='n',sec=0,run=false,tm,au=$('au'),muted=true,done=false;
+var BT={es:'Proyecto Hail Mary',ca:'Projecte Hail Mary',gl:'Proxecto Hail Mary',eu:'Hail Mary proiektua',pt:'Projeto Hail Mary','pt-br':'Projeto Hail Mary'},bl=(document.documentElement.lang||'es').toLowerCase(),bt=BT[bl]||BT[bl.split('-')[0]]||'Project Hail Mary';
+document.querySelectorAll('.bt').forEach(function(e){e.textContent=bt});
 document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[+e.dataset.t]});
 document.querySelectorAll('[data-a]').forEach(function(e){e.setAttribute('aria-label',T[+e.dataset.a])});
 $('sel').setAttribute('aria-label',T[10]);$('pa').setAttribute('aria-label',T[10]);
