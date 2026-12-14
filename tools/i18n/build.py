@@ -22,6 +22,19 @@ class BuildError(Exception):
     pass
 
 
+
+
+def template_asset_version(asset):
+    # Version ?v= vigente de un asset: la mayor que usan las plantillas (fuente unica para las paginas a mano).
+    found = []
+    tdir = os.path.join(ROOT, 'src', 'templates')
+    for dp, _dn, fns in os.walk(tdir):
+        for fn in fns:
+            if fn.endswith('.html'):
+                with open(os.path.join(dp, fn), encoding='utf-8') as fh:
+                    found += re.findall(re.escape(asset) + r'\?v=([0-9]+(?:\.[0-9]+)*)', fh.read())
+    return max(found, key=lambda v: [int(x) for x in v.split('.')])
+
 def load_json(path):
     with open(path, encoding='utf-8') as f:
         return json.load(f)
@@ -748,7 +761,7 @@ LF = '\n'
 NAV_RE = re.compile(r'<nav class="nav-bar">.*?</nav>\n(?:<!-- SURVEY -->.*?<!-- /SURVEY -->\n|(?:<!-- MAC-STRIP -->.*?<!-- /MAC-STRIP -->\n)?(?:<!-- RECO-STRIP -->.*?<!-- /RECO-STRIP -->\n)?(?:<!-- BACKUP-STRIP -->.*?<!-- /BACKUP-STRIP -->\n)?)', re.S)
 FOOT_RE = re.compile(r'<footer class="site-footer">.*?</footer>\n', re.S)
 OLD_FOOT_RE = re.compile(r'\n[ \t]*<div class="footer">[^\n]*</div>(?=\n)')
-CTRL_RE = re.compile(r'nav-theme-btn[^>]*>[^<]*</button>\s*(.*?)\s*<a (?:data-track="[^"]*" )?href="https://play\.google', re.S)
+CTRL_RE = re.compile(r'<div class="nav-controls">\s*(?:<button class="nav-theme-btn"[^>]*>[^<]*</button>\s*)?(.*?)\s*<a (?:data-track="[^"]*" )?href="https://play\.google', re.S)
 
 
 def hand_variables(cfg, loc, strings, here):
@@ -817,8 +830,8 @@ def inject_chrome(cfg, locales, strings_by, errors):
                 j = j if j >= 0 else out.index('</body>', i)
                 out = out[:j] + foot + out[j:]
             out = OLD_FOOT_RE.sub('', out)
-            out = re.sub(r'(main\.js|hit\.js)\?v=[0-9.]+', r'\1?v=8.1', out)
-            out = re.sub(r'styles\.css\?v=[0-9.]+', 'styles.css?v=9.0', out)
+            for _a in ('main.js', 'hit.js', 'styles.css'):
+                out = re.sub(re.escape(_a) + r'\?v=[0-9.]+', lambda _m, _a=_a: _a + '?v=' + template_asset_version(_a), out)
             hend = out.index('</head>')
             if 'speculationrules' not in out[:hend]:
                 tail = out[hend:]

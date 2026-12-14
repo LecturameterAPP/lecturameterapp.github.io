@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Přepnout motiv">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Jazyk">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Zásady cookies</h1>
                 <p class="tagline">Co se ukládá v tvém prohlížeči, když navštívíš tento web, a proč.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Aktualizováno 23. listopadu 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Aktualizováno 14. prosince 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Ve zkratce</div>
-                <div class="desc">Tento web nepoužívá vlastní analytické ani reklamní cookies. V prohlížeči ukládá tvé předvolby (motiv, jazyk, zavřené oznámení) a tvou volbu k těmto zásadám. Widget třetí strany StartupBar se načte, jen když stiskneš „Přijmout“.</div>
+                <div class="desc">Tento web nepoužívá vlastní analytické ani reklamní cookies. V prohlížeči ukládá tvé předvolby (jazyk, zavřené oznámení, již zodpovězené otázky ankety) a tvou volbu k těmto zásadám. Widget třetí strany StartupBar se načte, jen když stiskneš „Přijmout“.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Tvé předvolby (souhlas není potřeba)</h3>
                     <p>Ukládáme je, protože sis je vyžádal(a) používáním webu. Nikoho neidentifikují a nikdy neopustí tvůj prohlížeč.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · pamatuje si, zda sis vybral(a) světlý, nebo tmavý motiv · dokud ho nesmažeš.</li>
                         <li><code>lm_lang</code> · localStorage · pamatuje si jazyk, který sis vybral(a) ve výběru · dokud ho nesmažeš.</li>
                         <li><code>promo-dismissed</code> · localStorage · pamatuje si, že jsi zavřel(a) horní lištu · dokud ho nesmažeš.</li>
                         <li><code>lm_consent</code> · localStorage · ukládá tvou volbu v oznámení o cookies s jeho verzí a datem · dokud ji nezměníš nebo nesmažeš.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> a <code>lm_survey_closed</code> · localStorage · pamatují si, na které otázky ankety na stránce jsi už odpověděl(a), zda jsi poslal(a) komentář a zda jsi anketu sbalil(a), aby se na ně neptala znovu; tento uložený stav se nikam neposílá · dokud ho nesmažeš.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Jen když přijmeš</h3>
                     <p>Když stiskneš „Přijmout“, načtou se tyto položky třetích stran. Když stiskneš „Odmítnout“, nenačte se nic z toho a web funguje stejně.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti tleská!", "Zář, hvězdičko!", "Pst, čtu si.", "Pagi tě sleduje…"], "pagi_angry": ["Au! To bolelo!", "Dost klikání!", "Grr, nech mě být.", "Už to není vtipné."], "consent_title": "Cookies a úložiště", "consent_body": "Používáme widget třetí strany (StartupBar), který ukládá data ve tvém prohlížeči a počítá zobrazení. Načte se jen tehdy, když to přijmeš, a pak může získat tvou IP adresu, user agent tvého prohlížeče, adresu stránky a referrer. Tvůj motiv, jazyk a zavřené upozornění se ukládají bez ptaní, protože sis je vybral(a) ty.", "consent_accept": "Přijmout", "consent_reject": "Odmítnout", "consent_policy": "Zásady cookies", "consent_prefs": "Předvolby cookies", "v2_pagi_phrases": ["Lecturameter je navždy zdarma.", "Žádný účet: tvé knihy zůstanou v tvém telefonu.", "Žádné reklamy. Ani jedna.", "Pro stojí 4,99 € jednou provždy. Žádné předplatné.", "Přicházíš z Goodreads? Naimportuj CSV a hotovo.", "Importuju i ze StoryGraph a Bookmory.", "Stopky počítají dál i s vypnutou obrazovkou.", "Motivů je osm a já se přizpůsobím každému z nich.", "Vyplň si čtenářské bingo a plň výzvy.", "Na konci roku přijde tvůj Wrapped: žánry, série a autoři.", "Občas se objeví dočasné události. Bez účtu: stačí přezdívka.", "Exportuj svá data, kdy chceš: CSV, úplná záloha nebo SQLite.", "Funguje offline: čti v klidu."], "v2_theme_names": ["Světlý", "Tmavý", "Aurora", "OLED", "Kůže", "Soumrak", "Sešit", "Lesík"], "v2_theme_label": "Motiv: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "zdarma", "v2_theme_pro_aria": "{name} (verze Pro)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti tleská!", "Zář, hvězdičko!", "Pst, čtu si.", "Pagi tě sleduje…"], "pagi_angry": ["Au! To bolelo!", "Dost klikání!", "Grr, nech mě být.", "Už to není vtipné."], "consent_title": "Cookies a úložiště", "consent_body": "Používáme widget třetí strany (StartupBar), který ukládá data ve tvém prohlížeči a počítá zobrazení. Načte se jen tehdy, když to přijmeš, a pak může získat tvou IP adresu, user agent tvého prohlížeče, adresu stránky a referrer. Tvůj jazyk, zavřené upozornění a odpovědi v anketě na stránce se ukládají bez ptaní, protože sis je vybral(a) ty.", "consent_accept": "Přijmout", "consent_reject": "Odmítnout", "consent_policy": "Zásady cookies", "consent_prefs": "Předvolby cookies", "v2_pagi_phrases": ["Lecturameter je navždy zdarma.", "Žádný účet: tvé knihy zůstanou v tvém telefonu.", "Žádné reklamy. Ani jedna.", "Pro stojí 4,99 € jednou provždy. Žádné předplatné.", "Přicházíš z Goodreads? Naimportuj CSV a hotovo.", "Importuju i ze StoryGraph a Bookmory.", "Stopky počítají dál i s vypnutou obrazovkou.", "Motivů je osm a já se přizpůsobím každému z nich.", "Vyplň si čtenářské bingo a plň výzvy.", "Na konci roku přijde tvůj Wrapped: žánry, série a autoři.", "Občas se objeví dočasné události. Bez účtu: stačí přezdívka.", "Exportuj svá data, kdy chceš: CSV, úplná záloha nebo SQLite.", "Funguje offline: čti v klidu."], "v2_theme_names": ["Světlý", "Tmavý", "Aurora", "OLED", "Kůže", "Soumrak", "Sešit", "Lesík"], "v2_theme_label": "Motiv: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "zdarma", "v2_theme_pro_aria": "{name} (verze Pro)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Alternar tema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Idioma">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Política de cookies</h1>
                 <p class="tagline">O que fica guardado no seu navegador quando você visita este site, e por quê.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Atualizado em 23 de novembro de 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Atualizado em 14 de dezembro de 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Resumindo</div>
-                <div class="desc">Este site não usa cookies próprios de análise nem de publicidade. Ele guarda no seu navegador suas preferências (tema, idioma, aviso fechado) e sua escolha sobre esta política. Um widget de terceiros, o StartupBar, só carrega se você tocar em «Aceitar».</div>
+                <div class="desc">Este site não usa cookies próprios de análise nem de publicidade. Ele guarda no seu navegador suas preferências (idioma, aviso fechado, perguntas da pesquisa já respondidas) e sua escolha sobre esta política. Um widget de terceiros, o StartupBar, só carrega se você tocar em «Aceitar».</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Suas preferências (não precisam de consentimento)</h3>
                     <p>Guardamos porque você pediu ao usar o site. Elas não identificam ninguém e nunca saem do seu navegador.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · lembra se você escolheu o tema claro ou escuro · até você apagar.</li>
                         <li><code>lm_lang</code> · localStorage · lembra o idioma que você escolheu no seletor · até você apagar.</li>
                         <li><code>promo-dismissed</code> · localStorage · lembra que você fechou a barra superior · até você apagar.</li>
                         <li><code>lm_consent</code> · localStorage · guarda sua escolha no aviso de cookies, com a versão e a data · até você mudar ou apagar.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> e <code>lm_survey_closed</code> · localStorage · lembram quais perguntas da pesquisa na página você já respondeu, se enviou um comentário e se recolheu a pesquisa, para que não sejam feitas de novo; esse estado guardado não é enviado a lugar nenhum · até você apagar.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Só se você aceitar</h3>
                     <p>Se você tocar em «Aceitar», estes itens de terceiros carregam. Se tocar em «Recusar», nada disso carrega e o site funciona do mesmo jeito.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["O Pagi te aplaude!", "Brilha, estrelinha!", "Shhh, estou lendo.", "O Pagi está de olho…"], "pagi_angry": ["Ai! Isso doeu!", "Chega de cliques!", "Grr, me deixa em paz.", "Já não tem mais graça."], "consent_title": "Cookies e armazenamento", "consent_body": "Usamos um widget de terceiros (StartupBar) que armazena dados no seu navegador e conta impressões. Ele só carrega se você aceitar e, nesse caso, pode receber seu endereço IP, o user agent do seu navegador, o endereço da página e o referrer. Seu tema, idioma e aviso dispensado são salvos sem perguntar, porque foi você quem escolheu.", "consent_accept": "Aceitar", "consent_reject": "Recusar", "consent_policy": "Política de cookies", "consent_prefs": "Preferências de cookies", "v2_pagi_phrases": ["O Lecturameter é grátis para sempre.", "Sem conta: seus livros ficam no seu celular.", "Zero anúncios. Nem um.", "O Pro custa €4.99 uma única vez. Sem assinatura.", "Vindo do Goodreads? Importe seu CSV e pronto.", "Eu também importo do StoryGraph e do Bookmory.", "O cronômetro continua contando com a tela apagada.", "São oito temas, e eu combino com cada um deles.", "Preencha seu bingo de leitura e cumpra desafios.", "No fim do ano chega o seu Wrapped: gêneros, sequências e autores.", "Às vezes rolam eventos temporários. Sem conta: só com um apelido.", "Exporte seus dados quando quiser: CSV, backup completo ou SQLite.", "Funciona offline: leia em paz."], "v2_theme_names": ["Claro", "Escuro", "Aurora", "OLED", "Couro", "Crepúsculo", "Caderno", "Floresta"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "grátis", "v2_theme_pro_aria": "{name} (versão Pro)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["O Pagi te aplaude!", "Brilha, estrelinha!", "Shhh, estou lendo.", "O Pagi está de olho…"], "pagi_angry": ["Ai! Isso doeu!", "Chega de cliques!", "Grr, me deixa em paz.", "Já não tem mais graça."], "consent_title": "Cookies e armazenamento", "consent_body": "Usamos um widget de terceiros (StartupBar) que armazena dados no seu navegador e conta impressões. Ele só carrega se você aceitar e, nesse caso, pode receber seu endereço IP, o user agent do seu navegador, o endereço da página e o referrer. Seu idioma, aviso dispensado e respostas à pesquisa da página são salvos sem perguntar, porque foi você quem escolheu.", "consent_accept": "Aceitar", "consent_reject": "Recusar", "consent_policy": "Política de cookies", "consent_prefs": "Preferências de cookies", "v2_pagi_phrases": ["O Lecturameter é grátis para sempre.", "Sem conta: seus livros ficam no seu celular.", "Zero anúncios. Nem um.", "O Pro custa €4.99 uma única vez. Sem assinatura.", "Vindo do Goodreads? Importe seu CSV e pronto.", "Eu também importo do StoryGraph e do Bookmory.", "O cronômetro continua contando com a tela apagada.", "São oito temas, e eu combino com cada um deles.", "Preencha seu bingo de leitura e cumpra desafios.", "No fim do ano chega o seu Wrapped: gêneros, sequências e autores.", "Às vezes rolam eventos temporários. Sem conta: só com um apelido.", "Exporte seus dados quando quiser: CSV, backup completo ou SQLite.", "Funciona offline: leia em paz."], "v2_theme_names": ["Claro", "Escuro", "Aurora", "OLED", "Couro", "Crepúsculo", "Caderno", "Floresta"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "grátis", "v2_theme_pro_aria": "{name} (versão Pro)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

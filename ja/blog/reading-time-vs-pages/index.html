@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/reading-time-vs-pages/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/reading-time-vs-pages/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/reading-time-vs-pages/">
-    <link rel="stylesheet" href="../../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -209,7 +209,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="テーマを切り替え">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="言語">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -321,12 +320,12 @@
 <div class="mac-strip reco-strip browser-strip" id="browser-strip">
     <span class="reco-thanks" hidden>ありがとうございます!</span>
     <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-text"><span class="mac-strip-text">ブラウザでは？</span><span class="reco-sub">Lecturameterをブラウザでも使ってみたいですか？</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">はい</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">いいえ</button></span>
     </div>
     <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+        <span class="reco-text"><span class="mac-strip-text">どのブラウザを使っていますか？</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">その他</button></span>
     </div>
 </div>
 <!-- /BROWSER-STRIP -->
@@ -559,8 +558,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagiが拍手してるよ！", "輝け、小さな星！", "しーっ、読書中だよ。", "Pagiが見てるよ…"], "pagi_angry": ["いたっ！痛いよ！", "クリックしすぎ！", "うー、ほっといて。", "もう笑えないよ。"], "consent_title": "Cookieとストレージ", "consent_body": "サードパーティのウィジェット(StartupBar)を使用しています。ブラウザにデータを保存し、表示回数をカウントします。あなたが同意した場合にのみ読み込まれ、その場合、あなたのIPアドレス、ブラウザのユーザーエージェント、ページのアドレス、リファラーを受け取ることがあります。テーマ、言語、閉じたお知らせは、あなたが選んだものなので、確認なしで保存されます。", "consent_accept": "同意する", "consent_reject": "拒否する", "consent_policy": "Cookieポリシー", "consent_prefs": "Cookieの設定", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagiが拍手してるよ！", "輝け、小さな星！", "しーっ、読書中だよ。", "Pagiが見てるよ…"], "pagi_angry": ["いたっ！痛いよ！", "クリックしすぎ！", "うー、ほっといて。", "もう笑えないよ。"], "consent_title": "Cookieとストレージ", "consent_body": "サードパーティのウィジェット(StartupBar)を使用しています。ブラウザにデータを保存し、表示回数をカウントします。あなたが同意した場合にのみ読み込まれ、その場合、あなたのIPアドレス、ブラウザのユーザーエージェント、ページのアドレス、リファラーを受け取ることがあります。言語、閉じたお知らせ、ページのアンケートへの回答は、あなたが選んだものなので、確認なしで保存されます。", "consent_accept": "同意する", "consent_reject": "拒否する", "consent_policy": "Cookieポリシー", "consent_prefs": "Cookieの設定", "v2_pagi_phrases": ["Lecturameterはずっと無料だよ。", "アカウントなし：本のデータはスマホの中だけ。", "広告はゼロ。ひとつもないよ。", "Proは一度きり€4.99。サブスクなし。", "Goodreadsから来たの？CSVをインポートすればおしまい！", "StoryGraphやBookmoryからもインポートできるよ。", "画面を消しても、タイマーは数え続けるよ。", "テーマは8つ。どれにもぴったり合わせるよ。", "読書Bingoを埋めて、チャレンジを達成しよう。", "年の終わりにはWrappedが届くよ：ジャンル、連続記録、著者。", "ときどき期間限定イベントがあるよ。アカウントは不要、ニックネームだけでOK。", "データはいつでもエクスポート：CSV、フルバックア�ップ、SQLite。", "オフラインでも動くよ：ゆっくり読んでね。"], "v2_theme_names": ["ライト", "ダークモード", "オーロラ", "OLED", "レザー", "夕暮れ", "ノート", "森"], "v2_theme_label": "テーマ：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "無料", "v2_theme_pro_aria": "{name}（Pro）"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

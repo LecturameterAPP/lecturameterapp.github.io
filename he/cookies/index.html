@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="החלף ערכת נושא">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="שפה">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 מדיניות קובצי Cookie</h1>
                 <p class="tagline">מה נשמר בדפדפן שלך כשאתה מבקר באתר הזה, ולמה.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">עודכן ב-23 בנובמבר 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">עודכן ב-14 בדצמבר 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">בקצרה</div>
-                <div class="desc">האתר הזה לא משתמש בקובצי Cookie משלו לניתוח או לפרסום. הוא שומר בדפדפן שלך את ההעדפות שלך (ערכת נושא, שפה, הודעה שנסגרה) ואת הבחירה שלך לגבי המדיניות הזו. ווידג'ט של צד שלישי, StartupBar, נטען רק אם תלחץ "אישור".</div>
+                <div class="desc">האתר הזה לא משתמש בקובצי Cookie משלו לניתוח או לפרסום. הוא שומר בדפדפן שלך את ההעדפות שלך (שפה, הודעה שנסגרה, שאלות סקר שכבר ענית עליהן) ואת הבחירה שלך לגבי המדיניות הזו. ווידג'ט של צד שלישי, StartupBar, נטען רק אם תלחץ "אישור".</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">ההעדפות שלך (לא נדרשת הסכמה)</h3>
                     <p>אנחנו שומרים אותן כי ביקשת אותן בעצם השימוש באתר. הן לא מזהות אף אחד ולעולם לא עוזבות את הדפדפן שלך.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · זוכר אם בחרת ערכת נושא בהירה או כהה · עד שתנקה אותו.</li>
                         <li><code>lm_lang</code> · localStorage · זוכר את השפה שבחרת בבורר · עד שתנקה אותו.</li>
                         <li><code>promo-dismissed</code> · localStorage · זוכר שסגרת את הסרגל העליון · עד שתנקה אותו.</li>
                         <li><code>lm_consent</code> · localStorage · שומר את הבחירה שלך בהודעת ה-Cookie, עם הגרסה והתאריך שלה · עד שתשנה או תנקה אותו.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> ו-<code>lm_survey_closed</code> · localStorage · זוכרים על אילו שאלות בסקר שבעמוד כבר ענית, אם שלחת הערה ואם כיווצת את הסקר, כדי שלא ישאלו אותך שוב; המצב השמור הזה לא נשלח לשום מקום · עד שתנקה אותו.</li>
                     </ul>
                     <h3 style="margin-top:18px;">רק אם תאשר</h3>
                     <p>אם תלחץ "אישור", הרכיבים האלה של צד שלישי נטענים. אם תלחץ "דחייה", שום דבר מזה לא נטען והאתר פועל אותו דבר.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi מוחא לך כפיים!", "תזרח, כוכב קטן!", "ששש, אני קורא.", "Pagi מסתכל עליך…"], "pagi_angry": ["איי! זה כאב!", "מספיק עם הקליקים!", "גרר, עזוב אותי.", "זה כבר לא מצחיק."], "consent_title": "קובצי Cookie ואחסון", "consent_body": "אנחנו משתמשים בווידג'ט של צד שלישי (StartupBar) ששומר נתונים בדפדפן שלך וסופר חשיפות. הוא נטען רק אם תאשר, ואז הוא עשוי לקבל את כתובת ה-IP שלך, את ה-user agent של הדפדפן, את כתובת העמוד ואת הדף המפנה (referrer). ערכת הנושא, השפה וההודעה שסגרת נשמרות בלי לשאול, כי אתה בחרת אותן.", "consent_accept": "אישור", "consent_reject": "דחייה", "consent_policy": "מדיניות קובצי Cookie", "consent_prefs": "העדפות קובצי Cookie", "v2_pagi_phrases": ["Lecturameter חינם לתמיד.", "בלי חשבון: הספרים שלך נשארים בטלפון שלך.", "אפס פרסומות. אפילו לא אחת.", "Pro עולה €4.99 פעם אחת. בלי מנוי.", "מגיע מ-Goodreads? מייבאים את ה-CSV וסיימת.", "אני מייבא גם מ-StoryGraph ומ-Bookmory.", "הטיימר ממשיך לספור גם כשהמסך כבוי.", "יש שמונה ערכות נושא, ואני מתאים את עצמי לכל אחת מהן.", "מלא את בינגו הקריאה שלך והשלם אתגרים.", "בסוף השנה מגיע ה-Wrapped שלך: ז'אנרים, רצפים ומחברים.", "לפעמים יש אירועים זמניים. בלי חשבון: רק עם כינוי.", "ייצא את הנתונים שלך מתי שתרצה: CSV, גיבוי מלא או SQLite.", "זה עובד גם בלי חיבור: קרא בשלווה."], "v2_theme_names": ["בהיר", "כהה", "זריחה", "OLED", "עור", "דמדומים", "מחברת", "חורשה"], "v2_theme_label": "ערכת נושא: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "חינמית", "v2_theme_pro_aria": "{name} (גרסת Pro)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi מוחא לך כפיים!", "תזרח, כוכב קטן!", "ששש, אני קורא.", "Pagi מסתכל עליך…"], "pagi_angry": ["איי! זה כאב!", "מספיק עם הקליקים!", "גרר, עזוב אותי.", "זה כבר לא מצחיק."], "consent_title": "קובצי Cookie ואחסון", "consent_body": "אנחנו משתמשים בווידג'ט של צד שלישי (StartupBar) ששומר נתונים בדפדפן שלך וסופר חשיפות. הוא נטען רק אם תאשר, ואז הוא עשוי לקבל את כתובת ה-IP שלך, את ה-user agent של הדפדפן, את כתובת העמוד ואת הדף המפנה (referrer). השפה שלך, ההודעה שסגרת והתשובות שלך לסקר בעמוד נשמרות בלי לשאול, כי אתה בחרת אותן.", "consent_accept": "אישור", "consent_reject": "דחייה", "consent_policy": "מדיניות קובצי Cookie", "consent_prefs": "העדפות קובצי Cookie", "v2_pagi_phrases": ["Lecturameter חינם לתמיד.", "בלי חשבון: הספרים שלך נשארים בטלפון שלך.", "אפס פרסומות. אפילו לא אחת.", "Pro עולה €4.99 פעם אחת. בלי מנוי.", "מגיע מ-Goodreads? מייבאים את ה-CSV וסיימת.", "אני מייבא גם מ-StoryGraph ומ-Bookmory.", "הטיימר ממשיך לספור גם כשהמסך כבוי.", "יש שמונה ערכות נושא, ואני מתאים את עצמי לכל אחת מהן.", "מלא את בינגו הקריאה שלך והשלם אתגרים.", "בסוף השנה מגיע ה-Wrapped שלך: ז'אנרים, רצפים ומחברים.", "לפעמים יש אירועים זמניים. בלי חשבון: רק עם כינוי.", "ייצא את הנתונים שלך מתי שתרצה: CSV, גיבוי מלא או SQLite.", "זה עובד גם בלי חיבור: קרא בשלווה."], "v2_theme_names": ["בהיר", "כהה", "זריחה", "OLED", "עור", "דמדומים", "מחברת", "חורשה"], "v2_theme_label": "ערכת נושא: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "חינמית", "v2_theme_pro_aria": "{name} (גרסת Pro)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

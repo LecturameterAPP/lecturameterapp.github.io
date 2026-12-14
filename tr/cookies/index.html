@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Temayı değiştir">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Dil">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Çerez politikası</h1>
                 <p class="tagline">Bu web sitesini ziyaret ettiğinde tarayıcında neyin saklandığı ve nedeni.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">23 Kasım 2026'da güncellendi</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">14 Aralık 2026'da güncellendi</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Kısaca</div>
-                <div class="desc">Bu web sitesi kendi analitik ya da reklam çerezlerini kullanmaz. Tarayıcında tercihlerini (tema, dil, kapatılan bildirim) ve bu politika hakkındaki seçimini saklar. Üçüncü taraf bileşen StartupBar yalnızca “Kabul et”e basarsan yüklenir.</div>
+                <div class="desc">Bu web sitesi kendi analitik ya da reklam çerezlerini kullanmaz. Tarayıcında tercihlerini (dil, kapatılan bildirim, daha önce yanıtladığın anket soruları) ve bu politika hakkındaki seçimini saklar. Üçüncü taraf bileşen StartupBar yalnızca “Kabul et”e basarsan yüklenir.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Tercihlerin (onay gerekmez)</h3>
                     <p>Web sitesini kullanarak kendin istediğin için saklıyoruz. Kimseyi tanımlamazlar ve tarayıcından asla çıkmazlar.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · açık mı koyu mu tema seçtiğini hatırlar · sen silene kadar.</li>
                         <li><code>lm_lang</code> · localStorage · seçicide seçtiğin dili hatırlar · sen silene kadar.</li>
                         <li><code>promo-dismissed</code> · localStorage · üst çubuğu kapattığını hatırlar · sen silene kadar.</li>
                         <li><code>lm_consent</code> · localStorage · çerez bildirimindeki seçimini sürümü ve tarihiyle saklar · sen değiştirene ya da silene kadar.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> ve <code>lm_survey_closed</code> · localStorage · sayfadaki anketin hangi sorularını yanıtladığını, bir yorum gönderip göndermediğini ve anketi kapatıp kapatmadığını hatırlar, böylece bunlar tekrar sorulmaz; bu saklanan durum hiçbir yere gönderilmez · sen silene kadar.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Yalnızca kabul edersen</h3>
                     <p>“Kabul et”e basarsan bu üçüncü taraf öğeler yüklenir. “Reddet”e basarsan bunların hiçbiri yüklenmez ve web sitesi aynı şekilde çalışır.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi seni alkışlıyor!", "Parla, küçük yıldız!", "Şşş, okuyorum.", "Pagi seni izliyor…"], "pagi_angry": ["Ay! Canım yandı!", "Yeter artık tıklama!", "Grr, rahat bırak beni.", "Artık komik değil."], "consent_title": "Çerezler ve depolama", "consent_body": "Tarayıcınızda veri depolayan ve gösterimleri sayan üçüncü taraf bir widget (StartupBar) kullanıyoruz. Yalnızca kabul ederseniz yüklenir ve bu durumda IP adresinizi, tarayıcınızın user agent bilgisini, sayfanın adresini ve referrer bilgisini alabilir. Temanız, diliniz ve kapattığınız bildirim, bunları siz seçtiğiniz için sormadan kaydedilir.", "consent_accept": "Kabul et", "consent_reject": "Reddet", "consent_policy": "Çerez politikası", "consent_prefs": "Çerez tercihleri", "v2_pagi_phrases": ["Lecturameter sonsuza dek ücretsiz.", "Hesap yok: kitapların telefonunda kalır.", "Sıfır reklam. Tek bir tane bile yok.", "Pro bir kereye mahsus 4,99 € tutar. Abonelik yok.", "Goodreads'ten mi geliyorsun? CSV'ni içe aktar, bitti.", "StoryGraph ve Bookmory'den de içe aktarırım.", "Ekran kapalıyken bile kronometre saymaya devam eder.", "Sekiz tema var ve ben hepsine uyum sağlarım.", "Okuma Bingo'nu doldur, meydan okumaları tamamla.", "Yıl sonunda Wrapped'in gelir: türler, seriler ve yazarlar.", "Bazen geçici etkinlikler olur. Hesap yok: sadece bir takma ad.", "Verilerini istediğin zaman dışa aktar: CSV, tam yedek ya da SQLite.", "Çevrimdışı çalışır: huzur içinde oku."], "v2_theme_names": ["Açık", "Koyu", "Aurora", "OLED", "Deri", "Alacakaranlık", "Defter", "Orman"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ücretsiz", "v2_theme_pro_aria": "{name} (Pro sürüm)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi seni alkışlıyor!", "Parla, küçük yıldız!", "Şşş, okuyorum.", "Pagi seni izliyor…"], "pagi_angry": ["Ay! Canım yandı!", "Yeter artık tıklama!", "Grr, rahat bırak beni.", "Artık komik değil."], "consent_title": "Çerezler ve depolama", "consent_body": "Tarayıcınızda veri depolayan ve gösterimleri sayan üçüncü taraf bir widget (StartupBar) kullanıyoruz. Yalnızca kabul ederseniz yüklenir ve bu durumda IP adresinizi, tarayıcınızın user agent bilgisini, sayfanın adresini ve referrer bilgisini alabilir. Diliniz, kapattığınız bildirim ve sayfa anketine verdiğiniz yanıtlar, bunları siz seçtiğiniz için sormadan kaydedilir.", "consent_accept": "Kabul et", "consent_reject": "Reddet", "consent_policy": "Çerez politikası", "consent_prefs": "Çerez tercihleri", "v2_pagi_phrases": ["Lecturameter sonsuza dek ücretsiz.", "Hesap yok: kitapların telefonunda kalır.", "Sıfır reklam. Tek bir tane bile yok.", "Pro bir kereye mahsus 4,99 € tutar. Abonelik yok.", "Goodreads'ten mi geliyorsun? CSV'ni içe aktar, bitti.", "StoryGraph ve Bookmory'den de içe aktarırım.", "Ekran kapalıyken bile kronometre saymaya devam eder.", "Sekiz tema var ve ben hepsine uyum sağlarım.", "Okuma Bingo'nu doldur, meydan okumaları tamamla.", "Yıl sonunda Wrapped'in gelir: türler, seriler ve yazarlar.", "Bazen geçici etkinlikler olur. Hesap yok: sadece bir takma ad.", "Verilerini istediğin zaman dışa aktar: CSV, tam yedek ya da SQLite.", "Çevrimdışı çalışır: huzur içinde oku."], "v2_theme_names": ["Açık", "Koyu", "Aurora", "OLED", "Deri", "Alacakaranlık", "Defter", "Orman"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ücretsiz", "v2_theme_pro_aria": "{name} (Pro sürüm)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

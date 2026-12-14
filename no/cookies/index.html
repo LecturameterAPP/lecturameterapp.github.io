@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Bytt tema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Språk">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Retningslinjer for informasjonskapsler</h1>
                 <p class="tagline">Hva som lagres i nettleseren din når du besøker dette nettstedet, og hvorfor.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Oppdatert 23. november 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Oppdatert 14. desember 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Kort fortalt</div>
-                <div class="desc">Dette nettstedet bruker ingen egne analyse- eller reklameinformasjonskapsler. Det lagrer innstillingene dine (tema, språk, lukket melding) og valget ditt om disse retningslinjene i nettleseren. En widget fra tredjepart, StartupBar, lastes bare hvis du trykker «Godta».</div>
+                <div class="desc">Dette nettstedet bruker ingen egne analyse- eller reklameinformasjonskapsler. Det lagrer innstillingene dine (språk, lukket melding, allerede besvarte spørsmål i undersøkelsen) og valget ditt om disse retningslinjene i nettleseren. En widget fra tredjepart, StartupBar, lastes bare hvis du trykker «Godta».</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Innstillingene dine (krever ikke samtykke)</h3>
                     <p>Vi lagrer dem fordi du har bedt om dem ved å bruke nettstedet. De identifiserer ingen og forlater aldri nettleseren din.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · husker om du valgte lyst eller mørkt tema · til du sletter det.</li>
                         <li><code>lm_lang</code> · localStorage · husker språket du valgte i velgeren · til du sletter det.</li>
                         <li><code>promo-dismissed</code> · localStorage · husker at du lukket linjen øverst · til du sletter det.</li>
                         <li><code>lm_consent</code> · localStorage · lagrer valget ditt i meldingen om informasjonskapsler, med versjon og dato · til du endrer eller sletter det.</li>
+                        <li><code>lm_mac_interest</code> · <code>lm_reco_q1</code> · <code>lm_reco_q2</code> · <code>lm_backup_dest</code> · <code>lm_backup_dest_sent</code> · <code>lm_browser_q1</code> · <code>lm_browser_q2</code> · <code>lm_kids_version</code> · <code>lm_survey_comment</code> og <code>lm_survey_closed</code> · localStorage · husker hvilke spørsmål i undersøkelsen på siden du allerede har besvart, om du har sendt en kommentar og om du har lukket undersøkelsen, slik at de ikke stilles på nytt; denne lagrede tilstanden sendes ingen steder · til du sletter det.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Bare hvis du godtar</h3>
                     <p>Hvis du trykker «Godta», lastes disse elementene fra tredjepart. Hvis du trykker «Avvis», lastes ingenting av dette, og nettstedet fungerer likt.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applauderer deg!", "Skinn, lille stjerne!", "Sjt, jeg leser.", "Pagi ser på deg…"], "pagi_angry": ["Au! Det gjorde vondt!", "Nok klikking!", "Grr, la meg være i fred.", "Det er ikke morsomt lenger."], "consent_title": "Informasjonskapsler og lagring", "consent_body": "Vi bruker en tredjepartswidget (StartupBar) som lagrer data i nettleseren din og teller visninger. Den lastes bare hvis du godtar, og kan da motta IP-adressen din, nettleserens user agent, adressen til siden og henvisningskilden. Tema, språk og lukket varsel lagres uten å spørre, fordi du har valgt dem selv.", "consent_accept": "Godta", "consent_reject": "Avvis", "consent_policy": "Retningslinjer for informasjonskapsler", "consent_prefs": "Innstillinger for informasjonskapsler", "v2_pagi_phrases": ["Lecturameter er gratis for alltid.", "Ingen konto: bøkene dine blir på telefonen din.", "Null reklame. Ikke en eneste.", "Pro koster €4.99 én gang. Uten abonnement.", "Kommer du fra Goodreads? Importer CSV-filen din, så er du i gang.", "Jeg importerer også fra StoryGraph og Bookmory.", "Tidtakeren teller videre selv om skjermen er av.", "Det finnes åtte temaer, og jeg matcher hvert eneste ett.", "Fyll ut lesebingoen din og fullfør utfordringer.", "På slutten av året kommer Wrapped: sjangre, rekker og forfattere.", "Noen ganger er det midlertidige arrangementer. Ingen konto: bare et alias.", "Eksporter dataene dine når du vil: CSV, full sikkerhetskopi eller SQLite.", "Fungerer uten nett: les i fred og ro."], "v2_theme_names": ["Lys", "Mørk", "Aurora", "OLED", "Lær", "Skumring", "Skrivebok", "Skog"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro-tema)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applauderer deg!", "Skinn, lille stjerne!", "Sjt, jeg leser.", "Pagi ser på deg…"], "pagi_angry": ["Au! Det gjorde vondt!", "Nok klikking!", "Grr, la meg være i fred.", "Det er ikke morsomt lenger."], "consent_title": "Informasjonskapsler og lagring", "consent_body": "Vi bruker en tredjepartswidget (StartupBar) som lagrer data i nettleseren din og teller visninger. Den lastes bare hvis du godtar, og kan da motta IP-adressen din, nettleserens user agent, adressen til siden og henvisningskilden. Språk, lukket varsel og svar på undersøkelsen på siden lagres uten å spørre, fordi du har valgt dem selv.", "consent_accept": "Godta", "consent_reject": "Avvis", "consent_policy": "Retningslinjer for informasjonskapsler", "consent_prefs": "Innstillinger for informasjonskapsler", "v2_pagi_phrases": ["Lecturameter er gratis for alltid.", "Ingen konto: bøkene dine blir på telefonen din.", "Null reklame. Ikke en eneste.", "Pro koster €4.99 én gang. Uten abonnement.", "Kommer du fra Goodreads? Importer CSV-filen din, så er du i gang.", "Jeg importerer også fra StoryGraph og Bookmory.", "Tidtakeren teller videre selv om skjermen er av.", "Det finnes åtte temaer, og jeg matcher hvert eneste ett.", "Fyll ut lesebingoen din og fullfør utfordringer.", "På slutten av året kommer Wrapped: sjangre, rekker og forfattere.", "Noen ganger er det midlertidige arrangementer. Ingen konto: bare et alias.", "Eksporter dataene dine når du vil: CSV, full sikkerhetskopi eller SQLite.", "Fungerer uten nett: les i fred og ro."], "v2_theme_names": ["Lys", "Mørk", "Aurora", "OLED", "Lær", "Skumring", "Skrivebok", "Skog"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro-tema)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

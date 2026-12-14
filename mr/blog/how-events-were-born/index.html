@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/how-events-were-born/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/how-events-were-born/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/how-events-were-born/">
-    <link rel="stylesheet" href="../../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -140,8 +140,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
 
     <script type="application/ld+json">
@@ -216,7 +215,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="थीम बदला">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="भाषा">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -328,12 +326,12 @@
 <div class="mac-strip reco-strip browser-strip" id="browser-strip">
     <span class="reco-thanks" hidden>धन्यवाद!</span>
     <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-text"><span class="mac-strip-text">आणि तुमच्या ब्राउझरमध्ये?</span><span class="reco-sub">तुम्हाला Lecturameter ब्राउझरमध्येही वापरायला आवडेल का?</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">होय</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">नाही</button></span>
     </div>
     <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+        <span class="reco-text"><span class="mac-strip-text">तुम्ही कोणता ब्राउझर वापरता?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">इतर</button></span>
     </div>
 </div>
 <!-- /BROWSER-STRIP -->
@@ -535,8 +533,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi तुमचे कौतुक करतो!", "चमक, छोट्या ताऱ्या!", "श्श्श, मी वाचतोय.", "Pagi पाहतोय…"], "pagi_angry": ["आई गं! लागलं!", "पुरे झाले क्लिक!", "ग्रर, मला एकटं सोडा.", "आता मजेशीर नाही."], "consent_title": "कुकी आणि स्टोरेज", "consent_body": "आम्ही एक तृतीय-पक्ष विजेट (StartupBar) वापरतो, जे तुमच्या ब्राउझरमध्ये डेटा साठवते आणि इंप्रेशन मोजते. तुम्ही स्वीकारले तरच ते लोड होते, आणि तेव्हा त्याला तुमचा IP पत्ता, तुमच्या ब्राउझरचा यूजर एजंट, पेजचा पत्ता आणि रेफरर मिळू शकतो. तुमची थीम, भाषा आणि बंद केलेली सूचना विचारल्याशिवाय सेव्ह केली जाते, कारण ती तुम्ही निवडली आहे.", "consent_accept": "स्वीकारा", "consent_reject": "नाकारा", "consent_policy": "कुकी धोरण", "consent_prefs": "कुकी प्राधान्ये", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi तुमचे कौतुक करतो!", "चमक, छोट्या ताऱ्या!", "श्श्श, मी वाचतोय.", "Pagi पाहतोय…"], "pagi_angry": ["आई गं! लागलं!", "पुरे झाले क्लिक!", "ग्रर, मला एकटं सोडा.", "आता मजेशीर नाही."], "consent_title": "कुकी आणि स्टोरेज", "consent_body": "आम्ही एक तृतीय-पक्ष विजेट (StartupBar) वापरतो, जे तुमच्या ब्राउझरमध्ये डेटा साठवते आणि इंप्रेशन मोजते. तुम्ही स्वीकारले तरच ते लोड होते, आणि तेव्हा त्याला तुमचा IP पत्ता, तुमच्या ब्राउझरचा यूजर एजंट, पेजचा पत्ता आणि रेफरर मिळू शकतो. तुमची भाषा, बंद केलेली सूचना आणि पेजवरील सर्वेक्षणाची उत्तरे विचारल्याशिवाय सेव्ह केली जातात, कारण ती तुम्ही निवडली आहेत.", "consent_accept": "स्वीकारा", "consent_reject": "नाकारा", "consent_policy": "कुकी धोरण", "consent_prefs": "कुकी प्राधान्ये", "v2_pagi_phrases": ["Lecturameter कायम मोफत आहे.", "अकाउंट नाही: तुमची पुस्तके तुमच्या फोनवरच राहतात.", "शून्य जाहिराती. एकही नाही.", "Pro फक्त एकदाच €4.99 ला. सदस्यता नाही.", "Goodreads वरून येत आहात? तुमची CSV इंपोर्ट करा, झाले.", "मी StoryGraph आणि Bookmory मधूनही इंपोर्ट करतो.", "स्क्रीन बंद असतानाही टायमर मोजत राहतो.", "आठ थीम आहेत, आणि मी प्रत्येकीशी जुळवून घेतो.", "तुमचा वाचन Bingo भरा आणि आव्हाने पूर्ण करा.", "वर्षाच्या शेवटी तुमचा Wrapped येतो: प्रकार, सातत्य आणि लेखक.", "कधीकधी तात्पुरते इव्हेंट्स असतात. अकाउंट नको: फक्त एक टोपणनाव.", "तुमचा डेटा केव्हाही एक्स्पोर्ट करा: CSV, संपूर्ण बॅकअप किंवा SQLite.", "ऑफलाइन चालते: निवांत वाचा."], "v2_theme_names": ["प्रकाश", "गडद", "ऑरोरा", "OLED", "लेदर", "संधिकाळ", "वही", "वन"], "v2_theme_label": "थीम: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "मोफत", "v2_theme_pro_aria": "{name} (Pro थीम)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>
