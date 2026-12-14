@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/">
-    <link rel="stylesheet" href="../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../styles.css?v=9.0">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -310,6 +310,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Me interesa</span><span class="mac-ok">¡Gracias!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>¡Gracias!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">¿Y en tu navegador?</span><span class="reco-sub">¿Te gustaría usar Lecturameter también desde el navegador?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Sí</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">No</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">¿Qué navegador usas?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Otro</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -535,7 +548,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["¡Pagi te aplaude!", "¡Brilla, estrellita!", "Shhh, estoy leyendo.", "Pagi te observa…"], "pagi_angry": ["¡Ay! ¡Eso ha dolido!", "¡Basta ya de clicks!", "Grr, déjame en paz.", "Ya no tiene gracia."], "consent_title": "Cookies y almacenamiento", "consent_body": "Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y cuenta impresiones. Solo se carga si aceptas y, entonces, puede recibir tu dirección IP, el user agent de tu navegador, la dirección de la página y el referrer. Tu tema, idioma y el aviso descartado se guardan sin preguntarte, porque los has elegido tú.", "consent_accept": "Aceptar", "consent_reject": "Rechazar", "consent_policy": "Política de cookies", "consent_prefs": "Preferencias de cookies"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["¡Pagi te aplaude!", "¡Brilla, estrellita!", "Shhh, estoy leyendo.", "Pagi te observa…"], "pagi_angry": ["¡Ay! ¡Eso ha dolido!", "¡Basta ya de clicks!", "Grr, déjame en paz.", "Ya no tiene gracia."], "consent_title": "Cookies y almacenamiento", "consent_body": "Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y cuenta impresiones. Solo se carga si aceptas y, entonces, puede recibir tu dirección IP, el user agent de tu navegador, la dirección de la página y el referrer. Tu tema, idioma y el aviso descartado se guardan sin preguntarte, porque los has elegido tú.", "consent_accept": "Aceptar", "consent_reject": "Rechazar", "consent_policy": "Política de cookies", "consent_prefs": "Preferencias de cookies", "v2_pagi_phrases": ["Lecturameter es gratis para siempre.", "Sin cuenta: tus libros se quedan en tu móvil.", "Cero anuncios. Ni uno.", "Pro cuesta 4,99 € una sola vez. Sin suscripción.", "¿Vienes de Goodreads? Importa tu CSV y listo.", "También importo desde StoryGraph y Bookmory.", "El cronómetro sigue contando con la pantalla apagada.", "Hay ocho temas, y yo me pongo a juego con cada uno.", "Rellena tu Bingo de lectura y cumple retos.", "A final de año llega tu Wrapped: géneros, rachas y autores.", "A veces hay eventos temporales. Sin cuenta: con un alias.", "Exporta lo tuyo cuando quieras: CSV, copia completa o SQLite.", "Funciona sin conexión: lee en paz."], "v2_theme_names": ["Claro", "Oscuro", "Aurora", "OLED", "Cuero", "Ocaso", "Cuaderno", "Floresta"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro)"}</script>
 <script src="../../main.js?v=8.3" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>

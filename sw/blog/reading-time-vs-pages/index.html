@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/reading-time-vs-pages/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/reading-time-vs-pages/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/reading-time-vs-pages/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.0">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -317,6 +317,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Nimevutiwa</span><span class="mac-ok">Asante!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Asante!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ndiyo</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Hapana</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -546,7 +559,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi anakupigia makofi!", "Ng'ara, nyota ndogo!", "Shhh, ninasoma.", "Pagi anakuangalia…"], "pagi_angry": ["Ai! Ilinuma!", "Inatosha kubofya!", "Grr, niache.", "Haichekeshi tena."], "consent_title": "Vidakuzi na hifadhi", "consent_body": "Tunatumia wijeti ya mtu wa tatu (StartupBar) inayohifadhi data kwenye kivinjari chako na kuhesabu maonyesho. Inapakiwa tu ukikubali, na kisha inaweza kupokea anwani yako ya IP, user agent ya kivinjari chako, anwani ya ukurasa na referrer. Mandhari, lugha na arifa uliyoifunga huhifadhiwa bila kuuliza, kwa sababu ulizichagua mwenyewe.", "consent_accept": "Kubali", "consent_reject": "Kataa", "consent_policy": "Sera ya vidakuzi", "consent_prefs": "Mapendeleo ya vidakuzi"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi anakupigia makofi!", "Ng'ara, nyota ndogo!", "Shhh, ninasoma.", "Pagi anakuangalia…"], "pagi_angry": ["Ai! Ilinuma!", "Inatosha kubofya!", "Grr, niache.", "Haichekeshi tena."], "consent_title": "Vidakuzi na hifadhi", "consent_body": "Tunatumia wijeti ya mtu wa tatu (StartupBar) inayohifadhi data kwenye kivinjari chako na kuhesabu maonyesho. Inapakiwa tu ukikubali, na kisha inaweza kupokea anwani yako ya IP, user agent ya kivinjari chako, anwani ya ukurasa na referrer. Mandhari, lugha na arifa uliyoifunga huhifadhiwa bila kuuliza, kwa sababu ulizichagua mwenyewe.", "consent_accept": "Kubali", "consent_reject": "Kataa", "consent_policy": "Sera ya vidakuzi", "consent_prefs": "Mapendeleo ya vidakuzi", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
 <script src="../../../main.js?v=8.3" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>

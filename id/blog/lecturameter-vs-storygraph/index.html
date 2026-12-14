@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-vs-storygraph/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-vs-storygraph/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-vs-storygraph/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.0">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -334,6 +334,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Saya tertarik</span><span class="mac-ok">Terima kasih!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Terima kasih!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ya</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Tidak</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -575,7 +588,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi bertepuk tangan untukmu!", "Bersinarlah, bintang kecil!", "Ssst, aku lagi membaca.", "Pagi sedang mengawasimu…"], "pagi_angry": ["Aduh! Sakit tahu!", "Cukup kliknya!", "Grr, jangan ganggu aku.", "Udah nggak lucu lagi."], "consent_title": "Cookie dan penyimpanan", "consent_body": "Kami memakai widget pihak ketiga (StartupBar) yang menyimpan data di browsermu dan menghitung tayangan. Widget ini hanya dimuat jika kamu menerima, dan saat itu ia dapat menerima alamat IP-mu, user agent browsermu, alamat halaman, dan referrer. Tema, bahasa, dan pemberitahuan yang kamu tutup disimpan tanpa bertanya, karena kamu sendiri yang memilihnya.", "consent_accept": "Terima", "consent_reject": "Tolak", "consent_policy": "Kebijakan cookie", "consent_prefs": "Preferensi cookie"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi bertepuk tangan untukmu!", "Bersinarlah, bintang kecil!", "Ssst, aku lagi membaca.", "Pagi sedang mengawasimu…"], "pagi_angry": ["Aduh! Sakit tahu!", "Cukup kliknya!", "Grr, jangan ganggu aku.", "Udah nggak lucu lagi."], "consent_title": "Cookie dan penyimpanan", "consent_body": "Kami memakai widget pihak ketiga (StartupBar) yang menyimpan data di browsermu dan menghitung tayangan. Widget ini hanya dimuat jika kamu menerima, dan saat itu ia dapat menerima alamat IP-mu, user agent browsermu, alamat halaman, dan referrer. Tema, bahasa, dan pemberitahuan yang kamu tutup disimpan tanpa bertanya, karena kamu sendiri yang memilihnya.", "consent_accept": "Terima", "consent_reject": "Tolak", "consent_policy": "Kebijakan cookie", "consent_prefs": "Preferensi cookie", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
 <script src="../../../main.js?v=8.3" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>

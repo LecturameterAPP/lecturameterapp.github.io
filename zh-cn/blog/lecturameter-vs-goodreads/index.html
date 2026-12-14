@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-vs-goodreads/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-vs-goodreads/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-vs-goodreads/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.0">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -334,6 +334,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">我感兴趣</span><span class="mac-ok">谢谢!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>谢谢!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">是</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">否</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -576,7 +589,7 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 为你鼓掌！", "闪耀吧，小星星！", "嘘，我在看书。", "Pagi 在看着你哦…"], "pagi_angry": ["哎哟！好疼！", "别点了！", "哼，别烦我。", "一点都不好笑了。"], "consent_title": "Cookie 与存储", "consent_body": "我们使用了一个第三方小组件(StartupBar),它会在你的浏览器中存储数据并统计展示次数。只有在你接受时它才会加载,加载后它可能会接收你的 IP 地址、浏览器的 user agent、页面地址和 referrer。你的主题、语言和已关闭的通知会直接保存,无需询问,因为这些都是你自己选择的。", "consent_accept": "接受", "consent_reject": "拒绝", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好设置"}</script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 为你鼓掌！", "闪耀吧，小星星！", "嘘，我在看书。", "Pagi 在看着你哦…"], "pagi_angry": ["哎哟！好疼！", "别点了！", "哼，别烦我。", "一点都不好笑了。"], "consent_title": "Cookie 与存储", "consent_body": "我们使用了一个第三方小组件(StartupBar),它会在你的浏览器中存储数据并统计展示次数。只有在你接受时它才会加载,加载后它可能会接收你的 IP 地址、浏览器的 user agent、页面地址和 referrer。你的主题、语言和已关闭的通知会直接保存,无需询问,因为这些都是你自己选择的。", "consent_accept": "接受", "consent_reject": "拒绝", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好设置", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
 <script src="../../../main.js?v=8.3" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
