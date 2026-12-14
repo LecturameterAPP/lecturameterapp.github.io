@@ -4,6 +4,10 @@
     var I18N = {};
     try { I18N = JSON.parse(document.getElementById('lm-i18n').textContent) || {}; } catch (e) {}
 
+    // Temas oscuros: 'dark' (boton del menu) y los temas de la app del selector de la portada
+    var DARK_THEMES = ['dark', 'oscuro', 'aurora', 'oled', 'cuero', 'ocaso'];
+    function themeIsDark(attr) { return DARK_THEMES.indexOf(attr) !== -1; }
+
     // ─── SELECTOR DE IDIOMA ───
     (function () {
         var picker = document.querySelector('.lang-picker');
@@ -182,17 +186,20 @@
 
     // ─── THEME TOGGLE ───
     var themeBtn = document.querySelector('.nav-theme-btn');
-    if (themeBtn) {
-        var saved = localStorage.getItem('lm-theme');
+    // En la portada hay un selector con los temas de la app (#swatches) y NO se recuerda lo elegido.
+    var homePicker = document.getElementById('swatches');
+    if (themeBtn || homePicker) {
+        var saved = homePicker ? null : localStorage.getItem('lm-theme');
         if (saved) document.documentElement.setAttribute('data-theme', saved);
 
         function getIsDark() {
             var current = document.documentElement.getAttribute('data-theme');
-            if (current) return current === 'dark';
+            if (current) return themeIsDark(current);
             return window.matchMedia('(prefers-color-scheme: dark)').matches;
         }
 
         function updateIcon() {
+            if (!themeBtn) return;
             themeBtn.textContent = getIsDark() ? '☾' : '☀';
         }
 
@@ -221,7 +228,7 @@
             });
         }
 
-        themeBtn.addEventListener('click', function () {
+        if (themeBtn) themeBtn.addEventListener('click', function () {
             var next = getIsDark() ? 'light' : 'dark';
             document.documentElement.setAttribute('data-theme', next);
             localStorage.setItem('lm-theme', next);
@@ -229,6 +236,11 @@
             swapCapturesForTheme();
             if (typeof window.__lmUpdateTimerVideo === 'function') window.__lmUpdateTimerVideo();
         });
+        // El selector de la portada avisa aqui al cambiar de tema (capturas y video del cronometro)
+        window.__lmThemeChanged = function () {
+            swapCapturesForTheme();
+            if (typeof window.__lmUpdateTimerVideo === 'function') window.__lmUpdateTimerVideo();
+        };
 
         updateIcon();
         swapCapturesForTheme();
@@ -238,7 +250,7 @@
     (function () {
         function isDark() {
             var cur = document.documentElement.getAttribute('data-theme');
-            if (cur) return cur === 'dark';
+            if (cur) return themeIsDark(cur);
             return window.matchMedia('(prefers-color-scheme: dark)').matches;
         }
         function useFallback(img) {
@@ -266,7 +278,7 @@
 
         function currentTheme() {
             var attr = document.documentElement.getAttribute('data-theme');
-            if (attr) return attr;
+            if (attr) return themeIsDark(attr) ? 'dark' : 'light';
             return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         }
 
@@ -577,7 +589,7 @@
     // ─── THEME PILLS (temas section: change Pagi mascot color) ───
     (function () {
         var pills = document.querySelectorAll('.theme-pills .theme-pill');
-        var mascot = document.querySelector('.pagi-mascot');
+        var mascot = document.querySelector('.band-themes .pagi-mascot') || document.querySelector('.pagi-mascot');
         if (!pills.length || !mascot) return;
         pills.forEach(function (pill) {
             pill.addEventListener('click', function () {
@@ -813,6 +825,91 @@
             else if (e.key === 'ArrowRight') nav(document.documentElement.dir === 'rtl' ? -1 : 1);
         });
     }
+    // ─── PORTADA: selector de tema de la app + Pagi que habla (landing v2) ───
+    // No se guarda nada: el tema elegido vale solo para esta visita (sin localStorage ni cookies).
+    (function () {
+        var wrap = document.getElementById('swatches');
+        if (!wrap) return;
+        var root = document.documentElement;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var NAMES = I18N.v2_theme_names || [];
+        // Orden de la fila: los 7 temas del selector (el OLED de la app no esta). pill = posicion en la galeria de temas.
+        var THEMES = [
+            { id: 'claro',    n: 0, pro: false, bg: '#FAF8F2', pill: 0, pagi: { color: '#41755A' } },
+            { id: 'oscuro',   n: 1, pro: false, bg: '#0F172A', pill: 1, pagi: { color: '#6366F1' } },
+            { id: 'cuaderno', n: 6, pro: true,  bg: 'linear-gradient(160deg,#F0E7D0,#E5D2A8 60%,#D9B07C)', pill: 6, pagi: { color: '#8C2F3A', variant: 'cuaderno' } },
+            { id: 'aurora',   n: 2, pro: true,  bg: 'linear-gradient(160deg,#03343A,#0E2E4E 55%,#221452)', pill: 2, pagi: { color: '#B794F6' } },
+            { id: 'cuero',    n: 4, pro: true,  bg: '#281B10', pill: 4, pagi: { color: '#D9AC5C' } },
+            { id: 'floresta', n: 7, pro: true,  bg: 'linear-gradient(160deg,#F5F7E6,#E4EDC8 60%,#CFE0A6)', pill: 7, pagi: { color: '#549264', variant: 'floresta' } },
+            { id: 'ocaso',    n: 5, pro: true,  bg: 'linear-gradient(160deg,#07102C,#180C20 55%,#2A1008)', pill: 5, pagi: { color: '#6B4FC1', gradient: 'url(#pagi-grad-ocaso)' } }
+        ];
+        var label = document.getElementById('themeLabel');
+        var mascot = document.querySelector('.pagi-stage .pagi-mascot');
+        var body = mascot && mascot.querySelector('.pagi-body');
+        var bodyD = body && body.getAttribute('d');
+        function nameOf(t) { return NAMES[t.n] || t.id; }
+        function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+        THEMES.forEach(function (t) {
+            var b = document.createElement('button');
+            b.type = 'button'; b.className = 'sw'; b.dataset.t = t.id; b.setAttribute('aria-pressed', 'false');
+            var proTxt = I18N.v2_theme_pro || 'Pro';
+            b.setAttribute('aria-label', t.pro ? (I18N.v2_theme_pro_aria || '{name} (Pro)').replace('{name}', nameOf(t)) : nameOf(t));
+            b.innerHTML = '<span class="dot"><i style="background:' + t.bg + '"></i>' + (t.pro ? '<span class="pro-badge">' + esc(proTxt) + '</span>' : '') + '</span><span class="nm">' + esc(nameOf(t)) + '</span>';
+            b.addEventListener('click', function () { setTheme(t.id, true); });
+            wrap.appendChild(b);
+        });
+        function react(strong) {
+            if (reduce || !mascot || !mascot.animate) return;
+            var up = strong ? -14 : -8;
+            mascot.animate([{ transform: 'translateY(0) scale(1,1)', offset: 0 }, { transform: 'translateY(2px) scale(1.07,.93)', offset: 0.22 },
+                { transform: 'translateY(' + up + 'px) scale(.96,1.06) rotate(-2deg)', offset: 0.55 }, { transform: 'translateY(0) scale(1.03,.97) rotate(1deg)', offset: 0.8 },
+                { transform: 'translateY(0) scale(1,1) rotate(0)', offset: 1 }], { duration: strong ? 900 : 700, easing: 'cubic-bezier(.4,.1,.3,1)' });
+        }
+        function setTheme(id, bounce) {
+            var t = THEMES.filter(function (x) { return x.id === id; })[0] || THEMES[0];
+            root.setAttribute('data-theme', t.id);
+            Array.prototype.forEach.call(wrap.querySelectorAll('button[data-t]'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.t === t.id)); });
+            if (label) label.innerHTML = (I18N.v2_theme_label || '{name} · {kind}').replace('{name}', esc(nameOf(t))).replace('{kind}', esc(t.pro ? (I18N.v2_theme_pro || 'Pro') : (I18N.v2_theme_free || '')));
+            if (mascot && body) {
+                var p = t.pagi;
+                mascot.style.setProperty('--pagi-arm', p.color); mascot.style.setProperty('--pagi-color', p.color);
+                body.setAttribute('fill', p.gradient || 'var(--pagi-color)');
+                if (p.variant) mascot.setAttribute('data-variant', p.variant); else mascot.removeAttribute('data-variant');
+                body.setAttribute('d', p.variant === 'cuaderno' ? 'M0,26 Q0,0 26,0 L150,0 L200,50 L200,440 L100,396 L0,440 Z' : bodyD);
+                if (bounce) react(false);
+            }
+            var pills = document.querySelectorAll('.theme-pills .theme-pill');
+            if (pills[t.pill]) pills[t.pill].click();
+            Array.prototype.forEach.call(document.querySelectorAll('.ar-pagi'), function (e) { e.style.setProperty('--pagi-color', t.pagi.color); });
+            if (typeof window.__lmThemeChanged === 'function') window.__lmThemeChanged();
+        }
+        // Frases de Pagi
+        var PHRASES = I18N.v2_pagi_phrases || [];
+        var txt = document.getElementById('bubbleTxt'), cnt = document.getElementById('bubbleCount');
+        if (txt && cnt && PHRASES.length) {
+            var order = [], pos = -1, last = -1, busy = false;
+            var shuffle = function () {
+                order = PHRASES.map(function (_, i) { return i; });
+                for (var i = order.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = order[i]; order[i] = order[j]; order[j] = x; }
+                if (order[0] === last) order.push(order.shift());
+                pos = -1;
+            };
+            var show = function (first) {
+                if (pos + 1 >= order.length) shuffle();
+                pos++; last = order[pos];
+                var ap = function () { txt.textContent = PHRASES[last]; cnt.textContent = (pos + 1) + '/' + PHRASES.length; txt.classList.remove('out'); busy = false; };
+                if (first || reduce) { ap(); return; }
+                busy = true; txt.classList.add('out'); setTimeout(ap, 230);
+            };
+            var next = function () { if (busy) return; react(true); show(false); };
+            document.getElementById('pagiBtn').addEventListener('click', next);
+            document.getElementById('bubble').addEventListener('click', next);
+            shuffle(); show(true);
+        }
+        // Tema inicial: el del sistema (no se recuerda nada entre visitas)
+        setTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro', false);
+    })();
+
 })();
 
 // ─── PROMO BAR ───
