@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Zmień motyw">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Język">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Polityka plików cookie</h1>
                 <p class="tagline">Co zapisuje się w Twojej przeglądarce, gdy odwiedzasz tę stronę, i dlaczego.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Zaktualizowano 23 listopada 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Zaktualizowano 14 grudnia 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">W skrócie</div>
-                <div class="desc">Ta strona nie używa własnych plików cookie do analityki ani reklam. Zapisuje w przeglądarce Twoje preferencje (motyw, język, zamknięte powiadomienie) i Twój wybór dotyczący tej polityki. Widżet firmy trzeciej, StartupBar, ładuje się tylko po naciśnięciu „Akceptuję”.</div>
+                <div class="desc">Ta strona nie używa własnych plików cookie do analityki ani reklam. Zapisuje w przeglądarce Twoje preferencje (język, zamknięte powiadomienie, już udzielone odpowiedzi na pytania ankiety) i Twój wybór dotyczący tej polityki. Widżet firmy trzeciej, StartupBar, ładuje się tylko po naciśnięciu „Akceptuję”.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Twoje preferencje (zgoda niepotrzebna)</h3>
                     <p>Zapisujemy je, bo sam o nie poprosiłeś, korzystając ze strony. Nikogo nie identyfikują i nigdy nie opuszczają Twojej przeglądarki.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · zapamiętuje, czy wybrałeś jasny, czy ciemny motyw · dopóki go nie wyczyścisz.</li>
                         <li><code>lm_lang</code> · localStorage · zapamiętuje język wybrany w selektorze · dopóki go nie wyczyścisz.</li>
                         <li><code>promo-dismissed</code> · localStorage · zapamiętuje, że zamknąłeś górny pasek · dopóki go nie wyczyścisz.</li>
                         <li><code>lm_consent</code> · localStorage · zapisuje Twój wybór w informacji o plikach cookie, razem z jej wersją i datą · dopóki go nie zmienisz lub nie wyczyścisz.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> i <code>lm_survey_closed</code> · localStorage · zapamiętują, na które pytania ankiety na stronie już odpowiedziałeś, czy wysłałeś komentarz i czy zwinąłeś ankietę, aby nie pytać o to ponownie; ten zapisany stan nie jest nigdzie wysyłany · dopóki go nie wyczyścisz.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Tylko jeśli zaakceptujesz</h3>
                     <p>Jeśli naciśniesz „Akceptuję”, załadują się te elementy firm trzecich. Jeśli naciśniesz „Odrzucam”, nic z tego się nie ładuje, a strona działa tak samo.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój motyw, język i zamknięte powiadomienie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie", "v2_pagi_phrases": ["Lecturameter jest darmowe na zawsze.", "Bez konta: Twoje książki zostają w Twoim telefonie.", "Zero reklam. Ani jednej.", "Pro kosztuje 4,99 € jednorazowo. Bez subskrypcji.", "Przychodzisz z Goodreads? Zaimportuj plik CSV i gotowe.", "Importuję też z StoryGraph i Bookmory.", "Stoper liczy dalej przy wyłączonym ekranie.", "Jest osiem motywów, a ja pasuję do każdego z nich.", "Wypełnij swoje bingo czytelnicze i realizuj wyzwania.", "Pod koniec roku przychodzi Twoje Wrapped: gatunki, serie i autorzy.", "Czasem pojawiają się tymczasowe wydarzenia. Bez konta: wystarczy pseudonim.", "Eksportuj swoje dane, kiedy chcesz: CSV, pełna kopia lub SQLite.", "Działa offline: czytaj w spokoju."], "v2_theme_names": ["Jasny", "Ciemny", "Aurora", "OLED", "Skóra", "Zmierzch", "Zeszyt", "Las"], "v2_theme_label": "Motyw: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "darmowy", "v2_theme_pro_aria": "{name} (wersja Pro)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój język, zamknięte powiadomienie i odpowiedzi na ankietę na stronie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie", "v2_pagi_phrases": ["Lecturameter jest darmowe na zawsze.", "Bez konta: Twoje książki zostają w Twoim telefonie.", "Zero reklam. Ani jednej.", "Pro kosztuje 4,99 € jednorazowo. Bez subskrypcji.", "Przychodzisz z Goodreads? Zaimportuj plik CSV i gotowe.", "Importuję też z StoryGraph i Bookmory.", "Stoper liczy dalej przy wyłączonym ekranie.", "Jest osiem motywów, a ja pasuję do każdego z nich.", "Wypełnij swoje bingo czytelnicze i realizuj wyzwania.", "Pod koniec roku przychodzi Twoje Wrapped: gatunki, serie i autorzy.", "Czasem pojawiają się tymczasowe wydarzenia. Bez konta: wystarczy pseudonim.", "Eksportuj swoje dane, kiedy chcesz: CSV, pełna kopia lub SQLite.", "Działa offline: czytaj w spokoju."], "v2_theme_names": ["Jasny", "Ciemny", "Aurora", "OLED", "Skóra", "Zmierzch", "Zeszyt", "Las"], "v2_theme_label": "Motyw: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "darmowy", "v2_theme_pro_aria": "{name} (wersja Pro)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

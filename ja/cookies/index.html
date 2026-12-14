@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="テーマを切り替え">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="言語">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Cookieポリシー</h1>
                 <p class="tagline">このウェブサイトを訪れたときにブラウザに保存されるものと、その理由。</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">2026年11月23日更新</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">2026年12月14日更新</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">要点</div>
-                <div class="desc">このウェブサイトは、独自の解析用・広告用Cookieを使いません。設定（テーマ、言語、閉じたお知らせ）と、このポリシーに対する選択をブラウザに保存します。サードパーティのウィジェットStartupBarは、「同意する」を押した場合にのみ読み込まれます。</div>
+                <div class="desc">このウェブサイトは、独自の解析用・広告用Cookieを使いません。設定（言語、閉じたお知らせ、回答済みのアンケートの質問）と、このポリシーに対する選択をブラウザに保存します。サードパーティのウィジェットStartupBarは、「同意する」を押した場合にのみ読み込まれます。</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">設定（同意は不要）</h3>
                     <p>ウェブサイトを使うことであなたが求めたものなので保存します。個人を特定せず、ブラウザの外に出ることもありません。</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · ライトテーマかダークテーマかを記憶 · 削除するまで。</li>
                         <li><code>lm_lang</code> · localStorage · セレクターで選んだ言語を記憶 · 削除するまで。</li>
                         <li><code>promo-dismissed</code> · localStorage · 上部バーを閉じたことを記憶 · 削除するまで。</li>
                         <li><code>lm_consent</code> · localStorage · Cookieのお知らせでの選択を、バージョンと日付とともに保存 · 変更または削除するまで。</li>
+                        <li><code>lm_mac_interest</code> · <code>lm_reco_q1</code> · <code>lm_reco_q2</code> · <code>lm_backup_dest</code> · <code>lm_backup_dest_sent</code> · <code>lm_browser_q1</code> · <code>lm_browser_q2</code> · <code>lm_kids_version</code> · <code>lm_survey_comment</code> · <code>lm_survey_closed</code> · localStorage · ページのアンケートのどの質問にすでに回答したか、コメントを送信したか、アンケートを折りたたんだかを記憶し、再度尋ねないようにします。この保存された状態はどこにも送信されません · 削除するまで。</li>
                     </ul>
                     <h3 style="margin-top:18px;">同意した場合のみ</h3>
                     <p>「同意する」を押すと、次のサードパーティ要素が読み込まれます。「拒否する」を押すと、どれも読み込まれず、ウェブサイトは同じように動作します。</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagiが拍手してるよ！", "輝け、小さな星！", "しーっ、読書中だよ。", "Pagiが見てるよ…"], "pagi_angry": ["いたっ！痛いよ！", "クリックしすぎ！", "うー、ほっといて。", "もう笑えないよ。"], "consent_title": "Cookieとストレージ", "consent_body": "サードパーティのウィジェット(StartupBar)を使用しています。ブラウザにデータを保存し、表示回数をカウントします。あなたが同意した場合にのみ読み込まれ、その場合、あなたのIPアドレス、ブラウザのユーザーエージェント、ページのアドレス、リファラーを受け取ることがあります。テーマ、言語、閉じたお知らせは、あなたが選んだものなので、確認なしで保存されます。", "consent_accept": "同意する", "consent_reject": "拒否する", "consent_policy": "Cookieポリシー", "consent_prefs": "Cookieの設定", "v2_pagi_phrases": ["Lecturameterはずっと無料だよ。", "アカウントなし：本のデータはスマホの中だけ。", "広告はゼロ。ひとつもないよ。", "Proは一度きり€4.99。サブスクなし。", "Goodreadsから来たの？CSVをインポートすればおしまい！", "StoryGraphやBookmoryからもインポートできるよ。", "画面を消しても、タイマーは数え続けるよ。", "テーマは8つ。どれにもぴったり合わせるよ。", "読書Bingoを埋めて、チャレンジを達成しよう。", "年の終わりにはWrappedが届くよ：ジャンル、連続記録、著者。", "ときどき期間限定イベントがあるよ。アカウントは不要、ニックネームだけでOK。", "データはいつでもエクスポート：CSV、フルバックア�ップ、SQLite。", "オフラインでも動くよ：ゆっくり読んでね。"], "v2_theme_names": ["ライト", "ダークモード", "オーロラ", "OLED", "レザー", "夕暮れ", "ノート", "森"], "v2_theme_label": "テーマ：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "無料", "v2_theme_pro_aria": "{name}（Pro）"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagiが拍手してるよ！", "輝け、小さな星！", "しーっ、読書中だよ。", "Pagiが見てるよ…"], "pagi_angry": ["いたっ！痛いよ！", "クリックしすぎ！", "うー、ほっといて。", "もう笑えないよ。"], "consent_title": "Cookieとストレージ", "consent_body": "サードパーティのウィジェット(StartupBar)を使用しています。ブラウザにデータを保存し、表示回数をカウントします。あなたが同意した場合にのみ読み込まれ、その場合、あなたのIPアドレス、ブラウザのユーザーエージェント、ページのアドレス、リファラーを受け取ることがあります。言語、閉じたお知らせ、ページのアンケートへの回答は、あなたが選んだものなので、確認なしで保存されます。", "consent_accept": "同意する", "consent_reject": "拒否する", "consent_policy": "Cookieポリシー", "consent_prefs": "Cookieの設定", "v2_pagi_phrases": ["Lecturameterはずっと無料だよ。", "アカウントなし：本のデータはスマホの中だけ。", "広告はゼロ。ひとつもないよ。", "Proは一度きり€4.99。サブスクなし。", "Goodreadsから来たの？CSVをインポートすればおしまい！", "StoryGraphやBookmoryからもインポートできるよ。", "画面を消しても、タイマーは数え続けるよ。", "テーマは8つ。どれにもぴったり合わせるよ。", "読書Bingoを埋めて、チャレンジを達成しよう。", "年の終わりにはWrappedが届くよ：ジャンル、連続記録、著者。", "ときどき期間限定イベントがあるよ。アカウントは不要、ニックネームだけでOK。", "データはいつでもエクスポート：CSV、フルバックア�ップ、SQLite。", "オフラインでも動くよ：ゆっくり読んでね。"], "v2_theme_names": ["ライト", "ダークモード", "オーロラ", "OLED", "レザー", "夕暮れ", "ノート", "森"], "v2_theme_label": "テーマ：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "無料", "v2_theme_pro_aria": "{name}（Pro）"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

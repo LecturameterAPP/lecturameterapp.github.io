@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="تبديل السمة">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="اللغة">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 سياسة ملفات تعريف الارتباط</h1>
                 <p class="tagline">ما الذي يُخزَّن في متصفحك عند زيارة هذا الموقع، ولماذا.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">تم التحديث في 23 نوفمبر 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">تم التحديث في 14 ديسمبر 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">باختصار</div>
-                <div class="desc">لا يستخدم هذا الموقع ملفات تعريف ارتباط للتحليلات أو الإعلانات من جانبه. يخزّن في متصفحك تفضيلاتك (المظهر واللغة والإشعار الذي أغلقته) واختيارك بشأن هذه السياسة. أما أداة الطرف الثالث StartupBar فلا تُحمَّل إلا إذا ضغطت «أوافق».</div>
+                <div class="desc">لا يستخدم هذا الموقع ملفات تعريف ارتباط للتحليلات أو الإعلانات من جانبه. يخزّن في متصفحك تفضيلاتك (اللغة والإشعار الذي أغلقته وأسئلة الاستطلاع التي أجبت عنها) واختيارك بشأن هذه السياسة. أما أداة الطرف الثالث StartupBar فلا تُحمَّل إلا إذا ضغطت «أوافق».</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">تفضيلاتك (لا تحتاج إلى موافقة)</h3>
                     <p>نحفظها لأنك طلبتها باستخدامك الموقع. لا تعرّف بأحد ولا تغادر متصفحك أبدًا.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · يتذكر إن اخترت المظهر الفاتح أو الداكن · حتى تمسحه.</li>
                         <li><code>lm_lang</code> · localStorage · يتذكر اللغة التي اخترتها في المحدد · حتى تمسحه.</li>
                         <li><code>promo-dismissed</code> · localStorage · يتذكر أنك أغلقت الشريط العلوي · حتى تمسحه.</li>
                         <li><code>lm_consent</code> · localStorage · يحفظ اختيارك في إشعار ملفات تعريف الارتباط مع إصداره وتاريخه · حتى تغيّره أو تمسحه.</li>
+                        <li><code>lm_mac_interest</code> و<code>lm_reco_q1</code> و<code>lm_reco_q2</code> و<code>lm_backup_dest</code> و<code>lm_backup_dest_sent</code> و<code>lm_browser_q1</code> و<code>lm_browser_q2</code> و<code>lm_kids_version</code> و<code>lm_survey_comment</code> و<code>lm_survey_closed</code> · localStorage · تتذكر أسئلة الاستطلاع في الصفحة التي أجبت عنها، وما إذا كنت قد أرسلت تعليقًا، وما إذا كنت قد طويت الاستطلاع، حتى لا تُطرح عليك مرة أخرى؛ هذه الحالة المخزّنة لا تُرسل إلى أي مكان · حتى تمسحها.</li>
                     </ul>
                     <h3 style="margin-top:18px;">فقط إذا وافقت</h3>
                     <p>إذا ضغطت «أوافق»، تُحمَّل هذه العناصر من طرف ثالث. وإذا ضغطت «أرفض»، لا يُحمَّل شيء منها ويعمل الموقع كما هو.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi يصفّق لك!", "تألّق يا نجمي الصغير!", "صه، أنا أقرأ.", "Pagi يراقب…"], "pagi_angry": ["آخ! هذا يؤلم!", "كفى نقرًا!", "غرر، اتركني وشأني.", "لم يعد الأمر مضحكًا."], "consent_title": "ملفات تعريف الارتباط والتخزين", "consent_body": "نستخدم أداة (widget) من جهة خارجية (StartupBar) تخزّن بيانات في متصفحك وتحسب مرات الظهور. لا تُحمَّل إلا إذا وافقت، وعندها قد تستلم عنوان IP الخاص بك ووكيل المستخدم (user agent) في متصفحك وعنوان الصفحة والمُحيل (referrer). يتم حفظ المظهر واللغة والإشعار الذي أغلقته دون أن نسألك، لأنك أنت من اخترتها.", "consent_accept": "أوافق", "consent_reject": "أرفض", "consent_policy": "سياسة ملفات تعريف الارتباط", "consent_prefs": "تفضيلات ملفات تعريف الارتباط", "v2_pagi_phrases": ["Lecturameter مجاني للأبد.", "بلا حساب: كتبك تبقى في هاتفك.", "صفر إعلانات. ولا واحد.", "Pro يكلّف €4.99 مرة واحدة. بلا اشتراك.", "قادم من Goodreads؟ استورد ملف CSV وانتهى الأمر.", "أستورد أيضًا من StoryGraph وBookmory.", "المؤقّت يواصل العدّ والشاشة مطفأة.", "هناك ثماني سمات، وأتناسق مع كل واحدة منها.", "املأ بنغو القراءة وأنجز التحديات.", "في نهاية العام يصلك Wrapped: الأنواع والسلاسل والمؤلفون.", "أحيانًا تكون هناك فعاليات مؤقتة. بلا حساب: باسم مستعار فقط.", "صدّر بياناتك متى شئت: CSV أو نسخة كاملة أو SQLite.", "يعمل بلا إنترنت: اقرأ بسلام."], "v2_theme_names": ["فاتح", "داكن", "الشفق القطبي", "OLED", "جلدي", "الغسق", "دفتر", "غابة"], "v2_theme_label": "السمة: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "مجانية", "v2_theme_pro_aria": "{name} (برو)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi يصفّق لك!", "تألّق يا نجمي الصغير!", "صه، أنا أقرأ.", "Pagi يراقب…"], "pagi_angry": ["آخ! هذا يؤلم!", "كفى نقرًا!", "غرر، اتركني وشأني.", "لم يعد الأمر مضحكًا."], "consent_title": "ملفات تعريف الارتباط والتخزين", "consent_body": "نستخدم أداة (widget) من جهة خارجية (StartupBar) تخزّن بيانات في متصفحك وتحسب مرات الظهور. لا تُحمَّل إلا إذا وافقت، وعندها قد تستلم عنوان IP الخاص بك ووكيل المستخدم (user agent) في متصفحك وعنوان الصفحة والمُحيل (referrer). يتم حفظ لغتك والإشعار الذي أغلقته وإجاباتك عن استطلاع الصفحة دون أن نسألك، لأنك أنت من اخترتها.", "consent_accept": "أوافق", "consent_reject": "أرفض", "consent_policy": "سياسة ملفات تعريف الارتباط", "consent_prefs": "تفضيلات ملفات تعريف الارتباط", "v2_pagi_phrases": ["Lecturameter مجاني للأبد.", "بلا حساب: كتبك تبقى في هاتفك.", "صفر إعلانات. ولا واحد.", "Pro يكلّف €4.99 مرة واحدة. بلا اشتراك.", "قادم من Goodreads؟ استورد ملف CSV وانتهى الأمر.", "أستورد أيضًا من StoryGraph وBookmory.", "المؤقّت يواصل العدّ والشاشة مطفأة.", "هناك ثماني سمات، وأتناسق مع كل واحدة منها.", "املأ بنغو القراءة وأنجز التحديات.", "في نهاية العام يصلك Wrapped: الأنواع والسلاسل والمؤلفون.", "أحيانًا تكون هناك فعاليات مؤقتة. بلا حساب: باسم مستعار فقط.", "صدّر بياناتك متى شئت: CSV أو نسخة كاملة أو SQLite.", "يعمل بلا إنترنت: اقرأ بسلام."], "v2_theme_names": ["فاتح", "داكن", "الشفق القطبي", "OLED", "جلدي", "الغسق", "دفتر", "غابة"], "v2_theme_label": "السمة: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "مجانية", "v2_theme_pro_aria": "{name} (برو)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

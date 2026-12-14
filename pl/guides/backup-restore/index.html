@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/backup-restore/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/backup-restore/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/backup-restore/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Zmień motyw">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Język">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Interesuje mnie</span><span class="mac-ok">Dziękujemy!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Dziękujemy!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">A w przeglądarce?</span><span class="reco-sub">Czy chciał(a)byś używać Lecturameter także w przeglądarce?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Tak</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nie</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Z jakiej przeglądarki korzystasz?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Inna</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -555,8 +566,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój motyw, język i zamknięte powiadomienie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi Ci klaszcze!", "Świeć, gwiazdko!", "Ciii, czytam.", "Pagi patrzy…"], "pagi_angry": ["Au! To bolało!", "Dość klikania!", "Grr, zostaw mnie.", "Już nie jest zabawnie."], "consent_title": "Pliki cookie i pamięć", "consent_body": "Korzystamy z widżetu podmiotu trzeciego (StartupBar), który zapisuje dane w Twojej przeglądarce i zlicza wyświetlenia. Ładuje się tylko wtedy, gdy wyrazisz zgodę, a wtedy może otrzymywać Twój adres IP, user agent Twojej przeglądarki, adres strony i adres odsyłający. Twój język, zamknięte powiadomienie i odpowiedzi na ankietę na stronie zapisujemy bez pytania, bo sam je wybrałeś.", "consent_accept": "Akceptuję", "consent_reject": "Odrzucam", "consent_policy": "Polityka plików cookie", "consent_prefs": "Preferencje plików cookie", "v2_pagi_phrases": ["Lecturameter jest darmowe na zawsze.", "Bez konta: Twoje książki zostają w Twoim telefonie.", "Zero reklam. Ani jednej.", "Pro kosztuje 4,99 € jednorazowo. Bez subskrypcji.", "Przychodzisz z Goodreads? Zaimportuj plik CSV i gotowe.", "Importuję też z StoryGraph i Bookmory.", "Stoper liczy dalej przy wyłączonym ekranie.", "Jest osiem motywów, a ja pasuję do każdego z nich.", "Wypełnij swoje bingo czytelnicze i realizuj wyzwania.", "Pod koniec roku przychodzi Twoje Wrapped: gatunki, serie i autorzy.", "Czasem pojawiają się tymczasowe wydarzenia. Bez konta: wystarczy pseudonim.", "Eksportuj swoje dane, kiedy chcesz: CSV, pełna kopia lub SQLite.", "Działa offline: czytaj w spokoju."], "v2_theme_names": ["Jasny", "Ciemny", "Aurora", "OLED", "Skóra", "Zmierzch", "Zeszyt", "Las"], "v2_theme_label": "Motyw: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "darmowy", "v2_theme_pro_aria": "{name} (wersja Pro)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

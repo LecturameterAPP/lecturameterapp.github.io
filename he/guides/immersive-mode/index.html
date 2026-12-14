@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/immersive-mode/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/immersive-mode/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/immersive-mode/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="החלף ערכת נושא">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="שפה">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">מעניין אותי</span><span class="mac-ok">תודה!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">ומה לגבי הדפדפן שלך?</span><span class="reco-sub">היית רוצה להשתמש ב-Lecturameter גם בדפדפן?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">לא</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">באיזה דפדפן אתה משתמש?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">אחר</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -536,8 +547,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi מוחא לך כפיים!", "תזרח, כוכב קטן!", "ששש, אני קורא.", "Pagi מסתכל עליך…"], "pagi_angry": ["איי! זה כאב!", "מספיק עם הקליקים!", "גרר, עזוב אותי.", "זה כבר לא מצחיק."], "consent_title": "קובצי Cookie ואחסון", "consent_body": "אנחנו משתמשים בווידג'ט של צד שלישי (StartupBar) ששומר נתונים בדפדפן שלך וסופר חשיפות. הוא נטען רק אם תאשר, ואז הוא עשוי לקבל את כתובת ה-IP שלך, את ה-user agent של הדפדפן, את כתובת העמוד ואת הדף המפנה (referrer). ערכת הנושא, השפה וההודעה שסגרת נשמרות בלי לשאול, כי אתה בחרת אותן.", "consent_accept": "אישור", "consent_reject": "דחייה", "consent_policy": "מדיניות קובצי Cookie", "consent_prefs": "העדפות קובצי Cookie"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi מוחא לך כפיים!", "תזרח, כוכב קטן!", "ששש, אני קורא.", "Pagi מסתכל עליך…"], "pagi_angry": ["איי! זה כאב!", "מספיק עם הקליקים!", "גרר, עזוב אותי.", "זה כבר לא מצחיק."], "consent_title": "קובצי Cookie ואחסון", "consent_body": "אנחנו משתמשים בווידג'ט של צד שלישי (StartupBar) ששומר נתונים בדפדפן שלך וסופר חשיפות. הוא נטען רק אם תאשר, ואז הוא עשוי לקבל את כתובת ה-IP שלך, את ה-user agent של הדפדפן, את כתובת העמוד ואת הדף המפנה (referrer). השפה שלך, ההודעה שסגרת והתשובות שלך לסקר בעמוד נשמרות בלי לשאול, כי אתה בחרת אותן.", "consent_accept": "אישור", "consent_reject": "דחייה", "consent_policy": "מדיניות קובצי Cookie", "consent_prefs": "העדפות קובצי Cookie", "v2_pagi_phrases": ["Lecturameter חינם לתמיד.", "בלי חשבון: הספרים שלך נשארים בטלפון שלך.", "אפס פרסומות. אפילו לא אחת.", "Pro עולה €4.99 פעם אחת. בלי מנוי.", "מגיע מ-Goodreads? מייבאים את ה-CSV וסיימת.", "אני מייבא גם מ-StoryGraph ומ-Bookmory.", "הטיימר ממשיך לספור גם כשהמסך כבוי.", "יש שמונה ערכות נושא, ואני מתאים את עצמי לכל אחת מהן.", "מלא את בינגו הקריאה שלך והשלם אתגרים.", "בסוף השנה מגיע ה-Wrapped שלך: ז'אנרים, רצפים ומחברים.", "לפעמים יש אירועים זמניים. בלי חשבון: רק עם כינוי.", "ייצא את הנתונים שלך מתי שתרצה: CSV, גיבוי מלא או SQLite.", "זה עובד גם בלי חיבור: קרא בשלווה."], "v2_theme_names": ["בהיר", "כהה", "זריחה", "OLED", "עור", "דמדומים", "מחברת", "חורשה"], "v2_theme_label": "ערכת נושא: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "חינמית", "v2_theme_pro_aria": "{name} (גרסת Pro)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

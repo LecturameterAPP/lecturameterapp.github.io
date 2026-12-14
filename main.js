@@ -184,23 +184,14 @@
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNav);
     }
 
-    // ─── THEME TOGGLE ───
-    var themeBtn = document.querySelector('.nav-theme-btn');
-    // En la portada hay un selector con los temas de la app (#swatches) y NO se recuerda lo elegido.
-    var homePicker = document.getElementById('swatches');
-    if (themeBtn || homePicker) {
-        var saved = homePicker ? null : localStorage.getItem('lm-theme');
-        if (saved) document.documentElement.setAttribute('data-theme', saved);
-
+    // ─── TEMA ───
+    // La web abre SIEMPRE en el tema oscuro de la app (sin data-theme = oscuro). En la portada hay un
+    // selector con los temas de la app (#swatches); en todas se cambian las capturas segun el tema. Lo elegido NO se recuerda ni se lee del sistema.
+    {
         function getIsDark() {
             var current = document.documentElement.getAttribute('data-theme');
             if (current) return themeIsDark(current);
-            return window.matchMedia('(prefers-color-scheme: dark)').matches;
-        }
-
-        function updateIcon() {
-            if (!themeBtn) return;
-            themeBtn.textContent = getIsDark() ? '☾' : '☀';
+            return true;
         }
 
         // Swap screenshots for current theme. Two strategies:
@@ -228,21 +219,12 @@
             });
         }
 
-        if (themeBtn) themeBtn.addEventListener('click', function () {
-            var next = getIsDark() ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', next);
-            localStorage.setItem('lm-theme', next);
-            updateIcon();
-            swapCapturesForTheme();
-            if (typeof window.__lmUpdateTimerVideo === 'function') window.__lmUpdateTimerVideo();
-        });
         // El selector de la portada avisa aqui al cambiar de tema (capturas y video del cronometro)
         window.__lmThemeChanged = function () {
             swapCapturesForTheme();
             if (typeof window.__lmUpdateTimerVideo === 'function') window.__lmUpdateTimerVideo();
         };
 
-        updateIcon();
         swapCapturesForTheme();
     }
 
@@ -251,7 +233,7 @@
         function isDark() {
             var cur = document.documentElement.getAttribute('data-theme');
             if (cur) return themeIsDark(cur);
-            return window.matchMedia('(prefers-color-scheme: dark)').matches;
+            return true;
         }
         function useFallback(img) {
             var fb = img.getAttribute('data-fallback');
@@ -279,7 +261,7 @@
         function currentTheme() {
             var attr = document.documentElement.getAttribute('data-theme');
             if (attr) return themeIsDark(attr) ? 'dark' : 'light';
-            return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            return 'dark';
         }
 
         function currentMode() {
@@ -350,12 +332,7 @@
             }
         });
 
-        // React to system theme changes when user hasn't forced one
-        var mq = window.matchMedia('(prefers-color-scheme: dark)');
-        if (mq.addEventListener) mq.addEventListener('change', function () { updateTimerVideo(false); });
-        else if (mq.addListener) mq.addListener(function () { updateTimerVideo(false); });
-
-        // Expose an updater for the theme toggle handler below
+        // Expose an updater for the theme selector
         window.__lmUpdateTimerVideo = function () { updateTimerVideo(false); };
 
         updateTimerVideo(false);
@@ -906,8 +883,8 @@
             document.getElementById('bubble').addEventListener('click', next);
             shuffle(); show(true);
         }
-        // Tema inicial: el del sistema (no se recuerda nada entre visitas)
-        setTheme(window.matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro', false);
+        // Tema inicial: oscuro (no se lee el del sistema ni se recuerda nada entre visitas)
+        setTheme('oscuro', false);
     })();
 
 })();

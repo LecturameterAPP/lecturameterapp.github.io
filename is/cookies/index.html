@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Skipta um þema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Tungumál">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Vafrakökustefna</h1>
                 <p class="tagline">Hvað er vistað í vafranum þínum þegar þú heimsækir þetta vefsvæði, og hvers vegna.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Uppfært 23. nóvember 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Uppfært 14. desember 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Í stuttu máli</div>
-                <div class="desc">Þetta vefsvæði notar engar eigin greiningar- eða auglýsingakökur. Það vistar stillingar þínar (þema, tungumál, lokaða tilkynningu) og val þitt um þessa stefnu í vafranum. Viðbót frá þriðja aðila, StartupBar, hleðst aðeins ef þú ýtir á „Samþykkja“.</div>
+                <div class="desc">Þetta vefsvæði notar engar eigin greiningar- eða auglýsingakökur. Það vistar stillingar þínar (tungumál, lokaða tilkynningu, spurningar í könnun sem þú hefur þegar svarað) og val þitt um þessa stefnu í vafranum. Viðbót frá þriðja aðila, StartupBar, hleðst aðeins ef þú ýtir á „Samþykkja“.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Stillingar þínar (þarfnast ekki samþykkis)</h3>
                     <p>Við vistum þær því þú baðst um þær með því að nota vefsvæðið. Þær auðkenna engan og yfirgefa aldrei vafrann þinn.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · man hvort þú valdir ljóst eða dökkt þema · þar til þú hreinsar það.</li>
                         <li><code>lm_lang</code> · localStorage · man tungumálið sem þú valdir í valmyndinni · þar til þú hreinsar það.</li>
                         <li><code>promo-dismissed</code> · localStorage · man að þú lokaðir efri stikunni · þar til þú hreinsar það.</li>
                         <li><code>lm_consent</code> · localStorage · vistar val þitt í kökutilkynningunni, með útgáfu hennar og dagsetningu · þar til þú breytir því eða hreinsar það.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> og <code>lm_survey_closed</code> · localStorage · muna hvaða spurningum í könnuninni á síðunni þú hefur þegar svarað, hvort þú sendir athugasemd og hvort þú felldir könnunina saman, svo þær séu ekki spurðar aftur; þessi vistaða staða er hvergi send · þar til þú hreinsar það.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Aðeins ef þú samþykkir</h3>
                     <p>Ef þú ýtir á „Samþykkja“ hlaðast þessir þættir frá þriðja aðila. Ef þú ýtir á „Hafna“ hleðst ekkert af þessu og vefsvæðið virkar eins.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi klappar fyrir þér!", "Skíntu, litla stjarna!", "Uss, ég er að lesa.", "Pagi fylgist með…"], "pagi_angry": ["Á! Þetta var vont!", "Nóg af smellum!", "Grr, láttu mig í friði.", "Þetta er ekki fyndið lengur."], "consent_title": "Vafrakökur og geymsla", "consent_body": "Við notum viðbót frá þriðja aðila (StartupBar) sem vistar gögn í vafranum þínum og telur birtingar. Hún hleðst aðeins inn ef þú samþykkir, og þá getur hún fengið IP-töluna þína, user agent vafrans þíns, vistfang síðunnar og tilvísandi síðu (referrer). Þemað þitt, tungumálið og lokaða tilkynningin eru vistuð án þess að spyrja, því þú valdir þetta sjálf(ur).", "consent_accept": "Samþykkja", "consent_reject": "Hafna", "consent_policy": "Vafrakökustefna", "consent_prefs": "Stillingar vafrakaka", "v2_pagi_phrases": ["Lecturameter er ókeypis að eilífu.", "Enginn reikningur: bækurnar þínar haldast í símanum þínum.", "Engar auglýsingar. Ekki ein einasta.", "Pro kostar €4.99 einu sinni. Engin áskrift.", "Kemur þú frá Goodreads? Fluttu inn CSV-skrána og þá er það klárt.", "Ég flyt líka inn frá StoryGraph og Bookmory.", "Tímamælirinn heldur áfram að telja þótt slökkt sé á skjánum.", "Þemun eru átta og ég passa við hvert og eitt þeirra.", "Fylltu út lestrarbingóið þitt og kláraðu áskoranir.", "Í lok árs kemur Wrapped: tegundir, törnur og höfundar.", "Stundum eru tímabundnir viðburðir. Enginn reikningur: bara gælunafn.", "Fluttu gögnin þín út hvenær sem er: CSV, fullt afrit eða SQLite.", "Þetta virkar án nettengingar: lestu í ró og næði."], "v2_theme_names": ["Ljóst", "Dökkt", "Aurora", "OLED", "Leður", "Rökkur", "Stílabók", "Skógur"], "v2_theme_label": "Þema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ókeypis", "v2_theme_pro_aria": "{name} (Pro-þema)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi klappar fyrir þér!", "Skíntu, litla stjarna!", "Uss, ég er að lesa.", "Pagi fylgist með…"], "pagi_angry": ["Á! Þetta var vont!", "Nóg af smellum!", "Grr, láttu mig í friði.", "Þetta er ekki fyndið lengur."], "consent_title": "Vafrakökur og geymsla", "consent_body": "Við notum viðbót frá þriðja aðila (StartupBar) sem vistar gögn í vafranum þínum og telur birtingar. Hún hleðst aðeins inn ef þú samþykkir, og þá getur hún fengið IP-töluna þína, user agent vafrans þíns, vistfang síðunnar og tilvísandi síðu (referrer). Tungumálið þitt, lokaða tilkynningin og svör þín við könnuninni á síðunni eru vistuð án þess að spyrja, því þú valdir þetta sjálf(ur).", "consent_accept": "Samþykkja", "consent_reject": "Hafna", "consent_policy": "Vafrakökustefna", "consent_prefs": "Stillingar vafrakaka", "v2_pagi_phrases": ["Lecturameter er ókeypis að eilífu.", "Enginn reikningur: bækurnar þínar haldast í símanum þínum.", "Engar auglýsingar. Ekki ein einasta.", "Pro kostar €4.99 einu sinni. Engin áskrift.", "Kemur þú frá Goodreads? Fluttu inn CSV-skrána og þá er það klárt.", "Ég flyt líka inn frá StoryGraph og Bookmory.", "Tímamælirinn heldur áfram að telja þótt slökkt sé á skjánum.", "Þemun eru átta og ég passa við hvert og eitt þeirra.", "Fylltu út lestrarbingóið þitt og kláraðu áskoranir.", "Í lok árs kemur Wrapped: tegundir, törnur og höfundar.", "Stundum eru tímabundnir viðburðir. Enginn reikningur: bara gælunafn.", "Fluttu gögnin þín út hvenær sem er: CSV, fullt afrit eða SQLite.", "Þetta virkar án nettengingar: lestu í ró og næði."], "v2_theme_names": ["Ljóst", "Dökkt", "Aurora", "OLED", "Leður", "Rökkur", "Stílabók", "Skógur"], "v2_theme_label": "Þema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ókeypis", "v2_theme_pro_aria": "{name} (Pro-þema)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

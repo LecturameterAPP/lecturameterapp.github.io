@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Skift tema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Sprog">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Cookiepolitik</h1>
                 <p class="tagline">Hvad der gemmes i din browser, når du besøger denne hjemmeside, og hvorfor.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Opdateret 23. november 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Opdateret 14. december 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Kort sagt</div>
-                <div class="desc">Denne hjemmeside bruger ingen egne analyse- eller reklamecookies. Den gemmer dine præferencer (tema, sprog, lukket besked) og dit valg om denne politik i din browser. En widget fra tredjepart, StartupBar, indlæses kun, hvis du trykker “Acceptér”.</div>
+                <div class="desc">Denne hjemmeside bruger ingen egne analyse- eller reklamecookies. Den gemmer dine præferencer (sprog, lukket besked, allerede besvarede spørgsmål i undersøgelsen) og dit valg om denne politik i din browser. En widget fra tredjepart, StartupBar, indlæses kun, hvis du trykker “Acceptér”.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Dine præferencer (kræver ikke samtykke)</h3>
                     <p>Vi gemmer dem, fordi du har bedt om dem ved at bruge hjemmesiden. De identificerer ingen og forlader aldrig din browser.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · husker, om du valgte det lyse eller mørke tema · indtil du rydder det.</li>
                         <li><code>lm_lang</code> · localStorage · husker det sprog, du valgte i vælgeren · indtil du rydder det.</li>
                         <li><code>promo-dismissed</code> · localStorage · husker, at du lukkede den øverste bjælke · indtil du rydder det.</li>
                         <li><code>lm_consent</code> · localStorage · gemmer dit valg i cookiebeskeden med dens version og dato · indtil du ændrer eller rydder det.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> og <code>lm_survey_closed</code> · localStorage · husker, hvilke spørgsmål i undersøgelsen på siden du allerede har besvaret, om du har sendt en kommentar, og om du har foldet undersøgelsen sammen, så de ikke bliver stillet igen; denne gemte tilstand sendes ikke nogen steder hen · indtil du rydder det.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Kun hvis du accepterer</h3>
                     <p>Hvis du trykker “Acceptér”, indlæses disse elementer fra tredjepart. Hvis du trykker “Afvis”, indlæses intet af det, og hjemmesiden virker ens.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi klapper ad dig!", "Skin, lille stjerne!", "Shhh, jeg læser.", "Pagi holder øje…"], "pagi_angry": ["Av! Det gjorde ondt!", "Nu er det nok med klik!", "Grr, lad mig være.", "Det er ikke sjovt mere."], "consent_title": "Cookies og lagring", "consent_body": "Vi bruger en tredjepartswidget (StartupBar), der gemmer data i din browser og tæller visninger. Den indlæses kun, hvis du accepterer, og kan derefter modtage din IP-adresse, din browsers user agent, sidens adresse og referreren. Dit tema, dit sprog og den lukkede besked gemmes uden at spørge, fordi du selv har valgt dem.", "consent_accept": "Acceptér", "consent_reject": "Afvis", "consent_policy": "Cookiepolitik", "consent_prefs": "Cookiepræferencer", "v2_pagi_phrases": ["Lecturameter er gratis for altid.", "Ingen konto: dine bøger bliver på din telefon.", "Nul reklamer. Ikke en eneste.", "Pro koster 4,99 € én gang. Intet abonnement.", "Kommer du fra Goodreads? Importér din CSV, så er du klar.", "Jeg importerer også fra StoryGraph og Bookmory.", "Timeren bliver ved med at tælle, selv når skærmen er slukket.", "Der er otte temaer, og jeg matcher dem alle.", "Udfyld din læsebingo og klar udfordringer.", "Ved årets udgang kommer din Wrapped: genrer, stime og forfattere.", "Nogle gange er der midlertidige begivenheder. Ingen konto: bare et alias.", "Eksportér dine data, når du vil: CSV, fuld sikkerhedskopi eller SQLite.", "Det virker offline: læs i fred."], "v2_theme_names": ["Lys", "Mørk", "Aurora", "OLED", "Læder", "Skumring", "Notesbog", "Skov"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro-tema)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi klapper ad dig!", "Skin, lille stjerne!", "Shhh, jeg læser.", "Pagi holder øje…"], "pagi_angry": ["Av! Det gjorde ondt!", "Nu er det nok med klik!", "Grr, lad mig være.", "Det er ikke sjovt mere."], "consent_title": "Cookies og lagring", "consent_body": "Vi bruger en tredjepartswidget (StartupBar), der gemmer data i din browser og tæller visninger. Den indlæses kun, hvis du accepterer, og kan derefter modtage din IP-adresse, din browsers user agent, sidens adresse og referreren. Dit sprog, den lukkede besked og dine svar i sidens undersøgelse gemmes uden at spørge, fordi du selv har valgt dem.", "consent_accept": "Acceptér", "consent_reject": "Afvis", "consent_policy": "Cookiepolitik", "consent_prefs": "Cookiepræferencer", "v2_pagi_phrases": ["Lecturameter er gratis for altid.", "Ingen konto: dine bøger bliver på din telefon.", "Nul reklamer. Ikke en eneste.", "Pro koster 4,99 € én gang. Intet abonnement.", "Kommer du fra Goodreads? Importér din CSV, så er du klar.", "Jeg importerer også fra StoryGraph og Bookmory.", "Timeren bliver ved med at tælle, selv når skærmen er slukket.", "Der er otte temaer, og jeg matcher dem alle.", "Udfyld din læsebingo og klar udfordringer.", "Ved årets udgang kommer din Wrapped: genrer, stime og forfattere.", "Nogle gange er der midlertidige begivenheder. Ingen konto: bare et alias.", "Eksportér dine data, når du vil: CSV, fuld sikkerhedskopi eller SQLite.", "Det virker offline: læs i fred."], "v2_theme_names": ["Lys", "Mørk", "Aurora", "OLED", "Læder", "Skumring", "Notesbog", "Skov"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro-tema)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

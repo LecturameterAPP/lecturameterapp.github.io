@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/backup-restore/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/backup-restore/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/backup-restore/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Byt tema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Språk">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Jag är intresserad</span><span class="mac-ok">Tack!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Tack!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Och i din webbläsare?</span><span class="reco-sub">Skulle du vilja använda Lecturameter i webbläsaren också?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nej</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Vilken webbläsare använder du?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Annan</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -555,8 +566,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applåderar dig!", "Lys, lilla stjärna!", "Sch, jag läser.", "Pagi tittar på…"], "pagi_angry": ["Aj! Det där gjorde ont!", "Nu räcker det med klick!", "Grr, lämna mig ifred.", "Inte roligt längre."], "consent_title": "Cookies och lagring", "consent_body": "Vi använder en widget från tredje part (StartupBar) som lagrar data i din webbläsare och räknar visningar. Den laddas bara om du godkänner, och kan då ta emot din IP-adress, din webbläsares user agent, sidans adress och referrern. Ditt tema, språk och stängda meddelande sparas utan att fråga, eftersom du valde dem själv.", "consent_accept": "Godkänn", "consent_reject": "Avvisa", "consent_policy": "Cookiepolicy", "consent_prefs": "Cookieinställningar"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi applåderar dig!", "Lys, lilla stjärna!", "Sch, jag läser.", "Pagi tittar på…"], "pagi_angry": ["Aj! Det där gjorde ont!", "Nu räcker det med klick!", "Grr, lämna mig ifred.", "Inte roligt längre."], "consent_title": "Cookies och lagring", "consent_body": "Vi använder en widget från tredje part (StartupBar) som lagrar data i din webbläsare och räknar visningar. Den laddas bara om du godkänner, och kan då ta emot din IP-adress, din webbläsares user agent, sidans adress och referrern. Ditt språk, stängda meddelande och dina svar på enkäten på sidan sparas utan att fråga, eftersom du valde dem själv.", "consent_accept": "Godkänn", "consent_reject": "Avvisa", "consent_policy": "Cookiepolicy", "consent_prefs": "Cookieinställningar", "v2_pagi_phrases": ["Lecturameter är gratis för alltid.", "Inget konto: dina böcker stannar på din telefon.", "Noll reklam. Inte en enda.", "Pro kostar 4,99 € en enda gång. Ingen prenumeration.", "Kommer du från Goodreads? Importera din CSV så är du klar.", "Jag importerar också från StoryGraph och Bookmory.", "Tidtagaren fortsätter räkna med skärmen avstängd.", "Det finns åtta teman, och jag matchar varje ett av dem.", "Fyll i ditt läsbingo och klara utmaningar.", "I slutet av året kommer din Wrapped: genrer, streaks och författare.", "Ibland finns det tillfälliga evenemang. Inget konto: bara ett alias.", "Exportera din data när du vill: CSV, fullständig backup eller SQLite.", "Det funkar offline: läs i lugn och ro."], "v2_theme_names": ["Ljust", "Mörkt", "Aurora", "OLED", "Läder", "Skymning", "Anteckningsbok", "Skog"], "v2_theme_label": "Tema: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratis", "v2_theme_pro_aria": "{name} (Pro-tema)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

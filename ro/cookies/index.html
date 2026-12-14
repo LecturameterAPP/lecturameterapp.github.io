@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Schimbă tema">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Limbă">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Politica de cookie-uri</h1>
                 <p class="tagline">Ce se salvează în browserul tău când vizitezi acest site, și de ce.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Actualizat la 23 noiembrie 2026</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Actualizat la 14 decembrie 2026</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Pe scurt</div>
-                <div class="desc">Acest site nu folosește cookie-uri proprii de analiză sau publicitate. Salvează în browserul tău preferințele tale (temă, limbă, anunț închis) și alegerea ta despre această politică. Un widget de la o terță parte, StartupBar, se încarcă doar dacă apeși „Accept”.</div>
+                <div class="desc">Acest site nu folosește cookie-uri proprii de analiză sau publicitate. Salvează în browserul tău preferințele tale (limbă, anunț închis, întrebările din sondaj la care ai răspuns deja) și alegerea ta despre această politică. Un widget de la o terță parte, StartupBar, se încarcă doar dacă apeși „Accept”.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Preferințele tale (nu e nevoie de consimțământ)</h3>
                     <p>Le salvăm pentru că le-ai cerut folosind site-ul. Nu identifică pe nimeni și nu părăsesc niciodată browserul tău.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · ține minte dacă ai ales tema deschisă sau închisă · până o ștergi.</li>
                         <li><code>lm_lang</code> · localStorage · ține minte limba aleasă în selector · până o ștergi.</li>
                         <li><code>promo-dismissed</code> · localStorage · ține minte că ai închis bara de sus · până o ștergi.</li>
                         <li><code>lm_consent</code> · localStorage · salvează alegerea ta din avizul despre cookie-uri, cu versiunea și data lui · până o schimbi sau o ștergi.</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> și <code>lm_survey_closed</code> · localStorage · rețin la care întrebări din sondajul din pagină ai răspuns deja, dacă ai trimis un comentariu și dacă ai strâns sondajul, ca să nu ți se mai pună; această stare salvată nu este trimisă nicăieri · până o ștergi.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Doar dacă accepți</h3>
                     <p>Dacă apeși „Accept”, se încarcă aceste elemente ale terților. Dacă apeși „Refuz”, nu se încarcă nimic din ele, iar site-ul funcționează la fel.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi te aplaudă!", "Strălucește, steluță!", "Șșșt, citesc.", "Pagi te privește…"], "pagi_angry": ["Au! M-a durut!", "Destule click-uri!", "Grr, lasă-mă în pace.", "Nu mai e amuzant."], "consent_title": "Cookie-uri și stocare", "consent_body": "Folosim un widget terț (StartupBar) care stochează date în browserul tău și numără afișările. Se încarcă doar dacă accepți și, atunci, poate primi adresa ta IP, user agent-ul browserului tău, adresa paginii și referrer-ul. Tema, limba și anunțul închis sunt salvate fără să te întrebăm, pentru că tu le-ai ales.", "consent_accept": "Accept", "consent_reject": "Refuz", "consent_policy": "Politica de cookie-uri", "consent_prefs": "Preferințe cookie-uri", "v2_pagi_phrases": ["Lecturameter e gratuit pentru totdeauna.", "Fără cont: cărțile tale rămân pe telefonul tău.", "Zero reclame. Nici măcar una.", "Pro costă €4.99, o singură dată. Fără abonament.", "Vii de la Goodreads? Importă-ți CSV-ul și gata.", "Import și din StoryGraph și Bookmory.", "Cronometrul continuă să numere și cu ecranul stins.", "Sunt opt teme, iar eu mă asortez cu fiecare dintre ele.", "Completează-ți bingo-ul de lectură și îndeplinește provocări.", "La sfârșitul anului îți sosește Wrapped-ul: genuri, serii și autori.", "Uneori există evenimente temporare. Fără cont: doar cu un alias.", "Exportă-ți datele oricând: CSV, copie completă sau SQLite.", "Funcționează offline: citește în liniște."], "v2_theme_names": ["Lumină", "Întunecat", "Aurora", "OLED", "Piele", "Amurg", "Caiet", "Pădure"], "v2_theme_label": "Temă: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratuită", "v2_theme_pro_aria": "{name} (Pro)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi te aplaudă!", "Strălucește, steluță!", "Șșșt, citesc.", "Pagi te privește…"], "pagi_angry": ["Au! M-a durut!", "Destule click-uri!", "Grr, lasă-mă în pace.", "Nu mai e amuzant."], "consent_title": "Cookie-uri și stocare", "consent_body": "Folosim un widget terț (StartupBar) care stochează date în browserul tău și numără afișările. Se încarcă doar dacă accepți și, atunci, poate primi adresa ta IP, user agent-ul browserului tău, adresa paginii și referrer-ul. Limba, anunțul închis și răspunsurile la sondajul din pagină sunt salvate fără să te întrebăm, pentru că tu le-ai ales.", "consent_accept": "Accept", "consent_reject": "Refuz", "consent_policy": "Politica de cookie-uri", "consent_prefs": "Preferințe cookie-uri", "v2_pagi_phrases": ["Lecturameter e gratuit pentru totdeauna.", "Fără cont: cărțile tale rămân pe telefonul tău.", "Zero reclame. Nici măcar una.", "Pro costă €4.99, o singură dată. Fără abonament.", "Vii de la Goodreads? Importă-ți CSV-ul și gata.", "Import și din StoryGraph și Bookmory.", "Cronometrul continuă să numere și cu ecranul stins.", "Sunt opt teme, iar eu mă asortez cu fiecare dintre ele.", "Completează-ți bingo-ul de lectură și îndeplinește provocări.", "La sfârșitul anului îți sosește Wrapped-ul: genuri, serii și autori.", "Uneori există evenimente temporare. Fără cont: doar cu un alias.", "Exportă-ți datele oricând: CSV, copie completă sau SQLite.", "Funcționează offline: citește în liniște."], "v2_theme_names": ["Lumină", "Întunecat", "Aurora", "OLED", "Piele", "Amurg", "Caiet", "Pădure"], "v2_theme_label": "Temă: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "gratuită", "v2_theme_pro_aria": "{name} (Pro)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

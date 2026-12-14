@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="থিম বদলান">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="ভাষা">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 কুকি নীতি</h1>
                 <p class="tagline">এই ওয়েবসাইটে এলে আপনার ব্রাউজারে কী সংরক্ষিত হয়, এবং কেন।</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">২৩ নভেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">১৪ ডিসেম্বর ২০২৬-এ হালনাগাদ করা হয়েছে</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">সংক্ষেপে</div>
-                <div class="desc">এই ওয়েবসাইট নিজস্ব কোনো বিশ্লেষণ বা বিজ্ঞাপনের কুকি ব্যবহার করে না। এটি আপনার ব্রাউজারে আপনার পছন্দ (থিম, ভাষা, বন্ধ করা বিজ্ঞপ্তি) এবং এই নীতি নিয়ে আপনার সিদ্ধান্ত রাখে। তৃতীয় পক্ষের উইজেট StartupBar শুধু তখনই লোড হয় যখন আপনি “সম্মত” চাপেন।</div>
+                <div class="desc">এই ওয়েবসাইট নিজস্ব কোনো বিশ্লেষণ বা বিজ্ঞাপনের কুকি ব্যবহার করে না। এটি আপনার ব্রাউজারে আপনার পছন্দ (ভাষা, বন্ধ করা বিজ্ঞপ্তি, ইতিমধ্যে উত্তর দেওয়া জরিপের প্রশ্ন) এবং এই নীতি নিয়ে আপনার সিদ্ধান্ত রাখে। তৃতীয় পক্ষের উইজেট StartupBar শুধু তখনই লোড হয় যখন আপনি “সম্মত” চাপেন।</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">আপনার পছন্দ (সম্মতি লাগে না)</h3>
                     <p>এগুলো রাখি কারণ ওয়েবসাইট ব্যবহার করে আপনিই এগুলো চেয়েছেন। এগুলো কাউকে শনাক্ত করে না এবং কখনো আপনার ব্রাউজারের বাইরে যায় না।</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · আপনি হালকা না গাঢ় থিম বেছেছেন তা মনে রাখে · আপনি মুছে ফেলা পর্যন্ত।</li>
                         <li><code>lm_lang</code> · localStorage · সিলেক্টরে আপনার বাছাই করা ভাষা মনে রাখে · আপনি মুছে ফেলা পর্যন্ত।</li>
                         <li><code>promo-dismissed</code> · localStorage · আপনি ওপরের বার বন্ধ করেছেন তা মনে রাখে · আপনি মুছে ফেলা পর্যন্ত।</li>
                         <li><code>lm_consent</code> · localStorage · কুকি বিজ্ঞপ্তিতে আপনার সিদ্ধান্ত, তার সংস্করণ ও তারিখসহ রাখে · আপনি বদলানো বা মুছে ফেলা পর্যন্ত।</li>
+                        <li><code>lm_mac_interest</code>, <code>lm_reco_q1</code>, <code>lm_reco_q2</code>, <code>lm_backup_dest</code>, <code>lm_backup_dest_sent</code>, <code>lm_browser_q1</code>, <code>lm_browser_q2</code>, <code>lm_kids_version</code>, <code>lm_survey_comment</code> এবং <code>lm_survey_closed</code> · localStorage · পেজের জরিপের কোন প্রশ্নগুলোর উত্তর আপনি ইতিমধ্যে দিয়েছেন, মন্তব্য পাঠিয়েছেন কি না এবং জরিপটি গুটিয়ে রেখেছেন কি না তা মনে রাখে, যাতে সেগুলো আবার জিজ্ঞেস করা না হয়; এই সংরক্ষিত অবস্থা কোথাও পাঠানো হয় না · আপনি মুছে ফেলা পর্যন্ত।</li>
                     </ul>
                     <h3 style="margin-top:18px;">শুধু আপনি সম্মত হলে</h3>
                     <p>“সম্মত” চাপলে এই তৃতীয় পক্ষের উপাদানগুলো লোড হয়। “প্রত্যাখ্যান” চাপলে এর কিছুই লোড হয় না এবং ওয়েবসাইট একইভাবে কাজ করে।</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi আপনাকে হাততালি দিচ্ছে!", "জ্বলজ্বল করো, ছোট্ট তারা!", "শশশ, আমি পড়ছি।", "Pagi আপনাকে দেখছে…"], "pagi_angry": ["উফ! ব্যথা লাগল!", "অনেক ক্লিক হয়েছে!", "গ্‌র্‌র্, আমাকে একা থাকতে দিন।", "আর মজা লাগছে না।"], "consent_title": "কুকি ও সংরক্ষণ", "consent_body": "আমরা একটি থার্ড-পার্টি উইজেট (StartupBar) ব্যবহার করি, যা তোমার ব্রাউজারে ডেটা সংরক্ষণ করে এবং ইম্প্রেশন গণনা করে। তুমি গ্রহণ করলেই কেবল এটি লোড হয়, এবং তখন এটি তোমার IP ঠিকানা, ব্রাউজারের user agent, পেজের ঠিকানা এবং রেফারার পেতে পারে। তোমার থিম, ভাষা এবং বন্ধ করা নোটিশ জিজ্ঞেস না করেই সংরক্ষিত হয়, কারণ সেগুলো তুমিই বেছে নিয়েছ।", "consent_accept": "সম্মত", "consent_reject": "প্রত্যাখ্যান", "consent_policy": "কুকি নীতি", "consent_prefs": "কুকি পছন্দ", "v2_pagi_phrases": ["Lecturameter চিরকাল ফ্রি।", "অ্যাকাউন্ট নেই: আপনার বইগুলো থাকে আপনার ফোনেই।", "একদম বিজ্ঞাপন নেই। একটিও না।", "Pro-র দাম একবারই €4.99। কোনো সাবস্ক্রিপশন নেই।", "Goodreads থেকে আসছেন? আপনার CSV ইম্পোর্ট করুন, ব্যস!", "আমি StoryGraph আর Bookmory থেকেও ইম্পোর্ট করি।", "স্ক্রিন বন্ধ থাকলেও টাইমার গুনে চলে।", "আটটি থিম আছে, আর আমি প্রতিটির সঙ্গে মানিয়ে যাই।", "আপনার পড়ার Bingo ভরুন আর চ্যালেঞ্জ সম্পূর্ণ করুন।", "বছরের শেষে আসে আপনার Wrapped: ঘরানা, ধারা আর লেখক।", "মাঝে মাঝে সাময়িক ইভেন্ট থাকে। অ্যাকাউন্ট লাগে না: শুধু একটি ডাকনাম।", "যখন খুশি আপনার ডেটা এক্সপোর্ট করুন: CSV, সম্পূর্ণ ব্যাকআপ বা SQLite।", "ইন্টারনেট ছাড়াই চলে: নিশ্চিন্তে পড়ুন।"], "v2_theme_names": ["হালকা", "ডার্ক", "অরোরা", "OLED", "চামড়া", "গোধূলি", "খাতা", "বনভূমি"], "v2_theme_label": "থিম: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ফ্রি", "v2_theme_pro_aria": "{name} (প্রো)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi আপনাকে হাততালি দিচ্ছে!", "জ্বলজ্বল করো, ছোট্ট তারা!", "শশশ, আমি পড়ছি।", "Pagi আপনাকে দেখছে…"], "pagi_angry": ["উফ! ব্যথা লাগল!", "অনেক ক্লিক হয়েছে!", "গ্‌র্‌র্, আমাকে একা থাকতে দিন।", "আর মজা লাগছে না।"], "consent_title": "কুকি ও সংরক্ষণ", "consent_body": "আমরা একটি থার্ড-পার্টি উইজেট (StartupBar) ব্যবহার করি, যা তোমার ব্রাউজারে ডেটা সংরক্ষণ করে এবং ইম্প্রেশন গণনা করে। তুমি গ্রহণ করলেই কেবল এটি লোড হয়, এবং তখন এটি তোমার IP ঠিকানা, ব্রাউজারের user agent, পেজের ঠিকানা এবং রেফারার পেতে পারে। তোমার ভাষা, বন্ধ করা নোটিশ এবং পেজের জরিপের উত্তরগুলো জিজ্ঞেস না করেই সংরক্ষিত হয়, কারণ সেগুলো তুমিই বেছে নিয়েছ।", "consent_accept": "সম্মত", "consent_reject": "প্রত্যাখ্যান", "consent_policy": "কুকি নীতি", "consent_prefs": "কুকি পছন্দ", "v2_pagi_phrases": ["Lecturameter চিরকাল ফ্রি।", "অ্যাকাউন্ট নেই: আপনার বইগুলো থাকে আপনার ফোনেই।", "একদম বিজ্ঞাপন নেই। একটিও না।", "Pro-র দাম একবারই €4.99। কোনো সাবস্ক্রিপশন নেই।", "Goodreads থেকে আসছেন? আপনার CSV ইম্পোর্ট করুন, ব্যস!", "আমি StoryGraph আর Bookmory থেকেও ইম্পোর্ট করি।", "স্ক্রিন বন্ধ থাকলেও টাইমার গুনে চলে।", "আটটি থিম আছে, আর আমি প্রতিটির সঙ্গে মানিয়ে যাই।", "আপনার পড়ার Bingo ভরুন আর চ্যালেঞ্জ সম্পূর্ণ করুন।", "বছরের শেষে আসে আপনার Wrapped: ঘরানা, ধারা আর লেখক।", "মাঝে মাঝে সাময়িক ইভেন্ট থাকে। অ্যাকাউন্ট লাগে না: শুধু একটি ডাকনাম।", "যখন খুশি আপনার ডেটা এক্সপোর্ট করুন: CSV, সম্পূর্ণ ব্যাকআপ বা SQLite।", "ইন্টারনেট ছাড়াই চলে: নিশ্চিন্তে পড়ুন।"], "v2_theme_names": ["হালকা", "ডার্ক", "অরোরা", "OLED", "চামড়া", "গোধূলি", "খাতা", "বনভূমি"], "v2_theme_label": "থিম: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ফ্রি", "v2_theme_pro_aria": "{name} (প্রো)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

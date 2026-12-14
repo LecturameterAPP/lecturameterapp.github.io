@@ -30,7 +30,7 @@
     <link rel="shortcut icon" href="{{root}}favicon.ico">
 
     <link rel="canonical" href="{{page_url}}">
-{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=9.0">
+{{hreflang_links}}    <link rel="stylesheet" href="{{root}}styles.css?v=9.1">
     <link rel="stylesheet" href="{{root}}guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -41,8 +41,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
 {{head_extra}}</head>
 <body>

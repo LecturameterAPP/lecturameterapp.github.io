@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="切換主題">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="語言">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Cookie 政策</h1>
                 <p class="tagline">你造訪本網站時，瀏覽器裡會儲存什麼，以及原因。</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">更新於 2026 年 11 月 23 日</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">更新於 2026 年 12 月 14 日</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">簡而言之</div>
-                <div class="desc">本網站不使用自己的分析或廣告 Cookie。它會在你的瀏覽器中儲存你的偏好（主題、語言、已關閉的提示）以及你對本政策的選擇。第三方小工具 StartupBar 只有在你點選「接受」後才會載入。</div>
+                <div class="desc">本網站不使用自己的分析或廣告 Cookie。它會在你的瀏覽器中儲存你的偏好（語言、已關閉的提示、已回答的問卷問題）以及你對本政策的選擇。第三方小工具 StartupBar 只有在你點選「接受」後才會載入。</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">你的偏好（無需同意）</h3>
                     <p>我們儲存這些，是因為你在使用網站時提出了要求。它們不會識別任何人，也不會離開你的瀏覽器。</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · 記住你選擇的是淺色還是深色主題 · 直到你清除。</li>
                         <li><code>lm_lang</code> · localStorage · 記住你在選擇器中選的語言 · 直到你清除。</li>
                         <li><code>promo-dismissed</code> · localStorage · 記住你已關閉頂部列 · 直到你清除。</li>
                         <li><code>lm_consent</code> · localStorage · 連同版本和日期，儲存你在 Cookie 提示中的選擇 · 直到你更改或清除。</li>
+                        <li><code>lm_mac_interest</code>、<code>lm_reco_q1</code>、<code>lm_reco_q2</code>、<code>lm_backup_dest</code>、<code>lm_backup_dest_sent</code>、<code>lm_browser_q1</code>、<code>lm_browser_q2</code>、<code>lm_kids_version</code>、<code>lm_survey_comment</code> 和 <code>lm_survey_closed</code> · localStorage · 記住你已回答過頁面問卷中的哪些問題、是否傳送了留言以及是否摺疊了問卷,以免再次詢問;這些儲存的狀態不會被傳送到任何地方 · 直到你清除。</li>
                     </ul>
                     <h3 style="margin-top:18px;">僅在你接受時</h3>
                     <p>點選「接受」後，會載入這些第三方內容。點選「拒絕」後，這些都不會載入，網站照常運作。</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的主題、語言和已關閉的通知會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定", "v2_pagi_phrases": ["Lecturameter 永遠免費。", "不用註冊帳號：你的書都留在手機裡。", "零廣告，一則都沒有。", "Pro 只要 €4.99，一次買斷，不用訂閱。", "從 Goodreads 來的嗎？匯入你的 CSV 就搞定。", "我也能從 StoryGraph 和 Bookmory 匯入喔。", "螢幕關掉了，計時器還是會繼續計時。", "一共有八個主題，我每一個都能搭配。", "填滿你的閱讀賓果，完成各種挑戰吧。", "年底你的 Wrapped 就來了：類型、連續紀錄和作者。", "有時會有限時活動。不用帳號，只要一個暱稱。", "想匯出資料隨時都行：CSV、完整備份或 SQLite。", "離線也能用，安心閱讀吧。"], "v2_theme_names": ["淺色", "深色", "極光", "OLED 純黑", "皮革", "黃昏", "筆記本", "森林"], "v2_theme_label": "主題：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "免費", "v2_theme_pro_aria": "{name}（Pro）"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi 為你鼓掌！", "閃耀吧，小星星！", "噓，我在看書。", "Pagi 在看著你哦…"], "pagi_angry": ["哎喲！好痛！", "別點了！", "哼，別煩我。", "一點都不好笑了。"], "consent_title": "Cookie 與儲存", "consent_body": "我們使用了一個第三方小元件(StartupBar),它會在你的瀏覽器中儲存資料並統計展示次數。只有在你接受時它才會載入,載入後它可能會接收你的 IP 地址、瀏覽器的 user agent、頁面地址和 referrer。你的語言、已關閉的通知以及對頁面問卷的回答會直接儲存,無需詢問,因為這些都是你自己選擇的。", "consent_accept": "接受", "consent_reject": "拒絕", "consent_policy": "Cookie 政策", "consent_prefs": "Cookie 偏好設定", "v2_pagi_phrases": ["Lecturameter 永遠免費。", "不用註冊帳號：你的書都留在手機裡。", "零廣告，一則都沒有。", "Pro 只要 €4.99，一次買斷，不用訂閱。", "從 Goodreads 來的嗎？匯入你的 CSV 就搞定。", "我也能從 StoryGraph 和 Bookmory 匯入喔。", "螢幕關掉了，計時器還是會繼續計時。", "一共有八個主題，我每一個都能搭配。", "填滿你的閱讀賓果，完成各種挑戰吧。", "年底你的 Wrapped 就來了：類型、連續紀錄和作者。", "有時會有限時活動。不用帳號，只要一個暱稱。", "想匯出資料隨時都行：CSV、完整備份或 SQLite。", "離線也能用，安心閱讀吧。"], "v2_theme_names": ["淺色", "深色", "極光", "OLED 純黑", "皮革", "黃昏", "筆記本", "森林"], "v2_theme_label": "主題：\u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "免費", "v2_theme_pro_aria": "{name}（Pro）"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>

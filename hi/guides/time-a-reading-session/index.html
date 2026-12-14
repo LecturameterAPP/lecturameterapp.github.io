@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/time-a-reading-session/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/time-a-reading-session/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/time-a-reading-session/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="थीम बदलें">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="भाषा">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">मुझे दिलचस्पी है</span><span class="mac-ok">धन्यवाद!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>धन्यवाद!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">और आपके ब्राउज़र में?</span><span class="reco-sub">क्या आप Lecturameter को ब्राउज़र में भी इस्तेमाल करना चाहेंगे?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">हाँ</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">नहीं</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">आप कौन-सा ब्राउज़र इस्तेमाल करते हैं?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">अन्य</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -588,8 +599,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi आपके लिए ताली बजा रहा है!", "चमको, छोटे सितारे!", "शश्श, मैं पढ़ रहा हूँ।", "Pagi देख रहा है…"], "pagi_angry": ["उफ़! दर्द हुआ!", "बस करो, इतने क्लिक!", "ग्र्र, मुझे अकेला छोड़ दो।", "अब मज़ा नहीं आ रहा।"], "consent_title": "कुकी और स्टोरेज", "consent_body": "हम एक थर्ड-पार्टी विजेट (StartupBar) इस्तेमाल करते हैं जो तुम्हारे ब्राउज़र में डेटा स्टोर करता है और इम्प्रेशन गिनता है। यह सिर्फ़ तभी लोड होता है जब तुम स्वीकार करो, और तब यह तुम्हारा IP पता, तुम्हारे ब्राउज़र का user agent, पेज का पता और रेफ़रर पा सकता है। तुम्हारी थीम, भाषा और बंद की गई सूचना बिना पूछे सेव हो जाती हैं, क्योंकि उन्हें तुमने ही चुना है।", "consent_accept": "स्वीकार करें", "consent_reject": "अस्वीकार करें", "consent_policy": "कुकी नीति", "consent_prefs": "कुकी वरीयताएँ"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi आपके लिए ताली बजा रहा है!", "चमको, छोटे सितारे!", "शश्श, मैं पढ़ रहा हूँ।", "Pagi देख रहा है…"], "pagi_angry": ["उफ़! दर्द हुआ!", "बस करो, इतने क्लिक!", "ग्र्र, मुझे अकेला छोड़ दो।", "अब मज़ा नहीं आ रहा।"], "consent_title": "कुकी और स्टोरेज", "consent_body": "हम एक थर्ड-पार्टी विजेट (StartupBar) इस्तेमाल करते हैं जो तुम्हारे ब्राउज़र में डेटा स्टोर करता है और इम्प्रेशन गिनता है। यह सिर्फ़ तभी लोड होता है जब तुम स्वीकार करो, और तब यह तुम्हारा IP पता, तुम्हारे ब्राउज़र का user agent, पेज का पता और रेफ़रर पा सकता है। तुम्हारी भाषा, बंद की गई सूचना और पेज के सर्वेक्षण में तुम्हारे उत्तर बिना पूछे सेव हो जाते हैं, क्योंकि उन्हें तुमने ही चुना है।", "consent_accept": "स्वीकार करें", "consent_reject": "अस्वीकार करें", "consent_policy": "कुकी नीति", "consent_prefs": "कुकी वरीयताएँ", "v2_pagi_phrases": ["Lecturameter हमेशा के लिए मुफ़्त है।", "कोई अकाउंट नहीं: आपकी किताबें आपके फ़ोन में ही रहती हैं।", "शून्य विज्ञापन। एक भी नहीं।", "Pro सिर्फ़ एक बार €4.99 का है। कोई सब्सक्रिप्शन नहीं।", "Goodreads से आए हैं? अपनी CSV इम्पोर्ट करें, बस हो गया।", "मैं StoryGraph और Bookmory से भी इम्पोर्ट करता हूँ।", "स्क्रीन बंद होने पर भी टाइमर गिनता रहता है।", "आठ थीम हैं, और मैं हर एक के साथ मेल खा जाता हूँ।", "अपना पढ़ने वाला Bingo भरें और चुनौतियाँ पूरी करें।", "साल के अंत में आपका Wrapped आता है: शैलियाँ, स्ट्रीक और लेखक।", "कभी-कभी अस्थायी इवेंट होते हैं। अकाउंट नहीं चाहिए: बस एक उपनाम।", "अपना डेटा जब चाहें एक्सपोर्ट करें: CSV, पूरा बैकअप या SQLite।", "यह ऑफ़लाइन भी चलता है: चैन से पढ़िए।"], "v2_theme_names": ["लाइट", "डार्क", "ऑरोरा", "OLED", "चमड़ा", "गोधूलि", "कॉपी", "वन"], "v2_theme_label": "थीम: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "मुफ़्त", "v2_theme_pro_aria": "{name} (प्रो)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

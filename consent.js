@@ -2,7 +2,7 @@
  *
  * - Sin consentimiento NO se carga nada de terceros (StartupBar) ni se escribe su almacenamiento.
  * - La eleccion se guarda en localStorage["lm_consent"] = {v, ts, third_party}. Si sube CONSENT_VERSION se vuelve a preguntar.
- * - Las preferencias pedidas por el usuario (lm-theme, lm_lang, promo-dismissed) estan exentas y no pasan por aqui.
+ * - Las preferencias pedidas por el usuario (lm_lang, promo-dismissed) estan exentas y no pasan por aqui.
  * - Textos: claves js.consent_* del idioma (script#lm-i18n); si faltan, respaldo ES/EN integrado.
  * - Enlace "Preferencias de cookies": cualquier [data-lm-cookie-prefs]; si la pagina no lo tiene se anade al pie.
  */
@@ -16,7 +16,7 @@
     var FALLBACK = {
         es: {
             title: 'Cookies y almacenamiento',
-            body: 'Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y mide impresiones. Solo se carga si aceptas y, entonces, puede recibir tu dirección IP, el user agent de tu navegador, la dirección de la página y el referrer. Tu tema, tu idioma y el aviso cerrado se guardan sin pedirte nada, porque los has elegido tú.',
+            body: 'Usamos un widget de terceros (StartupBar) que guarda datos en tu navegador y mide impresiones. Solo se carga si aceptas y, entonces, puede recibir tu dirección IP, el user agent de tu navegador, la dirección de la página y el referrer. Tu idioma y el aviso cerrado se guardan sin pedirte nada, porque los has elegido tú.',
             accept: 'Aceptar',
             reject: 'Rechazar',
             policy: 'Política de cookies',
@@ -24,7 +24,7 @@
         },
         en: {
             title: 'Cookies and storage',
-            body: 'We use a third-party widget (StartupBar) that stores data in your browser and counts impressions. It only loads if you accept, and then it may receive your IP address, your browser\'s user agent, the address of the page and the referrer. Your theme, language and dismissed notice are saved without asking, because you chose them.',
+            body: 'We use a third-party widget (StartupBar) that stores data in your browser and counts impressions. It only loads if you accept, and then it may receive your IP address, your browser\'s user agent, the address of the page and the referrer. Your language and dismissed notice are saved without asking, because you chose them.',
             accept: 'Accept',
             reject: 'Reject',
             policy: 'Cookie policy',

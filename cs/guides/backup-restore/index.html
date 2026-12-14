@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/backup-restore/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/backup-restore/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/backup-restore/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Přepnout motiv">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Jazyk">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Mám zájem</span><span class="mac-ok">Děkujeme!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Děkujeme!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">A v prohlížeči?</span><span class="reco-sub">Chtěl bys používat Lecturameter i v prohlížeči?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ano</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Jaký prohlížeč používáš?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Jiný</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -555,8 +566,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti tleská!", "Zář, hvězdičko!", "Pst, čtu si.", "Pagi tě sleduje…"], "pagi_angry": ["Au! To bolelo!", "Dost klikání!", "Grr, nech mě být.", "Už to není vtipné."], "consent_title": "Cookies a úložiště", "consent_body": "Používáme widget třetí strany (StartupBar), který ukládá data ve tvém prohlížeči a počítá zobrazení. Načte se jen tehdy, když to přijmeš, a pak může získat tvou IP adresu, user agent tvého prohlížeče, adresu stránky a referrer. Tvůj motiv, jazyk a zavřené upozornění se ukládají bez ptaní, protože sis je vybral(a) ty.", "consent_accept": "Přijmout", "consent_reject": "Odmítnout", "consent_policy": "Zásady cookies", "consent_prefs": "Předvolby cookies"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi ti tleská!", "Zář, hvězdičko!", "Pst, čtu si.", "Pagi tě sleduje…"], "pagi_angry": ["Au! To bolelo!", "Dost klikání!", "Grr, nech mě být.", "Už to není vtipné."], "consent_title": "Cookies a úložiště", "consent_body": "Používáme widget třetí strany (StartupBar), který ukládá data ve tvém prohlížeči a počítá zobrazení. Načte se jen tehdy, když to přijmeš, a pak může získat tvou IP adresu, user agent tvého prohlížeče, adresu stránky a referrer. Tvůj jazyk, zavřené upozornění a odpovědi v anketě na stránce se ukládají bez ptaní, protože sis je vybral(a) ty.", "consent_accept": "Přijmout", "consent_reject": "Odmítnout", "consent_policy": "Zásady cookies", "consent_prefs": "Předvolby cookies", "v2_pagi_phrases": ["Lecturameter je navždy zdarma.", "Žádný účet: tvé knihy zůstanou v tvém telefonu.", "Žádné reklamy. Ani jedna.", "Pro stojí 4,99 € jednou provždy. Žádné předplatné.", "Přicházíš z Goodreads? Naimportuj CSV a hotovo.", "Importuju i ze StoryGraph a Bookmory.", "Stopky počítají dál i s vypnutou obrazovkou.", "Motivů je osm a já se přizpůsobím každému z nich.", "Vyplň si čtenářské bingo a plň výzvy.", "Na konci roku přijde tvůj Wrapped: žánry, série a autoři.", "Občas se objeví dočasné události. Bez účtu: stačí přezdívka.", "Exportuj svá data, kdy chceš: CSV, úplná záloha nebo SQLite.", "Funguje offline: čti v klidu."], "v2_theme_names": ["Světlý", "Tmavý", "Aurora", "OLED", "Kůže", "Soumrak", "Sešit", "Lesík"], "v2_theme_label": "Motiv: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "zdarma", "v2_theme_pro_aria": "{name} (verze Pro)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

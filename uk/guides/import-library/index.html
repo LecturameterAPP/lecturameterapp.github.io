@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/guides/import-library/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/guides/import-library/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/guides/import-library/">
-    <link rel="stylesheet" href="../../../styles.css?v=8.8">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -224,7 +223,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Змінити тему">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Мова">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -332,6 +330,19 @@
     <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Мені цікаво</span><span class="mac-ok">Дякуємо!</span></button>
 </div>
 <!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Дякуємо!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">А у твоєму браузері?</span><span class="reco-sub">Хочеш користуватися Lecturameter і в браузері?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Так</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ні</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Яким браузером ти користуєшся?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Інший</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -561,8 +572,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi аплодує тобі!", "Сяй, зіронько!", "Тсс, я читаю.", "Pagi спостерігає…"], "pagi_angry": ["Ой! Боляче!", "Годі клікати!", "Гр-р, дай мені спокій.", "Це вже не смішно."], "consent_title": "Cookie та сховище", "consent_body": "Ми використовуємо сторонній віджет (StartupBar), який зберігає дані у вашому браузері та рахує покази. Він завантажується лише якщо ви погодитеся, і тоді може отримувати вашу IP-адресу, user agent вашого браузера, адресу сторінки та referrer. Вашу тему, мову та закрите сповіщення збережено без запитів, бо ви самі їх вибрали.", "consent_accept": "Прийняти", "consent_reject": "Відхилити", "consent_policy": "Політика cookie", "consent_prefs": "Налаштування cookie"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi аплодує тобі!", "Сяй, зіронько!", "Тсс, я читаю.", "Pagi спостерігає…"], "pagi_angry": ["Ой! Боляче!", "Годі клікати!", "Гр-р, дай мені спокій.", "Це вже не смішно."], "consent_title": "Cookie та сховище", "consent_body": "Ми використовуємо сторонній віджет (StartupBar), який зберігає дані у вашому браузері та рахує покази. Він завантажується лише якщо ви погодитеся, і тоді може отримувати вашу IP-адресу, user agent вашого браузера, адресу сторінки та referrer. Вашу мову, закрите сповіщення та відповіді на опитування на сторінці збережено без запитів, бо ви самі їх вибрали.", "consent_accept": "Прийняти", "consent_reject": "Відхилити", "consent_policy": "Політика cookie", "consent_prefs": "Налаштування cookie", "v2_pagi_phrases": ["Lecturameter безкоштовний назавжди.", "Без акаунта: твої книги залишаються на твоєму телефоні.", "Жодної реклами. Ні єдиної.", "Pro коштує €4.99 одноразово. Без підписки.", "Прийшов із Goodreads? Імпортуй свій CSV, і готово.", "Я також імпортую зі StoryGraph і Bookmory.", "Таймер продовжує відлік навіть із вимкненим екраном.", "Є вісім тем, і я підлаштовуюся під кожну з них.", "Заповнюй своє bingo для читання і виконуй челенджі.", "Наприкінці року приходить твій Wrapped: жанри, серії та автори.", "Іноді бувають тимчасові події. Без акаунта: лише з псевдонімом.", "Експортуй свої дані будь-коли: CSV, повна копія або SQLite.", "Працює офлайн: читай спокійно."], "v2_theme_names": ["Світла", "Темна", "Аврора", "OLED", "Шкіра", "Присмерк", "Зошит", "Ліс"], "v2_theme_label": "Тема: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "безкоштовна", "v2_theme_pro_aria": "{name} (тема Pro)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

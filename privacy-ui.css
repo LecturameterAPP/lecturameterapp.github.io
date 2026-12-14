@@ -24,10 +24,6 @@
 /* Modo claro: los colores claros fijados en linea o por defecto no se leian */
 :root[data-theme="light"] .pp-card { box-shadow: 0 1px 3px rgba(0,0,0,.08); }
 :root[data-theme="light"] .pp-card .pp-h, :root[data-theme="light"] .pp-toc > summary { color: var(--text-strong, #111) !important; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) .pp-card { box-shadow: 0 1px 3px rgba(0,0,0,.08); }
-  :root:not([data-theme="dark"]) .pp-card .pp-h { color: var(--text-strong, #111) !important; }
-}
 @media (max-width: 640px) {
   .subpage-container { padding-inline: 12px; }
   .pp-toc ol { grid-template-columns: 1fr; }

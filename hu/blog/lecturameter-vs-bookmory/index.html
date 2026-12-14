@@ -130,7 +130,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/blog/lecturameter-vs-bookmory/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/blog/lecturameter-vs-bookmory/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/blog/lecturameter-vs-bookmory/">
-    <link rel="stylesheet" href="../../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../../styles.css?v=9.1">
     <link rel="stylesheet" href="../../../guides.css?v=1">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
@@ -141,8 +141,7 @@
         .only-light,.only-dark{display:none;}
         :root[data-theme="light"] .only-light{display:block;}
         :root[data-theme="dark"] .only-dark{display:block;}
-        @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .only-light{display:block;}}
-        @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .only-dark{display:block;}}
+        :root:not([data-theme="light"]) .only-dark{display:block;}
     </style>
     <script type="application/ld+json">
 {
@@ -226,7 +225,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Téma váltása">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Nyelv">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -338,12 +336,12 @@
 <div class="mac-strip reco-strip browser-strip" id="browser-strip">
     <span class="reco-thanks" hidden>Köszönjük!</span>
     <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">And in your browser?</span><span class="reco-sub">Would you like to use Lecturameter in your browser too?</span></span>
+        <span class="reco-text"><span class="mac-strip-text">És a böngésződben?</span><span class="reco-sub">Szeretnéd a Lecturametert a böngészőből is használni?</span></span>
         <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Igen</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nem</button></span>
     </div>
     <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Which browser do you use?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Other</button></span>
+        <span class="reco-text"><span class="mac-strip-text">Melyik böngészőt használod?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Másik</button></span>
     </div>
 </div>
 <!-- /BROWSER-STRIP -->
@@ -589,8 +587,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi megtapsol!", "Ragyogj, kiscsillag!", "Pszt, olvasok.", "Pagi figyel…"], "pagi_angry": ["Jaj! Ez fájt!", "Elég a kattintgatásból!", "Grr, hagyj békén.", "Ez már nem vicces."], "consent_title": "Sütik és tárolás", "consent_body": "Egy külső fél widgetjét (StartupBar) használjuk, amely adatokat tárol a böngésződben és számolja a megjelenéseket. Csak akkor töltődik be, ha elfogadod, és ilyenkor megkaphatja az IP-címedet, a böngésződ user agentjét, az oldal címét és a hivatkozót (referrer). A témád, a nyelved és a bezárt értesítés kérdés nélkül mentésre kerül, mert te választottad őket.", "consent_accept": "Elfogadom", "consent_reject": "Elutasítom", "consent_policy": "Sütiszabályzat", "consent_prefs": "Süti-beállítások", "v2_pagi_phrases": ["Lecturameter is free forever.", "No account: your books stay on your phone.", "Zero ads. Not a single one.", "Pro costs €4.99 once. No subscription.", "Coming from Goodreads? Import your CSV and you're done.", "I also import from StoryGraph and Bookmory.", "The timer keeps counting with the screen off.", "There are eight themes, and I match every one of them.", "Fill in your reading Bingo and complete challenges.", "At the end of the year your Wrapped arrives: genres, streaks and authors.", "Sometimes there are temporary events. No account needed: just an alias.", "Export your data whenever you want: CSV, full backup or SQLite.", "It works offline: read in peace."], "v2_theme_names": ["Light", "Dark", "Aurora", "OLED", "Leather", "Dusk", "Notebook", "Woodland"], "v2_theme_label": "Theme: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "free", "v2_theme_pro_aria": "{name} (Pro)"}</script>
-<script src="../../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi megtapsol!", "Ragyogj, kiscsillag!", "Pszt, olvasok.", "Pagi figyel…"], "pagi_angry": ["Jaj! Ez fájt!", "Elég a kattintgatásból!", "Grr, hagyj békén.", "Ez már nem vicces."], "consent_title": "Sütik és tárolás", "consent_body": "Egy külső fél widgetjét (StartupBar) használjuk, amely adatokat tárol a böngésződben és számolja a megjelenéseket. Csak akkor töltődik be, ha elfogadod, és ilyenkor megkaphatja az IP-címedet, a böngésződ user agentjét, az oldal címét és a hivatkozót (referrer). A nyelved, a bezárt értesítés és az oldal kérdőívére adott válaszaid kérdés nélkül mentésre kerülnek, mert te választottad őket.", "consent_accept": "Elfogadom", "consent_reject": "Elutasítom", "consent_policy": "Sütiszabályzat", "consent_prefs": "Süti-beállítások", "v2_pagi_phrases": ["A Lecturameter örökre ingyenes.", "Nincs fiók: a könyveid a telefonodon maradnak.", "Nulla reklám. Egy darab sem.", "A Pro egyszer kerül 4,99 €-ba. Előfizetés nélkül.", "Goodreadsről jössz? Importáld a CSV-t, és kész.", "StoryGraphból és Bookmoryból is tudok importálni.", "Az időmérő kikapcsolt képernyővel is tovább számol.", "Nyolc téma van, és mindegyikhez igazodom.", "Töltsd ki az olvasó-bingódat, és teljesíts kihívásokat.", "Az év végén megérkezik a Wrapped: műfajok, sorozatok és szerzők.", "Néha időszakos események vannak. Fiók nélkül: egy becenévvel.", "Exportáld az adataidat, amikor csak akarod: CSV, teljes mentés vagy SQLite.", "Internet nélkül is működik: olvass nyugodtan."], "v2_theme_names": ["Világos", "Sötét", "Aurora", "OLED", "Bőr", "Alkonyat", "Füzet", "Erdő"], "v2_theme_label": "Téma: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "ingyenes", "v2_theme_pro_aria": "{name} (Pro)"}</script>
+<script src="../../../main.js?v=8.4" defer></script>
 <script src="../../../hit.js?v=8.2" defer></script>
 </body>
 </html>

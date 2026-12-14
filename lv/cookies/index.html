@@ -127,7 +127,7 @@
     <link rel="alternate" hreflang="zh-TW" href="https://lecturameterapp.github.io/zh-tw/cookies/">
     <link rel="alternate" hreflang="zu" href="https://lecturameterapp.github.io/zu/cookies/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/cookies/">
-    <link rel="stylesheet" href="../../styles.css?v=9.0">
+    <link rel="stylesheet" href="../../styles.css?v=9.1">
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
     </script>
@@ -183,7 +183,6 @@
             </li>
         </ul>
         <div class="nav-controls">
-            <button class="nav-theme-btn" aria-label="Mainīt tēmu">&#x263E;</button>
             <div class="lang-picker">
                 <button type="button" class="nav-lang-btn lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-panel" aria-label="Valoda">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
@@ -336,12 +335,12 @@
             <div class="page-hero">
                 <h1 class="page-heading">🍪 Sīkdatņu politika</h1>
                 <p class="tagline">Kas tiek saglabāts tavā pārlūkā, kad apmeklē šo vietni, un kāpēc.</p>
-                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Atjaunināts 2026. gada 23. novembrī</p>
+                <p style="font-size:13px; color:var(--muted); margin-top:6px;">Atjaunināts 2026. gada 14. decembrī</p>
             </div>
 
             <div class="privacy-highlight">
                 <div class="title">Īsumā</div>
-                <div class="desc">Šī vietne neizmanto savas analītikas vai reklāmas sīkdatnes. Tavā pārlūkā tā saglabā tavas preferences (tēmu, valodu, aizvērto paziņojumu) un tavu izvēli par šo politiku. Trešās puses logrīks StartupBar ielādējas tikai tad, ja nospied „Piekrītu“.</div>
+                <div class="desc">Šī vietne neizmanto savas analītikas vai reklāmas sīkdatnes. Tavā pārlūkā tā saglabā tavas preferences (valodu, aizvērto paziņojumu, jau atbildētos aptaujas jautājumus) un tavu izvēli par šo politiku. Trešās puses logrīks StartupBar ielādējas tikai tad, ja nospied „Piekrītu“.</div>
             </div>
 
             <div class="section" id="cookies">
@@ -351,10 +350,10 @@
                     <h3 style="margin-top:18px;">Tavas preferences (piekrišana nav vajadzīga)</h3>
                     <p>Mēs tās saglabājam, jo tu tās pieprasīji, izmantojot vietni. Tās nevienu neidentificē un nekad neatstāj tavu pārlūku.</p>
                     <ul style="padding-inline-start:18px;">
-                        <li><code>lm-theme</code> · localStorage · atceras, vai izvēlējies gaišo vai tumšo tēmu · līdz to notīrīsi.</li>
                         <li><code>lm_lang</code> · localStorage · atceras valodu, ko izvēlējies atlasītājā · līdz to notīrīsi.</li>
                         <li><code>promo-dismissed</code> · localStorage · atceras, ka aizvēri augšējo joslu · līdz to notīrīsi.</li>
                         <li><code>lm_consent</code> · localStorage · saglabā tavu izvēli sīkdatņu paziņojumā ar tā versiju un datumu · līdz to mainīsi vai notīrīsi.</li>
+                        <li><code>lm_mac_interest</code> · <code>lm_reco_q1</code> · <code>lm_reco_q2</code> · <code>lm_backup_dest</code> · <code>lm_backup_dest_sent</code> · <code>lm_browser_q1</code> · <code>lm_browser_q2</code> · <code>lm_kids_version</code> · <code>lm_survey_comment</code> un <code>lm_survey_closed</code> · localStorage · atceras, uz kuriem lapas aptaujas jautājumiem jau esi atbildējis, vai esi nosūtījis komentāru un vai esi sakļāvis aptauju, lai tos vairs nejautātu; šis saglabātais stāvoklis netiek nekur sūtīts · līdz to notīrīsi.</li>
                     </ul>
                     <h3 style="margin-top:18px;">Tikai ja piekrīti</h3>
                     <p>Ja nospied „Piekrītu“, tiek ielādēti šie trešo pušu elementi. Ja nospied „Noraidu“, nekas no tā netiek ielādēts, un vietne darbojas tāpat.</p>
@@ -483,8 +482,8 @@
     </div>
 </footer>
 
-<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi tev aplaudē!", "Spīdi, zvaigznīte!", "Šš, es lasu.", "Pagi vēro…"], "pagi_angry": ["Au! Tas sāpēja!", "Pietiek klikšķu!", "Grr, liec mani mierā.", "Vairs nav smieklīgi."], "consent_title": "Sīkdatnes un glabātuve", "consent_body": "Mēs izmantojam trešās puses logrīku (StartupBar), kas glabā datus tavā pārlūkā un skaita parādīšanās reizes. Tas tiek ielādēts tikai tad, ja piekrīti, un tad tas var saņemt tavu IP adresi, pārlūka lietotāja aģentu, lapas adresi un atsauces avotu. Tava tēma, valoda un aizvērtais paziņojums tiek saglabāti, nejautājot, jo tu tos izvēlējies pats.", "consent_accept": "Piekrītu", "consent_reject": "Noraidu", "consent_policy": "Sīkdatņu politika", "consent_prefs": "Sīkdatņu preferences", "v2_pagi_phrases": ["Lecturameter ir bezmaksas uz visiem laikiem.", "Bez konta: tavas grāmatas paliek tavā tālrunī.", "Nulle reklāmu. Ne vienas.", "Pro maksā €4.99 vienu reizi. Bez abonementa.", "Nāc no Goodreads? Importē savu CSV, un viss gatavs.", "Es importēju arī no StoryGraph un Bookmory.", "Hronometrs turpina skaitīt ar izslēgtu ekrānu.", "Ir astoņi motīvi, un es saderu ar katru no tiem.", "Aizpildi savu lasīšanas bingo un izpildi izaicinājumus.", "Gada beigās pienāk tavs Wrapped: žanri, sērijas un autori.", "Dažreiz ir pagaidu pasākumi. Konts nav vajadzīgs: pietiek ar segvārdu.", "Eksportē savus datus, kad vien vēlies: CSV, pilna kopija vai SQLite.", "Darbojas bez interneta: lasi mierīgi."], "v2_theme_names": ["Gaišā", "Tumšs", "Aurora", "OLED", "Āda", "Krēsla", "Burtnīca", "Mežs"], "v2_theme_label": "Motīvs: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "bezmaksas", "v2_theme_pro_aria": "{name} (Pro versija)"}</script>
-<script src="../../main.js?v=8.3" defer></script>
+<script id="lm-i18n" type="application/json">{"pagi_happy": ["Pagi tev aplaudē!", "Spīdi, zvaigznīte!", "Šš, es lasu.", "Pagi vēro…"], "pagi_angry": ["Au! Tas sāpēja!", "Pietiek klikšķu!", "Grr, liec mani mierā.", "Vairs nav smieklīgi."], "consent_title": "Sīkdatnes un glabātuve", "consent_body": "Mēs izmantojam trešās puses logrīku (StartupBar), kas glabā datus tavā pārlūkā un skaita parādīšanās reizes. Tas tiek ielādēts tikai tad, ja piekrīti, un tad tas var saņemt tavu IP adresi, pārlūka lietotāja aģentu, lapas adresi un atsauces avotu. Tava valoda, aizvērtais paziņojums un atbildes uz lapas aptauju tiek saglabātas, nejautājot, jo tu tās izvēlējies pats.", "consent_accept": "Piekrītu", "consent_reject": "Noraidu", "consent_policy": "Sīkdatņu politika", "consent_prefs": "Sīkdatņu preferences", "v2_pagi_phrases": ["Lecturameter ir bezmaksas uz visiem laikiem.", "Bez konta: tavas grāmatas paliek tavā tālrunī.", "Nulle reklāmu. Ne vienas.", "Pro maksā €4.99 vienu reizi. Bez abonementa.", "Nāc no Goodreads? Importē savu CSV, un viss gatavs.", "Es importēju arī no StoryGraph un Bookmory.", "Hronometrs turpina skaitīt ar izslēgtu ekrānu.", "Ir astoņi motīvi, un es saderu ar katru no tiem.", "Aizpildi savu lasīšanas bingo un izpildi izaicinājumus.", "Gada beigās pienāk tavs Wrapped: žanri, sērijas un autori.", "Dažreiz ir pagaidu pasākumi. Konts nav vajadzīgs: pietiek ar segvārdu.", "Eksportē savus datus, kad vien vēlies: CSV, pilna kopija vai SQLite.", "Darbojas bez interneta: lasi mierīgi."], "v2_theme_names": ["Gaišā", "Tumšs", "Aurora", "OLED", "Āda", "Krēsla", "Burtnīca", "Mežs"], "v2_theme_label": "Motīvs: \u003cb\u003e{name}\u003c/b\u003e · {kind}", "v2_theme_pro": "Pro", "v2_theme_free": "bezmaksas", "v2_theme_pro_aria": "{name} (Pro versija)"}</script>
+<script src="../../main.js?v=8.4" defer></script>
 <script src="../../hit.js?v=8.2" defer></script>
 </body>
 </html>
