@@ -2546,3 +2546,10 @@ html:root[data-theme] .nav-bar{background:var(--nav-bg)}
 .browser-strip .reco-opt.done { cursor: default; border-color: var(--accent); background: var(--accent-soft); color: var(--accent-text); }
 .browser-strip .reco-opt.done::before { content: "\2713\00a0"; }
 .browser-strip .reco-opt:disabled:not(.done) { opacity: .5; cursor: default; }
+.skin-secret{font-style:normal;font-size:11px;margin-inline-start:6px;padding:1px 7px;border-radius:99px;background:var(--accent);color:var(--on-accent)}
+.skin-gallery{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.skin-fig{margin:0;text-align:center}
+.skin-fig img{width:100%;max-width:110px;height:auto;border-radius:14px;display:block;margin:0 auto 6px}
+.skin-fig figcaption{font-size:12.5px;color:var(--text-muted)}
+@media(max-width:640px){.skin-gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:380px){.skin-gallery{grid-template-columns:repeat(2,1fr)}}
