@@ -27,6 +27,11 @@
  * - Pregunta del navegador (id browser-strip, tras la de Mac): «¿Y en tu navegador?» Si/No y, si Si, «¿Que navegador usas?» (chrome, safari, firefox, edge, other).
  *   Cada paso envia UN clic {t:"click", target:"browser-q1-<yes|no>"} / "browser-q2-<chrome|safari|firefox|edge|other>" (solo path e idioma, sin UTM ni datos personales).
  *   Una respuesta por navegador y paso; se recuerda en localStorage "lm_browser_q1" / "lm_browser_q2" (solo estado; no se envia). Con No rastrear o marca de propietario funciona igual pero no se envia nada.
+ * - Pregunta de dispositivos (id devices-strip, tras la del navegador): «¿Usas Lecturameter en mas de un dispositivo?» Solo en uno / En dos / En tres o mas (respuesta unica) y,
+ *   si no es «Solo en uno», «¿En cuales?» con seleccion MULTIPLE (phone, tablet, ipad). Envia UN clic {t:"click", target:"devices-q1-<one|two|three_plus>"} y uno por opcion
+ *   marcada "devices-q2-<phone|tablet|ipad>" (solo path e idioma, sin UTM ni datos personales). Se recuerda en localStorage "lm_devices_q1" (respuesta), "lm_devices_q2" (lista marcada) y
+ *   "lm_devices_q2_sent" (ids ya enviados; solo estado, no se envian). Desmarcar no envia nada ni borra el clic ni reenvia al volver a marcar. Tras responder sale un «Gracias» discreto.
+ *   Con No rastrear o marca de propietario funciona igual pero no se envia nada.
  * - Pregunta «version infantil» (id kids-strip, ultima de la seccion de preguntas): Si/No (una respuesta por navegador) envia UN clic
  *   {t:"click", target:"kids-version-<yes|no>"}. Al final de la seccion hay UN comentario general siempre visible (id survey-comment) que envia
  *   {t:"feedback", q:"general", a:"", text, path, lang} (el texto solo lo escribe quien quiere; no se pide ningun dato personal). Se recuerda en
@@ -190,6 +195,58 @@
     }
     browserInit();
 
+    // Pregunta de dispositivos (ver cabecera): paso 1 respuesta unica; paso 2 (si no es "one") seleccion multiple, marcar envia una vez por opcion.
+    var devicesSend = function () {};
+    function devicesInit() {
+        try {
+            var root = document.getElementById('devices-strip');
+            if (!root) return;
+            var s1 = root.querySelector('[data-devices-step="1"]'), s2 = root.querySelector('[data-devices-step="2"]'), th = root.querySelector('.reco-thanks');
+            var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+            var set = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
+            var read = function (k) { try { var v = JSON.parse(localStorage.getItem(k) || '[]'); return Array.isArray(v) ? v.filter(function (x) { return typeof x === 'string'; }) : []; } catch (e) { return []; } };
+            var write = function (k, v) { set(k, JSON.stringify(v)); };
+            var q1 = get('lm_devices_q1');
+            if (q1 !== 'one' && q1 !== 'two' && q1 !== 'three_plus') q1 = null;
+            var on = read('lm_devices_q2'), sent = read('lm_devices_q2_sent');
+            var render = function () {
+                var a = s1.querySelectorAll('[data-devices-a]'), b = s2.querySelectorAll('[data-devices-b]'), i;
+                for (i = 0; i < a.length; i++) {
+                    var sel = a[i].getAttribute('data-devices-a') === q1;
+                    a[i].classList.toggle('done', sel);
+                    a[i].setAttribute('aria-pressed', sel ? 'true' : 'false');
+                    a[i].disabled = !!q1;
+                }
+                for (i = 0; i < b.length; i++) {
+                    var m = on.indexOf(b[i].getAttribute('data-devices-b')) >= 0;
+                    b[i].classList.toggle('done', m);
+                    b[i].setAttribute('aria-pressed', m ? 'true' : 'false');
+                }
+                s2.hidden = !(q1 === 'two' || q1 === 'three_plus');
+                th.hidden = !(q1 === 'one' || ((q1 === 'two' || q1 === 'three_plus') && on.length > 0));
+            };
+            render();
+            root.addEventListener('click', function (ev) {
+                var a = ev.target.closest ? ev.target.closest('[data-devices-a]') : null;
+                if (a && !a.disabled && !q1) {
+                    q1 = a.getAttribute('data-devices-a');
+                    set('lm_devices_q1', q1);
+                    devicesSend('devices-q1-' + q1);
+                    render();
+                    return;
+                }
+                var b = ev.target.closest ? ev.target.closest('[data-devices-b]') : null;
+                if (b && (q1 === 'two' || q1 === 'three_plus')) {
+                    var id = b.getAttribute('data-devices-b'), i = on.indexOf(id);
+                    if (i >= 0) { on.splice(i, 1); write('lm_devices_q2', on); render(); return; }
+                    on.push(id); write('lm_devices_q2', on); render();
+                    if (sent.indexOf(id) < 0) { sent.push(id); write('lm_devices_q2_sent', sent); devicesSend('devices-q2-' + id); }
+                }
+            });
+        } catch (e) {}
+    }
+    devicesInit();
+
     // Pregunta de version infantil (ver cabecera). Si/No una vez -> gracias. El envio real lo enchufa kidsSend mas abajo.
     var kidsSend = function () {}, surveyComment = function () {};
     function kidsInit() {
@@ -309,6 +366,7 @@
     recoSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     backupSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     browserSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
+    devicesSend = function (target) { send({ t: 'click', path: location.pathname, target: target, lang: lang() }); };
     kidsSend = function (a) { send({ t: 'click', path: location.pathname, target: 'kids-version-' + a, lang: lang() }); };
     surveyComment = function (text) { send({ t: 'feedback', q: 'general', a: '', text: text, path: location.pathname, lang: lang() }); };
 

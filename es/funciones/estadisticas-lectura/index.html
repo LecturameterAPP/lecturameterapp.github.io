@@ -34,7 +34,7 @@
     <link rel="alternate" hreflang="es" href="https://lecturameterapp.github.io/es/funciones/estadisticas-lectura/">
     <link rel="alternate" hreflang="en" href="https://lecturameterapp.github.io/en/features/reading-statistics/">
     <link rel="alternate" hreflang="x-default" href="https://lecturameterapp.github.io/en/features/reading-statistics/">
-    <link rel="stylesheet" href="../../../styles.css?v=9.3">
+    <link rel="stylesheet" href="../../../styles.css?v=9.4">
     <script>if(localStorage.getItem('promo-dismissed'))document.documentElement.classList.add('promo-dismissed');</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":".lang-picker a"}}]},"eagerness":"moderate"}]}
@@ -243,6 +243,19 @@
     </div>
 </div>
 <!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>¡Gracias!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">¿Usas Lecturameter en más de un dispositivo?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Solo en uno</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">En dos</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">En tres o más</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">¿En cuáles?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Móvil</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tablet</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
 <!-- KIDS-STRIP -->
 <div class="mac-strip reco-strip kids-strip" id="kids-strip">
     <div class="reco-block">
@@ -481,6 +494,6 @@
 </footer>
 
 <script src="../../../main.js?v=8.6" defer></script>
-<script src="../../../hit.js?v=8.2" defer></script>
+<script src="../../../hit.js?v=8.3" defer></script>
 </body>
 </html>
