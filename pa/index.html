@@ -607,6 +607,7 @@
                         <th scope="col">Goodreads</th>
                         <th scope="col">StoryGraph</th>
                         <th scope="col">Bookmory</th>
+                        <th scope="col">Mistbook</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -616,6 +617,7 @@
                         <td>ਲਾਜ਼ਮੀ</td>
                         <td>ਲਾਜ਼ਮੀ</td>
                         <td>ਵਿਕਲਪਿਕ</td>
+                        <td>ਵਿਕਲਪਿਕ</td>
                     </tr>
                     <tr>
                         <th scope="row">ਸੋਸ਼ਲ ਨੈੱਟਵਰਕ</th>
@@ -623,6 +625,7 @@
                         <td>ਹਾਂ</td>
                         <td>ਹਾਂ</td>
                         <td>ਨਹੀਂ</td>
+                        <td>ਹਾਂ, ਖਾਤੇ ਨਾਲ: ਕਲੱਬ ਅਤੇ ਸਾਂਝੀ ਪੜ੍ਹਾਈ</td>
                     </tr>
                     <tr>
                         <th scope="row">ਇਸ਼ਤਿਹਾਰ</th>
@@ -630,6 +633,7 @@
                         <td>ਹਾਂ</td>
                         <td>ਨਹੀਂ</td>
                         <td>ਹਾਂ (Premium ਉਨ੍ਹਾਂ ਨੂੰ ਹਟਾ ਦਿੰਦਾ ਹੈ)</td>
+                        <td>ਨਹੀਂ</td>
                     </tr>
                     <tr>
                         <th scope="row">ਕੀਮਤ</th>
@@ -637,6 +641,71 @@
                         <td>ਮੁਫ਼ਤ</td>
                         <td>ਐਪ-ਅੰਦਰ ਖ਼ਰੀਦਾਂ ਨਾਲ ਮੁਫ਼ਤ</td>
                         <td>ਐਪ-ਅੰਦਰ ਖ਼ਰੀਦਾਂ ਨਾਲ ਮੁਫ਼ਤ</td>
+                        <td>ਮੁਫ਼ਤ; ਵਿਕਲਪਿਕ ਅਦਾਇਗੀ ਵਾਲਾ ਸੰਸਕਰਣ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਪੜ੍ਹਨ ਦਾ ਟਾਈਮਰ</th>
+                        <td class="us">ਹਾਂ, ਸੈਸ਼ਨਾਂ ਅਤੇ ਪੰਨਿਆਂ ਨਾਲ</td>
+                        <td>ਨਹੀਂ; ਸਿਰਫ਼ ਪ੍ਰਗਤੀ ਅੱਪਡੇਟ ਹੁੰਦੀ ਹੈ</td>
+                        <td>ਨਹੀਂ; ਪੰਨੇ ਜਾਂ ਘੰਟੇ ਦਰਜ ਕੀਤੇ ਜਾਂਦੇ ਹਨ</td>
+                        <td>ਨਹੀਂ</td>
+                        <td>ਹਾਂ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਅੰਕੜੇ</th>
+                        <td class="us">ਸਭ ਮੁਫ਼ਤ, ਹੀਟਮੈਪ ਅਤੇ Wrapped ਨਾਲ</td>
+                        <td>ਮੁੱਢਲੇ</td>
+                        <td>ਵਿਸਤ੍ਰਿਤ; ਸਮੇਂ ਦੀ ਤੁਲਨਾ ਸਿੱਧੀ ਅਦਾਇਗੀ ਵਾਲੀ ਹੈ</td>
+                        <td>ਕਾਊਂਟਰ ਅਤੇ ਮਾਸਿਕ ਵਿਜਟ</td>
+                        <td>ਮੁੱਢਲੇ ਮੁਫ਼ਤ; ਉੱਨਤ ਅਦਾਇਗੀ ਵਾਲੇ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਇੰਪੋਰਟ ਅਤੇ ਐਕਸਪੋਰਟ</th>
+                        <td class="us">Goodreads, StoryGraph ਅਤੇ Bookmory ਤੋਂ ਇੰਪੋਰਟ ਕਰਦੀ ਹੈ; ਆਪਣਾ ਬੈਕਅੱਪ</td>
+                        <td>ਵੈੱਬ ਤੋਂ CSV ਐਕਸਪੋਰਟ ਕਰਦੀ ਹੈ</td>
+                        <td>Goodreads ਤੋਂ ਇੰਪੋਰਟ ਕਰਦੀ ਹੈ; CSV ਐਕਸਪੋਰਟ ਕਰਦੀ ਹੈ</td>
+                        <td>ਬੈਕਅੱਪ ਅਤੇ ਰੀਸਟੋਰ</td>
+                        <td>Goodreads, StoryGraph, Bookmory ਅਤੇ Babelio ਤੋਂ ਇੰਪੋਰਟ ਕਰਦੀ ਹੈ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਵਿਜਟ</th>
+                        <td class="us">ਹਾਂ</td>
+                        <td>ਨਹੀਂ</td>
+                        <td>ਨਹੀਂ</td>
+                        <td>ਅੰਕੜਿਆਂ ਦਾ ਵਿਜਟ</td>
+                        <td>ਹਾਂ; ਕੁਝ ਅਦਾਇਗੀ ਵਾਲੇ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਥੀਮ</th>
+                        <td class="us">8 ਥੀਮ: ਲਾਈਟ ਅਤੇ ਡਾਰਕ ਮੁਫ਼ਤ, 6 Pro ਨਾਲ</td>
+                        <td>ਲਗਭਗ ਕੋਈ ਨਹੀਂ</td>
+                        <td>ਥੋੜ੍ਹੇ</td>
+                        <td>ਥੋੜ੍ਹੇ</td>
+                        <td>ਲਾਈਟ ਅਤੇ ਡਾਰਕ; ਹੋਰ ਅਦਾਇਗੀ ਵਾਲੇ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਪਲੇਟਫਾਰਮ</th>
+                        <td class="us">Android ਅਤੇ iOS</td>
+                        <td>Android, iOS ਅਤੇ ਵੈੱਬ</td>
+                        <td>Android, iOS ਅਤੇ ਵੈੱਬ</td>
+                        <td>Android ਅਤੇ iOS</td>
+                        <td>Android ਅਤੇ iOS</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਬਾਰਕੋਡ ਸਕੈਨਰ</th>
+                        <td class="us">ਹਾਂ</td>
+                        <td>ਹਾਂ</td>
+                        <td>ਹਾਂ</td>
+                        <td>ਹਾਂ</td>
+                        <td>ਹਾਂ</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">ਚੁਣੌਤੀਆਂ</th>
+                        <td class="us">ਚੁਣੌਤੀਆਂ, ਬਿੰਗੋ ਅਤੇ ਇਵੈਂਟ</td>
+                        <td>ਸਾਲਾਨਾ ਚੁਣੌਤੀ</td>
+                        <td>ਕਿਤਾਬਾਂ, ਪੰਨਿਆਂ ਜਾਂ ਘੰਟਿਆਂ ਦੀਆਂ ਚੁਣੌਤੀਆਂ</td>
+                        <td>ਨਹੀਂ</td>
+                        <td>ਪ੍ਰਾਪਤੀਆਂ, ਬਿੰਗੋ ਅਤੇ ਕ੍ਰਿਸਮਸ ਇਵੈਂਟ</td>
                     </tr>
                 </tbody>
             </table>
