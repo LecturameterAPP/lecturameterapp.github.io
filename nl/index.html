@@ -343,6 +343,87 @@
         </button>
     </div>
 </nav>
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Help ons beslissen wat er nu komt</span><span class="survey-sub">Korte, anonieme vragen. Antwoord alleen als je dat wilt.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Bedankt!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Zou je het fijn vinden als Lecturameter boeken aanbeveelt op basis van je smaak en eerdere leesgeschiedenis?</span><span class="reco-sub">Je zou nieuwe boeken kunnen ontdekken op basis van de boeken die je hebt gelezen, je beoordelingen en je favoriete genres.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, dat zou ik geweldig vinden.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Misschien, het hangt ervan af hoe het werkt.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ik zou het niet gebruiken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Ik weet het niet zeker.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Waarmee zou het rekening moeten houden?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mijn hoogst beoordeelde boeken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mijn favoriete genres en auteurs.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">De reeksen die ik volg.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mijn recente leesboeken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Een combinatie van alles.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Wil je meer plekken om je back-ups op te slaan?</span><span class="reco-sub">Nu: Google Drive, iCloud en een map op je telefoon. Vink aan wat je zou gebruiken.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Andere cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Bedankt!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Zou je geïnteresseerd zijn in een versie van Lecturameter voor Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ik ben geïnteresseerd</span><span class="mac-ok">Bedankt!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Bedankt!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">En in je browser?</span><span class="reco-sub">Zou je Lecturameter ook in je browser willen gebruiken?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nee</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Welke browser gebruik je?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Andere</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>Bedankt!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Gebruik je Lecturameter op meer dan één apparaat?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Op één</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Op twee</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Op drie of meer</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Welke?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Telefoon</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tablet</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ben je ouder, voogd of leraar? Zou je een kinderversie van Lecturameter willen, zodat kinderen meer en beter lezen?</span><span class="reco-sub">Het is nog maar een vroeg idee.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nee</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Wil je erover praten? Schrijf me dan op <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Bedankt!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Iets te zeggen over een van deze vragen?" aria-label="Iets te zeggen over een van deze vragen?"></textarea>
+        <span class="reco-sub survey-hint">Vermeld geen persoonlijke gegevens.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Verzenden</button>
+    </form>
+    <span class="reco-thanks" hidden>Bedankt!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -507,89 +588,6 @@
         </div>
     </div>
 </section>
-
-<!-- ENCUESTA (arriba, tras las reseñas) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Help ons beslissen wat er nu komt</span><span class="survey-sub">Korte, anonieme vragen. Antwoord alleen als je dat wilt.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Bedankt!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Zou je het fijn vinden als Lecturameter boeken aanbeveelt op basis van je smaak en eerdere leesgeschiedenis?</span><span class="reco-sub">Je zou nieuwe boeken kunnen ontdekken op basis van de boeken die je hebt gelezen, je beoordelingen en je favoriete genres.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ja, dat zou ik geweldig vinden.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Misschien, het hangt ervan af hoe het werkt.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ik zou het niet gebruiken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Ik weet het niet zeker.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Waarmee zou het rekening moeten houden?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Mijn hoogst beoordeelde boeken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Mijn favoriete genres en auteurs.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">De reeksen die ik volg.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Mijn recente leesboeken.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Een combinatie van alles.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Wil je meer plekken om je back-ups op te slaan?</span><span class="reco-sub">Nu: Google Drive, iCloud en een map op je telefoon. Vink aan wat je zou gebruiken.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Andere cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Bedankt!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Zou je geïnteresseerd zijn in een versie van Lecturameter voor Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Ik ben geïnteresseerd</span><span class="mac-ok">Bedankt!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Bedankt!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">En in je browser?</span><span class="reco-sub">Zou je Lecturameter ook in je browser willen gebruiken?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Nee</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Welke browser gebruik je?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Andere</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- DEVICES-STRIP -->
-<div class="mac-strip reco-strip devices-strip" id="devices-strip">
-    <span class="reco-thanks" hidden>Bedankt!</span>
-    <div class="reco-block" data-devices-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Gebruik je Lecturameter op meer dan één apparaat?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Op één</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Op twee</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Op drie of meer</button></span>
-    </div>
-    <div class="reco-block" data-devices-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Welke?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Telefoon</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tablet</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
-    </div>
-</div>
-<!-- /DEVICES-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ben je ouder, voogd of leraar? Zou je een kinderversie van Lecturameter willen, zodat kinderen meer en beter lezen?</span><span class="reco-sub">Het is nog maar een vroeg idee.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ja</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Nee</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Wil je erover praten? Schrijf me dan op <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Bedankt!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Iets te zeggen over een van deze vragen?" aria-label="Iets te zeggen over een van deze vragen?"></textarea>
-        <span class="reco-sub survey-hint">Vermeld geen persoonlijke gegevens.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Verzenden</button>
-    </form>
-    <span class="reco-thanks" hidden>Bedankt!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
 <section class="band band-compare" id="compare" aria-labelledby="compare-title">

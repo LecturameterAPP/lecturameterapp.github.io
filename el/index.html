@@ -343,6 +343,87 @@
         </button>
     </div>
 </nav>
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Βοηθήστε μας να αποφασίσουμε τι θα γίνει στη συνέχεια</span><span class="survey-sub">Σύντομες, ανώνυμες ερωτήσεις. Απαντήστε μόνο αν θέλετε.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Θα ήθελες το Lecturameter να σου προτείνει βιβλία βάσει των προτιμήσεών σου και των προηγούμενων αναγνωσμάτων σου;</span><span class="reco-sub">Θα μπορούσες να ανακαλύψεις νέα βιβλία με βάση αυτά που έχεις διαβάσει, τις βαθμολογίες σου και τα αγαπημένα σου είδη.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ναι, θα το λάτρευα.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Θα μπορούσε να με ενδιαφέρει, ανάλογα με το πώς λειτουργεί.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Δεν θα το χρησιμοποιούσα.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Δεν είμαι σίγουρος/η.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Τι θα ήθελες να λαμβάνει υπόψη;</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Τα βιβλία μου με την υψηλότερη βαθμολογία.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Τα αγαπημένα μου είδη και συγγραφείς.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Οι σειρές που παρακολουθώ.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Τα πρόσφατα αναγνώσματά μου.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Συνδυασμός όλων.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Θέλετε περισσότερα μέρη για να αποθηκεύετε τα αντίγραφα ασφαλείας σας;</span><span class="reco-sub">Σήμερα: Google Drive, iCloud και ένας φάκελος στο κινητό. Επιλέξτε όσα θα χρησιμοποιούσατε.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Άλλο cloud</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Θα σας ενδιέφερε μια έκδοση του Lecturameter για Mac;</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Με ενδιαφέρει</span><span class="mac-ok">Ευχαριστούμε!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Και στον περιηγητή σου;</span><span class="reco-sub">Θα ήθελες να χρησιμοποιείς το Lecturameter και από τον περιηγητή;</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ναι</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Όχι</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Ποιον περιηγητή χρησιμοποιείς;</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Άλλος</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Χρησιμοποιείς το Lecturameter σε περισσότερες από μία συσκευές;</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Μόνο σε μία</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Σε δύο</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Σε τρεις ή περισσότερες</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Σε ποιες;</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Κινητό</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Τάμπλετ</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Είστε γονέας, κηδεμόνας ή εκπαιδευτικός; Θα θέλατε μια παιδική έκδοση του Lecturameter, ώστε τα παιδιά να διαβάζουν περισσότερο και καλύτερα;</span><span class="reco-sub">Είναι μια πρώιμη ιδέα.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ναι</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Όχι</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Αν θέλετε να το συζητήσουμε, γράψτε μου στο <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Θέλετε να πείτε κάτι για κάποια από αυτές τις ερωτήσεις;" aria-label="Θέλετε να πείτε κάτι για κάποια από αυτές τις ερωτήσεις;"></textarea>
+        <span class="reco-sub survey-hint">Μην συμπεριλάβετε προσωπικά στοιχεία.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Αποστολή</button>
+    </form>
+    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -507,89 +588,6 @@
         </div>
     </div>
 </section>
-
-<!-- ENCUESTA (arriba, tras las reseñas) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Βοηθήστε μας να αποφασίσουμε τι θα γίνει στη συνέχεια</span><span class="survey-sub">Σύντομες, ανώνυμες ερωτήσεις. Απαντήστε μόνο αν θέλετε.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Θα ήθελες το Lecturameter να σου προτείνει βιβλία βάσει των προτιμήσεών σου και των προηγούμενων αναγνωσμάτων σου;</span><span class="reco-sub">Θα μπορούσες να ανακαλύψεις νέα βιβλία με βάση αυτά που έχεις διαβάσει, τις βαθμολογίες σου και τα αγαπημένα σου είδη.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Ναι, θα το λάτρευα.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Θα μπορούσε να με ενδιαφέρει, ανάλογα με το πώς λειτουργεί.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Δεν θα το χρησιμοποιούσα.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Δεν είμαι σίγουρος/η.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Τι θα ήθελες να λαμβάνει υπόψη;</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Τα βιβλία μου με την υψηλότερη βαθμολογία.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Τα αγαπημένα μου είδη και συγγραφείς.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Οι σειρές που παρακολουθώ.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Τα πρόσφατα αναγνώσματά μου.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Συνδυασμός όλων.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Θέλετε περισσότερα μέρη για να αποθηκεύετε τα αντίγραφα ασφαλείας σας;</span><span class="reco-sub">Σήμερα: Google Drive, iCloud και ένας φάκελος στο κινητό. Επιλέξτε όσα θα χρησιμοποιούσατε.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Άλλο cloud</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Θα σας ενδιέφερε μια έκδοση του Lecturameter για Mac;</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Με ενδιαφέρει</span><span class="mac-ok">Ευχαριστούμε!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Και στον περιηγητή σου;</span><span class="reco-sub">Θα ήθελες να χρησιμοποιείς το Lecturameter και από τον περιηγητή;</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Ναι</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Όχι</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Ποιον περιηγητή χρησιμοποιείς;</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Άλλος</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- DEVICES-STRIP -->
-<div class="mac-strip reco-strip devices-strip" id="devices-strip">
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-    <div class="reco-block" data-devices-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Χρησιμοποιείς το Lecturameter σε περισσότερες από μία συσκευές;</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Μόνο σε μία</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Σε δύο</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Σε τρεις ή περισσότερες</button></span>
-    </div>
-    <div class="reco-block" data-devices-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Σε ποιες;</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Κινητό</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Τάμπλετ</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
-    </div>
-</div>
-<!-- /DEVICES-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Είστε γονέας, κηδεμόνας ή εκπαιδευτικός; Θα θέλατε μια παιδική έκδοση του Lecturameter, ώστε τα παιδιά να διαβάζουν περισσότερο και καλύτερα;</span><span class="reco-sub">Είναι μια πρώιμη ιδέα.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Ναι</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Όχι</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Αν θέλετε να το συζητήσουμε, γράψτε μου στο <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Θέλετε να πείτε κάτι για κάποια από αυτές τις ερωτήσεις;" aria-label="Θέλετε να πείτε κάτι για κάποια από αυτές τις ερωτήσεις;"></textarea>
-        <span class="reco-sub survey-hint">Μην συμπεριλάβετε προσωπικά στοιχεία.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Αποστολή</button>
-    </form>
-    <span class="reco-thanks" hidden>Ευχαριστούμε!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
 <section class="band band-compare" id="compare" aria-labelledby="compare-title">

@@ -668,8 +668,6 @@ def main():
         variables.update(release_vars(cfg, strings, where, errors, loc))
         if page_template(page, loc) == 'index.html':
             variables.update(list_vars(strings, where, errors))
-            # portada: la encuesta va antes del pie ({{> survey}} en index.html), no bajo el menu
-            variables['survey_at_foot'] = '1'
             # resenas: marca «traducida del ...» salvo en el idioma original de cada resena
             variables['review_fenix_translated'] = '' if loc['code'] == 'es' else '1'
             variables['review_mags_translated'] = '' if loc['code'] == 'en' else '1'

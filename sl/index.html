@@ -343,6 +343,87 @@
         </button>
     </div>
 </nav>
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Pomagajte nam odločiti, kaj sledi</span><span class="survey-sub">Kratka anonimna vprašanja. Odgovorite le, če želite.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Hvala!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ali bi želel/-a, da ti Lecturameter priporoča knjige glede na tvoj okus in prejšnje branje?</span><span class="reco-sub">Odkrivaš lahko nova branja na podlagi prebranih knjig, svojih ocen in priljubljenih žanrov.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, zelo rad/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mogoče me zanima, odvisno od tega, kako deluje.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ne bi ga uporabljal/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nisem prepričan/-a.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Kaj naj upošteva?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najbolje ocenjene knjige.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moji priljubljeni žanri in avtorji.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serije, ki jih spremljam.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moja nedavna branja.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinacija vsega.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ali želite več mest za shranjevanje varnostnih kopij?</span><span class="reco-sub">Danes: Google Drive, iCloud in mapa v telefonu. Označite tiste, ki bi jih uporabili.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Drug oblak</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Bi vas zanimala različica Lecturametra za Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Zanima me</span><span class="mac-ok">Hvala!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Hvala!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">In v brskalniku?</span><span class="reco-sub">Bi rad Lecturameter uporabljal tudi v brskalniku?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Kateri brskalnik uporabljaš?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Drug</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>Hvala!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Ali uporabljaš Lecturameter na več kot eni napravi?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Samo na eni</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Na dveh</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Na treh ali več</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Na katerih?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Telefon</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tablica</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Ste starš, skrbnik ali učitelj? Bi si želeli otroško različico aplikacije Lecturameter, da bi otroci brali več in bolje?</span><span class="reco-sub">To je šele zgodnja zamisel.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Če se želite pogovoriti, mi pišite na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Imate kaj za povedati o katerem od teh vprašanj?" aria-label="Imate kaj za povedati o katerem od teh vprašanj?"></textarea>
+        <span class="reco-sub survey-hint">Ne navajajte osebnih podatkov.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Pošlji</button>
+    </form>
+    <span class="reco-thanks" hidden>Hvala!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -507,89 +588,6 @@
         </div>
     </div>
 </section>
-
-<!-- ENCUESTA (arriba, tras las reseñas) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Pomagajte nam odločiti, kaj sledi</span><span class="survey-sub">Kratka anonimna vprašanja. Odgovorite le, če želite.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Hvala!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ali bi želel/-a, da ti Lecturameter priporoča knjige glede na tvoj okus in prejšnje branje?</span><span class="reco-sub">Odkrivaš lahko nova branja na podlagi prebranih knjig, svojih ocen in priljubljenih žanrov.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Da, zelo rad/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Mogoče me zanima, odvisno od tega, kako deluje.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">Ne bi ga uporabljal/-a.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">Nisem prepričan/-a.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Kaj naj upošteva?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Moje najbolje ocenjene knjige.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Moji priljubljeni žanri in avtorji.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Serije, ki jih spremljam.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Moja nedavna branja.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Kombinacija vsega.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ali želite več mest za shranjevanje varnostnih kopij?</span><span class="reco-sub">Danes: Google Drive, iCloud in mapa v telefonu. Označite tiste, ki bi jih uporabili.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Drug oblak</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Bi vas zanimala različica Lecturametra za Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Zanima me</span><span class="mac-ok">Hvala!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Hvala!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">In v brskalniku?</span><span class="reco-sub">Bi rad Lecturameter uporabljal tudi v brskalniku?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ne</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Kateri brskalnik uporabljaš?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Drug</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- DEVICES-STRIP -->
-<div class="mac-strip reco-strip devices-strip" id="devices-strip">
-    <span class="reco-thanks" hidden>Hvala!</span>
-    <div class="reco-block" data-devices-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Ali uporabljaš Lecturameter na več kot eni napravi?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Samo na eni</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Na dveh</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Na treh ali več</button></span>
-    </div>
-    <div class="reco-block" data-devices-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Na katerih?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Telefon</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tablica</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
-    </div>
-</div>
-<!-- /DEVICES-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Ste starš, skrbnik ali učitelj? Bi si želeli otroško različico aplikacije Lecturameter, da bi otroci brali več in bolje?</span><span class="reco-sub">To je šele zgodnja zamisel.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Da</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ne</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Če se želite pogovoriti, mi pišite na <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Imate kaj za povedati o katerem od teh vprašanj?" aria-label="Imate kaj za povedati o katerem od teh vprašanj?"></textarea>
-        <span class="reco-sub survey-hint">Ne navajajte osebnih podatkov.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Pošlji</button>
-    </form>
-    <span class="reco-thanks" hidden>Hvala!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
 <section class="band band-compare" id="compare" aria-labelledby="compare-title">

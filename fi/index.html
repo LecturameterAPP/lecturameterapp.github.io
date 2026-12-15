@@ -343,6 +343,87 @@
         </button>
     </div>
 </nav>
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">Auta meitä päättämään, mitä seuraavaksi tehdään</span><span class="survey-sub">Lyhyitä nimettömiä kysymyksiä. Vastaa vain, jos haluat.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>Kiitos!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Haluaisitko, että Lecturameter suosittelisi kirjoja makusi ja aiempien lukemiesi perusteella?</span><span class="reco-sub">Voisit löytää uusia luettavia lukemiesi kirjojen, arvostelujesi ja suosikkilajiesi perusteella.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Kyllä, rakastaisin sitä.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Voisin olla kiinnostunut, riippuen siitä miten se toimii.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">En käyttäisi sitä.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">En ole varma.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Mitä haluaisit sen ottavan huomioon?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Parhaiten arvostelemani kirjat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Suosikkilajini ja -kirjailijani.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seuraamani sarjat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Viimeaikaiset lukemani.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Yhdistelmä kaikesta.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Haluaisitko lisää paikkoja varmuuskopioidesi tallentamiseen?</span><span class="reco-sub">Nyt: Google Drive, iCloud ja puhelimen kansio. Valitse ne, joita käyttäisit.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Muu pilvipalvelu</button></span>
+    </div>
+    <span class="reco-thanks" hidden>Kiitos!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">Kiinnostaisiko sinua Lecturameter-versio Macille?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Kiinnostaa</span><span class="mac-ok">Kiitos!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>Kiitos!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Entä selaimessasi?</span><span class="reco-sub">Haluaisitko käyttää Lecturameteria myös selaimessasi?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Kyllä</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ei</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Mitä selainta käytät?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Muu</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>Kiitos!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">Käytätkö Lecturameteria useammalla kuin yhdellä laitteella?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Vain yhdellä</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Kahdella</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Kolmella tai useammalla</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">Millä?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Puhelin</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tabletti</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">Oletko vanhempi, huoltaja tai opettaja? Haluaisitko Lecturameterista lapsille suunnatun version, jotta lapset lukisivat enemmän ja paremmin?</span><span class="reco-sub">Tämä on varhainen ajatus.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Kyllä</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ei</button></span>
+    </div>
+    <span class="reco-sub kids-contact">Jos haluat keskustella asiasta, kirjoita minulle osoitteeseen <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>Kiitos!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?" aria-label="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?"></textarea>
+        <span class="reco-sub survey-hint">Älä kirjoita henkilötietoja.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">Lähetä</button>
+    </form>
+    <span class="reco-thanks" hidden>Kiitos!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -507,89 +588,6 @@
         </div>
     </div>
 </section>
-
-<!-- ENCUESTA (arriba, tras las reseñas) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">Auta meitä päättämään, mitä seuraavaksi tehdään</span><span class="survey-sub">Lyhyitä nimettömiä kysymyksiä. Vastaa vain, jos haluat.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>Kiitos!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Haluaisitko, että Lecturameter suosittelisi kirjoja makusi ja aiempien lukemiesi perusteella?</span><span class="reco-sub">Voisit löytää uusia luettavia lukemiesi kirjojen, arvostelujesi ja suosikkilajiesi perusteella.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">Kyllä, rakastaisin sitä.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">Voisin olla kiinnostunut, riippuen siitä miten se toimii.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">En käyttäisi sitä.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">En ole varma.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Mitä haluaisit sen ottavan huomioon?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">Parhaiten arvostelemani kirjat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">Suosikkilajini ja -kirjailijani.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">Seuraamani sarjat.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">Viimeaikaiset lukemani.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">Yhdistelmä kaikesta.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Haluaisitko lisää paikkoja varmuuskopioidesi tallentamiseen?</span><span class="reco-sub">Nyt: Google Drive, iCloud ja puhelimen kansio. Valitse ne, joita käyttäisit.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">Muu pilvipalvelu</button></span>
-    </div>
-    <span class="reco-thanks" hidden>Kiitos!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">Kiinnostaisiko sinua Lecturameter-versio Macille?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">Kiinnostaa</span><span class="mac-ok">Kiitos!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>Kiitos!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Entä selaimessasi?</span><span class="reco-sub">Haluaisitko käyttää Lecturameteria myös selaimessasi?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">Kyllä</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">Ei</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Mitä selainta käytät?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">Muu</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- DEVICES-STRIP -->
-<div class="mac-strip reco-strip devices-strip" id="devices-strip">
-    <span class="reco-thanks" hidden>Kiitos!</span>
-    <div class="reco-block" data-devices-step="1">
-        <span class="reco-text"><span class="mac-strip-text">Käytätkö Lecturameteria useammalla kuin yhdellä laitteella?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">Vain yhdellä</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">Kahdella</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">Kolmella tai useammalla</button></span>
-    </div>
-    <div class="reco-block" data-devices-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">Millä?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">Puhelin</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">Tabletti</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
-    </div>
-</div>
-<!-- /DEVICES-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">Oletko vanhempi, huoltaja tai opettaja? Haluaisitko Lecturameterista lapsille suunnatun version, jotta lapset lukisivat enemmän ja paremmin?</span><span class="reco-sub">Tämä on varhainen ajatus.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">Kyllä</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">Ei</button></span>
-    </div>
-    <span class="reco-sub kids-contact">Jos haluat keskustella asiasta, kirjoita minulle osoitteeseen <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>Kiitos!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?" aria-label="Onko sinulla jotain sanottavaa jostakin näistä kysymyksistä?"></textarea>
-        <span class="reco-sub survey-hint">Älä kirjoita henkilötietoja.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">Lähetä</button>
-    </form>
-    <span class="reco-thanks" hidden>Kiitos!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
 <section class="band band-compare" id="compare" aria-labelledby="compare-title">

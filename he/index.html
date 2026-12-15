@@ -343,6 +343,87 @@
         </button>
     </div>
 </nav>
+<!-- SURVEY -->
+<details class="survey" id="survey" open>
+    <summary class="survey-head"><span class="survey-title">עזרו לנו להחליט מה יבוא אחר כך</span><span class="survey-sub">שאלות קצרות ואנונימיות. אפשר לענות רק אם רוצים.</span></summary>
+<div class="survey-body">
+<!-- RECO-STRIP -->
+<div class="mac-strip reco-strip" id="reco-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-reco-step="1">
+        <span class="reco-text"><span class="mac-strip-text">היית רוצה ש-Lecturameter ימליץ לך על ספרים לפי הטעם שלך והקריאות הקודמות שלך?</span><span class="reco-sub">תוכל/י לגלות קריאות חדשות לפי הספרים שקראת, הדירוגים שלך והז'אנרים האהובים עליך.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">כן, אשמח מאוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ייתכן שזה יעניין אותי, תלוי באופן שבו זה יעבוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">לא הייתי משתמש/ת בזה.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">אני לא בטוח/ה.</button></span>
+    </div>
+    <div class="reco-block" data-reco-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">מה היית רוצה שיילקח בחשבון?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">הספרים בעלי הדירוג הגבוה ביותר שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">הז'אנרים והסופרים האהובים עליי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">הסדרות שאני עוקב/ת אחריהן.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">הקריאות האחרונות שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">שילוב של הכול.</button></span>
+    </div>
+</div>
+<!-- /RECO-STRIP -->
+<!-- BACKUP-STRIP -->
+<div class="mac-strip reco-strip backup-strip" id="backup-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">רוצים עוד מקומות לשמירת הגיבויים שלכם?</span><span class="reco-sub">היום: Google Drive, iCloud ותיקייה בטלפון. סמנו את אלה שהייתם משתמשים בהם.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">ענן אחר</button></span>
+    </div>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /BACKUP-STRIP -->
+<!-- MAC-STRIP -->
+<div class="mac-strip" id="mac-strip">
+    <span class="mac-strip-text">האם תהיה לך עניין בגרסה של Lecturameter ל-Mac?</span>
+    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">מעניין אותי</span><span class="mac-ok">תודה!</span></button>
+</div>
+<!-- /MAC-STRIP -->
+<!-- BROWSER-STRIP -->
+<div class="mac-strip reco-strip browser-strip" id="browser-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-browser-step="1">
+        <span class="reco-text"><span class="mac-strip-text">ומה לגבי הדפדפן שלך?</span><span class="reco-sub">היית רוצה להשתמש ב-Lecturameter גם בדפדפן?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">לא</button></span>
+    </div>
+    <div class="reco-block" data-browser-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">באיזה דפדפן אתה משתמש?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">אחר</button></span>
+    </div>
+</div>
+<!-- /BROWSER-STRIP -->
+<!-- DEVICES-STRIP -->
+<div class="mac-strip reco-strip devices-strip" id="devices-strip">
+    <span class="reco-thanks" hidden>תודה!</span>
+    <div class="reco-block" data-devices-step="1">
+        <span class="reco-text"><span class="mac-strip-text">האם אתה משתמש ב-Lecturameter ביותר ממכשיר אחד?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">רק באחד</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">בשניים</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">בשלושה או יותר</button></span>
+    </div>
+    <div class="reco-block" data-devices-step="2" hidden>
+        <span class="reco-text"><span class="mac-strip-text">באילו?</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">טלפון</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">טאבלט</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
+    </div>
+</div>
+<!-- /DEVICES-STRIP -->
+<!-- KIDS-STRIP -->
+<div class="mac-strip reco-strip kids-strip" id="kids-strip">
+    <div class="reco-block">
+        <span class="reco-text"><span class="mac-strip-text">האם אתם הורים, אפוטרופוסים או מורים? האם תרצו גרסת ילדים של Lecturameter, כדי שילדים יקראו יותר וטוב יותר?</span><span class="reco-sub">זהו רעיון ראשוני.</span></span>
+        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">לא</button></span>
+    </div>
+    <span class="reco-sub kids-contact">אם תרצו לדבר על כך, כתבו לי ל־ <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /KIDS-STRIP -->
+<!-- SURVEY-COMMENT -->
+<div class="survey-comment" id="survey-comment">
+    <form class="survey-comment-form">
+        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="יש לכם משהו להוסיף על אחת מהשאלות האלה?" aria-label="יש לכם משהו להוסיף על אחת מהשאלות האלה?"></textarea>
+        <span class="reco-sub survey-hint">נא לא לכלול פרטים אישיים.</span>
+        <button type="submit" class="mac-strip-btn reco-opt survey-send">שליחה</button>
+    </form>
+    <span class="reco-thanks" hidden>תודה!</span>
+</div>
+<!-- /SURVEY-COMMENT -->
+</div>
+</details>
+<!-- /SURVEY -->
 
 <!-- 1. HERO -->
 <section class="band band-hero" id="home">
@@ -507,89 +588,6 @@
         </div>
     </div>
 </section>
-
-<!-- ENCUESTA (arriba, tras las reseñas) -->
-<!-- SURVEY -->
-<details class="survey" id="survey" open>
-    <summary class="survey-head"><span class="survey-title">עזרו לנו להחליט מה יבוא אחר כך</span><span class="survey-sub">שאלות קצרות ואנונימיות. אפשר לענות רק אם רוצים.</span></summary>
-<div class="survey-body">
-<!-- RECO-STRIP -->
-<div class="mac-strip reco-strip" id="reco-strip">
-    <span class="reco-thanks" hidden>תודה!</span>
-    <div class="reco-block" data-reco-step="1">
-        <span class="reco-text"><span class="mac-strip-text">היית רוצה ש-Lecturameter ימליץ לך על ספרים לפי הטעם שלך והקריאות הקודמות שלך?</span><span class="reco-sub">תוכל/י לגלות קריאות חדשות לפי הספרים שקראת, הדירוגים שלך והז'אנרים האהובים עליך.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="yes">כן, אשמח מאוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="maybe">ייתכן שזה יעניין אותי, תלוי באופן שבו זה יעבוד.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="no">לא הייתי משתמש/ת בזה.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="unsure">אני לא בטוח/ה.</button></span>
-    </div>
-    <div class="reco-block" data-reco-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">מה היית רוצה שיילקח בחשבון?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-reco-a="rated">הספרים בעלי הדירוג הגבוה ביותר שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="favorites">הז'אנרים והסופרים האהובים עליי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="series">הסדרות שאני עוקב/ת אחריהן.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="recent">הקריאות האחרונות שלי.</button><button type="button" class="mac-strip-btn reco-opt" data-reco-a="mix">שילוב של הכול.</button></span>
-    </div>
-</div>
-<!-- /RECO-STRIP -->
-<!-- BACKUP-STRIP -->
-<div class="mac-strip reco-strip backup-strip" id="backup-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">רוצים עוד מקומות לשמירת הגיבויים שלכם?</span><span class="reco-sub">היום: Google Drive, iCloud ותיקייה בטלפון. סמנו את אלה שהייתם משתמשים בהם.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="webdav" aria-pressed="false">WebDAV</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nas" aria-pressed="false">NAS (SMB)</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="dropbox" aria-pressed="false">Dropbox</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="onedrive" aria-pressed="false">OneDrive</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="nextcloud" aria-pressed="false">Nextcloud</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="mega" aria-pressed="false">MEGA</button><button type="button" class="mac-strip-btn reco-opt backup-opt" data-backup-dest="other" aria-pressed="false">ענן אחר</button></span>
-    </div>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /BACKUP-STRIP -->
-<!-- MAC-STRIP -->
-<div class="mac-strip" id="mac-strip">
-    <span class="mac-strip-text">האם תהיה לך עניין בגרסה של Lecturameter ל-Mac?</span>
-    <button type="button" class="mac-strip-btn" data-mac-interest><span class="mac-ask">מעניין אותי</span><span class="mac-ok">תודה!</span></button>
-</div>
-<!-- /MAC-STRIP -->
-<!-- BROWSER-STRIP -->
-<div class="mac-strip reco-strip browser-strip" id="browser-strip">
-    <span class="reco-thanks" hidden>תודה!</span>
-    <div class="reco-block" data-browser-step="1">
-        <span class="reco-text"><span class="mac-strip-text">ומה לגבי הדפדפן שלך?</span><span class="reco-sub">היית רוצה להשתמש ב-Lecturameter גם בדפדפן?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt" data-browser-a="no" aria-pressed="false">לא</button></span>
-    </div>
-    <div class="reco-block" data-browser-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">באיזה דפדפן אתה משתמש?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-browser-b="chrome" aria-pressed="false">Chrome</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="safari" aria-pressed="false">Safari</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="firefox" aria-pressed="false">Firefox</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="edge" aria-pressed="false">Edge</button><button type="button" class="mac-strip-btn reco-opt" data-browser-b="other" aria-pressed="false">אחר</button></span>
-    </div>
-</div>
-<!-- /BROWSER-STRIP -->
-<!-- DEVICES-STRIP -->
-<div class="mac-strip reco-strip devices-strip" id="devices-strip">
-    <span class="reco-thanks" hidden>תודה!</span>
-    <div class="reco-block" data-devices-step="1">
-        <span class="reco-text"><span class="mac-strip-text">האם אתה משתמש ב-Lecturameter ביותר ממכשיר אחד?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-a="one" aria-pressed="false">רק באחד</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="two" aria-pressed="false">בשניים</button><button type="button" class="mac-strip-btn reco-opt" data-devices-a="three_plus" aria-pressed="false">בשלושה או יותר</button></span>
-    </div>
-    <div class="reco-block" data-devices-step="2" hidden>
-        <span class="reco-text"><span class="mac-strip-text">באילו?</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt" data-devices-b="phone" aria-pressed="false">טלפון</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="tablet" aria-pressed="false">טאבלט</button><button type="button" class="mac-strip-btn reco-opt" data-devices-b="ipad" aria-pressed="false">iPad</button></span>
-    </div>
-</div>
-<!-- /DEVICES-STRIP -->
-<!-- KIDS-STRIP -->
-<div class="mac-strip reco-strip kids-strip" id="kids-strip">
-    <div class="reco-block">
-        <span class="reco-text"><span class="mac-strip-text">האם אתם הורים, אפוטרופוסים או מורים? האם תרצו גרסת ילדים של Lecturameter, כדי שילדים יקראו יותר וטוב יותר?</span><span class="reco-sub">זהו רעיון ראשוני.</span></span>
-        <span class="reco-opts" role="group"><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="yes" aria-pressed="false">כן</button><button type="button" class="mac-strip-btn reco-opt kids-opt" data-kids-a="no" aria-pressed="false">לא</button></span>
-    </div>
-    <span class="reco-sub kids-contact">אם תרצו לדבר על כך, כתבו לי ל־ <a href="mailto:lecturameter.app@gmail.com">lecturameter.app@gmail.com</a></span>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /KIDS-STRIP -->
-<!-- SURVEY-COMMENT -->
-<div class="survey-comment" id="survey-comment">
-    <form class="survey-comment-form">
-        <textarea class="survey-text" rows="2" maxlength="1000" placeholder="יש לכם משהו להוסיף על אחת מהשאלות האלה?" aria-label="יש לכם משהו להוסיף על אחת מהשאלות האלה?"></textarea>
-        <span class="reco-sub survey-hint">נא לא לכלול פרטים אישיים.</span>
-        <button type="submit" class="mac-strip-btn reco-opt survey-send">שליחה</button>
-    </form>
-    <span class="reco-thanks" hidden>תודה!</span>
-</div>
-<!-- /SURVEY-COMMENT -->
-</div>
-</details>
-<!-- /SURVEY -->
 
 <!-- 4b. COMPARATIVA (sin CTA; fuentes oficiales a 13-12-2026) -->
 <section class="band band-compare" id="compare" aria-labelledby="compare-title">
