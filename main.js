@@ -1080,7 +1080,7 @@ var _sbTimer = setInterval(function () {
     if (++_sbTries > 24) clearInterval(_sbTimer);
 }, 500);
 
-// ─── Galeria de skins de Pagi: sigue el tema de la web y se anima al tocar (como pagiTapFx en la app) ───
+// ─── Galeria de skins de Pagi: sigue el tema de la web y reproduce al tocar el gesto real de la app ───
 (function () {
     var figs = document.querySelectorAll('.skin-fig[data-skin]');
     if (!figs.length) return;
@@ -1101,32 +1101,55 @@ var _sbTimer = setInterval(function () {
     new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     applyTheme();
 
-    // Gesto por skin (duraciones y movimientos tomados de PagiTapAnimation.kt, escalados al tamano de la galeria)
-    function K(o, t) { o.offset = t; return o; }
-    var GEST = {
-        astronaut: { d: 1200, f: [{ transform: 'translateY(0)' }, { transform: 'translateY(-26px) rotate(-3deg)', offset: .35 }, { transform: 'translateY(-26px) rotate(3deg)', offset: .65 }, { transform: 'translateY(0)' }] },
-        knight_errant: { d: 1200, f: [{ transform: 'translateY(0)', filter: 'none' }, { transform: 'translateY(-8px) scale(1.06)', filter: 'brightness(1.35) drop-shadow(0 0 8px #F5C34A)', offset: .4 }, { transform: 'translateY(0)', filter: 'none' }] },
-        night_reader: { d: 820, f: [{ transform: 'rotate(0)' }, { transform: 'rotate(7deg) translateY(2px)', offset: .4 }, { transform: 'rotate(-2deg)', offset: .75 }, { transform: 'rotate(0)' }] },
-        halloween: { d: 1200, f: [{ transform: 'scale(1)' }, { transform: 'scale(1.1) translateY(-8px)', offset: .35 }, { transform: 'scale(1.04) translateY(-4px)', offset: .65 }, { transform: 'scale(1)' }] },
-        winter: { d: 1200, f: [{ transform: 'translateX(0)' }, { transform: 'translateX(-2px)', offset: .1 }, { transform: 'translateX(2px)', offset: .2 }, { transform: 'translateX(-2px)', offset: .3 }, { transform: 'translateX(2px)', offset: .4 }, { transform: 'translateX(-2px)', offset: .5 }, { transform: 'translateX(2px)', offset: .6 }, { transform: 'translateX(-1px)', offset: .75 }, { transform: 'translateX(0)' }] },
-        summer: { d: 1200, f: [{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(-8px) rotate(-6deg)', offset: .3 }, { transform: 'translateY(0) rotate(-3deg)', offset: .6 }, { transform: 'translateY(-3px) rotate(0)', offset: .8 }, { transform: 'translateY(0)' }] },
-        glitch: { d: 900, f: [{ transform: 'translateX(0)', filter: 'none' }, { transform: 'translateX(-5px)', filter: 'hue-rotate(60deg)', offset: .15 }, { transform: 'translateX(6px) skewX(-6deg)', filter: 'hue-rotate(-60deg)', offset: .3 }, { transform: 'translateX(-3px)', offset: .5 }, { transform: 'translateX(4px) skewX(4deg)', filter: 'hue-rotate(40deg)', offset: .7 }, { transform: 'translateX(0)', filter: 'none' }] },
-        ink: { d: 1600, f: [{ transform: 'rotate(0)' }, { transform: 'rotate(-4deg) translateY(-3px)', offset: .25 }, { transform: 'rotate(3deg)', offset: .55 }, { transform: 'rotate(-2deg)', offset: .8 }, { transform: 'rotate(0)' }] },
-        origami: { d: 1200, f: [{ transform: 'translateY(0) rotateY(0)' }, { transform: 'translateY(-12px) rotateY(180deg)', offset: .5 }, { transform: 'translateY(0) rotateY(360deg)' }] }
-    };
-    // Gesto generico (como la celebracion de la app sin skin): inclinacion + salto
-    var GENERIC = { d: 1200, f: [{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(-10px) rotate(-7deg)', offset: .25 }, { transform: 'translateY(0) rotate(5deg)', offset: .5 }, { transform: 'translateY(-5px) rotate(-3deg)', offset: .75 }, { transform: 'translateY(0) rotate(0)' }] };
+    // Gesto de toque REAL de la app: pagi/skins/anim/ lleva, por skin y tema, el WebP animado (se reproduce una vez) con los
+    // frames que dibuja PagiMascot (pagiTapFx / capas de la skin, PagiTapAnimation.kt) al tocarla. Nada se aproxima en CSS.
+    // Duracion (ms) de cada WebP animado: 26 frames x 80 ms; Tinta (escribe «LM») y Glitch duran mas.
+    var DUR = { ink: 4080, glitch: 3040 }, DUR_DEFAULT = 2080;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
+    var warmed = {};  // url -> true: WebP ya pedido (queda en la cache HTTP del navegador)
+    function dirOf(sk) {
+        var d = DIRS[document.documentElement.getAttribute('data-theme')] || '';
+        return (d && !FIXED[sk]) ? d + '/' : '';
+    }
+    function staticSrc(fig) {
+        var img = fig.querySelector('img'), sk = fig.getAttribute('data-skin'), dir = dirOf(sk);
+        return img.getAttribute('data-base') + (dir ? dir + sk + '.webp' : sk + '.png');
+    }
+    function animSrc(fig) {
+        var sk = fig.getAttribute('data-skin');
+        return fig.querySelector('img').getAttribute('data-base') + 'anim/' + dirOf(sk) + sk + '.webp';
+    }
+    // Precarga (al pasar/enfocar/tocar, no al cargar la pagina): deja el WebP en la cache HTTP
+    function preloadAnim(fig) {
+        var url = animSrc(fig);
+        if (warmed[url] || !window.fetch) return;
+        warmed[url] = true;
+        fetch(url).catch(function () { delete warmed[url]; });
+    }
+    function backToStatic(fig) {
+        var img = fig.querySelector('img');
+        clearTimeout(fig._timer); fig._tok = (fig._tok || 0) + 1;
+        if (img) img.setAttribute('src', staticSrc(fig));
+    }
     function play(fig) {
         // Con "reducir movimiento" la app no hace gesto
-        if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (reduce && reduce.matches) return;
         var img = fig.querySelector('img');
-        if (!img || !img.animate) return;
-        var g = GEST[fig.getAttribute('data-skin')] || GENERIC;
-        if (fig._anim) fig._anim.cancel();
-        img.style.transformOrigin = '50% 90%';
-        fig._anim = img.animate(g.f, { duration: g.d, easing: 'ease-in-out' });
+        if (!img) return;
+        var tok = fig._tok = (fig._tok || 0) + 1, sk = fig.getAttribute('data-skin');
+        clearTimeout(fig._timer);
+        // Cada toque usa una URL distinta (#n: misma entrada de cache, sin volver a descargar) para que el WebP, que solo
+        // se reproduce una vez, arranque otra vez desde el frame 0.
+        fig._n = (fig._n || 0) + 1;
+        img.onload = function () {
+            img.onload = null;
+            if (tok !== fig._tok) return;
+            fig._timer = setTimeout(function () { if (tok === fig._tok) backToStatic(fig); }, DUR[sk] || DUR_DEFAULT);
+        };
+        img.setAttribute('src', animSrc(fig) + '#' + fig._n);
     }
     Array.prototype.forEach.call(figs, function (fig) {
+        ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) { fig.addEventListener(ev, function () { preloadAnim(fig); }, { passive: true }); });
         fig.addEventListener('click', function () { play(fig); });
         fig.addEventListener('keydown', function (e) {
             if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(fig); }

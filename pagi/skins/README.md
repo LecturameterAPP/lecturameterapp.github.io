@@ -24,3 +24,20 @@ Despues se recorta el lienzo de 800x1004 (mascota de 400x604 centrada) con escal
 px, y se guarda como WebP sin perdida (`lossless=True, quality=100, method=6`). Con ese recorte, los renders en Oscuro
 coinciden con los PNG originales con una diferencia media absoluta de 1,2 a 5,4 sobre 255 (la diferencia es del balanceo
 y de las particulas de ambiente, que no son deterministas).
+
+## Animaciones de toque (`anim/`)
+
+- `anim/<tema>/<skin>.webp` (Claro, Aurora, OLED, Cuero, Ocaso, Cuaderno, Floresta) y `anim/<skin>.webp` (Oscuro y las tres
+  skins fijas Tinta, Glitch, Origami): 220x269, WebP animado con alfa, se reproduce una sola vez (loop=1). 115 ficheros, ~14,6 MB.
+- Son los frames reales del gesto de toque de la app, no una aproximacion: `PagiMascot(burstTick = 1, ambientAuto = false)`
+  dispara el toque en t=0 (`LaunchedEffect(burstTick)` fija `touchAt`) y `pagiTapFx` / las capas de cada skin
+  (`PagiTapAnimation.kt`) dibujan el gesto. Test: `PagiSkinsAnimRenderTest` (reloj de Compose en pausa, un frame cada 40 ms,
+  fondo blanco y negro, mismo recorte y separacion de alfa que los estaticos).
+- Se capturan 2,0 s por skin (gesto de 1,2-1,3 s + rafaga de particulas de ambiente); Tinta 4,0 s (escribe «LM») y Glitch 3,0 s.
+- Para entrar en el presupuesto se conserva un frame de cada dos (12,5 fps, 80 ms por frame): 26 frames = 2,08 s (Glitch 38 = 3,04 s,
+  Tinta 51 = 4,08 s). WebP con perdida: `quality=55`, `alpha_quality=55`, `method=6`.
+- `main.js`: al tocar una skin cambia el `src` del `<img>` al WebP animado del tema actual (misma logica carpeta/FIXED que los
+  estaticos), con `#n` distinto en cada toque para que arranque desde el frame 0, y vuelve al estatico al acabar (`DUR` en `main.js`).
+  Sin `prefers-reduced-motion`. Se precarga al pasar el raton, enfocar o tocar, no al cargar la pagina.
+- El estatico es la captura a los 900 ms de la rafaga de ambiente (con particulas); el frame 0 de la animacion es la mascota en
+  reposo al empezar el toque, asi que al tocar hay un cambio de pose inicial.
