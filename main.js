@@ -452,10 +452,79 @@
             });
         }
 
+        // Tema de la landing -> look de Pagi (valores de PagiBrush.kt / PagiThemeVariants.kt de la app). El resto de temas
+        // usan color plano: .pagi-faq { color: var(--pagi-color) } y los SVG pintan con currentColor.
+        var FQ = {
+            ocaso: { grad: [[0, '#4A6FC8'], [0.30, '#6B4FC1'], [0.52, '#985FA3'], [0.75, '#D88B38'], [1, '#F08E3A']] },
+            cuaderno: { grad: [[0, '#F6ECD0'], [1, '#EAD9AC']], ink: '#2A2019', hand: '#E3D0A0', eye: '#FFF9E8', iris: '#3F6B55', sw: 7, hsw: 6,
+                d: 'M0,26 Q0,0 26,0 L150,0 L200,50 L200,440 L100,396 L0,440 Z', decor: '.pv-cu' },
+            floresta: { grad: [[0, '#86CD74'], [0.55, '#C9E39A'], [1, '#F4C5D6']], ink: '#33251A', hand: '#E4EDC8', eye: '#FBFDF0', iris: '#2E9A47', sw: 6, hsw: 6, decor: '.pv-fl' }
+        };
+        function applyFaqTheme() {
+            var cfg = FQ[document.documentElement.getAttribute('data-theme')];
+            var svg = pagiFaq.querySelector('svg');
+            var bodyG = svg && svg.querySelector('.body-g');
+            var body = bodyG && bodyG.querySelector('path[d^="M 0 26"]');
+            if (!cfg || !body) return;
+            var stops = cfg.grad.map(function (g) { return '<stop offset="' + g[0] + '" stop-color="' + g[1] + '"/>'; }).join('');
+            svg.insertAdjacentHTML('afterbegin', '<defs><linearGradient id="fqg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="440">' + stops + '</linearGradient>' +
+                '<style>@keyframes fq-flush{0%,100%{opacity:0}35%,65%{opacity:.55}}</style></defs>');
+            // Enfadado: el cuerpo animaba fill plano; con degradado se pinta un velo rojo encima (como la app).
+            var angry = body.classList.contains('flush');
+            if (angry) body.removeAttribute('class');
+            body.style.fill = 'url(#fqg)';
+            var hasInk = !!cfg.ink;
+            if (hasInk) { body.style.stroke = cfg.ink; body.style.strokeWidth = cfg.sw; body.style.strokeLinejoin = 'round'; }
+            if (cfg.d) body.setAttribute('d', cfg.d);
+            if (angry) {
+                var veil = body.cloneNode(false);
+                veil.style.fill = '#8C2A20'; veil.style.stroke = 'none'; veil.style.opacity = 0; veil.style.animation = 'fq-flush 2.4s ease-in-out infinite';
+                body.insertAdjacentElement('afterend', veil);
+            }
+            Array.prototype.forEach.call(svg.querySelectorAll('.arm-l, .arm-r'), function (arm) {
+                var first = getComputedStyle(arm).animationName.split(',')[0].trim();
+                if (first && first !== 'none') arm.style.animationName = first; // sin el parpadeo plano de pagi-flush
+                arm.style.fill = hasInk ? cfg.hand : 'url(#fqg)';
+                if (hasInk) { arm.style.stroke = cfg.ink; arm.style.strokeWidth = cfg.hsw; }
+            });
+            if (!hasInk) return;
+            // Decorado propio del tema: el mismo del Pagi de la portada (calcado de la app) en lugar del genérico.
+            Array.prototype.forEach.call(bodyG.children, function (el) {
+                if (el === body) return;
+                var t = el.tagName.toLowerCase();
+                if ((t === 'rect' || (t === 'circle' && el.getAttribute('r') === '13')) && !el.classList.contains('pv')) el.style.display = 'none';
+            });
+            var src = document.querySelectorAll('.pagi-stage .pagi-mascot ' + cfg.decor);
+            Array.prototype.forEach.call(src, function (g, i) {
+                var c = g.cloneNode(true);
+                if (src.length === 2 && i === 0) bodyG.insertBefore(c, body); // hojas de la corona, detras del cuerpo
+                else body.insertAdjacentElement('afterend', c);
+            });
+            var eye = svg.querySelector('.eye-g');
+            var sclera = eye && eye.querySelector('ellipse');
+            if (sclera) { sclera.style.fill = cfg.eye; sclera.style.stroke = cfg.ink; sclera.style.strokeWidth = cfg.sw; }
+            var pu = eye && Array.prototype.filter.call(eye.querySelectorAll('circle'), function (c) { return +c.getAttribute('r') >= 30; })[0];
+            if (pu) {
+                var iris = pu.cloneNode(false);
+                iris.style.fill = cfg.iris;
+                pu.parentNode.insertBefore(iris, pu);
+                pu.setAttribute('cx', +pu.getAttribute('cx') + 2); pu.setAttribute('cy', +pu.getAttribute('cy') + 2); pu.setAttribute('r', 15);
+                pu.style.fill = cfg.ink;
+            }
+            Array.prototype.forEach.call(svg.querySelectorAll('path[stroke-width="9"]'), function (b) { b.style.stroke = cfg.ink; });
+        }
+        function paintFaq() {
+            if (!faqState || !faqCache[faqState]) return;
+            pagiFaq.innerHTML = faqCache[faqState];
+            applyFaqTheme();
+        }
+        // El tema cambia en vivo desde el selector: se repinta el estado actual con el look del nuevo tema.
+        new MutationObserver(paintFaq).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
         function setFaqPagi(name) {
             faqState = name;
-            fetchFaqPagi(name).then(function (svg) {
-                if (faqState === name) pagiFaq.innerHTML = svg;
+            fetchFaqPagi(name).then(function () {
+                if (faqState === name) paintFaq();
             });
         }
 
@@ -828,7 +897,7 @@
             { id: 'aurora',   n: 2, pro: true,  bg: 'linear-gradient(160deg,#03343A,#0E2E4E 55%,#221452)', pill: 2, pagi: { color: '#B794F6' } },
             { id: 'oled',     n: 3, pro: true,  bg: '#000000', pill: 3, pagi: { color: '#A1A1AA' } },
             { id: 'cuero',    n: 4, pro: true,  bg: '#281B10', pill: 4, pagi: { color: '#D9AC5C' } },
-            { id: 'ocaso',    n: 5, pro: true,  bg: 'linear-gradient(160deg,#07102C,#180C20 55%,#2A1008)', pill: 5, pagi: { color: '#6B4FC1', gradient: 'url(#pagi-grad-ocaso)' } },
+            { id: 'ocaso',    n: 5, pro: true,  bg: 'linear-gradient(160deg,#07102C,#180C20 55%,#2A1008)', pill: 5, pagi: { color: '#985FA3', gradient: 'url(#pagi-grad-ocaso-h)' } },
             { id: 'cuaderno', n: 6, pro: true,  bg: 'linear-gradient(160deg,#F0E7D0,#E5D2A8 60%,#D9B07C)', pill: 6, pagi: { color: '#8C2F3A', variant: 'cuaderno' } },
             { id: 'floresta', n: 7, pro: true,  bg: 'linear-gradient(160deg,#F5F7E6,#E4EDC8 60%,#CFE0A6)', pill: 7, pagi: { color: '#549264', variant: 'floresta' } }
         ];
@@ -863,7 +932,8 @@
             if (label) label.innerHTML = (I18N.v2_theme_label || '{name} · {kind}').replace('{name}', esc(nameOf(t))).replace('{kind}', esc(t.pro ? (I18N.v2_theme_pro || 'Pro') : (I18N.v2_theme_free || '')));
             if (mascot && body) {
                 var p = t.pagi;
-                mascot.style.setProperty('--pagi-arm', p.color); mascot.style.setProperty('--pagi-color', p.color);
+                // Ocaso: la app pinta cuerpo Y manos con el mismo degradado de 5 paradas (anclado a y=0..440 del cuerpo); color plano = parada 52 % (#985FA3)
+                mascot.style.setProperty('--pagi-arm', p.gradient || p.color); mascot.style.setProperty('--pagi-color', p.color);
                 body.setAttribute('fill', p.gradient || 'var(--pagi-color)');
                 if (p.variant) mascot.setAttribute('data-variant', p.variant); else mascot.removeAttribute('data-variant');
                 body.setAttribute('d', p.variant === 'cuaderno' ? 'M0,26 Q0,0 26,0 L150,0 L200,50 L200,440 L100,396 L0,440 Z' : bodyD);
@@ -1008,3 +1078,121 @@ var _sbTimer = setInterval(function () {
     measureStartupBar();
     if (++_sbTries > 24) clearInterval(_sbTimer);
 }, 500);
+
+// ─── Galeria de skins de Pagi: sigue el tema de la web y se anima al tocar (como pagiTapFx en la app) ───
+(function () {
+    var figs = document.querySelectorAll('.skin-fig[data-skin]');
+    if (!figs.length) return;
+    // Skins completas (Tinta, Glitch, Origami): llevan su propio cuerpo y no cambian con el tema, como en la app
+    var FIXED = { ink: 1, glitch: 1, origami: 1 };
+    var DIRS = { claro: 'claro', light: 'claro', aurora: 'aurora', oled: 'oled', cuero: 'cuero', ocaso: 'ocaso', cuaderno: 'cuaderno', floresta: 'floresta' };
+    function applyTheme() {
+        var t = document.documentElement.getAttribute('data-theme');
+        var dir = DIRS[t] || '';
+        Array.prototype.forEach.call(figs, function (fig) {
+            var img = fig.querySelector('img'), sk = fig.getAttribute('data-skin');
+            if (!img) return;
+            var base = img.getAttribute('data-base');
+            if (!base) { base = img.getAttribute('src').replace(/[^\/]+\.png(\?.*)?$/, ''); img.setAttribute('data-base', base); }
+            img.setAttribute('src', (dir && !FIXED[sk]) ? base + dir + '/' + sk + '.webp' : base + sk + '.png');
+        });
+    }
+    new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    applyTheme();
+
+    // Gesto por skin (duraciones y movimientos tomados de PagiTapAnimation.kt, escalados al tamano de la galeria)
+    function K(o, t) { o.offset = t; return o; }
+    var GEST = {
+        astronaut: { d: 1200, f: [{ transform: 'translateY(0)' }, { transform: 'translateY(-26px) rotate(-3deg)', offset: .35 }, { transform: 'translateY(-26px) rotate(3deg)', offset: .65 }, { transform: 'translateY(0)' }] },
+        knight_errant: { d: 1200, f: [{ transform: 'translateY(0)', filter: 'none' }, { transform: 'translateY(-8px) scale(1.06)', filter: 'brightness(1.35) drop-shadow(0 0 8px #F5C34A)', offset: .4 }, { transform: 'translateY(0)', filter: 'none' }] },
+        night_reader: { d: 820, f: [{ transform: 'rotate(0)' }, { transform: 'rotate(7deg) translateY(2px)', offset: .4 }, { transform: 'rotate(-2deg)', offset: .75 }, { transform: 'rotate(0)' }] },
+        halloween: { d: 1200, f: [{ transform: 'scale(1)' }, { transform: 'scale(1.1) translateY(-8px)', offset: .35 }, { transform: 'scale(1.04) translateY(-4px)', offset: .65 }, { transform: 'scale(1)' }] },
+        winter: { d: 1200, f: [{ transform: 'translateX(0)' }, { transform: 'translateX(-2px)', offset: .1 }, { transform: 'translateX(2px)', offset: .2 }, { transform: 'translateX(-2px)', offset: .3 }, { transform: 'translateX(2px)', offset: .4 }, { transform: 'translateX(-2px)', offset: .5 }, { transform: 'translateX(2px)', offset: .6 }, { transform: 'translateX(-1px)', offset: .75 }, { transform: 'translateX(0)' }] },
+        summer: { d: 1200, f: [{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(-8px) rotate(-6deg)', offset: .3 }, { transform: 'translateY(0) rotate(-3deg)', offset: .6 }, { transform: 'translateY(-3px) rotate(0)', offset: .8 }, { transform: 'translateY(0)' }] },
+        glitch: { d: 900, f: [{ transform: 'translateX(0)', filter: 'none' }, { transform: 'translateX(-5px)', filter: 'hue-rotate(60deg)', offset: .15 }, { transform: 'translateX(6px) skewX(-6deg)', filter: 'hue-rotate(-60deg)', offset: .3 }, { transform: 'translateX(-3px)', offset: .5 }, { transform: 'translateX(4px) skewX(4deg)', filter: 'hue-rotate(40deg)', offset: .7 }, { transform: 'translateX(0)', filter: 'none' }] },
+        ink: { d: 1600, f: [{ transform: 'rotate(0)' }, { transform: 'rotate(-4deg) translateY(-3px)', offset: .25 }, { transform: 'rotate(3deg)', offset: .55 }, { transform: 'rotate(-2deg)', offset: .8 }, { transform: 'rotate(0)' }] },
+        origami: { d: 1200, f: [{ transform: 'translateY(0) rotateY(0)' }, { transform: 'translateY(-12px) rotateY(180deg)', offset: .5 }, { transform: 'translateY(0) rotateY(360deg)' }] }
+    };
+    // Gesto generico (como la celebracion de la app sin skin): inclinacion + salto
+    var GENERIC = { d: 1200, f: [{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(-10px) rotate(-7deg)', offset: .25 }, { transform: 'translateY(0) rotate(5deg)', offset: .5 }, { transform: 'translateY(-5px) rotate(-3deg)', offset: .75 }, { transform: 'translateY(0) rotate(0)' }] };
+    function play(fig) {
+        // Con "reducir movimiento" la app no hace gesto
+        if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var img = fig.querySelector('img');
+        if (!img || !img.animate) return;
+        var g = GEST[fig.getAttribute('data-skin')] || GENERIC;
+        if (fig._anim) fig._anim.cancel();
+        img.style.transformOrigin = '50% 90%';
+        fig._anim = img.animate(g.f, { duration: g.d, easing: 'ease-in-out' });
+    }
+    Array.prototype.forEach.call(figs, function (fig) {
+        fig.addEventListener('click', function () { play(fig); });
+        fig.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(fig); }
+        });
+    });
+})();
+
+/* Nervios de Cuaderno (costura de hilo) y Floresta (tallo con hojas): mismo algoritmo que drawCuadernoStitch /
+   drawFlorestaStem de la app (ThemeNervios.kt). .nervio = version ancha (1 px = 1 dp, caja 16 / 22); .ar-nerve = mini 28x14. */
+(function () {
+    var NS = 'http://www.w3.org/2000/svg';
+    var root = document.documentElement;
+    function f(n) { return Math.round(n * 100) / 100; }
+    function cuaderno(w, h, mini) {
+        var d = mini ? 4 : 7, g = mini ? 3 : 4, th = mini ? 1.5 : 2, kr = mini ? 3 : 4.5, tl = mini ? 5 : 6, cy = 5;
+        var hilo = '#8C2F3A', sh = 'rgba(60,40,20,.32)', cx = w / 2, o = '', x;
+        function seg(x1, x2, dy, c) { return '<line x1="' + f(x1) + '" y1="' + f(cy + dy) + '" x2="' + f(x2) + '" y2="' + f(cy + dy) + '" stroke="' + c + '" stroke-width="' + th + '" stroke-linecap="round"/>'; }
+        for (x = cx - kr - g; x - d - th / 2 >= 0; x -= d + g) o += seg(x - d, x, th * .55, sh) + seg(x - d, x, 0, hilo);
+        for (x = cx + kr + g; x + d + th / 2 <= w; x += d + g) o += seg(x, x + d, th * .55, sh) + seg(x, x + d, 0, hilo);
+        o += '<circle cx="' + f(cx) + '" cy="' + f(cy + th * .55) + '" r="' + kr + '" fill="' + sh + '"/>';
+        o += '<circle cx="' + f(cx) + '" cy="' + cy + '" r="' + kr + '" fill="#F8F1DC" stroke="' + hilo + '" stroke-width="' + th + '"/>';
+        o += '<path d="M' + f(cx - 1) + ' ' + (cy + kr) + 'Q' + f(cx - tl * .3) + ' ' + f(cy + kr + tl * .6) + ' ' + f(cx - tl * .9) + ' ' + f(cy + kr + tl) +
+             'M' + f(cx + 1) + ' ' + (cy + kr) + 'Q' + f(cx + tl * .4) + ' ' + f(cy + kr + tl * .5) + ' ' + f(cx + tl * .7) + ' ' + f(cy + kr + tl * .9) +
+             '" fill="none" stroke="' + hilo + '" stroke-width="' + th * .75 + '" stroke-linecap="round"/>';
+        return o;
+    }
+    function floresta(w, h, mini) {
+        var gap = mini ? 4.6 : 13, len = mini ? 4.4 : 6.5, th = mini ? 1.1 : 1.5, cy = mini ? 4 : 7, minX = mini ? 3 : 7;
+        var ink = '#33251A', cx = w / 2, o, x, i = 0, off;
+        function wave(x) { return cy + Math.sin(x / (gap * 1.1)) * h * .1; }
+        o = '<path d="M2 ' + f(wave(2));
+        for (x = 3; x <= w - 2; x += 1) o += 'L' + x + ' ' + f(wave(x));
+        o += '" fill="none" stroke="#1B6E31" stroke-width="' + th + '" stroke-linecap="round" stroke-linejoin="round"/>';
+        var lw = len * .34;
+        var lp = 'M0 0C' + f(lw) + ' ' + f(-len * .3) + ' ' + f(lw) + ' ' + f(-len * .7) + ' 0 ' + -len + 'C' + f(-lw) + ' ' + f(-len * .7) + ' ' + f(-lw) + ' ' + f(-len * .3) + ' 0 0Z';
+        function leaf(x, y, a, c) { return '<path d="' + lp + '" transform="translate(' + f(x) + ' ' + f(y) + ') rotate(' + a + ')" fill="' + c + '" stroke="' + ink + '" stroke-width="' + f(th * .45) + '" stroke-linejoin="round"/>'; }
+        for (off = gap * .6; cx - off >= minX; off += gap, i++) {
+            var up = i % 2 === 0, c = up ? '#4FB05B' : '#2E9A47';
+            o += leaf(cx - off, wave(cx - off), up ? -38 : 218, c) + leaf(cx + off, wave(cx + off), up ? 38 : 142, c);
+        }
+        [3, w - 3].forEach(function (x) {
+            o += '<circle cx="' + f(x) + '" cy="' + f(wave(x)) + '" r="' + f(len * .24) + '" fill="#C0397B" stroke="' + ink + '" stroke-width="' + f(th * .4) + '"/>';
+        });
+        return o;
+    }
+    function render() {
+        var t = root.getAttribute('data-theme');
+        var els = document.querySelectorAll('.nervio, .ar-nerve');
+        Array.prototype.forEach.call(els, function (el) {
+            var old = el.querySelector('svg.nv-svg');
+            if (old) el.removeChild(old);
+            if (t !== 'cuaderno' && t !== 'floresta') return;
+            var mini = el.classList.contains('ar-nerve');
+            var w = mini ? 28 : el.clientWidth, h = mini ? 14 : (t === 'cuaderno' ? 16 : 22);
+            if (!w) return;
+            var s = document.createElementNS(NS, 'svg');
+            s.setAttribute('class', 'nv-svg');
+            s.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+            s.setAttribute('aria-hidden', 'true');
+            s.innerHTML = t === 'cuaderno' ? cuaderno(w, h, mini) : floresta(w, h, mini);
+            el.appendChild(s);
+        });
+    }
+    var raf = 0;
+    function later() { if (raf) return; raf = requestAnimationFrame(function () { raf = 0; render(); }); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', render); else render();
+    window.addEventListener('load', render);
+    window.addEventListener('resize', later);
+    new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+})();
