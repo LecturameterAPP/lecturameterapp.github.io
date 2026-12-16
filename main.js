@@ -941,7 +941,8 @@
             }
             var pills = document.querySelectorAll('.theme-pills .theme-pill');
             if (pills[t.pill]) pills[t.pill].click();
-            Array.prototype.forEach.call(document.querySelectorAll('.ar-pagi'), function (e) { e.style.setProperty('--pagi-color', t.pagi.color); });
+            // Pagi del movil de ejemplo: el render real de la app para cada tema (mismas imagenes que el Pagi grande)
+            Array.prototype.forEach.call(document.querySelectorAll('.ar-pagi img'), function (e) { e.src = e.src.replace(/temas\/[a-z]+\.webp/, 'temas/' + t.id + '.webp'); });
             if (typeof window.__lmThemeChanged === 'function') window.__lmThemeChanged();
         }
         // Frases de Pagi
