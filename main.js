@@ -1098,6 +1098,17 @@ var _sbTimer = setInterval(function () {
             img.setAttribute('src', (dir && !FIXED[sk]) ? base + dir + '/' + sk + '.webp' : base + sk + '.png');
         });
     }
+    // Envuelve cada imagen en .skin-pic (caja del tamano del estatico) y le anade el <img> de la animacion, oculto
+    Array.prototype.forEach.call(figs, function (fig) {
+        var img = fig.querySelector('img');
+        if (!img || fig._an) return;
+        var pic = document.createElement('span'), an = document.createElement('img');
+        pic.className = 'skin-pic';
+        an.className = 'skin-anim'; an.alt = ''; an.setAttribute('aria-hidden', 'true'); an.decoding = 'async'; an.draggable = false;
+        img.parentNode.insertBefore(pic, img);
+        pic.appendChild(img); pic.appendChild(an);
+        fig._an = an;
+    });
     new MutationObserver(applyTheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
     applyTheme();
 
@@ -1126,27 +1137,33 @@ var _sbTimer = setInterval(function () {
         warmed[url] = true;
         fetch(url).catch(function () { delete warmed[url]; });
     }
+    // La animacion va en un <img> propio superpuesto (.skin-anim), mas grande que el estatico (lienzo con margen, ver CSS) para que
+    // nada de lo que sobresale se corte. El estatico no se toca ni se redimensiona: solo se oculta con visibility (sin reflow)
+    // cuando el primer fotograma de la animacion ya esta cargado, asi que al tocar no hay hueco ni cambio de tamano ni de sitio.
     function backToStatic(fig) {
-        var img = fig.querySelector('img');
+        var an = fig._an, img = fig.querySelector('img');
         clearTimeout(fig._timer); fig._tok = (fig._tok || 0) + 1;
-        if (img) img.setAttribute('src', staticSrc(fig));
+        if (img) img.style.visibility = '';
+        if (an) { an.onload = null; an.style.visibility = 'hidden'; an.removeAttribute('src'); }
     }
     function play(fig) {
         // Con "reducir movimiento" la app no hace gesto
         if (reduce && reduce.matches) return;
-        var img = fig.querySelector('img');
-        if (!img) return;
+        var img = fig.querySelector('img'), an = fig._an;
+        if (!img || !an) return;
         var tok = fig._tok = (fig._tok || 0) + 1, sk = fig.getAttribute('data-skin');
         clearTimeout(fig._timer);
         // Cada toque usa una URL distinta (#n: misma entrada de cache, sin volver a descargar) para que el WebP, que solo
         // se reproduce una vez, arranque otra vez desde el frame 0.
         fig._n = (fig._n || 0) + 1;
-        img.onload = function () {
-            img.onload = null;
+        an.onload = function () {
+            an.onload = null;
             if (tok !== fig._tok) return;
+            an.style.visibility = 'visible';
+            img.style.visibility = 'hidden';
             fig._timer = setTimeout(function () { if (tok === fig._tok) backToStatic(fig); }, DUR[sk] || DUR_DEFAULT);
         };
-        img.setAttribute('src', animSrc(fig) + '#' + fig._n);
+        an.setAttribute('src', animSrc(fig) + '#' + fig._n);
     }
     Array.prototype.forEach.call(figs, function (fig) {
         ['pointerenter', 'focus', 'touchstart'].forEach(function (ev) { fig.addEventListener(ev, function () { preloadAnim(fig); }, { passive: true }); });

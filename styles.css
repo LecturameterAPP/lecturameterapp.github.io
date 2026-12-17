@@ -2651,7 +2651,13 @@ html:not([data-theme]) .promo-pill { color: #5558EE; }
 .devices-strip [data-devices-a]:disabled:not(.done) { opacity: .5; }
 .skin-fig[role="button"]{cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:14px;outline:none}
 .skin-fig[role="button"]:focus-visible{box-shadow:0 0 0 2px var(--accent)}
-.skin-fig img{will-change:transform}
+/* Galeria de skins: .skin-pic (la crea main.js) tiene el tamano exacto del estatico y no cambia nunca. La animacion (.skin-anim) se
+   superpone con la MISMA escala pero sobre un lienzo mayor (328x359 frente a 220x269: margen izq/der 54, arriba 54, abajo 36), con
+   overflow visible, para que ni el objeto que lleva en la mano ni la tinta/particulas se corten al desplazarse. El estatico solo
+   se oculta con visibility (sin reflow ni transform) cuando el primer fotograma de la animacion ya esta cargado. */
+.skin-fig .skin-pic{display:block;position:relative;width:100%;max-width:110px;margin:0 auto 6px;overflow:visible}
+.skin-fig .skin-pic>img{margin:0;max-width:none;width:100%;height:auto}
+.skin-fig .skin-pic>.skin-anim{position:absolute;left:-24.5455%;top:-20.0743%;width:149.0909%;height:auto;max-width:none;margin:0;border-radius:0;visibility:hidden;pointer-events:none;z-index:1}
 
 /* ─── Ronda 2 (16-12): nervios de Cuaderno/Floresta como SVG (main.js), insignia de tema y iconos de estado por tema ─── */
 html[data-theme="cuaderno"] :is(.nervio,.ar-nerve),
