@@ -28,7 +28,10 @@ y de las particulas de ambiente, que no son deterministas).
 ## Animaciones de toque (`anim/`)
 
 - `anim/<tema>/<skin>.webp` (Claro, Aurora, OLED, Cuero, Ocaso, Cuaderno, Floresta) y `anim/<skin>.webp` (Oscuro y las tres
-  skins fijas Tinta, Glitch, Origami): 220x269, WebP animado con alfa, se reproduce una sola vez (loop=1). 115 ficheros, ~14,6 MB.
+  skins fijas Tinta, Glitch, Origami): lienzo 328x359 (el estatico de 220x269 mas 54 px de margen a izquierda, derecha y arriba
+  y 36 px abajo, para que las particulas y el gesto no se corten), WebP animado con alfa, se reproduce una sola vez (loop=1).
+  115 ficheros, ~15,5 MB. El origen del recorte esta calibrado para que la mascota quede en el mismo pixel que en el estatico
+  (`calibrar.py`: desplazamiento 0,0; Tinta y Glitch 1-2 px por su propio efecto).
 - Son los frames reales del gesto de toque de la app, no una aproximacion: `PagiMascot(burstTick = 1, ambientAuto = false)`
   dispara el toque en t=0 (`LaunchedEffect(burstTick)` fija `touchAt`) y `pagiTapFx` / las capas de cada skin
   (`PagiTapAnimation.kt`) dibujan el gesto. Test: `PagiSkinsAnimRenderTest` (reloj de Compose en pausa, un frame cada 40 ms,
@@ -36,8 +39,19 @@ y de las particulas de ambiente, que no son deterministas).
 - Se capturan 2,0 s por skin (gesto de 1,2-1,3 s + rafaga de particulas de ambiente); Tinta 4,0 s (escribe «LM») y Glitch 3,0 s.
 - Para entrar en el presupuesto se conserva un frame de cada dos (12,5 fps, 80 ms por frame): 26 frames = 2,08 s (Glitch 38 = 3,04 s,
   Tinta 51 = 4,08 s). WebP con perdida: `quality=55`, `alpha_quality=55`, `method=6`.
-- `main.js`: al tocar una skin cambia el `src` del `<img>` al WebP animado del tema actual (misma logica carpeta/FIXED que los
-  estaticos), con `#n` distinto en cada toque para que arranque desde el frame 0, y vuelve al estatico al acabar (`DUR` en `main.js`).
+- `main.js`: cada imagen va dentro de `.skin-pic` con un `<img class="skin-anim">` superpuesto (CSS: `left:-24.5455%`,
+  `top:-20.0743%`, `width:149.0909%`, es decir, el lienzo de 328x359 centrado sobre el de 220x269). Al tocar una skin se carga
+  en esa capa el WebP animado del tema actual (misma logica carpeta/FIXED que los estaticos), con `#n` distinto en cada toque
+  para que arranque desde el frame 0; el estatico solo se oculta (`visibility`) cuando llega el primer frame, y vuelve al acabar
+  (`DUR` en `main.js`). El layout de la galeria no cambia durante la animacion.
   Sin `prefers-reduced-motion`. Se precarga al pasar el raton, enfocar o tocar, no al cargar la pagina.
 - El estatico es la captura a los 900 ms de la rafaga de ambiente (con particulas); el frame 0 de la animacion es la mascota en
   reposo al empezar el toque, asi que al tocar hay un cambio de pose inicial.
+
+## Regenerar (18-12-2026)
+
+Rama de la app `claude/o2-pagi-skins-1712` (71ee00a033, arreglo del astronauta y del gorro de invierno), con
+`PagiSkinsAnimRenderTest` y `PagiSkinsLandingRenderTest`. Un Gradle por fondo (`PAGI_BG=white` y `black`, con `--rerun` para que
+no salga UP-TO-DATE, porque `PAGI_BG` no es entrada de la tarea), `PAGI_VARIANT=anim40 PAGI_PROGRESS=0.4 PAGI_TIMES=900
+PAGI_SKINS_LANDING=astronaut,winter,summer`. Despues: `build_static.py` (re-renderiza `astronaut` y `winter` en los 8 temas),
+`build_webp.py <anim> 55 2` y `calibrar.py`. Scripts en `Recursos LM/plan_40/o2_1712/landing_galeria_fix/render/`.
