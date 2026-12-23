@@ -272,7 +272,7 @@ def render_new_post(cfg, by_code, loc, avail, slug, strings_common, strings_blog
         'headline': html.unescape(post['title']), 'description': html.unescape(post['description']),
         'inLanguage': code, 'datePublished': post['date'],
         'author': {'@type': 'Organization', 'name': 'Lecturameter'},
-        'image': cfg['site_url'] + 'social_card.jpg?v=260807', 'mainEntityOfPage': v['page_url'],
+        'image': cfg['site_url'] + 'social_card.jpg?v=261223', 'mainEntityOfPage': v['page_url'],
         'publisher': {'@type': 'Organization', 'name': 'Lecturameter',
                       'logo': {'@type': 'ImageObject', 'url': cfg['site_url'] + 'ic_launcher_pro.png'}}})
     strings = dict(strings_common)

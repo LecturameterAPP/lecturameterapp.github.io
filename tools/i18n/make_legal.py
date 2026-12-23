@@ -33,12 +33,12 @@ HEAD = '''<!DOCTYPE html>
     <meta property="og:description" content="{{legal.%(id)s.meta_description}}">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{page_url}}">
-    <meta property="og:image" content="{{site_url}}social_card.jpg">
+    <meta property="og:image" content="{{site_url}}social_card.jpg?v=261223">
     <meta property="og:locale" content="{{og_locale}}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{legal.%(id)s.title}}">
     <meta name="twitter:description" content="{{legal.%(id)s.meta_description}}">
-    <meta name="twitter:image" content="{{site_url}}social_card.jpg">
+    <meta name="twitter:image" content="{{site_url}}social_card.jpg?v=261223">
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#121212">
 
