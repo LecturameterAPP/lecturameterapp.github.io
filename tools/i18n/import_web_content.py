@@ -479,7 +479,7 @@ With each session (time and pages) Lecturameter calculates your pace in pages pe
 FULL[('es', 'modo-inmersivo')] = '''
 ## Qu\u00e9 necesitas
 
-El cron\u00f3metro inmersivo es una funci\u00f3n Pro. Pro es una compra \u00fanica de 4,99 \u20ac, no una suscripci\u00f3n, y vale igual en Android y en iPhone. Dentro de la app tienes 7 d\u00edas de prueba gratis, sin tarjeta.
+El cron\u00f3metro inmersivo es una funci\u00f3n Pro. Pro es una compra \u00fanica, no una suscripci\u00f3n, y vale igual en Android y en iPhone. Dentro de la app tienes 7 d\u00edas de prueba gratis, sin tarjeta.
 
 \u2139 El cron\u00f3metro normal es gratis. La \u00abSesi\u00f3n inmersiva\u00bb (\u00abPantalla completa con m\u00fasica\u00bb) lleva la etiqueta PRO.
 
@@ -516,7 +516,7 @@ Estas son las etiquetas que usa la pantalla inmersiva:
 FULL[('en', 'immersive-mode')] = '''
 ## What you need
 
-The immersive timer is a Pro feature. Pro is a one-time purchase of \u20ac4.99, not a subscription, and it works the same on Android and iPhone. Inside the app you get a 7-day free trial, no card needed.
+The immersive timer is a Pro feature. Pro is a one-time purchase, not a subscription, and it works the same on Android and iPhone. Inside the app you get a 7-day free trial, no card needed.
 
 \u2139 The normal timer is free. The \u201cImmersive session\u201d (\u201cFull screen with music\u201d) carries the PRO label.
 
