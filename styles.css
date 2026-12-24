@@ -2197,7 +2197,7 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 
 .band-reviews .section-head h2 a { color: inherit; text-decoration: none; border-bottom: 2px solid var(--accent); }
 .band-reviews .section-head h2 a:hover { color: var(--accent-text); }
-.reviews-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; max-width: 980px; margin: 0 auto; }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 980px; margin: 0 auto; }
 .review-card { margin: 0; background: var(--card); border: 1px solid var(--line); border-inline-start: 3px solid var(--accent); border-radius: 14px; padding: 16px 20px; display: flex; flex-direction: column; gap: 8px; }
 .review-stars { color: var(--orange); font-size: 15px; letter-spacing: 2px; line-height: 1; }
 .review-card blockquote { margin: 0; font-size: 14.5px; color: var(--text); line-height: 1.6; font-style: italic; }
@@ -2205,7 +2205,7 @@ html.startupbar-active .nav-collapsed .nav-pills.open { max-height: calc(100dvh 
 .review-card blockquote p::after { content: "\201D"; }
 .review-tr { font-size: 11.5px; color: var(--text-muted); font-style: italic; margin: 0; }
 .review-card figcaption { font-size: 12.5px; color: var(--text-muted); margin-top: auto; }
-@media (max-width: 720px) { .reviews-grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; max-width: 620px; } }
 
 .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 980px; margin: 0 auto; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
 .table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
