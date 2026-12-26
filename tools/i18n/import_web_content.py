@@ -703,7 +703,7 @@ El bot\u00f3n \u00abRestaurar copia de seguridad\u00bb est\u00e1 en el bloque \u
 '''.replace('\u00abltima', '\u00ab\u00daltima')
 
 FULL[('en', 'backup-restore')] = '''
-Your data lives on your phone and in your backups, so it is worth having one. Everything is in Settings \u2192 \u201cData and backups\u201d \u2192 \u201cBackups\u201d.
+Your library lives on your phone and in your backups, so it is worth having one. Everything is in Settings \u2192 \u201cData and backups\u201d \u2192 \u201cBackups\u201d.
 
 ## Full backup
 
